@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T04:31:39.086Z",
+  "generatedAt": "2026-11-29T07:27:24.708Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -120649,6 +120649,73 @@
       "content": "---\ntags: [source/journal, nutrition/frailty]\ncitekey: \"Du2026DietRhythmFrailty\"\ndoi: \"10.3390/nu18213489\"\njournal: \"Nutrients\"\nyear: 2026\nauthors: \"Litao Du; Lina Wang; Ke Chen; Qiang He; Yang Pan; Xianliang Zhang; Si Chen\"\nstudy_type: \"Cross-sectional analysis\"\nreview_depth: \"quick\"\nmode: \"focused-quick\"\n---\n\n> [!info] 品質快照\n> **設計／族群**：中國山東鄉村 65–85 歲成人，原基線 1906 人，分析納入 1203 人；橫斷資料，脆弱 34 人。（p2–6）\n> **主要關聯**：CPDQS 飲食品質每多 10 分，脆弱分數 β −0.127（95% CI −0.180 至 −0.073），較嚴重脆弱的勝算 OR 0.707（0.610–0.818）；最嚴重節律紊亂對穩健節律 OR 2.486（1.185–5.218）。（p7–8 Table 3–4）\n> **聯合分析**：相對穩健節律＋較高飲食品質，嚴重節律紊亂＋較低品質組 β 0.600、OR 2.774，但該 OR CI 1.000–7.693 很寬；飲食與節律交互作用檢定未見顯著。（p8–11）\n> **偏差風險**：橫斷設計與反向因果、FFQ 估計、僅 34 位脆弱者及聯合組稀疏；節律含活動量，與 Fried 脆弱量表的低活動項可能重疊。敏感度分析後部分較弱聯合組結果不再顯著。（p5、p9–11）\n> **GRADE**：對「改善飲食或節律可預防脆弱」之因果主張為 Very low，本文無干預或時間先後。\n> **一句話**：較佳飲食品質與較穩健休息活動節律均和較低同期脆弱程度相關，但不能據此宣稱兩項介入相加或有交互增效。\n\n# Key Points\n\n## Summary\n\n> ✅ 14 頁原 PDF 首頁題名、DOI、*Nutrients* 2026;18:3489、CC BY 一致；逐頁核對 p1–14，首／中／末見 p1、p7、p14。p12–14 為補充資料清單與參考文獻，補充檔本次未獨立讀取。\n\n- 七天手腕加速度計取得跨日穩定度 IS、日內片段化 IV、相對振幅 RA；LPA 分成五組：跨日不穩、低振幅片段化、典型、嚴重紊亂、穩健。（p3、p5–7）\n- 中國 CPDQS 以 FFQ 22 個構面求 0–100 分，Fried 脆弱量表 0–5 分；robust 658、pre-frail 511、frail 34。CPDQS 中位數分高低只為分析分組，非臨床閾值。（p3–6）\n- 飲食品質與脆弱關聯在多個調整模型中仍存在；嚴重節律紊亂組相對穩健組較高，但低振幅片段化組的脆弱分數 β CI 跨零（p=0.051），FDR 後其嚴重度結果也不再顯著。（p7–9）\n- 嚴重紊亂＋高品質組的 OR 3.092 甚至高於嚴重紊亂＋低品質組 2.774；差異不支持「高品質使其更壞」，因組小、CI 寬且交互作用 p=0.752。（p8–11）\n\n## 白話導讀\n\n這項研究同時量飲食品質和七天手腕活動節律，再看同一時間是否脆弱。飲食分數較高和日夜活動較規律的人，平均脆弱程度較低；但是脆弱本身也可能使人少活動、吃得較差。研究沒有追蹤誰先變脆弱，也沒測兩項生活方式介入的效果。（p1–5、p9–11）\n\n## Paper Details / Methods\n\n- Healthy Aging and Lifestyle Enhancement Project 基線資料，山東鄉村 65–85 歲；1906 人中 1203 人進分析，排除情況見未另取得的 Figure S1。心理治療或精神藥物使用者不納入。（p2–3、p5）\n- 手腕 ActiGraph 連續七天，至少 3 個有效日且每日佩戴至少 16 小時；IS、IV、RA 標準化後以 2–8 類 LPA，選五類。平均後驗分類機率 0.704–0.913。（p3、p5–7）\n- 飲食為近一年 FFQ，CPDQS 0–100；脆弱依疲憊、握力、步速、低活動及意外體重減少五項。調整年齡、性別、教育、獨居、BMI、吸菸、共病、總熱量、睡眠時長與效率。（p3–5）\n- 穩健線性迴歸和序位 logistic；平行勝算診斷部分不符，另作 partial proportional odds、FDR、LPA 不確定性 BCH，以及去掉低活動項的脆弱分數敏感度分析。（p5、p9）\n\n## Critical Appraisal\n\n| 面向 | 判斷與來源 |\n|---|---|\n| 選擇 | 單省鄉村，分析 1203/1906；作者稱納入與排除者性別、吸菸不同，細節在未另核的 Table S11。（p3、p5、p11） |\n| 暴露 | 節律客觀連續測七天，但不能直接測內生生理時鐘；FFQ 有回憶誤差，CPDQS 在本地調整。（p2–4、p11） |\n| 結局 | Fried 指標涵蓋自報疲憊、活動與體重改變及實測握力、步速；低活動和節律存在構念重疊。（p4–5） |\n| 精確性 | 脆弱僅 34 人、最嚴重節律組 61 人，10 個聯合格更稀疏；部分 OR CI 很寬。（p5–8、p11） |\n| 統計穩健性 | FDR 後飲食品質與嚴重紊亂仍顯著，低振幅片段化的嚴重度及嚴重紊亂＋高品質聯合組不再顯著；序位模型局部違反平行勝算。（p9） |\n| 因果／交互 | 橫斷不能排除反向因果；飲食 × 節律交互作用 p=0.778（分數）、0.752（嚴重度），不支持增效。（p9–11） |\n\n## Key Findings\n\n- 五節律組比例依次 5.4%、18.8%、51.0%、5.1%、19.7%；最嚴重組 IS、RA 最低、IV 最高。（p6–7 Table 2）\n- 嚴重紊亂對穩健組，調整後脆弱分數 β 0.516（0.205–0.826），序位 OR 2.486（1.185–5.218）；低振幅片段化 β 0.135（−0.001–0.271），p=0.051，不能稱分數結果顯著。（p7–8 Table 3）\n- CPDQS 每 10 分 β −0.127、OR 0.707；聯合組對照下，典型＋低品質 OR 2.020，片段低振幅＋低品質 OR 2.179，嚴重紊亂＋低品質 OR 2.774，皆屬同期比較。（p8 Figure 2）\n- 男女／65–74 與 ≥75 的整體交互檢定未顯著，不能宣稱某性別或年齡的確定差異。（p9–10）\n\n## Clinical Application\n\n- 可在高齡評估中同時詢問飲食品質、活動與睡眠節律，並直接評估握力、步速、疲憊、體重改變；本文未提供已驗證的 CPDQS 臨床分界或節律介入方案。（p3–5、p11）\n- 低飲食品質與節律紊亂是需進一步研究的線索，不能因本篇橫斷資料宣稱調整兩者會預防脆弱。（p10–11）\n\n## Resource\n\nDu L, et al. *Nutrients*. 2026;18:3489. [DOI 10.3390/nu18213489](https://doi.org/10.3390/nu18213489). 不公開原 PDF。",
       "cards": [],
       "completedAt": "2026-11-28T04:24:20.542Z"
+    },
+    {
+      "id": "doi:10.3390/nu18203357:digest",
+      "paperId": "doi:10.3390/nu18203357",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Effectiveness of mHealth Nutrition Interventions on Nutrition-Related and Clinical Outcomes in Adults with Chronic Kidney Disease: A Systematic Review and Meta-Analysis.",
+      "authors": "Walter-Cano S, Lee A, Andrade J",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18203357",
+      "abstract": "Diet recommendations for individuals with chronic kidney disease (CKD) are complex and can be challenging to integrate into daily routines. Mobile health (mHealth) interventions may support dietary education, self-monitoring, and disease management; however, their effects on nutrition-related and clinical outcomes in CKD remain unclear. This systematic review and meta-analysis evaluated the effectiveness of mHealth interventions on nutrition-related and clinical outcomes among adults with CKD. The review was conducted according to the Preferred Reporting Items for Systematic Review and Meta-analysis (PRISMA) guidelines. Five databases were searched from inception through February 2026. Controlled trials, quasi-experimental designs and pre-post studies evaluating mHealth interventions and reporting nutrition-related and/or clinical outcomes were eligible for inclusion. Randomized controlled trials and controlled quasi-experimental studies with comparable outcomes and sufficient data were included in the quantitative synthesis. Pre-post studies were synthesized narratively because changes from baseline could not be distinguished from temporal effects in the absence of a concurrent comparator. Risk of bias was assessed using the Cochrane Risk of Bias tool and ROBINS-I. Twenty-three studies were included in the review, with eight meeting the inclusion criteria for a meta-analysis. Among the quantitative synthesis of adults on dialysis, no significant effects were shown with biochemical outcomes or interdialytic weight gain. Several pre-post studies reported within-study improvements in dietary intake, including sodium intake, and blood pressure outcomes. These findings should be interpreted cautiously because the absence of a concurrent control group precludes attributing observed changes specifically to the mHealth intervention. mHealth interventions may support improvements in selected dietary and clinical outcomes among adults with CKD; however, evidence from randomized controlled trials remains limited. Improvements reported in pre/post studies should be interpreted cautiously and additional well-designed randomized controlled trials are needed to determine their effectiveness across CKD populations.",
+      "legalFullTextUrl": "https://doi.org/10.3390/nu18203357",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42942928/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "design:randomized controlled",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "CKD 行動營養介入：全文整理與自測",
+      "content": "---\ntags: [research/digest, nutrition/ckd, digital-health]\ncitekey: \"WalterCano2026CKDmHealth\"\ndoi: \"10.3390/nu18203357\"\njournal: \"Nutrients\"\nyear: 2026\nmode: \"worker-batch\"\naliases: [\"Effectiveness of mHealth Nutrition Interventions on Nutrition-Related and Clinical Outcomes in Adults with Chronic Kidney Disease: A Systematic Review and Meta-Analysis\"]\n---\n\n> [!summary] 30 秒吸收\n> - 納入 23 項研究、14,887 人；其中 8 項可進行定量合併。非透析者占 94.2%，但透析相關結局是主要統合分析焦點。（§3.1、§3.4）\n> - 透析者血清白蛋白、磷、鉀及透析間體重增加量的合併組間差異均未達統計顯著；各結局異質性高。（§3.4、Figure 3、Figure S1）\n> - 非透析 CKD 的三項前後研究報告鈉攝取下降，但無同期對照，不能歸因於手機工具。（§3.1、§4）\n> - 追蹤飲食、衛教、個別回饋與專業人員支持常一起出現，無法單獨拆解 app 效果。（Table 1、§4）\n> - 品質未評讀（內容整理）；需可信度判斷請看同篇品質評讀。\n\n以下各節的「要點」構成 5 分鐘層；表格與段落為完整層。\n\n## 全文地圖\n\n**要點**：作者先說明 CKD 飲食自我管理難題，再交代搜尋與合併方法、逐項結果，最後討論實務應用與限制。（§1–5）\n\n- §1：飲食限制與日常執行的落差；mHealth 可能協助追蹤，但 CKD 證據不足。\n- §2：五個資料庫、納入條件、RoB 1／ROBINS-I，以及只合併有可比對照與變異數的研究。\n- §3：23 項研究的介入型態；飲食與自我管理敘述結果；透析者生化與體重統合結果。\n- §4–5：行為改善與生化改善未必同步，介入多成分且異質；結論保持審慎。\n\n## 研究問題與方法\n\n**要點**：問題是成人 CKD 的 mHealth 營養介入是否改善飲食及臨床結局；無對照前後研究只做敘述。（§2.1–2.6）\n\n- 五個資料庫自建立至 2025 年 9 月，2026 年 2 月更新；英文同儕審查全文。PROSPERO CRD420251126284；搜尋式在另附 Table S1，本文未直接列全式。（§2.1）\n- 納入 18 歲以上 CKD 1–5 期或透析者，介入須含手機、app 或其他無線設備，且報告營養結局。排除兒童、孕期、急性腎衰竭及沒有 mHealth 成分的純遠距諮詢。（§2.2）\n- 三位評閱者篩題名／摘要與全文；RCT 用 RoB 1，非 RCT 用 ROBINS-I。可比對且有組間資料者以 RevMan 7.2 隨機效應模型合併追蹤末次平均差與 95% CI；無對照前後研究不進統合。（§2.3–2.6）\n- 23 項中 RCT 9、準實驗 3、回溯隊列 1、非隨機前後 10；介入 0.5–36 個月。18 項有飲食追蹤、15 項有衛教、11 項有行為支持。（§3.1、Table 1）\n\n## 主要發現\n\n**要點**：可合併的透析者結果沒有明確組間改善；行為與飲食改善訊號主要來自不一致或無對照的研究。（§3.1–3.4）\n\n| 結局與族群 | 研究／樣本 | 合併組間平均差（95% CI） | p；I² | 解讀 |\n| --- | ---: | --- | --- | --- |\n| 血清白蛋白，透析 | 6／476 | 0.04 g/dL（−0.21 至 0.28） | 0.72；85% | 未見顯著差異 |\n| 血清磷，透析 | 8／579 | −0.16（−0.33 至 0.00） | 0.06；78% | 未見顯著差異；原文此處未明列單位 |\n| 血清鉀，透析 | 5／321 | −0.35 mmol/L（−1.09 至 0.38） | 0.25；92% | 未見顯著差異 |\n| 透析間體重增加量 | 3／225 | −0.73 kg（−2.46 至 1.00） | 0.21；91% | 未見顯著差異 |\n\n以上數字均取 §3.4；生化圖見 Figure S1，透析間體重圖見 Figure 3。§3.3 抽文出現白蛋白 I²「8%」，與 §3.4 明列 85% 不一致；此表依結果段 85%，原稿差異待核，不用 8% 推論低異質性。\n\n- 六項研究評估飲食攝取：透析三項共 178 人、非透析三項共 87 人。非透析三項鈉攝取研究均報告下降，但都是無對照前後設計，未納入統合。（§3.1）\n- 一項非透析前後研究的 46 人，平均鈉攝取由 2020.9±835.2 降至 1456.0±687.3 mg；同時有 app 記錄與真人教練，這是該研究的時間內變化，不是手機工具的獨立療效。（§4 引 Jung 等）\n- 16 項評估飲食自我管理、知識、使用感受或生活品質。各量表不一致，未合併；個別研究見知識、自我效能或生活品質改善，其餘結果不一致。（§3.1）\n- 非透析者四項血壓研究中，三項前後研究的收穫有限或不一致，一項 RCT 無顯著組間差異。（§3.1）\n\n## 重要圖表重述\n\n**要點**：Figure 1 說明篩選，Table 1 展示介入差異，Figure 2 評估偏差，Figure 3 與 Figure S1 是合併效果。（§2–3）\n\n- Figure 1：起始辨識 11,354 筆，最後 23 項納入回顧、8 項進統合；原圖在 PDF 第 4 頁，文字層沒有中間排除格數，不自行補數。（§2.1）\n- Table 1（第 5–7 頁）：列出國家、CKD／透析族群、設計、介入長度、平台、營養與對照成分及結局。表中箭頭是各原研究按其設計報告的變化／差異，不可一律讀成 RCT 組間效果。\n- Figure 2（第 11 頁）：RCT 用 RoB 1、非 RCT 用 ROBINS-I；多項盲法與分派程序資訊不足。圖像格色未由文字層完整擷取，以上只依 §3.2 文字。（§3.2）\n- Figure 3（第 12 頁）：透析間體重增加量的三項研究合併，信賴區間跨 0、I² 91%。Figure S1 為另外下載的補充圖，本次沒有取得，不虛構逐研究權重。（§3.4）\n\n## 臨床意義／怎麼用\n\n**要點**：可把 mHealth 當作飲食追蹤、衛教與團隊回饋的輔助工具；不能保證改善血鉀、血磷或透析間體重。（§4–5）\n\n- 設計工具時要連結可執行的飲食紀錄、個別回饋與營養師溝通；本文多數介入同時有多個組件，最佳組合與頻率仍未知。（§3.1、§4）\n- 如要評估成效，應把直接行為結局（例如鈉攝取）與血液、透析及血壓結局分開追蹤。血液指標還受藥物、殘餘腎功能、透析充分性與發炎影響。（§4）\n- 本文不能提供個別病人的磷、鉀、蛋白或液體處方；依病程與個人臨床評估決定。（依 §2.2 與 §4 的族群及介入異質性所作實務推論）\n\n## 限制與名詞\n\n**要點**：設計、族群、介入與結局差異大；自報飲食及無對照研究限制因果解讀。（§4 Limitations）\n\n- 非透析者占總樣本 94.2%，但主要統合結果聚焦透析者，不能把透析結果外推全部 CKD 階段。（§3.1、§3.4）\n- 血液結果 I² 78–92%、透析間體重 I² 91%；各結局研究少，作者無法做足夠次群或敏感度分析。某一研究 SD 由四捨五入的模型 CI 估算，增加不確定性。（§2.6、§4）\n- mHealth 指手機等行動／無線設備支援的健康介入；IDWG 是兩次透析間體重增加量；MD 是合併組間平均差，CI 包含 0 代表此分析未顯示明確差異。（§1、§2.6、§3.4）\n\n## 與既有認知的對照\n\n**要點**：本輪沒有可核驗的 vault_search 結果，不虛構既有筆記；可與同篇品質評讀對照證據可信度。\n\n## 自我測驗\n\n> [!question]- Q1：為什麼三項非透析 CKD 研究的鈉攝取下降，不能證明 app 有效？\n> 都是沒有同期對照的前後研究；同時可能有衛教與真人回饋，無法排除時間、其他照護及共同介入。（§3.1、§4）\n\n> [!question]- Q2：若病人 app 紀錄變好，能否預期血磷與血鉀也改善？\n> 不能。透析者的合併血磷與血鉀組間結果未達顯著；指標還受藥物、殘餘腎功能、透析及發炎影響。（§3.4、§4）\n\n> [!question]- Q3：為什麼這篇將部分研究留在敘述，而不全部合併？\n> 無對照前後研究不能估計可比較的組間效果；其他研究的結局、對照或變異數不足，作者只合併可比較且有充分資料者。（§2.6）\n\n> [!question]- Q4：透析間體重增加量的 −0.73 kg 應如何解讀？\n> 三研究 225 人的合併 MD 為 −0.73 kg，但 95% CI −2.46 至 1.00 跨 0，p=0.21、I²=91%；不能宣稱已證實改善。（§3.4.2、Figure 3）\n\n## Reference\n\n- Walter-Cano S, Lee A, Andrade JM. *Nutrients*. 2026;18:3357. DOI: [10.3390/nu18203357](https://doi.org/10.3390/nu18203357). 本整理依身份匹配的 17 頁 CC BY PDF；不公開原文全文。",
+      "cards": [
+        {
+          "title": "CKD 行動營養介入",
+          "question": "為何非透析 CKD 的鈉攝取下降不能證明 app 有效？",
+          "answer": "三項皆是無同期對照的前後研究，且介入可能同時有衛教與真人回饋；不能排除時間與共同照護的影響。（§3.1、§4）",
+          "tags": [
+            "ckd",
+            "nutrition",
+            "mhealth"
+          ]
+        },
+        {
+          "title": "CKD 行動營養介入",
+          "question": "飲食追蹤改善後，可否預期透析者血磷和血鉀也改善？",
+          "answer": "不能。透析者合併組間血磷與血鉀結果未達顯著；兩指標也受藥物、殘餘腎功能、透析與發炎影響。（§3.4、§4）",
+          "tags": [
+            "ckd",
+            "nutrition",
+            "mhealth"
+          ]
+        },
+        {
+          "title": "CKD 行動營養介入",
+          "question": "為何作者不把所有 23 項研究都放進統合分析？",
+          "answer": "只有對照組、結局可比且資料足以估計效果與變異數者才能合併；無對照前後研究只做敘述，共 8 項進統合。（§2.6、§3.1）",
+          "tags": [
+            "ckd",
+            "nutrition",
+            "mhealth"
+          ]
+        },
+        {
+          "title": "CKD 行動營養介入",
+          "question": "透析間體重增加量合併 MD −0.73 kg 代表已證實改善嗎？",
+          "answer": "不代表。三研究 225 人，95% CI −2.46 至 1.00 kg 跨 0，p=0.21 且 I²=91%；不確定性與異質性都大。（§3.4.2、Figure 3）",
+          "tags": [
+            "ckd",
+            "nutrition",
+            "mhealth"
+          ]
+        }
+      ],
+      "completedAt": "2026-11-29T07:24:42.769Z"
     }
   ]
 }
