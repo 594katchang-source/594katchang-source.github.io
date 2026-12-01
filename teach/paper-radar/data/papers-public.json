@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T03:12:45.062Z",
+  "generatedAt": "2026-12-01T05:05:41.987Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -120781,6 +120781,32 @@
         }
       ],
       "completedAt": "2026-12-01T03:11:03.251Z"
+    },
+    {
+      "id": "doi:10.1016/j.ajcnut.2026.101533:review",
+      "paperId": "doi:10.1016/j.ajcnut.2026.101533",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Effects of a self-selected vegetarian vs. omnivorous diet on protein intake and muscle mass in older adults during resistance exercise: the IMPACT randomized controlled trial.",
+      "authors": "van Oppenraaij S, Weijs P, Verlaan S",
+      "journal": "期刊待核實",
+      "year": "2026",
+      "doi": "10.1016/j.ajcnut.2026.101533",
+      "abstract": "A predominantly plant-based diet may reduce the risk of non-communicable diseases and benefit sustainability, but may also result in lower protein intake. This study investigated the effects of a lacto-ovo vegetarian vs an omnivorous diet, both combined with resistance exercise training, on protein intake and appendicular muscle mass in adults aged 55 years and older. In this randomized non-inferiority trial, 108 adults (66 [62-69] years; 58% female; BMI: 25.7 kg/m2) received dietary counseling for either a lacto-ovo vegetarian or an omnivorous diet. Participants in both groups completed a 12-week resistance training program (3 sessions/week) while self-selecting foods to achieve a protein intake of ≥1.2 g/kg/d, targeted at either ≥60% plant-based protein (vegetarian diet) or ≥60% animal-based protein (omnivorous diet). Primary outcomes were protein intake (3-day food record) and appendicular muscle mass (DXA), with non-inferiority margins of 0.12 g/kg/d and 0.25 kg, respectively. Secondary outcomes included leg press strength, chair stand test, and handgrip strength. Non-inferiority of the vegetarian diet was not established for protein intake (-0.33 g/kg/d; 95% CI -0.49, -0.17) and appendicular muscle mass (-0.33 kg; 95% CI -0.69, 0.03). Both groups met their protein intake and plant:animal protein ratio targets: 1.24 (1.14, 1.35) g/kg/d and 76% plant-based protein in the vegetarian group, and 1.58 (1.48, 1.69) g/kg/d and 67% animal-based protein in the omnivorous group. Appendicular muscle mass significantly increased in both the vegetarian [+0.38 (0.12, 0.64) kg, p=0.004] and the omnivorous group [+0.66 (0.40, 0.93) kg, p<0.001]. Leg press strength and chair stand test significantly improved in both groups, with no between-group differences. Protein intake was lower in the vegetarian group and non-inferiority for appendicular muscle mass was not demonstrated. Yet, both groups achieved a protein intake of ≥1.2 g/kg/d and improved muscle mass, strength, and function during resistance training. Trial registration ClinicalTrials.gov: NCT06172725 (https://clinicaltrials.gov/study/NCT06172725).",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814700/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42772454/",
+      "category": "recommended",
+      "tags": [
+        "clinical nutrition technology",
+        "design:randomized controlled",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "蛋奶素、蛋白質與增肌：IMPACT 試驗評讀",
+      "content": "---\ntags: [research/review, nutrition/protein, aging/muscle]\ncitekey: \"vanOppenraaij2026IMPACT\"\ndoi: \"10.1016/j.ajcnut.2026.101533\"\njournal: \"The American Journal of Clinical Nutrition\"\nyear: 2026\nstudy_type: RCT\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計／樣本**：荷蘭單中心、開放標籤、12 週非劣性 RCT；108 人開始，94 人符合 per-protocol（PP）分析。\n> **RoB 2**：有些疑慮（失訪、開放標籤與只呈現完成者的「ITT」）。**GRADE**：肌肉量非劣性為 low；蛋白質攝取比較為 moderate，依本輪 `grade_judge.py` 逐終點計算。\n> **登錄**：NCT06172725 於 2023-12-15 首次公開，2024-03-11 開始；登錄主要終點是三個月蛋白質攝取與 DXA 四肢瘦體重。\n> **一句話**：兩組配合阻力訓練都增肌；素食組蛋白質攝取較少，四肢瘦體重的非劣性未獲證實，不能把組內增肌解讀為兩種飲食等效。\n\n## 白話導讀\n\n1. **研究在問什麼**：55 歲以上成人自行選食、接受營養諮詢並每週阻力訓練三次時，蛋奶素與雜食相比，能否維持足夠蛋白質攝取及四肢瘦體重。（Abstract；Methods）\n2. **怎麼做**：兩組都以每天至少 1.2 g/kg 蛋白質為目標；素食組至少 60% 來自植物，雜食組至少 60% 來自動物。12 週內共六次三日飲食紀錄，基線與末次 DXA。（Methods）\n3. **看到什麼**：12 週蛋白質攝取差為 −0.33 g/kg/d（95% CI −0.49 至 −0.17）；四肢瘦體重差為 −0.33 kg（−0.69 至 0.03）。前者低於預設 −0.12 非劣性界值；後者跨過 −0.25 界值和零。（Results，Table 2–3）\n4. **可信度**：獨立序列與分配隱藏有描述，但飲食無法盲法；108 人中 12 人失訪，論文所稱 ITT 為 96 位完成者，並非全部隨機分派者。PP 僅 94 人。（Methods；Results）\n5. **怎麼用**：若採蛋奶素且做阻力訓練，仍可能達到 1.2 g/kg/d 並增肌；要實際追蹤總蛋白質攝取與功能，不能以本研究保證與雜食有相同肌肉量效果。（Discussion）\n\n## 研究方法與全文結構\n\n- Introduction 提出植物性飲食可能降低蛋白質量／品質與肌肉健康的取捨；Methods 依設計、招募、飲食與訓練、結局、樣本數及統計分節；Results 依基線、蛋白質、其他飲食、身體組成、肌力功能與攝取量關聯呈現；Discussion 說明應用與限制。（原文各節）\n- 電腦產生 1:1 隨機序列，由獨立研究者準備；13 對同居伴侶以家庭為單位分派。兩組皆有一場團體與五次個別飲食諮詢、每週三次監督式阻力訓練。訓練出席中位數素食 92%、雜食 88%。（Methods: Study design、Interventions；Results: Participant characteristics）\n- 兩個共同主要終點：三日飲食紀錄估算的蛋白質 g/kg/d；DXA 四肢瘦體重作為肌肉量代理指標。預設非劣性界值分別 −0.12 g/kg/d、−0.25 kg。次要肌力與功能用優越性分析，非劣性不能由次要結果替代。（Methods: Study outcomes、Sample size、Statistical analysis）\n- 110 人符合資格，108 人開始且有基線，12 人失訪（素食 7、雜食 5）；96 人完成，94 人符合 PP（各 47）。基線年齡中位數 66 歲、女性 58%；樣本以較健康、高教育程度、白人成人為主。（Results: Participant characteristics，Table 1；Discussion）\n\n## 主要結果\n\n| 結局 | 素食與雜食比較或組內變化 | 判讀與位置 |\n| --- | --- | --- |\n| 蛋白質攝取，12 週 | 組間 −0.33 g/kg/d（95% CI −0.49 至 −0.17）；素食 1.24、雜食 1.58 g/kg/d | 全區間低於 −0.12 界值；素食組未證非劣，且有較低攝取的證據。（Results: Protein intake，Table 2、Figure 2） |\n| 四肢瘦體重，12 週 | 組間 −0.33 kg（−0.69 至 0.03）；組內素食 +0.38 kg（0.12–0.64）、雜食 +0.66 kg（0.40–0.93） | 區間跨 −0.25 界值與零；未證非劣，也未確證素食造成較少增肌。（Results: Body composition，Table 3、Figure 3） |\n| 腿推與坐站 | 腿推組內 +34.7 與 +39.5 kg；五次坐站兩組均快 1.2 秒 | 兩組均改善，沒有顯著組間差；次要結果非「等效」試驗。（Results: Muscle strength，Figure 4） |\n| 其他飲食差異 | 素食組相較雜食組每日能量 −289 kcal、飽和脂肪 −6.4 g、纖維 +6.9 g | 同時變動的熱量與飲食組成使蛋白質來源品質的獨立效應不能分離。（Results: Dietary intake，Table 2） |\n\n- 素食組植物性蛋白比例由 45% 增至 76%；雜食組動物性比例由 57% 增至 67%。素食組 12 週攝取相較基線 1.17→1.24 g/kg/d 的組內檢定 p=0.144；不能把達標寫成顯著增加。（Results: Protein intake）\n- 平均絕對蛋白質攝取量與增肌的探索關聯只在素食組顯著；這不是隨機比較「多吃蛋白質」的效果，也未證明蛋白質品質機轉。（Results: Associations；Discussion）\n- 圖 1 為評估時序，圖 2 為蛋白質來源與總量，圖 3 為瘦體重，圖 4 為肌力功能，圖 5 為攝取量與增肌探索關聯；三張表依序呈現基線、飲食、身體組成與功能。補充圖表未獨立下載，不補造其數值。（圖表標題與本文）\n\n## Critical Appraisal\n\n| RoB 2 領域 | 判定 | 原文根據 |\n| --- | --- | --- |\n| 隨機程序 | 低風險 | 獨立研究者準備電腦序列、介入前隱藏分派；伴侶成對分派且敏感度分析納入家庭隨機截距。（Methods: Participants、Statistical analysis） |\n| 偏離指定介入 | 有些疑慮 | 兩組相同訓練與諮詢次數，但飲食開放標籤且自選；無法分離總蛋白質、來源、熱量及其他飲食差異。（Methods: Interventions；Results: Dietary intake） |\n| 缺失結果 | 有些疑慮 | 108 人開始、12 人失訪；作者所稱 ITT 是 96 位完成者，PP 94 人；遺失資料假設為 missing at random，未能排除與結果相關的失訪。（Methods: Statistical analysis；Results: Participant characteristics） |\n| 結局測量 | 有些疑慮 | DXA 在標準化條件下由單一人員判讀；飲食紀錄經面談與雙重輸入，但開放標籤、自報仍可能影響攝取測量。（Methods: Study outcomes） |\n| 選擇性報告 | 低風險但保留 | 官方案件在開試前登錄兩個主要終點；本文有報告兩者，完整方案與事前分析計畫另在 Figshare，本輪未做版本差異逐項稽核。（Methods: Statistical analysis；NCT06172725） |\n\n- **統計與臨床界值**：作者的 −0.25 kg 與 −0.12 g/kg/d 是本試驗預設非劣性界值；本文沒有提供可直接外推所有臨床族群的 MCID。兩共同主要終點用分配 α=2.5% 的方案，但本文主要展示 95% CI，且僅列 PP 結果；應回原方案核對多重檢定推導，不能只把 95% CI 當成完整非劣性設計驗證。（Methods: Sample size、Statistical analysis）\n- **GRADE**：本輪腳本以 RCT high 起算；四肢瘦體重因失訪／非真正 ITT 與跨界值的不精確各降一級，結果 low；蛋白質攝取因前者降一級，結果 moderate。這是對此試驗特定結局的證據確定性，不代表所有蛋奶素介入的合併證據。（本輪 GRADE 收據）\n- **推論落差**：兩組組內都增肌不能證明兩種飲食等效；非劣性未成立也不等於已證明素食使肌肉量較差。反之蛋白質攝取差的整個 CI 低於預設界值。ARG 結構檢查已執行，語意邊界由本文區間與預設界值直接判讀。（Results；本輪 ARG 收據）\n- **適用限制**：單中心、12 週、較健康及受高度監督的參與者；沒有停止諮詢後的長期追蹤。不能外推至虛弱、慢性重病、無監督訓練或純素族群。（Discussion）\n\n## 臨床應用與來源\n\n有意採蛋奶素的高齡成人可把蛋白質總量、來源、實際訓練參與及功能結果分開監測。本研究不提供個人處方，也不支持只因組內增肌就宣稱兩飲食等效；對能量攝取下降與體重變化須一併評估。（依 Results／Discussion 的實務推論）\n\n原文：van Oppenraaij SL 等，*The American Journal of Clinical Nutrition*，2026，DOI [10.1016/j.ajcnut.2026.101533](https://doi.org/10.1016/j.ajcnut.2026.101533)；身份匹配完整 PMC HTML [PMC13814700](https://pmc.ncbi.nlm.nih.gov/articles/PMC13814700/)。登錄：[NCT06172725](https://clinicaltrials.gov/study/NCT06172725)。本稿不重製原文全文或圖表。",
+      "cards": [],
+      "completedAt": "2026-12-01T05:04:31.701Z"
     }
   ]
 }
