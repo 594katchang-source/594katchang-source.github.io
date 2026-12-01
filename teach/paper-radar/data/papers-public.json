@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T05:09:33.681Z",
+  "generatedAt": "2026-12-01T05:14:50.025Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -120874,6 +120874,30 @@
         }
       ],
       "completedAt": "2026-12-01T05:08:26.416Z"
+    },
+    {
+      "id": "doi:10.1016/j.xcrm.2026.103137:review",
+      "paperId": "doi:10.1016/j.xcrm.2026.103137",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Effects of dietary carbohydrate-to-fat ratio on the gut microbiome following weight loss.",
+      "authors": "Arushi Kohli, Bridget M Hron, Cara B Ebbeling, Mildred M Reyes, Matthew Quealy, Thomas Gurry, Le Thanh Tu Nguyen, Eric J Alm, David S Ludwig, Yanjia J Zhang",
+      "journal": "Cell Reports Medicine",
+      "year": "2026",
+      "doi": "10.1016/j.xcrm.2026.103137",
+      "abstract": "Reducing dietary carbohydrates can improve metabolic health, yet the precise influence of carbohydrate restriction on the gut microbiome remains uncertain. Here, we report an ancillary study to the Framingham State Food Study, or FS(2), a controlled, randomized feeding trial involving adults with overweight and obesity. After a calorie-restriction phase to induce weight loss, we randomized participants to diets varying in energy from carbohydrate and fat (low-carb: 20% carb, 60% fat; moderate-carb: 40% carb, 40% fat; high-carb: 60% carb, 20% fat) for weight-loss maintenance for 20 weeks. Weight loss results in significant microbiome shifts, mirroring known associations. We do not detect compositional changes in the microbiome when diets vary carbohydrate-to-fat ratio, while controlling for other potentially confounding dietary factors. Changes in Shuttleworthia abundance correlate positively with maintenance of total energy expenditure following weight loss, suggesting a link between the gut microbiome and energy metabolism.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13811350/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42994432/",
+      "category": "recommended",
+      "tags": [
+        "human clinical population",
+        "obesity and metabolism",
+        "precision nutrition"
+      ],
+      "noteTitle": "減重後碳脂比例與腸道菌相：FS(2) 附屬研究評讀",
+      "content": "---\ntags: [research/review, nutrition/weight-loss, microbiome]\ncitekey: \"Kohli2026CarbFatMicrobiome\"\ndoi: \"10.1016/j.xcrm.2026.103137\"\njournal: \"Cell Reports Medicine\"\nyear: 2026\nstudy_type: RCT ancillary study\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計／樣本**：FS(2) 控制供餐試驗之糞便菌相附屬研究；60 人自願留樣，54 人完成，三組各 18／17／19 人。（STAR Methods: Human participants；Table 1）\n> **RoB 2／限制**：飲食維持期有隨機分組，但附屬樣本自願加入、樣本少；減重前後比較沒有同期未減重對照。\n> **GRADE**：三種飲食的菌相組成比較 low；Shuttleworthia 與總能量消耗關聯 very low，依本輪腳本逐問題計算。\n> **登錄**：母試驗 NCT02068885 於 2014-02-21 首次公開，主要終點為總能量消耗；菌相屬本篇附屬探索，不能借母試驗登錄稱為預先指定主要終點。\n> **一句話**：20 週低／中／高碳水供餐組的菌相組成未檢出清楚分離；這不證明不存在較小效應，更不能由 Shuttleworthia 關聯推出改菌即可維持代謝率。\n\n## 白話導讀\n\n1. **問什麼**：減重後以不同比例的碳水與脂肪維持體重，菌相組成是否不同；菌種變化是否與 BMI、HbA1c 和總能量消耗（TEE）相關。（Summary；Introduction）\n2. **怎麼做**：先用 9–10 週熱量限制達約 12% 減重，再隨機給 20%／40%／60% 碳水（對應 60%／40%／20% 脂肪）的 20 週供餐；54 人完成糞便菌相附屬研究。（STAR Methods: Study design、Human participants）\n3. **看見什麼**：減重前後分類器 AUC 0.95；但三組飲食後分類平均正確率 41%，置換 p=0.162，Bray-Curtis ANOSIM R=0.02、p=0.16，沒有檢出穩定組間菌相差。（Results；Figures 2–3）\n4. **可信度**：供餐控制是優點；附屬自選留樣、小組別、16S 分辨率與多重探索分析限制「沒有差異」與菌種關聯的解釋。（STAR Methods；Limitations）\n5. **怎麼用**：不能依此檢驗單一菌屬來決定減重飲食或推薦菌株；對臨床飲食策略，應優先看可重複的病人重要結局。（Discussion 的實務推論）\n\n## 全文結構與方法\n\n- Summary／Introduction 說明碳水限制與菌相證據不一致；Results 分減重前後菌相、三飲食組、臨床關聯及 Shuttleworthia；Discussion 與 Limitations 界定推論；STAR Methods 詳述供餐、16S、分類器與統計。（原文各節）\n- 18–65 歲過重或肥胖成人先進行標準飲食熱量限制（估計需求的 60%；碳水／脂肪／蛋白質 45%／30%／25%），再隨機分三種飲食維持 20 週。供餐將蛋白質固定為能量 20%，但纖維仍隨碳水比例由 12.5／15／17.5 g/1000 kcal 梯度變化，不能把干預說成只改碳水。（STAR Methods: Study design）\n- 60 人自願留糞便、54 人完成；三組樣本 18／17／19。16S rRNA V4 定序，以 Bray-Curtis、ANOSIM／PERMDISP、隨機森林與多重檢定分析。這是母試驗子樣本，菌相不是 NCT02068885 的主要登錄終點。（STAR Methods: Human participants、Sequence processing、Diversity analyses；Table 1；登錄）\n- 原文 Human participants 段落稱 54 人完成，卻又稱女性 35、男性 29（合計 64）；Table 1 三組女性 11+9+15=35，三組總數 18+17+19=54，故男性總數應按表為 19。此處只標示原文不一致，不自行改原稿或猜原因。（STAR Methods: Human participants；Table 1）\n\n## 主要結果\n\n| 問題 | 原文結果 | 判讀／位置 |\n| --- | --- | --- |\n| 減重前後菌相 | 隨機森林 AUC 0.95、平均正確率 86%、置換 p=0.001；27 個 taxon 變動 | 同人前後確有可辨訊號，但無同期未減重對照；同時有熱量與時間變化。（Results: Gut microbiome is altered；Figure 2） |\n| 三飲食組 | 分類正確率 41%（機率基準 33%），置換 p=0.162；ANOSIM R=0.02、p=0.16 | 未檢出明顯分組訊號，不等於證實三者等效或菌相不可能改變。（Results: Maintenance；Figure 3） |\n| 分類器模擬敏感度 | 假設 10 個菌種受小效應 f=0.10 影響，正確率檢定模擬 power 85%，AUC 檢定 95.5% | 只對其注入訊號假設與分類方法成立，不排除其他型態或功能變化。（Results: Maintenance；Figure 3） |\n| Shuttleworthia 與 TEE 變化 | 多變量關聯係數 0.98、SE 0.23、p=0.001、q=0.015；測 104 個 taxon–TEE 關聯 | 探索性關聯；不證明該菌造成能量消耗維持。（Results: Shuttleworthia；Figure 4） |\n\n- 其他 BMI、HbA1c 與菌種關聯使用探索性 q<0.25 門檻，不應用同等確定度解讀為已確證臨床指標。（Results: Microbial associations；STAR Methods: Taxonomic associations）\n- Figure 2 呈現減重前後分類及變動菌種；Figure 3 為三組分類、模擬與 Bray-Curtis；Figure 4 為菌種與臨床指標、TEE 關聯。補充資料沒有另行取得，本稿不補造逐菌完整表。（原文圖說）\n\n## Critical Appraisal\n\n| 領域 | 判定 | 根據 |\n| --- | --- | --- |\n| 隨機程序 | 有些疑慮 | 母試驗在減重後隨機分飲食；附屬菌相樣本需自願 opt in，未見全體受試者的留樣選擇與結果完整對照。（STAR Methods: Human participants） |\n| 偏離指定介入 | 低風險至有些疑慮 | 所有餐點由試驗提供，蛋白質來源設計一致；纖維按碳水比例變化，限制純碳水／脂肪比例的單獨機轉歸因。（STAR Methods: Study design） |\n| 缺失結果 | 有些疑慮 | 60 人留樣、54 人完成；未證明缺失與菌相無關。（STAR Methods: Human participants） |\n| 結局測量 | 有些疑慮 | 16S V4 可測組成但菌株與功能途徑分辨率有限；分類器與置換檢定可重複描述組成差，不能代替代謝功能量測。（STAR Methods: Sequencing；Limitations） |\n| 選擇性報告 | 有些疑慮 | 母試驗事前登錄 TEE，菌相為附屬探索；未把其當登錄主要終點。（NCT02068885；Resource availability） |\n\n- **不精確與臨床意義**：三組各只有 17–19 人，p>0.05 不是等效檢定；模擬 power 依選定的稀疏訊號模型，不能證明任何菌相效應皆不存在。菌相組成沒有可直接用作病人重要結局的 MCID。（Results: Maintenance；Limitations）\n- **GRADE**：對隨機三飲食組的「可檢出組成差」由 high 因附屬選樣／缺失及小組別不精確各降一級為 low；Shuttleworthia–TEE 為未隨機暴露關聯，由 low 起算，因偏差、間接與不精確降至 very low。（本輪 GRADE 收據）\n- **推論落差**：Shuttleworthia 變化與 TEE 同期關聯，即使調整 BMI／脂肪以外質量等，仍可能有殘餘混雜或反向關係；ARG lint 明確標記 association-to-causation，不能宣稱補菌可阻止代謝適應。（Results: Shuttleworthia；本輪 ARG 收據）\n- **適用限制**：參與者年齡中位數約 35–38 歲、先成功減重再接受供餐，且菌相資料來自自願子樣本；對一般自由飲食、未減重或高齡病人外推有限。16S 不能確認菌株功能，原始序列另需申請取得。（Table 1；Limitations；Data availability）\n\n## 臨床應用與來源\n\n這篇支持在高度控制飲食下研究「熱量限制」與「維持期碳水／脂肪比例」的菌相訊號要分開。對個別病人的減重處方，不能以未檢出菌相分組或單一 Shuttleworthia 相關性推定臨床優劣。（依 Results／Discussion 的實務推論）\n\n原文：Kohli A 等，*Cell Reports Medicine*，2026，DOI [10.1016/j.xcrm.2026.103137](https://doi.org/10.1016/j.xcrm.2026.103137)；身份匹配完整主文 [PMC13811350](https://pmc.ncbi.nlm.nih.gov/articles/PMC13811350/)。母試驗登錄：[NCT02068885](https://clinicaltrials.gov/study/NCT02068885)。不公開原文全文。",
+      "cards": [],
+      "completedAt": "2026-12-01T05:13:43.501Z"
     }
   ]
 }
