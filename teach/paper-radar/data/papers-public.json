@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T08:13:08.450Z",
+  "generatedAt": "2026-12-01T08:19:16.435Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -121054,6 +121054,34 @@
         }
       ],
       "completedAt": "2026-12-01T08:10:52.596Z"
+    },
+    {
+      "id": "doi:10.1016/j.ajcnut.2026.101467:review",
+      "paperId": "doi:10.1016/j.ajcnut.2026.101467",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Inflammation hinders anabolic potential of nutritional support in cancer: findings from the Protein Recommendation to Increase Muscle (PRIMe) trial.",
+      "authors": "Mariëlle PKJ Engelen, Katherine L Ford, Kathryn N Porter Starr, Michael B Sawyer, Connie W Bales, Mario Siervo, Philipp Schuetz, Carla M Prado, Nicolaas EP Deutz",
+      "journal": "The American Journal of Clinical Nutrition",
+      "year": "2026",
+      "doi": "10.1016/j.ajcnut.2026.101467",
+      "abstract": "Our recent Protein Recommendation to Increase Muscle (PRIMe) trial suggested that increasing daily protein intake via nutrition counseling in patients with colorectal cancer positively impacts muscle mass. This post hoc analysis investigated whether baseline systemic inflammation, hormone, and/or amino acid disturbances influenced the effectiveness of nutrition support (focused on high protein) to increase lean soft tissue (LST). Outcomes were analyzed based on actual achieved protein intake, allowing exploration of dose-response effects. In patients with stage II-IV colorectal cancer who received nutritional counseling to reach protein intake of 1.0 or 2.0 g/kg/d for 12 wk, LST was assessed by dual-energy X-ray absorptiometry, dietary protein intake by weighted 3-d food records, and cytokine, hormone (Luminex), and amino acid concentrations (liquid chromatography-tandem mass spectroscopy) at baseline and 6 and 12 wk. The mean protein intake of the entire group [50 patients, age 57 y (SD 11 y)] was 88.7 g/d, and baseline cytokines were elevated. Although protein intake (in grams) increased by 22% (9.34%) and 29% (16.42%) at 6 and 12 wk of supplementation, respectively, the LST response varied widely. At 6 wk, 77% of LST response variation was explained by baseline concentrations of interleukin (IL)-6, insulin, and specific amino acids (hydroxyproline, aspartate, taurine) and protein intake changes (P = 0.021). By 12 wk, IL-6 and methionine explained only 32% (P = 0.030). Tumor stage and concurrent chemotherapy type did not play a role. Positive LST change after 6 wk occurred at daily protein increase of 27 g. Elevated IL-6 blunts the anabolic capacity of protein support in colorectal cancer. At least 27 g/d of supplemental protein is needed to reach anabolism, although higher amounts may be needed in patients with higher IL-6 levels. These findings support the need to consider baseline inflammation to optimize the effectiveness of nutritional support in cancer. This trial was registered at clinicaltrials.gov as NCT02788955. https://clinicaltrials.gov/study/NCT02788955.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814704/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42575283/",
+      "category": "recommended",
+      "tags": [
+        "clinical nutrition technology",
+        "dietitian clinical nutrition",
+        "guideline and consensus",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "protein and micronutrients",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "大腸直腸癌蛋白質支持、IL-6 與肌肉反應：PRIMe 事後分析評讀",
+      "content": "---\ntags: [research/review, nutrition/oncology, muscle]\ncitekey: \"PRIMeInflammation2026\"\ndoi: \"10.1016/j.ajcnut.2026.101467\"\njournal: \"The American Journal of Clinical Nutrition\"\nyear: 2026\nstudy_type: \"post hoc analysis of randomized pilot trial\"\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計／樣本**：PRIMe 開放標籤隨機試驗的事後探索分析，50 位第 II–IV 期大腸直腸癌患者；部分生物標記模型 44 人。（Methods；Tables 5–6）\n> **偏差風險**：高。實際攝取變化並未隨機分派，10/50 人未完成，44 人模型從大量候選標記逐步選取，無外部驗證。（Methods: Nutritional intervention、Statistical analysis；Limitations）\n> **GRADE**：對「IL-6／實際蛋白質增加與 LST 變化的關聯」由觀察性 low 起算，腳本評為 **very low**；不是原隨機分派飲食組的介入效應。（本輪 GRADE 收據）\n> **一句話**：IL-6 高與 6、12 週 LST 反應較差有探索性關聯；「額外 27 g/d 是最低有效量」只是小樣本回歸線穿越零點，不能當成通用處方門檻。（Results: Associations；Figure 3）\n\n## 白話導讀\n\n1. **研究問什麼**：原 PRIMe 試驗讓大腸直腸癌患者接受 12 週營養諮詢，以達到 1.0 或 2.0 g/kg/d 蛋白質；本篇回頭看基線發炎、荷爾蒙及胺基酸能否解釋後續 DXA 瘦軟組織（LST）反應差異。（Introduction；Methods）\n2. **怎麼做**：50 位患者，25 人各分派一組；本篇把兩組合併，按實際達到的蛋白質攝取變化與基線生物標記做相關及逐步回歸，並非再隨機分派 IL-6 或蛋白質劑量。（Methods: Study design、Statistical analysis）\n3. **看到什麼**：平均蛋白質由 1.14 增至 1.43 g/kg/d，但整體 LST 在 6、12 週沒有顯著增加。基線 IL-6 與 LST 變化的相關係數 6 週 −0.45、12 週 −0.324；逐步模型 R² 分別 0.77、0.32。（Results: Responses、Body composition、Associations）\n4. **作者如何解釋**：作者推測發炎降低蛋白質營養支持的合成反應，並由 6 週回歸線推算每天多 27 g 才跨過 LST 零變化；這是機制假說與模型內插，不是經試驗驗證的個人閾值。（Discussion；Figure 3）\n5. **所以呢**：可提醒癌症營養照護中的發炎與攝取困難可能同時影響肌肉反應；不能僅依 IL-6 或 27 g 數字調整處方，需個別評估與後續驗證。（Limitations；Conclusions）\n\n## 全文地圖與方法\n\n- Abstract 提出基線 IL-6、胺基酸及實際攝取量；Introduction 交代癌症營養與合成阻抗問題；Methods 分收案、兩組營養諮詢、DXA、功能、血漿檢測與模型；Results 分整體變化及預測模型；Discussion／Limitations 討論生物學解釋與不確定性。（原文各節）\n- 加拿大單中心；18–85 歲新診斷第 II–IV 期大腸直腸癌，平均 57 歲、30 男 20 女，II/III 期 37 人、IV 期 13 人。排除急性發炎中性球／淋巴球比 >5、惡病質等，使結果不直接涵蓋發炎最嚴重者。（Methods: Study design；Results: Population characteristics）\n- 原試驗 1:1 區塊隨機分派 1.0 與 2.0 g/kg/d 目標，各 25 人；營養師個別化諮詢、部分人補充乳清蛋白。10 人未完成，其中高目標組 8 人；6 人在第 6 週前失訪。僅主要結果測量技師盲化。（Methods: Nutritional intervention）\n- 飲食用三日加權紀錄，體組成用 DXA；IL-6、CRP、TNF-α、荷爾蒙和胺基酸在基線、第 6、12 週測量。本篇探索以基線變數和實際攝取變化解釋 LST 變化，候選者含 24 種胺基酸、3 種發炎指標及 3 種荷爾蒙，逐步選模；無正式事後樣本量計算。（Methods: Measurements、Statistical analysis）\n- ClinicalTrials.gov **NCT02788955** 官方 API 本輪查得首次公開 2016-06-02，原註冊主要終點為 muscle mass change/maintenance、次要為 physical function change；本篇 IL-6／27 g 分析非該原註冊主要終點。（官方 API 查詢 2026-12-01；本文 Methods）\n\n## 主要結果\n\n| 結局／比較 | 原文數字 | 解讀與位置 |\n| --- | --- | --- |\n| 全體蛋白質攝取 | 1.14 至 1.43 g/kg/d，12 週差 +0.29；克數基線 88.7 g/d，6 週 +20.02（95% CI 8.72–31.3）、12 週 +26.78（15.12–38.46）g/d | 有增加攝取；Table 2、Responses |\n| 全體 LST | 基線 49.2 kg；6 週變化 −0.14（−0.71 至 0.42）、12 週 −0.20（−0.78 至 0.39）kg | 平均 LST 未顯著增加；Table 1 |\n| 基線 IL-6 與 LST 變化 | 6 週 r=−0.45，p=0.002；12 週 r=−0.324，p=0.044 | 相關，不是 IL-6 改變的因果效應；Supplemental Table 1、Associations |\n| 多變數模型 | 6 週 R²=0.77、p=0.021；12 週 R²=0.32、p=0.030 | 44 人逐步選模的樣本內解釋度，非外部預測力；Tables 5–6 |\n| 6 週額外蛋白質 | 模型線與 LST 零變化交於約 +27 g/d | 無閾值信賴區間或獨立驗證；Figure 3 |\n| 功能與體重 | 握力、SPPB 無顯著變化；12 週體重 +1.25 kg、脂肪量 +0.8 kg | 體重增加不能解讀為增肌；Tables 1–2 |\n\n- IL-6 加入延伸模型後，12 週的 p=0.060；與主模型顯著性不一致。癌症分期及化療類別未顯著不等於證明它們無影響，此樣本很小。（Results: Role of tumor stage；Tables 7–8）\n- 基線 CRP 與 12 週 LST 變化 r=−0.344、p=0.032，TNF-α 無顯著相關；多次生物標記比較未見完整家族層級控制。（Results: Associations；Statistical analysis）\n\n## Critical Appraisal\n\n| 事後暴露分析領域 | 判定 | 依據 |\n| --- | --- | --- |\n| 混雜 | 🔴 高 | 實際蛋白質攝取受食慾、副作用、治療耐受與營養狀況影響，未隨機分派；作者亦承認選擇偏差。（Limitations） |\n| 參與者選入／失訪 | 🔴 高 | 50 人中 10 人未完成，失訪多在 2.0 g/kg/d 組；分析以可得個案／44 人模型為主。（Methods: Nutritional intervention；Tables 5–6） |\n| 暴露與預測變數 | 🟡 疑慮 | 三日飲食紀錄估攝取；多種基線標記與時間點測試，逐步變數選擇易過度配適。（Methods: Measurements、Statistical analysis） |\n| 結局測量 | 🟡 疑慮 | DXA 測 LST 相對客觀且技師盲化，但 LST 不是臨床功能或生存；握力／SPPB 未改善。（Methods；Results） |\n| 選擇性呈現／模型驗證 | 🔴 高 | 事後探索、無正式樣本量估計、未提供 27 g 閾值區間或外部驗證；R² 可能樂觀。（Methods: Statistical analysis；Figure 3） |\n\n- **估計與 MCID**：本篇未提出 LST 的預設臨床最小重要差異。全體 LST 變化的 CI 跨零，不能從「有個別人增肌」推一般療效。（Table 1）\n- **原隨機化與本分析**：原註冊主要肌肉量終點不等於本篇事後生物標記模型已預先指定；應將其視為觀察性探索。原試驗高低蛋白組別的 ITT 效果須回原報告評估，本篇合併組的實際攝取分析不能替代。（Methods；NCT02788955 API）\n- **推論落差**：ARG lint 對「IL-6 阻斷蛋白質效果／27 g 必需」標出 association-to-causation 與 surrogate-to-hard-endpoint；回歸零交點不構成個體處方閾值。（本輪 argmap 收據）\n- **GRADE**：事後達成攝取與 IL-6 關聯由 low 起算，偏差 very serious、間接性 serious、不精確性 serious，腳本最終 very low。（本輪 grade 收據）\n- **資助與利益**：本文 Funding／Conflict of interest 有聲明；本輪未外查資助者對分析的影響，不推定無利益風險。（原文末節）\n\n## 實務應用與來源\n\n癌症營養照護可同時追蹤攝取、體重與肌肉／功能，以及發炎或治療副作用；本研究不足以支持普遍加 27 g/d、依 IL-6 分層開立蛋白質處方或抗 IL-6 療法。（Discussion；Limitations）\n\nFord 等，*The American Journal of Clinical Nutrition*. 2026。DOI [10.1016/j.ajcnut.2026.101467](https://doi.org/10.1016/j.ajcnut.2026.101467)。本稿依 DOI、題名匹配的 PMC 完整 HTML 主文，原文不公開。",
+      "cards": [],
+      "completedAt": "2026-12-01T08:17:52.326Z"
     }
   ]
 }
