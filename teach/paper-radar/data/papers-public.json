@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T14:02:31.724Z",
+  "generatedAt": "2026-12-01T14:07:17.021Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -121447,6 +121447,72 @@
       "content": "---\ntags: [research/review, nutrition/sarcopenia, exercise]\ncitekey: \"Yang2026IntegratedSarcopenia\"\ndoi: \"10.62347/QYJJ7066\"\njournal: Am J Transl Res\nyear: 2026\nstudy_type: narrative review\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計**：22 頁敘述性綜述，提出「風險分層、全面評估、分級介入、追蹤轉診」的中西醫整合架構；本篇沒有新收案、試驗、預先定義的系統搜尋或統合效應。（pp.1–2、17–18）\n> **偏差風險**：依 SANRA 角度，議題與實務架構清楚，但文獻搜尋、選文、研究品質判讀及各結局確定性評估未說明。表 5 的「高／中／低」不是可重現的正式 GRADE。（pp.13–16）\n> **一句話**：肌少症的營養評估與漸進阻力訓練是本文最可用的臨床主軸；針灸、中藥與多模式整合療效仍需可重現、直接比較的試驗，不能把機制或敘事結論當成已證實協同效果。（pp.10–18）\n\n## 白話導讀\n\n1. **問題**：作者想把肌少症的肌量、肌力與身體功能評估，同營養、運動和中醫辨證放進同一照護路徑。（pp.1–2）\n2. **分層**：文章以可能肌少症、肌少症、嚴重肌少症三層安排預防、介入與轉診；正文出現同一層的重複敘述。實際診斷閾值應回到當地適用的正式共識核對，不直接從本綜述作診斷。（pp.2–5）\n3. **評估**：DXA／BIA、握力、SPPB、步速及營養工具分別回答不同問題。MNA-SF、NRS 2002、GLIM 是營養風險或營養不良工具，不能互相替代肌少症診斷。（pp.4–9，表 2–4）\n4. **介入**：作者提出蛋白質與足夠攝取、依需要補充營養、漸進阻力訓練，再依功能加入有氧與平衡訓練。劑量是文章引述的建議，本文未以新試驗驗證，也需依腎功能、共病、總攝取和運動風險個別化。（pp.10–13）\n5. **中醫與整合**：中藥、針灸及傳統運動的引用研究來源和設計不同。作者承認研究重疊、小樣本、品質與最佳處方不明，未提供足以宣稱整合療法優於單一方案的直接統合估計。（pp.13–16、18）\n6. **應用**：把此文當照護討論框架，追蹤肌力、功能、飲食與不良事件；涉及中藥或針灸時仍需專業評估、藥物與安全性核對。（pp.16–18）\n\n## 全文地圖\n\n- pp.1–2：摘要、共識背景與四階段框架。\n- pp.2–5：風險分層、共病、處置目標及肌量、握力評估；表 1。\n- pp.5–9：營養、運動能力及中醫辨證評估；表 2–4。\n- pp.10–12：蛋白質、HMB、維生素 D、omega-3、抗氧化物、口服營養品與飲食模式。\n- pp.12–14：阻力、有氧、平衡運動及處方個別化。\n- pp.14–16：中藥、針灸、傳統運動與組合介入；表 5。\n- pp.16–18：追蹤、轉診、未來研究、資助及利益揭露。\n- pp.18–22：85 筆參考文獻；本輪未逐筆核對其原始試驗。\n\n## Critical Appraisal\n\n| SANRA 面向 | 判定 | 依據 |\n| --- | --- | --- |\n| 主題與目的 | 清楚 | 肌少症整合管理及四階段路徑。（pp.1–2） |\n| 文獻搜尋與選取 | 不足 | 未列資料庫、日期、搜尋式、納排規則或流程圖。（pp.1–18） |\n| 引用與效應 | 部分 | 引述試驗、觀察、統合分析及機制，未提供可追溯的逐結局彙整；本輪未獨立查核每一原始研究。（pp.10–16） |\n| 推論與限制 | 需收斂 | 稱營養加運動有超過相加的「協同」效果，但沒有交互作用分析；對中醫整合的最優效果也是待驗證主張。（pp.14–18） |\n| 可讀性與編輯 | 有問題 | PDF 第 10 頁「Vitamin D」段落實際重複；「較高劑量（800 IU/day）」與前段 800–1000 IU/day 的文字界線不清。本輪 PDF 目視確認重複，非僅 OCR 重複。（p.10） |\n\n- **研究方法／樣本量／統計**：本篇為敘事綜述，沒有新納入樣本、對照組、主要統計分析或統合效應；文中的 430 人、268 人和 1,440 人是引述其他研究，不是本篇研究人數。（pp.5、14）\n- **GRADE／臨床閾值**：本文沒有可重現的正式 GRADE、結局特定信賴區間或 MCID；表 5 的「high／moderate」是作者概括。表 2、3 與維生素 D 段存在 OCR 容易混淆的比較符號和重複／矛盾劑量，不用來獨立開立處方。（pp.5、8–10、16）\n- **來源品質**：作者對傳統運動綜述的重複原始試驗及小樣本次群分析明示警告；因此不能重複計數當成獨立證據。（p.14）\n- **圖表**：圖解與表 1–5 是整理架構和作者判斷，未經前瞻性模型驗證。（pp.2、5、8–9、16）\n- **資助與利益**：列上海市及浦東衛生主管機關資助，作者聲明無利益衝突；本輪未外部驗證。（p.18）\n\n## 實務應用與來源\n\n門診可先釐清握力／功能與營養風險、實際飲食量、共病及跌倒風險，再與復健及醫療團隊討論漸進阻力訓練與營養支持。本文提出的蛋白質、補充品及追蹤頻率不等於對所有患者的固定處方。其整合中醫建議更適合作為待研究選項，不取代已有直接證據的營養與運動照護。（pp.10–18）\n\nYang 等，*American Journal of Translational Research*. 2026;18(10):9640–9661。[DOI: 10.62347/QYJJ7066](https://doi.org/10.62347/QYJJ7066)。依身份匹配、主文可讀的 22 頁 PDF；首頁期刊、年份、題名及 DOI 已核對。公開稿不含原文全文。",
       "cards": [],
       "completedAt": "2026-12-01T13:59:12.073Z"
+    },
+    {
+      "id": "doi:10.62347/qyjj7066:digest",
+      "paperId": "doi:10.62347/qyjj7066",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Integrated traditional Chinese and western medicine approaches to sarcopenia: recent advances in comprehensive intervention.",
+      "authors": "Yang D, Zhang W, Zhang D, Wu X, Xu Z",
+      "journal": "American Journal of Translational Research",
+      "year": "2026",
+      "doi": "10.62347/QYJJ7066",
+      "abstract": "Sarcopenia is an age-related syndrome characterized by the loss of skeletal muscle mass, reduction in muscle strength, and/or impairment of physical performance, which severely compromises the quality of life for older adults. With the accelerating pace of global population aging, sarcopenia is a major public health challenge. In recent years, international consensus statements and guidelines have been continuously updated-from the original definition proposed by the European Working Group on Sarcopenia in Older People (EWGSOP), through the 2019 diagnostic criteria of the Asian Working Group for Sarcopenia (AWGS 2019), to the conceptual shift from \"sarcopenia\" toward \"muscle health\" proposed in 2025 - reflecting the progressively deepening understanding of this condition. The release of the latest edition of the Chinese guideline for the diagnosis and treatment of sarcopenia, together with the Chinese expert consensus on dietary and nutritional prescriptions and exercise interventions for sarcopenia, has provided localized evidence-based references for the prevention and management of sarcopenia in China. Based on the latest research, this article systematically elaborates an integrated traditional Chinese and western medicine intervention model for sarcopenia, structured around the framework of \"risk stratification-comprehensive assessment-graded intervention-follow-up and referral\", to give guidelines for clinical management.",
+      "legalFullTextUrl": "https://doi.org/10.62347/qyjj7066",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43074820/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "design:guideline",
+        "guideline and consensus",
+        "nutrition and dietary pattern"
+      ],
+      "noteTitle": "中西醫整合肌少症介入：營養與運動全文整理",
+      "content": "---\ntags: [research/digest, nutrition/sarcopenia, exercise]\ncitekey: \"Yang2026IntegratedSarcopenia\"\ndoi: \"10.62347/QYJJ7066\"\njournal: Am J Transl Res\nyear: 2026\nmode: worker-batch\n---\n\n> [!summary] 30 秒吸收\n> - 這是 22 頁敘述性綜述，提出「分層、評估、介入、追蹤轉診」的肌少症整合照護路徑；不是新的臨床試驗。（pp.1–2、17–18）\n> - 肌量、肌力、行動功能和營養風險各需合適工具；營養篩檢不能替代肌少症診斷。（pp.4–9，表 2–4）\n> - 蛋白質充足與漸進阻力訓練是作者最清楚的實務主軸，須按個案能力、共病和總飲食調整。（pp.10–13）\n> - 中藥、針灸及傳統運動的證據層級不同；作者也承認重複試驗、小樣本及最佳處方未明。（pp.13–16）\n> - 表 5 的等級不是正式 GRADE，敘述中的「協同」未用交互作用分析證實；處方數字不能直接照搬。（pp.10、14–16）\n\n## 5 分鐘層\n\n先依照四個問題讀：誰有風險？用哪些工具測量？營養和運動如何搭配？何時追蹤或轉診？本文對這四問給了架構，對療效大小與最優中醫處方仍沒有可重現的結論。（pp.2–18）\n\n## 全文地圖\n\n**要點**：文章把臨床流程拆成四段，最後提出未來試驗所需的比較與患者重要結局。（pp.1–18）\n\n- pp.1–2：首頁、共識背景及四階段圖解。\n- pp.2–5：可能、確定與嚴重肌少症的分層；共病、治療目標、表 1 與肌肉評估。\n- pp.5–9：營養工具、運動能力及中醫辨證評估；表 2–4。\n- pp.10–12：蛋白質、HMB、維生素 D、omega-3、抗氧化物、口服營養品及飲食模式。\n- pp.12–14：阻力、有氧與平衡訓練及個別化安排。\n- pp.14–16：中藥、針灸、傳統運動與組合介入；表 5。\n- pp.16–18：追蹤、轉診、研究缺口、資助與利益揭露。\n- pp.18–22：參考文獻，非本篇新的結果。\n\n## 各主題重點\n\n**要點**：診斷、營養風險及介入成效是三種不同問題，不應用單一分數回答全部。（pp.4–9）\n\n### 風險分層與測量\n\n- 本文以肌量、握力與功能將個案安排至可能、確定及嚴重肌少症。正文有兩組近乎重複的分層文字，宜回正式共識確認閾值，而非把本綜述當診斷標準。（pp.2–5）\n- DXA／BIA評估肌量，握力評估力量，SPPB、步速及起立測試反映不同身體功能。這些量測受到方法和族群影響，追蹤要保持一致。（pp.4–9，表 3）\n- MNA-SF、NRS 2002、MUST、PG-SGA、SGA／GLIM 各有適用場域與用途；作者引述的 430 與 268 人資料是其他研究，不是本篇新樣本。（pp.5–6，表 2）\n\n### 營養介入\n\n- 作者引述健康高齡者 1.0–1.2 g/kg/day、肌少症者 1.2–1.5 g/kg/day 的蛋白質建議，並強調高品質蛋白質分配和飲食不足時的口服營養支持。這些是文獻整理，非本篇直接比較所得的最佳劑量。（pp.10–12）\n- HMB 單獨長期效果不清；維生素 D 缺乏時補充可能有意義，但文章同頁的「較高劑量 800 IU/day」與前述 800–1000 IU/day 界線矛盾且段落重複。不能據此制定用量。（p.10，PDF 目視）\n- Omega-3 結果不一致，高劑量 C／E 可能妨礙訓練適應；口服營養品與地中海飲食仍需區分個案飲食不足、研究族群與實際功能結果。（pp.11–12）\n\n### 運動及中醫介入\n\n- 漸進阻力訓練對力量與功能的證據最一致；有氧、平衡和柔軟度訓練依耐受、跌倒及心血管風險加入。非常高齡或高風險者不直接套用高強度間歇訓練。（pp.12–14）\n- 針灸、中藥、八段錦等的研究設計和比較組不一。作者自己提醒傳統運動的統合分析可能納入重複原試驗，小樣本次群的最佳頻率只能產生假說。（pp.14–15）\n- 營養加運動有生理合理性，但「效益大於兩者效果相加」需要正式交互作用比較；本文沒有提供該分析。（pp.14–15）\n\n## 機轉白話講解\n\n**要點**：吃得足夠是建材，訓練是刺激；兩者同時存在合理，但不自動等於統計上的協同作用。（pp.10、12、14）\n\n蛋白質供應胺基酸，阻力運動帶來機械負荷與神經適應。肌力可先改善，肌量變化需要較長時間觀察。作者另以發炎、粒線體和腸道微生物群解釋可能路徑，這些機制不能單獨證明長期跌倒、失能或生活品質改善。（pp.12、17–18）\n\n## 臨床意義與怎麼用\n\n**要點**：可用文章框架組織跨專業評估，但具體診斷與處方須用直接適用的共識、個案資料及安全評估。（pp.4–18）\n\n- 先查體重與飲食變化、肌力和功能、腎功能及共病、跌倒風險；對明顯飲食不足者安排營養支持，並與復健團隊協調適合的阻力訓練。（pp.5–13）\n- 追蹤同一套指標與依從性、不良事件；嚴重功能下降或病因不明時考慮專科／跨專業轉診。（pp.16–17）\n- 針灸／中藥應另外核對禁忌、藥物交互作用與證據品質，不能把作者表 5 的籠統分級當療效保證。（pp.14–16）\n\n## 重要圖表重述\n\n**要點**：圖與表是整理框架，不是經前瞻性驗證的診斷或治療演算法。（pp.2、5、8–9、16）\n\n- 圖解：四階段照護路徑。\n- 表 1：分層與管理優先事項。\n- 表 2–4：營養、運動及中醫辨證評估工具比較。\n- 表 5：作者概括的介入方式、可能機制和證據層級；沒有逐結局正式 GRADE。\n\n## 與既有認知的對照\n\n**要點**：本文強調阻力訓練與營養，並另提出中醫整合路徑；本輪沒有執行 vault_search，不宣稱與舊筆記逐份比對。作者的機制與概念性路徑需要直接比較試驗驗證。（pp.12–18）\n\n## 概念與名詞整理\n\n**要點**：認清測量目標及證據層級，才能避免把綜述建議誤當成試驗結果。\n\n- **肌少症**：涉及肌量、肌力及身體功能的臨床狀態；各共識診斷條件可能不同。（pp.1–4）\n- **MNA-SF／GLIM**：前者為營養風險篩檢，後者為營養不良診斷框架，皆不等於肌少症本身的診斷。（pp.5–6）\n- **協同作用**：兩種介入的組合效果超過各自效果相加；需要合適比較與交互作用分析，機制推論不足以證明。（p.14）\n- **GRADE**：逐結局評估證據確定性的方法；本文未施行正式 GRADE。（p.16）\n\n## 自我測驗\n\n**要點**：四題練習區分篩檢、處方與因果推論。\n\n> [!question]- Q1：MNA-SF 結果異常就能診斷肌少症嗎？\n> 不能。它是營養風險工具；肌少症還需肌力、肌量及功能的適用標準。（pp.4–6）\n\n> [!question]- Q2：這篇文章的 1.2–1.5 g/kg/day 是新隨機試驗證明的每人最佳蛋白質量嗎？\n> 不是。它是敘事綜述引述的建議，實務需看腎功能、共病、總攝取和照護目標。（p.10）\n\n> [!question]- Q3：為何不能直接說營養加運動的效果一定「大於兩者相加」？\n> 本文未提供能驗證交互作用的直接比較；改善本身不等於統計協同。（pp.14–15）\n\n> [!question]- Q4：表 5 的「high」就是正式 GRADE 高確定性嗎？\n> 不是。本文未報告各結局的可重現 GRADE 評估流程。（p.16）\n\n## Reference\n\n**要點**：依首頁 DOI／題名匹配、主文可讀的 22 頁 PDF 整理；不公開原文全文。\n\nYang 等，*American Journal of Translational Research*. 2026;18(10):9640–9661。[DOI: 10.62347/QYJJ7066](https://doi.org/10.62347/QYJJ7066)。",
+      "cards": [
+        {
+          "title": "肌少症整合照護",
+          "question": "MNA-SF 結果異常就能診斷肌少症嗎？",
+          "answer": "不能。它是營養風險工具；肌少症還需肌力、肌量及功能的適用標準。（pp.4–6）",
+          "tags": [
+            "sarcopenia",
+            "nutrition",
+            "assessment"
+          ]
+        },
+        {
+          "title": "肌少症整合照護",
+          "question": "這篇文章的 1.2–1.5 g/kg/day 是新隨機試驗證明的每人最佳蛋白質量嗎？",
+          "answer": "不是。它是敘事綜述引述的建議，實務需看腎功能、共病、總攝取和照護目標。（p.10）",
+          "tags": [
+            "sarcopenia",
+            "protein",
+            "nutrition"
+          ]
+        },
+        {
+          "title": "肌少症整合照護",
+          "question": "為何不能直接說營養加運動的效果一定大於兩者相加？",
+          "answer": "本文未提供能驗證交互作用的直接比較；改善本身不等於統計協同。（pp.14–15）",
+          "tags": [
+            "sarcopenia",
+            "exercise",
+            "causality"
+          ]
+        },
+        {
+          "title": "肌少症整合照護",
+          "question": "表 5 的 high 就是正式 GRADE 高確定性嗎？",
+          "answer": "不是。本文未報告各結局的可重現 GRADE 評估流程。（p.16）",
+          "tags": [
+            "sarcopenia",
+            "GRADE",
+            "evidence"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-01T14:05:35.743Z"
     }
   ]
 }
