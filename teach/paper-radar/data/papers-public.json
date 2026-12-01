@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T08:37:16.885Z",
+  "generatedAt": "2026-12-01T08:40:57.387Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -121264,6 +121264,71 @@
       "content": "---\ntags: [research/review, nutrition/protein, aging/muscle]\ncitekey: \"PlantLeucineWhey2026\"\ndoi: \"10.1016/j.tjnut.2026.101789\"\njournal: \"The Journal of Nutrition\"\nyear: 2026\nstudy_type: randomized double-blind parallel trial\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計／樣本**：雙盲平行隨機試驗，45 位健康高齡男性（平均 69±5 歲），三組各 15 人，一次飲用 20 g 蛋白質，觀察 4 小時。（Methods；Table 2）\n> **偏差風險**：主要肌肉蛋白合成率（FSR）有隨機、雙盲與預先註冊；樣本小，僅限一次飲用及短期示蹤。（Methods: Study design、Outcome measures）\n> **GRADE**：對本研究的 4 小時 FSR 比較，RCT high 起算，因短期代理及小樣本不精確降為 **low**；不評為長期增肌效果。（本輪 GRADE 腳本）\n> **一句話**：植物混合物、加 2 g leucine 及乳清組的餐後 FSR 分別 0.034、0.035、0.034 %/h，組間 p=0.828，且都未高於各自空腹值；「無顯著差」不等於已證明所有蛋白質來源臨床等效。（Results: Muscle protein synthesis）\n\n## 白話導讀\n\n1. **為什麼做**：高齡者可能對一餐蛋白質有較鈍的合成反應；研究問 20 g 大豆＋豌豆、再加 leucine，與乳清相比能否提高短期肌肉蛋白合成。（Introduction）\n2. **三組怎麼做**：PLANT 為 12 g 大豆＋8 g 豌豆，PLANT+LEU 再加 2 g 游離 leucine，WHEY 為 20 g 乳清；各 15 位健康男性空腹後飲用，靜脈穩定同位素、連續採血和肌肉切片測 4 小時 FSR。（Methods: Study design、Experimental protocol）\n3. **血中反應**：乳清 4 小時 EAA iAUC 135±20，PLANT 99±21、PLANT+LEU 105±21；加 leucine 組峰值 leucine 567±74 μmol/L，高於 PLANT 310±49、WHEY 471±74。（Results: Plasma amino acids；Figures 3–4）\n4. **肌肉反應**：餐後 FSR 三組 0.034±0.010、0.035±0.012、0.034±0.010 %/h；空腹基線分別 0.036±0.010、0.038±0.010、0.040±0.012，沒有組內餐後提高或組間差異。（Results: Muscle protein synthesis；Figure 6）\n5. **所以呢**：在這群健康高齡男性，一次 20 g 蛋白質未於四小時窗口提高混合肌肉 FSR；不能推定更高劑量、混合餐、運動後、女性、病人或長期肌肉結果。（Discussion）\n\n## 方法與全文地圖\n\n- Introduction 說明植物蛋白消化與 EAA、leucine 可能影響合成；Methods 定義三組飲料、同位素、肌肉切片、主要比較和樣本量；Results 依血糖／胰島素、血中胺基酸、示蹤品質、FSR 及訊號蛋白呈現；Discussion 解釋空結果與外推界線。（原文各節）\n- 荷蘭 Maastricht，2023-09 至 2024-09；健康 60–85 歲男性，排除規律阻力訓練、嚴格飲食、糖尿病及影響蛋白代謝藥物。三組各 15 人，區塊隨機、獨立人員配製不透明飲料，分析人員盲化。（Methods: Participants、Study design）\n- 先測空腹 3 小時 FSR，再於飲用後 4 小時取肌肉切片；主要終點為餐後混合肌肉 FSR，預先比較加 leucine 對 PLANT 的優效與對 WHEY 的非劣性。NCT05711095 官方 API 本輪核對：首次公開 2023-02-02、試驗開始 2023-09-21、主要終點為 postprandial muscle protein fractional synthesis rate。（Methods: Outcome measures；官方 API 2026-12-01）\n- 原文以 d=1.25 作大效應假設、每組 15 人並作雙比較校正；未設長期肌肉量／肌力結果。（Methods: Statistical analysis）\n\n## 主要結果\n\n| 比較 | 原文數值 | 正確解讀／位置 |\n| --- | --- | --- |\n| 空腹 FSR | PLANT 0.036±0.010；加 leucine 0.038±0.010；WHEY 0.040±0.012 %/h | 基線近似；Figure 6 |\n| 4 小時餐後 FSR | 0.034±0.010、0.035±0.012、0.034±0.010 %/h | 組間 p=0.828；均未比空腹升高；Figure 6 |\n| 加 leucine 對 PLANT | Cohen d −0.019，95% CI −0.735 至 0.696 | 優效未證實；Results: Muscle protein synthesis |\n| 加 leucine 對 WHEY | Cohen d 0.086，95% CI −0.631 至 0.801 | 依作者預設 d=1.25 界值判非劣，但三組均無合成增加；同節 |\n| EAA iAUC | WHEY 135±20、PLANT 99±21、加 leucine 105±21 | 血中 EAA 供應差異不等於 FSR 差異；Figure 3 |\n| leucine 峰值 | 加 leucine 567±74、WHEY 471±74、PLANT 310±49 μmol/L | 血中 leucine 峰值最高者亦未增 FSR；Figure 4 |\n\n- mTOR、p70S6k、rS6、4E-BP1 在飲用後 4 小時沒有顯著磷酸化差異；較早暫時活化可能漏測。（Results: Anabolic signaling；Discussion）\n\n## Critical Appraisal\n\n| RoB 2 領域 | 判定 | 原文依據 |\n| --- | --- | --- |\n| 隨機化 | 🟢 低疑慮 | 電腦產生區塊名單，獨立研究者分派，各組 15 人。（Methods: Study design） |\n| 偏離分派 | 🟢 低疑慮 | 一次飲料、不透明容器、雙盲，受試者禁食與活動規範一致。（Methods: Study design、Experimental protocol） |\n| 缺失結局 | 🟡 部分未明 | 報告 45 位完成並分析，但完整 CONSORT 細節在補充圖；本輪未另下載補充原檔。（Results: Participants） |\n| 結局測量 | 🟢 低疑慮 | 穩定同位素及肌切片，實驗室分析盲化；但它是短期代理。（Methods: Calculations） |\n| 選擇性呈現 | 🟡 有些疑慮 | 官方註冊主要 FSR 與本文一致；其他次要結果多，未完整核對歷史方案修訂。（NCT05711095；Methods） |\n\n- **非劣性語義**：作者依寬大的 d=1.25 門檻稱加 leucine 組對 WHEY 非劣；當三組餐後 FSR 都未比空腹增加時，這只表示 4 小時 FSR 在該門檻內，不能證明臨床等效或加 leucine 有效。（Methods: Statistical analysis；Results）\n- **MCID 與臨床終點**：本研究未建立 4 小時 FSR 的長期肌量／肌力 MCID，且只測單次 20 g 飲用。不可推導「所有高齡者每天 20 g 蛋白質沒有用」。（Methods；Discussion）\n- **GRADE**：腳本在主要 FSR 比較上評 low，因短期代理及每組 15 人的不精確性；ARG lint 指出若從 FSR 推「長期肌肉結果」屬 surrogate-to-hard-endpoint。（本輪腳本收據）\n- **資助／利益**：本文 Funding、Conflict of interest 有聲明；本輪未獨立外查，依原文列示，不推定無偏差。（原文末節）\n\n## 實務應用與來源\n\n本研究提示在健康高齡男性的單次空腹 20 g 飲用情境，提高血中 leucine 峰值未保證 4 小時 FSR 反應。實務蛋白質評估仍要看整日攝取、疾病、活動與個體需求；本文未測劑量提升或運動合併的長期結果。（Discussion）\n\n原文：*The Journal of Nutrition*. 2026。[DOI: 10.1016/j.tjnut.2026.101789](https://doi.org/10.1016/j.tjnut.2026.101789)。本稿依 DOI／題名匹配的完整 PMC HTML 主文，原文不公開。",
       "cards": [],
       "completedAt": "2026-12-01T08:35:49.060Z"
+    },
+    {
+      "id": "doi:10.1016/j.tjnut.2026.101789:digest",
+      "paperId": "doi:10.1016/j.tjnut.2026.101789",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Ingestion of 20 g of a plant-derived protein blend with and without added leucine or whey protein does not increase muscle protein synthesis rates in older males.",
+      "authors": "Lisa ME Kuin, Wesley JH Hermans, Noortje Boot, Cas J Fuchs, Joan M Senden, Antoine H Zorenc, Alexander Overman, Janneau MX van Kranenburg, Joy PB Goessens, Lex B Verdijk, Miriam van Dijk, Matthew Furber, Ardy van Helvoort, Luc JC van Loon",
+      "journal": "The Journal of Nutrition",
+      "year": "2026",
+      "doi": "10.1016/j.tjnut.2026.101789",
+      "abstract": "Sufficient high-quality protein intake is required to prevent sarcopenia in older adults. Plant-based proteins have been reported to have lesser anabolic properties when compared to animal-based proteins. Whether the lower quality of plant-based protein can be improved, thereby resulting in an anabolic response non-inferior to an equivalent amount of animal-based protein, remains to be established in older adults. To compare post-prandial muscle protein synthesis rates following ingestion of a single bolus of a soy-pea protein blend, with a soy-pea protein blend fortified with free leucine, or whey protein in older males. In this randomized, double-blind, parallel-group design, 45 healthy older males (aged 69±5 y, BMI 26.2±3.2 kg∙m-2) were selected to ingest a 20g protein blend combining 12g soy plus 8g pea protein (PLANT), 20g of the soy-pea protein blend fortified with 2g leucine (PLANT+LEU), or 20g whey protein (WHEY). Primed continuous L-[ring-13C6]-phenylalanine infusions were applied, with blood and muscle sampling up to 4 h after protein ingestion to assess plasma amino acid profiles and muscle protein synthesis rates. WHEY increased plasma essential amino acid concentrations more than PLANT and PLANT+LEU over the 4 h post-prandial period (iAUC:135±20 vs 99±21 vs 105±21 mmol∙240 min∙L-1, respectively; P<0.001). Plasma peak leucine concentrations were higher following PLANT+LEU ingestion compared to PLANT and WHEY (567±74 vs 310±49 vs 471±74 μmol∙L-1, respectively; P<0.001). Post-prandial muscle protein synthesis rates averaged 0.034±0.010, 0.035±0.012, and 0.034±0.010 %∙h-1 following PLANT, PLANT+LEU, and WHEY ingestion, respectively (treatment P=0.828), and were not increased when compared to post-absorptive values. Ingestion of 20 g protein alone, independent of its quality, is not enough to increase muscle protein synthesis rates in older males. More work is needed to define the preferred combination of both protein quality and quantity to stimulate muscle protein synthesis in an older population. NCT05711095 (clinicaltrials.gov).",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814742/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42607838/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "human clinical population",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "植物蛋白、leucine 與乳清在高齡男性的短期肌合成：整理與自測",
+      "content": "---\ntags: [research/digest, nutrition/protein, aging/muscle]\ncitekey: \"PlantLeucineWhey2026\"\ndoi: \"10.1016/j.tjnut.2026.101789\"\njournal: \"The Journal of Nutrition\"\nyear: 2026\nmode: worker-batch\n---\n\n> [!summary] 30 秒吸收\n> - 45 位健康高齡男性隨機分三組，各 15 人飲用一次：20 g 大豆＋豌豆、相同蛋白再加 2 g leucine、或 20 g 乳清。（Methods）\n> - 乳清的 4 小時血中 EAA iAUC 高於植物兩組；加 leucine 組血中 leucine 峰值最高。（Results: Plasma amino acids）\n> - 三組餐後肌肉蛋白合成 FSR 分別 0.034、0.035、0.034 %/h，組間 p=0.828，且都未高於各自空腹值。（Results: Muscle protein synthesis）\n> - 這是一次飲用後 4 小時的示蹤結果，沒有測長期肌肉量、肌力或其他劑量。（Methods；Discussion）\n> - 品質見同篇評讀：隨機與盲法有利，但每組 15 人、代理終點及非劣性語義需小心。\n\n## 5 分鐘層\n\n依序讀各節要點，先掌握三組飲料、血中胺基酸與肌肉反應分離，再看臨床界線。\n\n## 全文地圖\n\n**要點**：原文先解釋植物蛋白與高齡合成阻抗，再描述一次飲料試驗、血中反應、肌肉示蹤及未見合成增加的解釋。（Introduction；Methods；Results；Discussion）\n\n- Introduction：蛋白質消化、EAA 與 leucine 可能影響肌肉合成，植物混合與 leucine 強化是否可補不足仍待測。\n- Methods：健康男性三組平行雙盲隨機，一次 20 g 飲料；空腹及餐後採血、肌切片、穩定同位素算 FSR。\n- Results：血糖／胰島素、EAA 與 leucine、示蹤測量、FSR 和 mTOR 相關訊號。\n- Discussion：4 小時內三組都未見 FSR 提高，討論劑量、年齡、活動量及測量窗口限制。\n\n## 研究問題與方法\n\n**要點**：比較 20 g 植物混合物加 leucine 對植物原配方的優效，以及對乳清的非劣性；終點是短期 FSR。（Methods）\n\n- 荷蘭 Maastricht，2023-09 至 2024-09；健康 60–85 歲男性 45 位，平均 69±5 歲。排除規律阻力訓練、糖尿病及影響蛋白代謝藥物等。（Methods: Participants）\n- PLANT＝12 g 大豆＋8 g 豌豆；PLANT+LEU＝相同蛋白＋2 g 游離 leucine；WHEY＝20 g 乳清。不透明飲料，區塊隨機、分析盲化，每組 15 人。（Methods: Study design）\n- 先空腹示蹤與肌切片，再飲料後每 15–30 分鐘採血至 240 分鐘，末次肌切片估 4 小時 FSR。主要終點預先定義為餐後混合肌肉 FSR；官方 NCT05711095 本輪核對亦列此主要終點。（Methods: Experimental protocol、Outcome measures；官方 API）\n- 樣本量以大效應 d=1.25、每組 15 人計算；優效以 CI 排除零，非劣性以 CI 不跨 d=1.25 門檻判定。（Methods: Statistical analysis）\n\n## 主要發現\n\n**要點**：血中胺基酸供應不同，肌肉 FSR 卻沒有在四小時內隨任何配方上升。（Results）\n\n| 結局 | PLANT | PLANT+LEU | WHEY | 來源／解讀 |\n| --- | --- | --- | --- | --- |\n| 空腹 FSR，%/h | 0.036±0.010 | 0.038±0.010 | 0.040±0.012 | Figure 6 |\n| 餐後 4 小時 FSR，%/h | 0.034±0.010 | 0.035±0.012 | 0.034±0.010 | 組間 p=0.828，未高於空腹；Figure 6 |\n| EAA iAUC，4 小時 | 99±21 | 105±21 | 135±20 | 乳清高於植物兩組；Figure 3 |\n| leucine 峰值，μmol/L | 310±49 | 567±74 | 471±74 | 加 leucine 最高；Figure 4 |\n\n- 加 leucine 對 PLANT 的餐後 FSR 差異 Cohen d −0.019（95% CI −0.735 至 0.696），未證優效；對 WHEY d 0.086（−0.631 至 0.801），依原預設大門檻判非劣。（Results: Muscle protein synthesis）\n- 飲用後 4 小時 mTOR、p70S6k、rS6、4E-BP1 磷酸化狀態沒有顯著變化；可能漏掉較早短暫反應。（Results: Anabolic signaling；Discussion）\n\n## 臨床意義與怎麼用\n\n**要點**：血中 leucine 峰值不是短期肌肉合成的充分證據；本篇不提供長期或其他族群的最佳劑量。（Discussion）\n\n- 在健康高齡男性的一次空腹飲料情境，加 leucine 能提高血中峰值，沒有提高 4 小時 FSR。不能據此說 leucine 在所有飲食或運動情境無效。（Figures 4、6）\n- 三組皆未增 FSR，因此「加 leucine 對乳清非劣」只限該統計門檻與短期代理結果，不代表兩配方能同樣增加肌量或功能。（Results；Methods: Statistical analysis）\n\n## 重要圖表重述\n\n**要點**：Figure 1 顯示時序；Figures 3–4 與 Figure 6 共同呈現血中供應和肌肉結果分離。（Methods；Results）\n\n- Table 1：三飲料胺基酸組成；Table 2：三組基線特徵。\n- Figure 1：空腹至 240 分鐘採血／肌切片；Figure 2：血糖與胰島素；Figures 3–4：EAA、leucine 等血漿曲線。\n- Figure 5：phenylalanine 示蹤濃度；Figure 6：空腹及餐後 FSR；Figure 7：訊號蛋白磷酸化。\n\n## 與既有認知的對照\n\n**要點**：同篇品質評讀指出「未見差異」與長期等效不同；本輪未執行 vault_search，不宣稱已逐份比對其他筆記。\n\n- 原文 Discussion 提及青年研究曾見 20 g 蛋白質可刺激 FSR；本研究特定高齡男性、空腹無運動的短期結果不同，不可直接交換族群。（Introduction；Discussion）\n\n## 概念與名詞整理\n\n**要點**：把血中胺基酸、肌肉 FSR 及長期肌量分三層看，避免代理結果跨層推論。（Methods；Discussion）\n\n- **FSR**：示蹤胺基酸進入肌肉蛋白的短時間速率，%/h；不是淨蛋白平衡或長期肌量。\n- **EAA iAUC**：血中必需胺基酸高於基線的累積面積，反映供應，不直接等於肌肉利用。\n- **非劣性**：在預先界值內排除較差效果；若參照組本身未顯示預期反應，臨床意義要格外小心。\n- **anabolic resistance**：在特定情境下高齡者對一餐蛋白質的 FSR 反應較鈍，機制與活動狀況可能多重。\n\n## 自我測驗\n\n**要點**：四題檢查三組飲料、代理結果及非劣性解讀。\n\n> [!question]- Q1：加 leucine 組血中峰值最高，是否代表肌肉 FSR 也最高？\n> 否。峰值 567±74 μmol/L，但餐後 FSR 0.035±0.012 %/h，與 PLANT 0.034、WHEY 0.034 無顯著差。（Figures 4、6）\n\n> [!question]- Q2：乳清組血中 EAA iAUC 較大，四小時 FSR 因而顯著提高嗎？\n> 沒有。EAA iAUC 135±20，高於兩植物組，但其餐後 FSR 0.034±0.010 %/h，未高於空腹 0.040±0.012。（Figures 3、6）\n\n> [!question]- Q3：作者稱加 leucine 對乳清非劣，能否等同兩者長期增肌效果相同？\n> 不能。只測單次 4 小時 FSR，兩組均未升過空腹值，未測肌量或肌力；非劣界值也相當大。（Methods: Statistical analysis；Results）\n\n> [!question]- Q4：能否把這篇的 20 g 結論套用所有高齡者、女性或運動後餐點？\n> 不能。樣本僅 45 位健康高齡男性，在空腹、單次飲料及 4 小時窗口測得。（Methods；Discussion）\n\n## Reference\n\n**要點**：本文根據 DOI、題名匹配且具完整主文的 PMC HTML；不公開原文全文。\n\n*The Journal of Nutrition*. 2026。[DOI: 10.1016/j.tjnut.2026.101789](https://doi.org/10.1016/j.tjnut.2026.101789)。",
+      "cards": [
+        {
+          "title": "20 g 蛋白質與 FSR",
+          "question": "加 leucine 組血中峰值最高，是否代表肌肉 FSR 也最高？",
+          "answer": "否。峰值 567±74 μmol/L，但餐後 FSR 0.035±0.012 %/h，與 PLANT 0.034、WHEY 0.034 無顯著差。（Figures 4、6）",
+          "tags": [
+            "older-adults",
+            "protein",
+            "muscle"
+          ]
+        },
+        {
+          "title": "20 g 蛋白質與 FSR",
+          "question": "乳清組血中 EAA iAUC 較大，四小時 FSR 因而顯著提高嗎？",
+          "answer": "沒有。EAA iAUC 135±20，高於兩植物組，但其餐後 FSR 0.034±0.010 %/h，未高於空腹 0.040±0.012。（Figures 3、6）",
+          "tags": [
+            "older-adults",
+            "protein",
+            "muscle"
+          ]
+        },
+        {
+          "title": "20 g 蛋白質與 FSR",
+          "question": "作者稱加 leucine 對乳清非劣，能否等同兩者長期增肌效果相同？",
+          "answer": "不能。只測單次 4 小時 FSR，兩組均未升過空腹值，未測肌量或肌力；非劣界值也相當大。（Methods: Statistical analysis；Results）",
+          "tags": [
+            "older-adults",
+            "protein",
+            "muscle"
+          ]
+        },
+        {
+          "title": "20 g 蛋白質與 FSR",
+          "question": "能否把這篇的 20 g 結論套用所有高齡者、女性或運動後餐點？",
+          "answer": "不能。樣本僅 45 位健康高齡男性，在空腹、單次飲料及 4 小時窗口測得。（Methods；Discussion）",
+          "tags": [
+            "older-adults",
+            "protein",
+            "muscle"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-01T08:39:29.913Z"
     }
   ]
 }
