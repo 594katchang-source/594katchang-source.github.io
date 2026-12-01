@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T08:45:02.399Z",
+  "generatedAt": "2026-12-01T08:48:37.899Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -121355,6 +121355,73 @@
       "content": "---\ntags: [research/review, nutrition/diabetes, muscle]\ncitekey: \"Dhanavade2026DiabetesMuscle\"\ndoi: \"10.7759/cureus.118431\"\njournal: Cureus\nyear: 2026\nstudy_type: narrative review\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計**：9 頁敘事綜述，混合機制、觀察和介入文獻；沒有系統搜尋、納入流程、統合估計或正式證據分級。（pp.1–8）\n> **偏差風險**：SANRA 角度，研究問題與臨床界線清楚，但檢索／選文方法不透明，引用的不同證據層級混合，個別數字未在本輪逐篇查核。（p.2、p.7）\n> **GRADE**：不對敘事選文計算單一 GRADE 等級；作者亦明示未作正式證據確定性評估。（p.7）\n> **一句話**：糖尿病的胰島素阻抗、發炎和肌肉代謝障礙有機制合理性；尚無法證明每位 T2DM 個案的復健反應必然較差，或應按特定分子標記改蛋白質／運動處方。（pp.4、7–8）\n\n## 白話導讀\n\n1. **為什麼做**：第二型糖尿病（T2DM）常與肌肉功能下降並存，但生化胰島素阻抗能否預測復健訓練後的肌力與功能改善仍未明。（pp.1–2）\n2. **主題一，機制**：作者依 IRS-1／PI3K／Akt／mTORC1、leucine、機械負荷、發炎、氧化壓力與胺基酸輸送建立可能路徑；多數是生理或非 T2DM 人群證據，非臨床因果驗證。（pp.2–3）\n3. **主題二，臨床結果**：文中引述 1,840 位高齡者觀察研究，T2DM 組三年腿肌量下降 0.29 kg、非糖尿病 0.23 kg；另引述 20 位 T2DM 成人阻力訓練後仍可改善肌力，但無非糖尿病比較組。（pp.1、4）\n4. **主題三，實務**：阻力運動仍重要；營養、血糖與共病需個別評估。作者提出 leucine、omega-3、AIFM2、L-BAIBA 等路徑，但多屬研究方向而非已驗證復健處方。（pp.4–7）\n5. **所以呢**：可用來建立教學概念圖；實際營養及復健決策仍依個案飲食、腎功能、治療與訓練反應。不可把分子代理變化直接等同持久肌力或生活功能改善。（pp.7–8）\n\n## 全文地圖\n\n- p.1：T2DM 與肌肉功能背景、老年觀察研究數字、復健問題及 anabolic resistance 定義。\n- p.2：證據類型區分；胰島素、leucine 和機械負荷調節 MPS 的概念。\n- p.3：胰島素訊號、慢性發炎、氧化壓力、胺基酸輸送及概念 Figure 1。\n- pp.4–5：T2DM 阻力訓練仍可改善，個別化營養／血糖／運動框架 Figure 2；探索研究方向開頭。\n- pp.5–6：AIFM2、L-BAIBA、性別、負荷、運動營養時機、藥物、發炎及粒線體研究待辦。\n- pp.7–8：臨床提醒、文獻界線與結論；pp.8–9 參考文獻。（全文）\n\n## Critical Appraisal\n\n| SANRA 面向 | 判定 | 原文依據 |\n| --- | --- | --- |\n| 主題重要性與問題 | 🟢 清楚 | 把 T2DM 肌肉代謝與復健結果的缺口寫明。（pp.1–2） |\n| 文獻搜尋描述 | 🔴 不足 | 無資料庫、搜尋日期／式、納排規則及研究品質篩選。（pp.2、7） |\n| 引用與數值 | 🟡 部分 | 引用多種人群與機制、觀察、介入研究；本輪未逐篇核對來源。（pp.1–7） |\n| 研究結果呈現 | 🟡 有界線 | 正確區分代理指標與臨床功能，但未有系統比較效應量或異質性。（pp.2、7） |\n| 反例與限制 | 🟢 有說明 | 明言 T2DM 仍可訓練適應、機制不能證明每人反應差，提出研究缺口。（pp.4、7–8） |\n\n- **數字界線**：p.1 的三年腿肌量 0.29 對 0.23 kg 是引述的觀察研究，不是本篇新分析，不能換算為每年差或直接歸因 T2DM。p.4 的 20 人阻力訓練無非糖尿病對照，不足以比較兩群訓練反應。（pp.1、4）\n- **臨床主張**：p.4 的運動前血糖 >250 或 <70 mg/dL 文字與「最佳合成反應」之關係，本文未提供在 T2DM 復健人群直接驗證的介入試驗；不把它當本篇所建立的新生理門檻。（p.4）\n- **GRADE／MCID**：這篇不是系統綜述，沒有逐結局統合效應或適用 MCID；未對敘事整體輸出形式化 GRADE。短期 MPS 或訊號蛋白不能替代長期肌力與功能。（pp.2、7）\n- **圖表**：Figure 1、2 是作者概念示意和個別化框架，未經模型驗證，不可當已驗證的診斷或治療演算法。（pp.3、5）\n- **資助／利益**：作者聲明無外部資金與相關財務關係；本輪未外查。（p.8）\n\n## 實務應用與來源\n\n這篇適合教學「機制合理、臨床效果仍需直接試驗」的區分。T2DM 個案可依安全、腎功能、營養狀況、藥物與活動能力安排漸進阻力訓練及營養評估；作者沒有足夠證據提供 T2DM 專屬 leucine 劑量或以 AIFM2／L-BAIBA 指標調整復健。（pp.4、7–8）\n\nDhanavade 等，*Cureus*. 2026;18:e118431。[DOI: 10.7759/cureus.118431](https://doi.org/10.7759/cureus.118431)。本稿依身份匹配、主文可讀的 9 頁 CC BY PDF；不公開原文全文。",
       "cards": [],
       "completedAt": "2026-12-01T08:43:31.745Z"
+    },
+    {
+      "id": "doi:10.7759/cureus.118431:digest",
+      "paperId": "doi:10.7759/cureus.118431",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Insulin Resistance, Muscle Protein Metabolism, and Physiotherapy Outcomes in Type 2 Diabetes Mellitus: A Narrative Review.",
+      "authors": "Dhanavade S, Durgawale A, Vispute A",
+      "journal": "Cureus",
+      "year": "2026",
+      "doi": "10.7759/cureus.118431",
+      "abstract": "Type 2 diabetes mellitus is associated with impaired muscle function and may alter the response of skeletal muscle to nutrition and resistance exercise. This narrative review examines the proposed links between insulin resistance, disrupted anabolic signaling, inflammation, oxidative stress, and muscle protein metabolism, and considers their potential implications for physiotherapy. Evidence from mechanistic and clinical studies suggests that metabolic health may influence gains in muscle mass, strength, and physical function during rehabilitation. However, whether insulin resistance independently determines the response to resistance training remains uncertain, and mechanistic findings do not establish that targeting these pathways improves clinical rehabilitation outcomes. Resistance exercise remains an important component of care for people with type 2 diabetes. Rehabilitation plans should account for individual functional capacity, nutritional status, glycemic management, and treatment goals. Further studies directly comparing rehabilitation responses and measuring both biochemical and functional outcomes are needed to establish whether specific adjustments to exercise or nutritional prescriptions improve results.",
+      "legalFullTextUrl": "https://www.cureus.com/articles/533859-insulin-resistance-muscle-protein-metabolism-and-physiotherapy-outcomes-in-type-2-diabetes-mellitus-a-narrative-review.pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43069803/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "protein and micronutrients",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "糖尿病、肌肉合成與復健：全文整理與自測",
+      "content": "---\ntags: [research/digest, nutrition/diabetes, muscle]\ncitekey: \"Dhanavade2026DiabetesMuscle\"\ndoi: \"10.7759/cureus.118431\"\njournal: Cureus\nyear: 2026\nmode: worker-batch\n---\n\n> [!summary] 30 秒吸收\n> - 敘事綜述將 T2DM 肌肉反應分為胰島素訊號、leucine 與機械負荷、發炎、粒線體和胺基酸輸送等可能路徑。（pp.2–3）\n> - 引述一項高齡觀察研究：T2DM 組三年腿肌量下降 0.29 kg，非糖尿病組 0.23 kg；這是相關觀察，非本篇新實驗。（p.1）\n> - T2DM 個案仍可因阻力訓練改善肌力；是否比無糖尿病者一貫改善較少，缺直接可比試驗。（p.4）\n> - AIFM2、L-BAIBA、運動營養時機與抗發炎等是後續研究問題，尚非驗證處方。（pp.5–7）\n> - 品質判斷見同篇評讀：敘事選文，無系統檢索及形式化證據分級。\n\n## 5 分鐘層\n\n先看各節要點：生理途徑是可測假說，阻力訓練是既有臨床做法，而新劑量與分子標記尚無確認。\n\n## 全文地圖\n\n**要點**：文章依正常肌肉合成、T2DM 可能擾動、實際訓練反應、個別化照護和未來研究展開。（pp.1–8）\n\n- p.1：問題、觀察數字、anabolic resistance 定義。\n- pp.2–3：三類證據區分；PI3K/Akt/mTORC1、leucine、機械負荷、發炎和粒線體途徑；Figure 1 概念圖。\n- pp.4–5：T2DM 中仍可訓練適應，營養／血糖／運動整合框架；Figure 2 概念圖。\n- pp.5–6：AIFM2、L-BAIBA、性別負荷、運動營養時機、藥物、發炎與粒線體研究方向。\n- pp.7–8：臨床提醒、敘事證據限制和結論。\n\n## 各主題重點\n\n**要點**：作者把機制合理性、觀察性肌肉變化和介入能否改善復健結果分開，不能跨層直接推論。（pp.2、7）\n\n### 正常肌肉合成與營養\n\n- 胰島素受體、IRS-1、PI3K、Akt、mTORC1、S6K1／4E-BP1 是作者描繪的主要路徑；leucine 與機械負荷也能由其他路徑影響合成。（p.2）\n- 人體餐後 MPS 受胺基酸供應、灌流、活動與細胞訊號共同影響，單一分子不能代表整個臨床結果。（pp.2–3）\n\n### T2DM 可能的擾動\n\n- 作者討論 IRS-1 訊號受損、TNF-α／IL-6、氧化壓力、粒線體功能和胺基酸輸送，但其中許多為細胞／動物、急性或非 T2DM 人群資料。（pp.2–3、7）\n- Figure 1 將上述連到肌肉適應及復健結果，是概念假說圖，不是已驗證預測模型。（p.3）\n\n### 肌肉與復健結果\n\n- 引述 1,840 位 70–79 歲成人的三年觀察：T2DM 305 人所在組腿肌量下降 0.29 kg、非糖尿病 0.23 kg；膝伸力分別下降 16.5 與 12.4 N·m。（p.1，引述原研究）\n- 引述 20 位 T2DM 成人的阻力訓練可改善肌力與大腿肌量，但無非糖尿病對照，無法判斷糖尿病是否削弱效果。（p.4）\n\n### 個別化照護與研究方向\n\n- 作者建議依功能、飲食、腎功能、共病、藥物與血糖安全調整阻力訓練；沒有建立 T2DM 專屬 leucine 劑量或所有人加大負荷的依據。（pp.4、7）\n- AIFM2、L-BAIBA、運動藥物交互作用、JNK／IKKβ/NF-κB 與粒線體品質控制需直接臨床試驗連結長期肌力、行動與生活品質。（pp.5–7）\n\n## 機轉白話講解\n\n**要點**：可把胰島素訊號視為「讓營養與訓練訊息順利到達肌肉」的其中一條路，但不能把一條訊號變化當成療效。（pp.2–3）\n\n- 吃進蛋白質後胺基酸，特別是 leucine，可提示肌肉合成；運動提供另一組機械訊號。T2DM 可能伴隨發炎、灌流及訊號異常，使反應因人而異。（pp.2–3）\n- 這是作者根據不同層級研究建的因果假說。須在 T2DM 患者直接測量訓練、飲食、肌肉合成、肌力與生活功能，才能檢驗各環節。（p.7）\n\n## 臨床意義與怎麼用\n\n**要點**：持續、適合個案能力的阻力訓練及營養評估有實務意義；分子路徑尚不支持例行加 leucine 或按標記處方。（pp.4、7–8）\n\n- 訓練進展不佳先查測量目標、訓練量與依從性、飲食充分性、恢復、併發症及藥物；不要立即歸因「肌肉不反應」。（p.7）\n- 血糖及運動安全依實際照護指南與個案醫療團隊協調；本文的 Figure 2 不是經驗證的標準流程。（pp.4–5）\n\n## 重要圖表重述\n\n**要點**：兩張圖都用來組織概念，沒有報告新的受試者結果。（pp.3、5）\n\n- Figure 1：胰島素訊號、發炎、氧化壓力、粒線體及胺基酸敏感性可能如何影響肌肉反應。\n- Figure 2：評估、漸進阻力訓練、營養／血糖照護及追蹤的個別化框架；不是驗證算法。\n\n## 與既有認知的對照\n\n**要點**：同篇品質評讀清楚區分機制、觀察與介入；本輪未執行 vault_search，不宣稱已與其他筆記逐份比較。\n\n- p.4 同時提醒 T2DM 成人仍可因阻力訓練改善，以及尚無證據證明與非糖尿病者一貫差異，避免把「anabolic resistance」當人人固定特徵。（p.4）\n\n## 概念與名詞整理\n\n**要點**：理解 MPS 代理、生化可行性和臨床功能的層級差異，是本篇最重要的學習成果。（pp.2、7）\n\n- **MPS**：肌肉蛋白合成率，急性變化不必然代表長期肌量或力量。\n- **anabolic resistance**：對進食或機械負荷的合成反應較鈍，受年齡、活動、疾病與營養等多因素影響。\n- **AIFM2／L-BAIBA**：作者提出的代謝研究候選路徑，未在 T2DM 復健中確認為治療標的。\n\n## 自我測驗\n\n**要點**：四題區分觀察、機制與實際復健處方。\n\n> [!question]- Q1：三年腿肌量下降 0.29 對 0.23 kg，能說 T2DM 直接造成差異嗎？\n> 不能。這是作者引述的觀察研究，可能受年齡、活動、共病等混雜；也不是每年下降量。（p.1）\n\n> [!question]- Q2：T2DM 有 anabolic resistance，是否代表阻力訓練一定無效？\n> 否。文中引述 T2DM 成人仍可改善肌力；反應差異需個別評估，不能推所有人不適應。（p.4）\n\n> [!question]- Q3：AIFM2 或 L-BAIBA 已可用來決定運動與營養處方嗎？\n> 不行。現有證據多屬實驗或非直接臨床結果，仍需 T2DM 中連結功能的試驗。（pp.5–7）\n\n> [!question]- Q4：復健成效不佳時，先做什麼？\n> 先核對訓練暴露、進展與依從性、營養、恢復、共病及所測的功能目標，再考慮特定分子假說。（p.7）\n\n## Reference\n\n**要點**：依 DOI／題名匹配的 9 頁 CC BY PDF 主文整理；不公開原文全文。\n\nDhanavade 等，*Cureus*. 2026;18:e118431。[DOI: 10.7759/cureus.118431](https://doi.org/10.7759/cureus.118431)。",
+      "cards": [
+        {
+          "title": "糖尿病與肌肉復健",
+          "question": "三年腿肌量下降 0.29 對 0.23 kg，能說 T2DM 直接造成差異嗎？",
+          "answer": "不能。這是作者引述的觀察研究，可能受年齡、活動、共病等混雜；也不是每年下降量。（p.1）",
+          "tags": [
+            "diabetes",
+            "muscle",
+            "rehabilitation"
+          ]
+        },
+        {
+          "title": "糖尿病與肌肉復健",
+          "question": "T2DM 有 anabolic resistance，是否代表阻力訓練一定無效？",
+          "answer": "否。文中引述 T2DM 成人仍可改善肌力；反應差異需個別評估，不能推所有人不適應。（p.4）",
+          "tags": [
+            "diabetes",
+            "muscle",
+            "rehabilitation"
+          ]
+        },
+        {
+          "title": "糖尿病與肌肉復健",
+          "question": "AIFM2 或 L-BAIBA 已可用來決定運動與營養處方嗎？",
+          "answer": "不行。現有證據多屬實驗或非直接臨床結果，仍需 T2DM 中連結功能的試驗。（pp.5–7）",
+          "tags": [
+            "diabetes",
+            "muscle",
+            "rehabilitation"
+          ]
+        },
+        {
+          "title": "糖尿病與肌肉復健",
+          "question": "復健成效不佳時，先做什麼？",
+          "answer": "先核對訓練暴露、進展與依從性、營養、恢復、共病及所測的功能目標，再考慮特定分子假說。（p.7）",
+          "tags": [
+            "diabetes",
+            "muscle",
+            "rehabilitation"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-01T08:47:14.663Z"
     }
   ]
 }
