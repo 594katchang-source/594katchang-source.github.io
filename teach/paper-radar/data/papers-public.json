@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T07:27:24.708Z",
+  "generatedAt": "2026-12-01T03:12:45.062Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -120716,6 +120716,71 @@
         }
       ],
       "completedAt": "2026-11-29T07:24:42.769Z"
+    },
+    {
+      "id": "doi:10.3390/nu18213489:digest",
+      "paperId": "doi:10.3390/nu18213489",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Independent and Joint Associations of Diet Quality and Rest-Activity Rhythm Phenotypes with Frailty Among Rural Older Adults.",
+      "authors": "Du L, Wang L, Chen K, He Q, Pan Y, Zhang X, Chen S",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18213489",
+      "abstract": "Objectives: This study aimed to identify rest-activity rhythm (RAR) phenotypes and examine the independent and joint associations of RAR phenotypes and diet quality with frailty among rural older adults. Methods: This cross-sectional study included 1203 rural Chinese adults aged 65 to 85 years. Accelerometer-derived inter-daily stability, intra-daily variability, and relative amplitude were used to identify RAR phenotypes through latent profile analysis. Diet quality was assessed using the China Prime Diet Quality Score, and frailty was assessed using the Fried Frailty Phenotype. RAR phenotypes and median-dichotomized diet quality were combined into joint groups. Robust linear and ordered logistic regression examined associations with frailty score and severity, respectively. Subgroup and interaction analyses were conducted by sex and age group. Results: Five RAR phenotypes were identified. Compared with the robust-rhythm phenotype, the severely disrupted phenotype was associated with a 0.516-point higher frailty score and 148.6% higher odds of greater frailty severity, while the fragmented low-amplitude phenotype was associated with 49.3% higher odds. Each 10-point increase in diet quality score was associated with a 0.127-point lower frailty score and 29.3% lower odds of greater frailty severity. Joint analyses showed greater frailty in both typical-rhythm and fragmented low-amplitude phenotypes combined with lower diet quality (β = 0.229, OR = 2.020; β = 0.250, OR = 2.179, respectively), with the highest frailty score observed in the severely disrupted and lower-diet-quality group (β = 0.600; OR = 2.774). Severely disrupted combinations were associated with greater frailty whether diet quality was higher (β = 0.512; OR = 3.092) or lower (β = 0.600; OR = 2.774). No evidence of overall interaction by sex or age group was observed. Conclusions: Better diet quality and more robust RAR patterns were independently associated with lower frailty. Considering both factors may provide a broader perspective on behavioral factors related to frailty in older adults.",
+      "legalFullTextUrl": "https://doi.org/10.3390/nu18213489",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43030119/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "nutrition and dietary pattern",
+        "safety and interaction"
+      ],
+      "noteTitle": "飲食品質、活動節律與脆弱：全文整理與自測",
+      "content": "---\ntags: [research/digest, nutrition/frailty]\ncitekey: \"Du2026DietRhythmFrailty\"\ndoi: \"10.3390/nu18213489\"\njournal: \"Nutrients\"\nyear: 2026\nmode: \"worker-batch\"\naliases: [\"Independent and Joint Associations of Diet Quality and Rest–Activity Rhythm Phenotypes with Frailty Among Rural Older Adults\"]\n---\n\n> [!summary] 30 秒吸收\n> - 山東鄉村 1203 位 65–85 歲成人的橫斷分析；只有 34 人達 Fried 脆弱標準。（p1、p5–6）\n> - 飲食品質 CPDQS 每 10 分較高，脆弱分數 β −0.127、嚴重度 OR 0.707；是同期關聯。（p8 Table 4）\n> - 七天手腕加速度計歸出五種休息活動節律；最嚴重紊亂組對穩健組 OR 2.486。（p3、p6–8）\n> - 飲食和節律的聯合格有較高脆弱程度，但交互作用檢定未顯著；不能宣稱兩者相加或增效。（p8–11）\n> - 橫斷、FFQ、組別稀疏及反向因果限制處方推論。（p9–11）\n\n## 5 分鐘層\n\n先辨識研究如何量飲食、節律和脆弱，再看單獨與聯合模型，最後用自我測驗區分關聯、交互作用和介入因果。\n\n## 背景與方法\n\n**要點**：作者把七天手腕活動的穩定度、片段化和日夜振幅與飲食品質一起看。（p1–5）\n\n- 研究取 ongoing cohort 的基線，不是追蹤結果；1906 位基線參與者中 1203 位進分析。Fried 0 分健壯 658 位、1–2 分前脆弱 511 位、≥3 分脆弱 34 位。（p2–6）\n- ActiGraph 七天，至少三個每日 ≥16 小時有效佩戴日；跨日穩定 IS、日內變異 IV、日夜振幅 RA 用 LPA 分五類，分類後驗機率 0.704–0.913。（p3、p5–7）\n- 近一年 FFQ 轉中國 CPDQS，22 構面總分 0–100；聯合分析按樣本中位數二分飲食品質，這是研究分組而非臨床標準。（p3–5）\n- Fried 五項包含疲憊、握力、步速、低活動與意外體重減少。模型調整人口、共病、BMI、總熱量及睡眠；另試 FDR、分類不確定性與去除低活動項。（p4–5、p9）\n\n## 主要結果\n\n**要點**：最嚴重節律紊亂與飲食品質各自有同期關聯，但較弱類別不穩定。（p7–9）\n\n| 比較 | 調整後脆弱分數 | 較嚴重脆弱的 OR | 來源 |\n|---|---:|---:|---|\n| 嚴重紊亂 vs 穩健節律 | β 0.516（95% CI 0.205–0.826） | 2.486（1.185–5.218） | p7–8 Table 3 |\n| 低振幅片段化 vs 穩健 | β 0.135（−0.001–0.271），p=0.051 | 1.493（1.017–2.191） | p7–8 Table 3；後者 FDR 後不顯著 |\n| CPDQS 每高 10 分 | β −0.127（−0.180 至 −0.073） | 0.707（0.610–0.818） | p8 Table 4 |\n| 嚴重紊亂＋較低品質 vs 穩健＋較高品質 | β 0.600（0.170–1.031） | 2.774（1.000–7.693） | p8 Figure 2；CI 很寬 |\n\n- 五類為跨日不穩 5.4%、低振幅片段化 18.8%、典型 51.0%、嚴重紊亂 5.1%、穩健 19.7%。最嚴重組僅 61 位。（p6–7 Table 2）\n- 典型節律＋低品質 OR 2.020、低振幅片段化＋低品質 OR 2.179；兩者與參照格的差異不能直接證明低品質造成脆弱。（p8）\n- 嚴重紊亂＋較高品質的 OR 3.092 比較低品質組 2.774 更高，這是稀疏估計且 CI 寬，沒有交互作用證據，不可解釋成高品質有害。（p8–11）\n\n## 敏感度與限制\n\n**要點**：較強的飲食品質及嚴重紊亂關聯較穩；聯合組的弱訊號不穩。（p9–11）\n\n- 序位 logistic 部分違反平行勝算假設；partial proportional odds 出現不穩定的閾值估計。FDR 後低振幅片段化嚴重度及嚴重紊亂＋高品質聯合組不再顯著。（p9）\n- BCH 分類不確定性分析方向大致相同，但區間更寬；移除 Fried 低活動項後概略相近。相關完整數值在補充表，本次未另下載。（p9）\n- 飲食 × 節律交互作用 p=0.778（脆弱分數）、0.752（嚴重度）；性別／年齡整體交互亦未顯著。（p9–11）\n- FFQ 記憶誤差、單省鄉村招募、分析者與排除者可能不同；脆弱只有 34 人，聯合十格與分層有稀疏問題。脆弱也可能先影響飲食與活動。（p5、p9–11）\n\n## 實務與自我測驗\n\n**要點**：可同時評估飲食、日常活動節律與脆弱，但不能把本篇變成介入有效的證明。（p10–11）\n\n1. 本研究是追蹤介入嗎？**不是**，使用 ongoing cohort 的基線橫斷資料。（p2、p11）\n2. 較高 CPDQS 能否由本篇推為預防脆弱？**不能**，缺少時間先後且可能反向因果。（p8、p11）\n3. 最嚴重紊亂＋高品質組 OR 高於低品質組能否推高品質有害？**不能**，樣本稀疏、CI 寬，且交互檢定未顯著。（p8–11）\n4. 低振幅片段化的脆弱分數結果顯著嗎？**沒有**，β CI 跨零且 p=0.051；嚴重度結果 FDR 後也不顯著。（p7–9）\n\n## Resource\n\nDu L, et al. *Nutrients*. 2026;18:3489. [DOI 10.3390/nu18213489](https://doi.org/10.3390/nu18213489). 原 PDF 不公開；品質判讀見同篇評讀。",
+      "cards": [
+        {
+          "title": "飲食、節律與脆弱",
+          "question": "CPDQS 每高 10 分與脆弱有何同期關聯？",
+          "answer": "調整後脆弱分數 β −0.127、較嚴重脆弱 OR 0.707；橫斷資料不能推介入因果。（p8 Table 4）",
+          "tags": [
+            "frailty",
+            "diet-quality",
+            "rhythm"
+          ]
+        },
+        {
+          "title": "飲食、節律與脆弱",
+          "question": "七天手腕加速度計的三個節律指標為何？",
+          "answer": "跨日穩定度 IS、日內變異 IV、相對振幅 RA；LPA 依此分五組。（p3、p5–7）",
+          "tags": [
+            "frailty",
+            "diet-quality",
+            "rhythm"
+          ]
+        },
+        {
+          "title": "飲食、節律與脆弱",
+          "question": "聯合格較高 OR 是否證明飲食與節律有增效交互？",
+          "answer": "沒有。飲食 × 節律交互作用 p=0.778／0.752，未達顯著；格子稀疏。（p8–11）",
+          "tags": [
+            "frailty",
+            "diet-quality",
+            "rhythm"
+          ]
+        },
+        {
+          "title": "飲食、節律與脆弱",
+          "question": "低振幅片段化組的脆弱分數是否顯著較高？",
+          "answer": "沒有，β 0.135 的 95% CI −0.001 至 0.271，p=0.051；嚴重度結果經 FDR 也不再顯著。（p7–9）",
+          "tags": [
+            "frailty",
+            "diet-quality",
+            "rhythm"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-01T03:11:03.251Z"
     }
   ]
 }
