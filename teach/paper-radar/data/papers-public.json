@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T05:17:59.646Z",
+  "generatedAt": "2026-12-01T08:04:40.650Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -120963,6 +120963,31 @@
         }
       ],
       "completedAt": "2026-12-01T05:16:52.493Z"
+    },
+    {
+      "id": "doi:10.3390/nu18213540:review",
+      "paperId": "doi:10.3390/nu18213540",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Independent and Joint Associations of Socioeconomic Status and Dietary Quality with Depressive and Anxiety Symptoms Among Chinese Older Adults: A Cross-Sectional Study of the Chinese Longitudinal Healthy Longevity Survey.",
+      "authors": "Huo J, Ding C, Zhang X, Li X",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18213540",
+      "abstract": "We assessed how socioeconomic status (SES) and diet quality, separately and jointly, related to depressive and anxiety symptoms in older Chinese adults. Data came from 9278 participants aged 65 years or older in the 2018 Chinese Longitudinal Healthy Longevity Survey. Education, main occupation before age 60, and annual household income were integrated into latent SES classes. Diet quality was represented by the Chinese-modified Mediterranean-DASH Intervention for Neurodegenerative Delay score (cMIND), Healthy Eating Index (HEI), Dietary Diversity Score (DDS), and Anti-Inflammatory Dietary Diversity Score (AIDDS). Depression and anxiety symptom status was determined from the 10-item Center for Epidemiologic Studies Depression Scale (CES-D-10) and 7-item Generalized Anxiety Disorder Scale (GAD-7). We used multivariable logistic models, joint-exposure models, restricted cubic splines, exploratory SES-by-diet interaction models, and multiple imputation for missing covariates. Relative to high SES, low SES was associated with greater odds of depressive symptoms (OR = 1.50, 95% CI: 1.32-1.71) and anxiety symptoms (OR = 1.76, 95% CI: 1.43-2.16). All four dietary indices showed inverse associations with both outcomes. The largest joint estimates occurred for low SES plus low AIDDS (depressive symptoms: OR = 2.26, 95% CI: 1.94-2.64; anxiety symptoms: OR = 2.69, 95% CI: 2.12-3.40). No overall multiplicative interaction was found for dichotomized diet scores. For standardized continuous scores, nominal SES-by-diet interactions were observed for HEI, DDS, and AIDDS for depressive symptoms, but after Benjamini-Hochberg false-discovery-rate (FDR) correction only DDS and AIDDS remained below q < 0.05; no anxiety interaction survived correction. Socioeconomic disadvantage and poorer diet quality were each associated with greater symptom burden, while their co-occurrence identified the least favorable joint profile. Longitudinal and intervention studies are needed before dietary improvement can be interpreted as reducing SES-related mental-health inequalities.",
+      "legalFullTextUrl": "https://doi.org/10.3390/nu18213540",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43030169/",
+      "category": "recommended",
+      "tags": [
+        "design:longitudinal",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "safety and interaction"
+      ],
+      "noteTitle": "社經地位、飲食品質與高齡心理症狀：橫斷研究評讀",
+      "content": "---\ntags: [research/review, nutrition/diet-quality, aging/mental-health]\ncitekey: \"Huo2026SESDietSymptoms\"\ndoi: \"10.3390/nu18213540\"\njournal: Nutrients\nyear: 2026\nstudy_type: cross-sectional\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計／樣本**：2018 年 CLHLS 橫斷次級分析；起始 15,874 人、分析 9,278 位 65 歲以上成人。（§2.1；Figure 1）\n> **偏差風險**：高，主要是橫斷時間順序、6,596 人在分析前排除、自報簡式 FFQ 與殘餘混雜。（§2、§4）\n> **GRADE**：對「飲食品質與症狀的關聯」由觀察研究 low 起算，因偏差降為 very low；不評成改善飲食的治療效果。（本輪腳本）\n> **一句話**：四個高度相關的飲食分數與憂鬱／焦慮篩檢症狀呈負關聯，低社經加低飲食品質的組別症狀負擔最高；不能推出提高飲食品質會降低症狀或消除社經差距。\n\n## 白話導讀\n\n1. **研究問什麼**：社經地位與飲食品質各自及合併時，是否與中國高齡者的憂鬱、焦慮篩檢症狀有關。（摘要；§1）\n2. **怎麼做**：2018 年一次調查；用教育、60 歲前職業及收入分三類社經地位；同一簡式 FFQ 產生 cMIND、HEI、DDS、AIDDS 四分數；用 CES-D-10≥10、GAD-7≥5 定義症狀。（§2.1–2.4）\n3. **主要數字**：低社經相較高社經的調整 OR 憂鬱 1.50、焦慮 1.76；高於中位數的四種飲食分數，憂鬱 OR 0.58–0.64。低社經加低 AIDDS 的 OR 憂鬱 2.26、焦慮 2.69。（§3.2–3.4；Tables 2–4）\n4. **可信度**：四分數相關 r=0.74–0.86，不是四項獨立重複；缺資料排除多，插補只處理已入分析者的協變項；症狀篩檢不是精神疾病診斷。（§2.6；§3.1；§4）\n5. **怎麼用**：可提醒營養、社會與心理支持需求可能聚集；不能依橫斷 OR 計算個人的飲食治療收益。（§4–5 的實務推論）\n\n## 方法與全文地圖\n\n- §1 交代社經地位、飲食及高齡症狀的共同問題；§2 依選樣、三類 SES、四飲食指標、兩量表、協變項與統計分節；§3 依基線、SES、飲食、聯合組、交互作用與敏感度呈現；§4–5 討論機制假說與限制。（原文各節）\n- 起始 15,874 人，排除未滿 65 歲 95、缺年齡 68、缺 SES 3,577、飲食資料不足 439、症狀量表不足 2,417，最終 9,278。MICE 五份插補只處理這 9,278 人的協變項缺值，不能補回被排除者。（§2.1、§2.6；Figure 1）\n- SES 潛在類別：低 6,404（69.0%）、中 940（10.1%）、高 1,934（20.9%）。四個飲食分數來自同一 FFQ：cMIND 0–12、HEI 0–50、DDS 0–9、AIDDS 0–5。後者聚焦蔬菜、水果、豆類、堅果、茶。（§2.2–2.3；§3.1）\n- 調整模型納入年齡、性別、居住、婚姻、吸菸飲酒、運動、BMI、慢病、認知、日常活動障礙與社會孤立；聯合組以各分數中位數分高低，與三類 SES 交叉。另以 SES×飲食項正式檢驗乘法交互作用；聯合組高 OR 本身不是交互作用。（§2.5–2.6）\n\n## 主要結果\n\n| 比較 | 調整後結果 | 原文位置與界線 |\n| --- | --- | --- |\n| 低 SES vs 高 SES | 憂鬱症狀 OR 1.50（95% CI 1.32–1.71）；焦慮症狀 1.76（1.43–2.16） | 同期關聯，不是社經改變的因果效果。（§3.2；Table 2） |\n| 飲食分數高於 vs 低於中位數 | 憂鬱：cMIND 0.64、HEI 0.60、DDS 0.62、AIDDS 0.58（各 CI 見 Table 3） | 同一 FFQ 衍生四個高度相關分數，不能當四個獨立試驗。（§3.3；Table 3） |\n| 低 SES＋低 AIDDS vs 高 SES＋高 AIDDS | 憂鬱 2.26（1.94–2.64）；焦慮 2.69（2.12–3.40） | 共同不利輪廓；參照組不同時不能直接比較 OR。（§3.4；Table 4） |\n| 乘法交互作用 | 中位數二分四分數皆未顯著；連續標準化分數在 FDR 後只有 DDS、AIDDS 對憂鬱仍 q<0.05 | 探索訊號，焦慮沒有校正後交互作用。（§3.5） |\n\n- 完整個案 5,421 人的方向大致相近，但不會消除最初選樣排除的偏差；Supplementary Table S5 詳值未另下載。（§3.6）\n- Figure 1 為樣本篩選；Tables 1–4 依序列基線、SES、飲食、聯合組結果。補充 Figure S1 是四分數相關矩陣，S2 為樣條曲線；本輪沒有下載補充原檔，不補造曲線點值。（§2–3）\n\n## Critical Appraisal\n\n| 觀察研究領域 | 判定 | 依據 |\n| --- | --- | --- |\n| 混雜 | 高風險 | 慢病、悲傷、疼痛、精神科用藥、經濟壓力等可能同時影響飲食與症狀；Model 3 對慢病調整還可能涉及中介／碰撞變數。（§2.5；§4） |\n| 選入研究 | 高風險 | 6,596/15,874 未入分析，排除者較高齡且社經／功能輪廓不同；MICE 不補其曝光／結局缺值。（§2.1、§2.6；§4） |\n| 暴露分類 | 有些疑慮 | 簡式 FFQ 僅記頻率、不記份量與總熱量；四分數重疊且中位數切分依樣本。（§2.3；§4） |\n| 結局測量 | 有些疑慮 | CES-D-10 與 GAD-7 只測症狀篩檢，切點可含輕症，並非臨床診斷。（§2.4；§4） |\n| 缺失資料 | 高風險 | 原選樣排除大量 SES／飲食／症狀資料；已入樣本的 CMMSE 等協變項另有缺值，插補假設不可驗證。（§2.6；Table 1 註） |\n| 選擇性呈現 | 有些疑慮 | 多分數、切點、分層與交互檢驗；有 BH-FDR 校正探索結果，但主要模型未作多重校正。缺公開預註冊的本篇分析方案證據。（§2.6；§3.5） |\n\n- **統計解讀**：CES-D 症狀盛行率約 48.8%，OR 不可當成風險比或「降低百分比」；四分數來自同一 FFQ，r=0.74–0.86，數值一致性是同資料的敏感度比較，不是四份獨立驗證。（Table 1；§3.1；§4）\n- **因果與 MCID**：橫斷資料不能建立飲食先於症狀；憂鬱可能反向改變食慾及飲食回報。研究未設飲食改善對症狀的 MCID，不能從 OR 推個人治療效益。ARG lint 對「改善飲食可減少社經心理差距」標出 association-to-causation。（§4；本輪收據）\n- **GRADE**：對觀察關聯由 low 起算，因選樣、自報與混雜偏差降一級為 very low；不將其轉換為介入療效確定性。（本輪 GRADE 收據）\n- **適用性**：中國 2018 年高齡調查，SES 潛在類別依樣本建構；收入、食物可近性和文化飲食模式不同地區不可直接照搬分數切點。（§2.2；§4）\n\n## 實務應用與來源\n\n這項研究可用來提醒營養師在高齡者評估時同時留意飲食品質、食物取得與心理症狀，並視情況轉介相應專業；不能把飲食分數或聯合 OR 當成憂鬱／焦慮診斷與治療處方。（依 §4–5 的實務推論）\n\n原文：Huo J 等，*Nutrients*. 2026;18:3540。DOI [10.3390/nu18213540](https://doi.org/10.3390/nu18213540)。本稿依身份匹配、主文可讀的 16 頁 CC BY PDF；不公開原文全文。",
+      "cards": [],
+      "completedAt": "2026-12-01T06:19:38.404Z"
     }
   ]
 }
