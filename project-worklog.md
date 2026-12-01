@@ -1,5 +1,18 @@
 # Kat Chang site 工作日誌
 
+## 2026-12-01（續）｜優化 `about.html` SERP 標題與摘要、修正 `robots.txt` Sitemap 宣告並清理暫存過程檔
+
+### 執行內容
+
+1. **`about.html` 高曝光零點擊優化（11 月 17 曝光 / 0 點擊 ➔ 轉換提升）**：
+   - 更新 `<title>`、`<meta name="description">` 及 Open Graph / Twitter Card 社群摘要，改為「痛點提問（台北/桃園營養師諮詢或企業講座邀約？）＋博士/MBA/高考RD 權威背書＋線上預約 CTA」倒金字塔結構。
+2. **`robots.txt` 與全站 SEO 同步修正**：
+   - 修改 `tools/sync_seo_and_geo.py`，移除 `robots.txt` 中非標準的 `Sitemap: .../sitemap.html` 宣告（僅保留標準 XML `sitemap.xml`），並執行全站同步更新至 `2026-12-01`。
+3. **過程檔安全清理**：
+   - 透過 Windows Shell `SendToRecycleBin` 安全將 6 個一次性檢核與抓取過程腳本（`check_details.py`、`fetch_october_data.py`、`fetch_audit_data.py`、`verify_links.py`、`fetch_november_data.py`、`inspect_nov.py`）移至資源回收桶，保留 `output/` 下之正式報告與原始數據。
+
+---
+
 ## 2026-12-01｜2026 年 11 月份行銷與 SEO 追蹤結算、11/12 扭轉戰術驗收與 Sitemap 提交狀態技術診斷
 
 ### 任務與數據審查成果

@@ -57,4 +57,3 @@ Allow: /
 
 # Sitemaps & LLM Knowledge Base Declarations
 Sitemap: https://594katchang-source.github.io/sitemap.xml
-Sitemap: https://594katchang-source.github.io/sitemap.html

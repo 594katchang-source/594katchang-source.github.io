@@ -431,10 +431,9 @@ Allow: /
 
 # Sitemaps & LLM Knowledge Base Declarations
 Sitemap: {BASE_URL}/sitemap.xml
-Sitemap: {BASE_URL}/sitemap.html
 """
 (ROOT_DIR / "robots.txt").write_text(robots_content.strip() + "\n", encoding="utf-8")
-print("[✓] robots.txt 已更新最新 AI 爬蟲名單與雙 Sitemap 宣告。")
+print("[✓] robots.txt 已更新最新 AI 爬蟲名單與標準 XML Sitemap 宣告。")
 
 # 6. 更新 blog/index.html 的靜態 SEO fallback
 bp = ROOT_DIR / "blog" / "index.html"
