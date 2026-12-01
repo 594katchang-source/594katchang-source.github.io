@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T14:13:53.531Z",
+  "generatedAt": "2026-12-01T14:17:44.548Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -121538,6 +121538,72 @@
       "content": "---\ntags: [research/review, nutrition/obesity, implementation]\ncitekey: \"DeCan2026LaVida\"\ndoi: \"10.1002/oby.70306\"\njournal: Obesity\nyear: 2026\nstudy_type: single-center mixed-methods pre-post pilot\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計**：美國洛杉磯安全網醫療體系的單中心、六個月、多專業體重管理計畫實施評估；量化前後測加 22 人質性訪談，無隨機分派或同期對照。（Methods、Results）\n> **人數**：452 人轉介、132 人至少參與一場、95 人首末場都有出席且納入成效評估。摘要的 95 是完成者，不能當全部受邀者的完成率。（Results）\n> **主要界線**：完成者體重中位數減少 5.5%，飲食與健康自評改善；藥物、飲食、運動、團體支持及選擇偏差無法分離，不能由前後差證明整套計畫的因果療效。（Results、Discussion）\n\n## 白話導讀\n\n1. **為何做**：低資源、安全網病患較難獲得密集肥胖照護，作者測試能否在原醫療系統內運作結合醫師、營養師、運動與心理行為支持的 LA VIDA。（Introduction）\n2. **怎麼做**：成人肥胖合併心血管代謝共病者，由基層轉介；六個月安排 10 次雙週團體課、1–3 次營養師個別訪視，並可接受藥物治療。英文和西班牙文分班。（Introduction、Methods）\n3. **觀察到什麼**：95 位納入分析者平均出席 7/10 場，六個月體重變化中位數為 -5.5%；52/95 約 54.7% 達至少 5% 減重。自評生活品質、身體健康、活動及部分食物攝取問項改善。（Results、Tables 1–2）\n4. **受訪者怎麼說**：22 位完成後受訪者重視可實行知識、團體支持與責任感；訪談是選擇參與者的經驗，不能代表未參與或中途離開者。（Qualitative Findings）\n5. **怎麼用**：可借鏡雙語團體、營養師與運動課的服務設計；是否優於一般照護、哪個組件有效、成本和長期維持，本文不能回答。（Discussion）\n\n## 全文地圖\n\n- 摘要：六個月計畫、95 位完成者、體重與自評結果。\n- Introduction：安全網族群服務缺口、計畫人力、雙語團體課及飲食／運動／心理課程。\n- Methods：前後測、單題生活品質、IPAQ 兩題、自報食物頻率；Wilcoxon signed-rank；22 人訪談的主題分析。\n- Results 3.1／Table 1：轉介到完成者流程、族群、共病與基線藥物。\n- Results 3.2／Table 2：自評健康、活動及食物頻率前後比較。\n- Results 3.3–3.4／Table 3：滿意度與訪談主題。\n- Discussion：可行性、參與障礙、自報和選擇偏差限制；Funding／COI／Data Availability 隨後。\n\n## Critical Appraisal\n\n| 面向 | 判斷 | 來源 |\n| --- | --- | --- |\n| 研究設計 | 單組前後測，適合描述實施與接受度；不適合估計相較一般照護的因果效果。 | Methods |\n| 選擇與流失 | 452 轉介、132 至少出席、95 納入；成效只看首末都出席者，未有未完成者結果。 | Results |\n| 共介入 | 基線 26/95 用 semaglutide、10/95 用 tirzepatide；藥物、個別營養、運動和團體課同時存在，後續藥物調整沒有分離分析。 | Introduction、Table 1 |\n| 測量 | 品質、健康、活動、食物頻率多為自報；未提供客觀體能或心血管代謝終點。 | Methods、Discussion |\n| 統計 | 非常態連續變數使用 Wilcoxon signed-rank；Table 2 多個飲食／行為結果各作檢定，沒有明示多重比較控制。 | Methods、Table 2 |\n| 質性 | 22 人訪談與主題分析可說明參與者觀點；訪談者取樣與未參與者觀點有限。 | Methods、Results 3.4 |\n\n- **體重數字**：Table 1 提供基線 BMI 中位 39.2（IQR 36.9–43.7）；Results 報六個月體重變化中位 -5.5% 及 54.7% 達 5% 減重。文中沒有同時對照組，不能歸因特定組件。（Results）\n- **效果與臨床意義**：生活品質單題由「好」39/95 到 58/95，p=0.0003；中等活動 <30 分鐘／週由 44/95 到 23/95。自報變化與統計顯著不等於客觀心血管事件或維持效果。（Table 2）\n- **作者結論**：摘要稱計畫「effective model」，正文承認自報與完成者選擇偏差；實施可行性與因果有效性應分開說。（Abstract、Discussion）\n- **GRADE／MCID**：不是隨機比較研究，沒有可用於整體療效的正式 GRADE 或事先設定的主要臨床 MCID；不從 p 值推定臨床上重要。（Methods、Results）\n- **資助／利益**：NIMHD、UC END-DISPARITIES 及 UCLA CTSI 支持；作者聲明無利益衝突。資料可合理請求取得，未公開個人層資料。（Funding、Conflicts、Data Availability）\n\n## 實務應用與來源\n\n對臨床營養服務最有用的是流程：以病人語言開團體課、搭配少量個別營養師諮詢、可及的運動安排及心理行為支持，並追蹤出席障礙。若要採用，宜另量測所有轉介者的進入／留存、藥物暴露、客觀代謝與功能結果及成本，才能估服務可近性及增量效果。（Introduction、Methods、Discussion）\n\nDeCan 等，*Obesity*. 2026。[DOI: 10.1002/oby.70306](https://doi.org/10.1002/oby.70306)。依 DOI／題名匹配之 PMC 完整 HTML 主文；公開稿不含原文全文。",
       "cards": [],
       "completedAt": "2026-12-01T14:12:12.609Z"
+    },
+    {
+      "id": "doi:10.1002/oby.70306:digest",
+      "paperId": "doi:10.1002/oby.70306",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Interdisciplinary Weight Management in a Safety-Net Health System: A Pilot Implementation Study.",
+      "authors": "Courtney DeCan, Katie Thure, Nat Pedley, Brett Cervantes, Osbaldo Camargo, Karina Fing Castro, Jacqueline Cabral, Michelle Gallardo, Dailyn Rodriguez Reyes, Alejandra Perez, Stephanie Young, Arash Nafisi, Soma Wali",
+      "journal": "Obesity (Silver Spring, Md.)",
+      "year": "2026",
+      "doi": "10.1002/oby.70306",
+      "abstract": "Despite the high prevalence of obesity and cardiometabolic diseases in safety-net populations, access to intensive, evidence-based lifestyle interventions and scalable implementation strategies remains limited. This study evaluated the effectiveness, acceptability, and feasibility of an interdisciplinary program in an urban safety-net health system. This single-center, mixed-methods implementation evaluation assessed LA VIDA, a 6-month interdisciplinary weight management program for medically complex individuals. Outcomes included feasibility, patient engagement, self-rated health, quality of life, physical activity, dietary behaviors, and program satisfaction. Over 2 years, 95 participants completed the program. They were predominantly female (72.6%) and Latino (78.9%), with a mean age of 50 years, median BMI of 39.2 (IQR: 36.9 to 43.7), and 60% having ≥ 3 comorbidities. Median 6-month weight loss was 5.5% (IQR: -2.6% to -9.9%), with significant improvements in quality of life (p = 0.0003), physical health (p < 0.0001), moderate-intensity physical activity (p < 0.001), and dietary behaviors. Participants reported high satisfaction driven by personalized guidance, increased health knowledge, mindfulness, and the supportive group environment. LA VIDA was feasible and acceptable and improved patient-reported behaviors and outcomes in a safety-net setting. These findings support it as an effective model for integrated obesity care that combines lifestyle, behavioral, and pharmacologic treatment in the safety net.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13802553/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42896833/",
+      "category": "recommended",
+      "tags": [
+        "health promotion and lifestyle",
+        "human clinical population",
+        "obesity and metabolism",
+        "safety and interaction"
+      ],
+      "noteTitle": "安全網醫療體系多專業體重管理試辦研究全文整理",
+      "content": "---\ntags: [research/digest, nutrition/obesity, implementation]\ncitekey: \"DeCan2026LaVida\"\ndoi: \"10.1002/oby.70306\"\njournal: Obesity\nyear: 2026\nmode: worker-batch\n---\n\n> [!summary] 30 秒吸收\n> - LA VIDA 是安全網醫療體系中的六個月多專業體重管理試辦計畫，整合雙語團體課、營養師、運動、心理行為支持及可能的藥物治療。（Introduction）\n> - 452 人轉介、132 人至少到一次、95 人出席首末場並納入分析；95 位完成者平均出席 7/10 場。（Results）\n> - 完成者六個月體重變化中位數 -5.5%，約 54.7% 達至少 5% 減重；自評健康、活動及若干飲食問項也改善。（Results、Tables 1–2）\n> - 單組前後比較、藥物共介入和完成者選擇偏差，使結果不能證明方案比一般照護有效，也不能分出哪一組件造成變化。（Methods、Discussion）\n> - 22 人訪談顯示可實行知識、團體支持與責任感受到重視；未參加及未完成者觀點不在此訪談中。（Results 3.4）\n\n## 5 分鐘層\n\n這篇最適合拿來學「如何在低資源醫療體系設計可接觸的肥胖照護」。把轉介、實際參與與完成三個分母分開看，再看六個月體重和自報行為變化。對服務接受度可給初步訊號；對因果療效與長期維持則須下一步比較研究。（Introduction、Results、Discussion）\n\n## 全文地圖\n\n**要點**：文章從服務缺口與方案描述，進入前後測、訪談、表格及實施限制。（全文主文）\n\n- Abstract：設計、95 位完成者、六個月結果與作者結論。\n- Introduction：安全網病患的可近性、LA VIDA 人力、雙語 10 次團體課及營養／運動／行為課程。\n- Methods：進入與完成問卷、食物頻率、自評健康、活動兩題、Wilcoxon 檢定及訪談主題分析。\n- Results 3.1／Table 1：452→132→95 流程，族群、BMI、共病及基線藥物。\n- Results 3.2／Table 2：體重、自評生活品質和身體健康、活動與飲食前後變化。\n- Results 3.3／Table 3：課程接受度及滿意度。\n- Results 3.4：22 人訪談中的知識、社會支持和自我效能。\n- Discussion、Funding、COI、Data Availability：可行性解釋、限制、資助與資料取得條件。\n\n## 各主題重點\n\n**要點**：試辦計畫的實施成果與臨床因果效果是兩個不同問題。（Methods、Discussion）\n\n### 方案與參與\n\n- 基層轉介肥胖合併心血管代謝共病成人。雙週共 10 次團體課，英文與西班牙文分班，安排監督運動、飲食示範、行為技巧及 1–3 次營養師個別訪視。（Introduction）\n- 452 位轉介者中，132 位至少參與一場，95 位首末都出席；工作、照顧和急性病是參與障礙。計畫僅每週早上開課，限制可及性。（Results、Discussion）\n\n### 六個月變化\n\n- 完成者基線 BMI 中位 39.2，60% 有至少三項共病；基線 26/95 用 semaglutide、10/95 用 tirzepatide。藥物暴露不能從生活型態介入中分離。（Table 1）\n- 體重變化中位數 -5.5%，52/95 約 54.7% 達至少 5% 減重。這是 95 位完成者的結果，不是所有 452 位轉介者的平均效應。（Results 3.1）\n- 自評生活品質「好」由 39/95 增至 58/95；自報每週中度活動 <30 分鐘由 44/95 減至 23/95。水果、蔬菜和植物性蛋白食物頻率增加，汽水及部分油炸食物減少。（Table 2）\n\n### 參與者經驗與限制\n\n- 滿意度問卷多數項目偏高；22 位受訪者描述獲得可用知識、同伴支持及更強的主導感。（Results 3.3–3.4、Table 3）\n- 這些都是參與者與完成者的觀點；沒有同期對照、未完成者的同樣量測、客觀體能或心血管代謝終點。作者承認自報與選擇偏差。（Discussion）\n\n## 機轉白話講解\n\n**要點**：這裡的「機轉」是服務如何可能幫助行為改變，不是本文新驗證的生物機轉。（Introduction、Results 3.4）\n\n營養師提供可行的飲食建議，團體課提供同伴支持，運動課讓參與者練習，心理行為技巧處理壓力與吃的情境；藥物也可能直接影響體重。各組件同時發生，所以即使體重下降，本文仍不能確定是哪一部分造成，或相較沒有參與者的增量效果。（Introduction、Results、Discussion）\n\n## 臨床意義與怎麼用\n\n**要點**：服務設計可借鏡，若要推行必須同時追蹤可及性、留存、結果與成本。（Discussion）\n\n- 採用雙語、團體與個別諮詢混合形式時，先核算人力、時段、交通與照顧責任對進入率的影響。（Introduction、Discussion）\n- 評估應從轉介者開始追蹤，不只看完成者；另記藥物開始／調整、飲食與運動暴露，加入客觀體重、代謝與功能指標。（Methods、Discussion）\n- 不能把本篇完成者的 -5.5% 當成新方案可複製的保證結果。（Results）\n\n## 重要圖表重述\n\n**要點**：三表分別回答「誰參與」「哪些自報項目改變」「參與者滿意什麼」。（Tables 1–3）\n\n- Table 1：95 位分析者的人口、社經、共病及基線用藥。\n- Table 2：自評健康、活動與食物頻率的前後分布；多項 p 值沒有明示多重比較控制。\n- Table 3：五點量尺的結束時滿意度，不能替代療效比較。\n\n## 與既有認知的對照\n\n**要點**：作者把生活型態支援放在藥物治療旁，但本文沒有比較「藥物加方案」對「單用藥物」的差異；本輪未執行 vault_search，不宣稱逐份對照其他筆記。（Introduction、Discussion）\n\n## 概念與名詞整理\n\n**要點**：先看分母和比較組，再看 p 值。（Methods、Results）\n\n- **安全網醫療體系**：服務較多低資源或保險保障有限患者的體系；研究場域有 61% Medicaid。（Introduction）\n- **單組前後測**：同一批人介入前後相比，可描述變化，但無法排除時間、藥物及參與選擇影響。（Methods）\n- **完成者偏差**：只有首末場都到者被納入成效分析，可能使結果較有利。（Results）\n- **Wilcoxon signed-rank**：用於成對、非正態連續資料的檢定；p 值不提供因果對照。（Methods）\n\n## 自我測驗\n\n**要點**：四題釐清樣本、藥物和可行性結論。\n\n> [!question]- Q1：95 人是全部轉介者嗎？\n> 不是。共有 452 位轉介、132 位至少到一次；95 位首末場都有出席並納入成效分析。（Results）\n\n> [!question]- Q2：完成者中位減重 5.5%，能證明團體營養課獨自造成結果嗎？\n> 不能。計畫同時含藥物、運動、心理與營養支援，沒有同期對照，也只分析完成者。（Introduction、Results、Discussion）\n\n> [!question]- Q3：22 人訪談主要提供哪一類證據？\n> 參與者如何經驗可實行知識、同伴支持與責任感；不代表未參與者，也不量化方案因果療效。（Results 3.4）\n\n> [!question]- Q4：若醫院要擴大方案，下一步最該補什麼資料？\n> 從所有轉介者開始記錄進入與留存、藥物暴露、客觀結果及成本，並設適合的比較組。（Discussion）\n\n## Reference\n\n**要點**：依 DOI／題名匹配的 PMC 完整 HTML 主文整理；不公開原文全文。\n\nDeCan 等，*Obesity*. 2026。[DOI: 10.1002/oby.70306](https://doi.org/10.1002/oby.70306)。",
+      "cards": [
+        {
+          "title": "安全網體重管理",
+          "question": "95 人是全部轉介者嗎？",
+          "answer": "不是。共有 452 位轉介、132 位至少到一次；95 位首末場都有出席並納入成效分析。（Results）",
+          "tags": [
+            "obesity",
+            "implementation",
+            "denominator"
+          ]
+        },
+        {
+          "title": "安全網體重管理",
+          "question": "完成者中位減重 5.5%，能證明團體營養課獨自造成結果嗎？",
+          "answer": "不能。計畫同時含藥物、運動、心理與營養支援，沒有同期對照，也只分析完成者。（Introduction、Results、Discussion）",
+          "tags": [
+            "obesity",
+            "nutrition",
+            "causality"
+          ]
+        },
+        {
+          "title": "安全網體重管理",
+          "question": "22 人訪談主要提供哪一類證據？",
+          "answer": "參與者如何經驗可實行知識、同伴支持與責任感；不代表未參與者，也不量化方案因果療效。（Results 3.4）",
+          "tags": [
+            "obesity",
+            "qualitative",
+            "implementation"
+          ]
+        },
+        {
+          "title": "安全網體重管理",
+          "question": "若醫院要擴大方案，下一步最該補什麼資料？",
+          "answer": "從所有轉介者開始記錄進入與留存、藥物暴露、客觀結果及成本，並設適合的比較組。（Discussion）",
+          "tags": [
+            "obesity",
+            "evaluation",
+            "implementation"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-01T14:16:04.082Z"
     }
   ]
 }
