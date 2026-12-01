@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T08:23:39.449Z",
+  "generatedAt": "2026-12-01T08:28:32.390Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -121151,6 +121151,30 @@
         }
       ],
       "completedAt": "2026-12-01T08:22:19.841Z"
+    },
+    {
+      "id": "doi:10.7717/peerj.21852:review",
+      "paperId": "doi:10.7717/peerj.21852",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Inflammatory and nutritional indices as predictors of poor prognosis in pyogenic liver abscesses: a retrospective cohort study.",
+      "authors": "Bihong Sun, Zhelong Liu, Shaohua Liu, Tian Yu, Li Liu",
+      "journal": "PeerJ",
+      "year": "2026",
+      "doi": "10.7717/peerj.21852",
+      "abstract": "This retrospective study of 458 pyogenic liver abscesses (PLA) patients explored the link between inflammation/nutrition-based indices and poor prognosis in PLA, aiming to enhance the prediction of poor prognosis such as mortality, septic shock, or intensive care unit (ICU) admission. Patient data, including demographics, comorbidities, clinical presentations, laboratory results, and treatment outcomes, were extracted from medical records. Multivariable logistic regression and receiver operating characteristic (ROC) curve analyses were performed to identify independent predictors and evaluate their discriminative power. A simplified joint prediction model was developed based on rigorous variable selection criteria, and its performance was assessed using internal validation. Patients with poor prognosis (n = 33) exhibited lower lymphocyte counts, hemoglobin, platelets, and albumin, alongside elevated inflammation markers. Multivariable analysis identified the neutrophil-to-albumin ratio (NAR) (odds ratio (OR) 6.87 per standard deviation (SD), 95% confidence interval (CI) [2.13-22.17], p = 0.001), prognostic nutritional index (PNI) (OR 0.99 per SD, 95% CI [0.894-0.997], p = 0.038), and controlling nutritional status (CONUT) score (OR 1.37 per SD, 95% CI [1.164-1.602], p < 0.001) as independent predictors. ROC analysis showed these indices had good discriminative ability (PNI: area under the curve (AUC) = 0.757, p < 0.001; PLR: AUC = 0.704, p < 0.001; CONUT: AUC = 0.803, p < 0.001; PLT: AUC = 0.740, p < 0.001). Notably, a joint prediction model combining platelet count (PLT) and CONUT achieved superior prediction with an AUC of 0.822. This investigation reveals that easily obtainable inflammatory and nutritional indices (NAR, PNI, CONUT and PLT) serve as reliable predictors of poor prognosis in PLA. A combined model integrating PLT and CONUT demonstrates promising discriminative performance, enabling early risk stratification.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13721881/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42965100/",
+      "category": "recommended",
+      "tags": [
+        "adult clinical practice gaps",
+        "human clinical population",
+        "nutrition and dietary pattern"
+      ],
+      "noteTitle": "肝膿瘍發炎營養指標與預後模型：全文評讀",
+      "content": "---\ntags: [research/review, nutrition/prognosis, infection]\ncitekey: \"PLAIndices2026\"\ndoi: \"10.7717/peerj.21852\"\njournal: PeerJ\nyear: 2026\nstudy_type: retrospective prediction model cohort\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計／樣本**：2011–2021 年中國單院回溯隊列，458 位化膿性肝膿瘍患者，其中 33 位有死亡、休克或 ICU 住院任一事件。（Methods；Results）\n> **偏差風險**：高。僅 33 事件，先篩選指標再擬合 PLT＋CONUT 模型，切點由本樣本找出，只做 bootstrap 內部驗證。（Methods: Statistical analysis；Results: Joint model；Limitations）\n> **GRADE**：對這個模型可預測其他病院患者並改善決策，由觀察性 low 起算，腳本為 **very low**；PROBAST 分析領域高風險。（本輪 GRADE 收據）\n> **一句話**：PLT＋CONUT 模型樣本內 AUC 0.822，但沒有外部驗證或校準、決策效益證據；不應把 0.188 機率切點直接當臨床分流規則。\n\n## 白話導讀\n\n1. **研究問什麼**：抽血得到的發炎及營養指數，能否在化膿性肝膿瘍入院時辨識死亡、休克或需 ICU 的患者。（Introduction）\n2. **怎麼做**：單院病歷回顧 458 人，其中 33 人符合不良結局；比較 NAR、PNI、CONUT、PLR、NLR 等，再把血小板 PLT 與 CONUT 組成預測模型。（Methods；Results）\n3. **看到什麼**：不良結局組血小板中位數 74 對 238×10⁹/L、CONUT 平均 9.20 對 5.67。CONUT 單項 AUC 0.803，PLT 0.740，組合 0.822；以資料內 Youden 切點 0.188，敏感度 68.8%、特異度 86.9%。（Results: Tables 2–3；Figures 1–2）\n4. **作者推論**：把這些常規檢驗結合可較早辨識高風險，建議更密集監測或營養支持；這些臨床措施沒有被研究直接比較。（Discussion；Conclusion）\n5. **所以呢**：可把低血小板、低白蛋白／淋巴球等視為病情警訊，但本模型尚未可獨立決定 ICU、治療或營養處方。（Limitations）\n\n## 全文地圖與方法\n\n- Introduction 說明肝膿瘍預後與發炎／營養指標；Methods 定義收案、實驗室值、死亡／休克／ICU 複合結局、回歸及 ROC；Results 依基線、各指標、回歸、單項 AUC 與組合模型呈現；Discussion 說明機制假說、可能用途和外推限制。（原文各節）\n- 2011-10 至 2021-06 同濟醫院連續病例，需影像證實及完整實驗室／影像資料，年齡 ≥14 歲；排除血液惡性疾病、化療、肝硬化、慢性心衰等影響血小板／營養指標的狀態。中位／平均約 53 歲，未限定成人營養照護族群。（Methods: Study design）\n- 複合不良結局為死亡、休克或 ICU 入院。2016 年以前患者事後按 Sepsis-3 重新分類；ICU 入院也受醫療決策影響。（Methods: Definitions）\n- 多變項回歸調整年齡、性別、血小板、膽紅素及 AST；指標先經單變項／多變項顯著與 AUC>0.7 篩選。1,000 次 bootstrap 只評係數穩定；切點用同一資料的 Youden 最大值求得。（Methods: Statistical analysis）\n\n## 主要數字\n\n| 結果 | 數值 | 界線／來源 |\n| --- | --- | --- |\n| 複合不良結局 | 33/458（7.2%）；其他 425 人 | 死亡、休克或 ICU；Results: Baseline |\n| 血小板 | 不良結局 74、其他 238×10⁹/L | Table 2；臨床嚴重度也可造成低值 |\n| CONUT | 不良結局 9.20±2.63、其他 5.67±3.04 | Table 3；組成為白蛋白、淋巴球、膽固醇 |\n| NAR 調整後 | OR 6.87，95% CI 2.13–22.17 | Table 5；區間寬、變數與單位標示須小心 |\n| 各單項 AUC | PNI 0.757、CONUT 0.803、PLT 0.740 | Figure 1；同樣本內估計 |\n| PLT＋CONUT | AUC 0.822，95% CI 0.649–0.865 | Figure 2；未見與 CONUT 0.803 的正式成對差異檢驗 |\n| 機率切點 0.188 | 敏感度 68.8%、特異度 86.9% | Youden 同樣本內求得；Results: Joint model |\n\n- 文中 Baseline laboratory 一段先稱 CRP／PCT 升高，隨後同段又稱兩者差異不顯著；精確群組差異需依 Table 2 原列核對，不採其中一句作確定結論。（Results: Baseline laboratory）\n- 文章對 IBI 的敘述有「Model 2 切點 p=0.041」與「完全調整後不獨立」並列，呈現不一致；不據此推實務切點。（Results: Relationship）\n\n## Critical Appraisal\n\n| PROBAST 領域 | 判定 | 依據 |\n| --- | --- | --- |\n| 參與者 | 🟡 疑慮 | 單院且需完整資料，排除肝硬化、心衰等重要真實臨床族群；選樣可能偏。（Methods: Study design） |\n| 預測因子 | 🟡 疑慮 | 常規檢驗易取得，但不同採血時間、入院前抗生素及急性發炎可改變值。（Methods: Data collection；Discussion） |\n| 結局 | 🟡 疑慮 | 死亡硬結局與 ICU 入院、休克合併；部分取決於當時照護與標準，跨 10 年不穩。（Methods: Definitions；Limitations） |\n| 分析 | 🔴 高 | 33 事件、先單變項篩選再組模，同資料找切點、僅內部 bootstrap，未報外部校準與淨效益。（Methods；Limitations） |\n\n- **校準及可用性**：AUC 只衡量排序，不告訴 0.188 預測機率是否準確；外部病院、不同事件率下的 PPV 和分流效益均未驗證。（Results: Joint model；Limitations）\n- **比較與不精確性**：組合 AUC 0.822 相較 CONUT 0.803 的增加小，兩 CI 大幅重疊；未見正式成對差異或外部驗證，不能宣稱優越。（Figures 1–2）\n- **營養解讀**：CONUT 的白蛋白、淋巴球及膽固醇在急性感染也受發炎與疾病嚴重度影響，不能把分數直接當營養不良診斷，更不能由預測相關推出營養介入會降低事件。（Introduction；Discussion 的機制推論）\n- **GRADE 與推論**：GRADE 腳本對模型可外推的臨床效益評 very low。ARG lint 對「模型指導介入、改善病人結局」標出關聯推因果與代理終點推硬結局。（本輪腳本收據）\n- **資助與利益**：作者聲明三項研究資助，資助者未參與設計／分析；聲明無利益衝突。未外查。（原文末節）\n\n## 實務應用與來源\n\n入院時低 PLT、低白蛋白與高 CONUT 可促使完整評估感染嚴重度、器官功能及營養風險；不以本篇機率切點單獨決定 ICU 或增加營養支持。先需獨立多中心外部驗證、校準及決策效益研究。（Discussion；Limitations）\n\n原文：*PeerJ* 2026。[DOI: 10.7717/peerj.21852](https://doi.org/10.7717/peerj.21852)。本稿根據 DOI、題名匹配的 PMC 完整 HTML 主文；不公開原文全文。",
+      "cards": [],
+      "completedAt": "2026-12-01T08:27:10.132Z"
     }
   ]
 }
