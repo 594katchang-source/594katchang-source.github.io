@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T06:39:18.487Z",
+  "generatedAt": "2026-12-02T06:43:01.339Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -122269,6 +122269,71 @@
       "content": "---\ntags: [research/review, nutrition/older-adults, supplements]\ncitekey: \"Li2026PolyphenolExercise\"\ndoi: \"10.3390/nu18223853\"\njournal: Nutrients\nyear: 2026\nstudy_type: systematic review and meta-analysis\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **研究問題**：在相同運動訓練下，額外補充多酚能否改善高齡者體組成、體能與發炎指標？15 篇報告來自 12 項獨立隨機試驗，不能當成 15 項試驗。（§2.2、3.1–3.2）\n> **結果**：體脂有很小的額外改善，g=0.19（95% CI 0.03–0.35，低確定性）；瘦體重、BMI、椅子起立、TUG、膝伸肌力、IL-6、TNF-α、CRP 未見可靠的額外效益。（§3.3）\n> **實務**：不足以支持對所有高齡者例行加用多酚補充劑；運動仍是主要措施。沒有顯著差異不等於已證實完全無效。（§4.5–5）\n\n## Summary\n\n本文的比較是「多酚＋運動」對「安慰劑／無多酚＋相同運動」，因此估計的是補充劑的增量效果，不是運動本身效果。身體脂肪的小幅標準化差異接近作者自定的 trivial 界線（0.20），臨床上的絕對脂肪量差未清楚確立，且移除 Osali 試驗後顯著性變為臨界。其他結局的信賴區間常包含有益與無益方向。（§2.2、2.7、3.3、3.6、4.2）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：有規律運動的高齡者再吃多酚補充劑，目前只看到很小且不穩的體脂改善，沒有一致的體能或發炎指標加分。（§3.3、5）\n> - **怎麼做**：系統搜尋四資料庫至 2026-06-18，納入平均年齡至少 60 歲、運動至少四週的隨機試驗；使用三層模型與同試驗群聚穩健變異處理多篇報告／相關效果量。（§2.1–2.8）\n> - **別誤讀**：不同多酚種類、劑量和運動方案差異很大；目前無法指出哪一種補充劑或哪些人確實受益。（§3.2、4.5–4.6）\n\n## 全文地圖\n\n| 位置 | 一句重點 |\n| --- | --- |\n| Abstract、§1 | 提出多酚是否超越運動本身的增量效益。 |\n| §2.1–2.3 | 四資料庫搜尋、PICOS 與雙人篩選。 |\n| §2.4–2.6 | 數據轉換、RoB2／PEDro、Hedges g。 |\n| §2.7–2.8 | 三層模型、群聚穩健推論、敏感度和 GRADE。 |\n| §3.1–3.2、表1–2 | 4411 筆到 15 報告／12 試驗；人群、補充劑與運動差異。 |\n| §3.3、圖2 | 體脂小效益；其他主要結局不顯著。 |\n| §3.4、圖3 | 時長、運動種類、頻率未證實修飾效果；部分組別過小。 |\n| §3.5–3.6、圖4 | 多數試驗有偏誤疑慮；相關係數和逐試驗排除檢查。 |\n| §4.1–4.4 | 對體脂、體能與發炎三類結果的解讀及機制假說。 |\n| §4.5–5 | 低至極低確定性、研究限制與不支持常規補充的結論。 |\n\n## Paper Details — Methods\n\nPROSPERO CRD420261434306，依 PRISMA 2020 報告。PubMed、Web of Science、Cochrane Library、SPORTDiscus 搜至 2026-06-18，無語言限制，但僅納入同儕審查原著。兩人篩選與抽取。納入平均年齡至少 60 歲的隨機試驗，標準化多酚／萃取物＋至少四週結構化運動，對照相同運動＋安慰劑或單獨運動。RoB2 評偏誤、PEDro 評方法品質、GRADE 評確定性。以變化量計 Hedges g；未報告前後相關時預設 r=0.50，並測 r=0.30／0.70。三層 REML、以原試驗為群聚的 CR2 穩健變異，考慮同一試驗的多個相關效果量；95% 預測區間、異質性、逐試驗排除與影響值檢查。總受試者數未由本文清楚合併呈現，不以報告樣本簡單相加。（§2–3.2）\n\n## Critical Appraisal\n\n| 面向 | 判斷 | 來源 |\n| --- | --- | --- |\n| 問題與對照 | 對照同樣運動，較能隔離多酚增量；部分多臂設計需正確處理相關性。 | §2.2、2.7 |\n| 搜尋與選擇 | 四資料庫且無語言限制；僅已發表同儕審查研究，灰色文獻／未發表試驗可能缺漏。 | §2.1–2.3、4.5 |\n| 獨立性 | 15 報告僅 12 原試驗；三層模型／CR2 有助避免偽精確，但獨立試驗仍少。 | §3.1、2.7、4.5 |\n| 偏誤 | 12／15 報告 some concerns、2 high、1 low；隨機化、缺失資料及選擇性報告問題。這是按報告呈現，不能當成 15 個獨立品質評分。 | §3.5 |\n| 效果穩健性 | 體脂 g=0.19，排除 Osali 後 g=0.136、p=0.050；預測區間跨零，實用意義尚不明。 | §3.3、3.6、4.2 |\n| 統計與多重檢驗 | 多結局與探索性亞組；未見顯著交互作用不能推論各亞組等效。某些亞組僅一效果量。 | §2.7、3.4 |\n| 異質性 | 多酚成分與劑量、4–24 週、運動處方與人群差異大；I² 低不能消除臨床差異。 | §3.2–3.3、4.5 |\n| 確定性 | 各結局 GRADE 低至極低，體脂顯著也不構成常規臨床建議。 | §3.3、4.5–5 |\n\n**PRISMA／推論缺口**：正文提供搜尋日期、資料庫、納排、流程圖、註冊、偏誤、綜合方法、資助與利益聲明；完整各庫檢索式與部分分析在補充表，本輪未獨立核對補充檔及 12 項原試驗數據。作者以未顯著發炎結果討論可能局部或運動後效應，屬機制假說，不是本合併分析測得的額外效益。（§2、3、4.4–4.5）\n\n## Key Findings\n\n| 結果 | 數值 | 解讀 |\n| --- | --- | --- |\n| 研究量 | 15 報告／12 原試驗；每項 27–81 人，4–24 週 | 獨立證據有限。（§3.1–3.2） |\n| 體脂 | k=7 效果量，g=0.19，95% CI 0.03–0.35，p=0.031，GRADE 低 | 很小增量，95% PI −0.08–0.45 跨零。（§3.3） |\n| 瘦體重／BMI | g=−0.03（−0.10–0.04）／−0.03（−0.22–0.16） | 無明確額外益處。（§3.3） |\n| 椅子起立／TUG／膝伸肌力 | g=−0.02／−0.04／0.08，各 CI 跨零 | 無一致體能加分；TUG／肌力 GRADE 極低。（§3.3） |\n| IL-6／TNF-α／CRP | g=0.42／0.18／0.05，各 CI 跨零 | 無可靠額外抗發炎證據；IL-6、TNF-α 不精確。（§3.3） |\n\n## Clinical Application\n\n可用來提醒高齡者優先維持可行且安全的運動與整體飲食品質；不要把多酚補充劑當成運動或營養照護的替代品，也不要依此研究常規開立。若個別討論補充，仍須看配方、劑量、藥物與健康狀況，並說明本研究無法選出有效族群。地中海飲食與單一多酚補充劑沒有在此分析直接比較，不能拿來做優效結論。（§4.6、5、Abstract）\n\n## Source\n\nLi J 等，*Nutrients*. 2026;18:3853。[DOI: 10.3390/nu18223853](https://doi.org/10.3390/nu18223853)。以首頁題名、DOI、期刊引用與 30 頁可讀 PDF 主文核對；未獨立取得或重算補充資料與原試驗數據。公開稿不含 PDF 或原文全文。",
       "cards": [],
       "completedAt": "2026-12-02T06:37:14.890Z"
+    },
+    {
+      "id": "doi:10.3390/nu18223853:digest",
+      "paperId": "doi:10.3390/nu18223853",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Effects of Polyphenol Supplementation Combined with Exercise Training Beyond Exercise Alone on Body Composition, Physical Performance, and Inflammatory Biomarkers in Older Adults: A Systematic Review and Meta-Analysis.",
+      "authors": "Li J, Xiao Y, Luo P, Zheng W",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18223853",
+      "abstract": "Background: Maintaining functional ability and physical independence is a key goal of healthy ageing, yet age-related declines in muscle function and body composition remain common among older adults. Exercise training is an established strategy to counteract these declines. However, whether polyphenol supplementation provides additional benefits beyond exercise remains unclear. This systematic review and meta-analysis evaluated the effects of polyphenol supplementation combined with exercise compared with the same exercise intervention with placebo on body composition, physical performance, and inflammatory biomarkers in older adults. Methods: Randomized controlled trials involving adults aged ≥ 60 years were identified from PubMed, Web of Science, the Cochrane Library, and SPORTDiscus. This review was prospectively registered in PROSPERO (CRD420261434306). A three-level meta-analytic model with cluster-robust variance estimation was applied to account for dependent effect sizes derived from the same parent trial. Results: Fifteen reports representing 12 independent randomized controlled trials were included. Compared with exercise alone, polyphenol supplementation combined with exercise produced a small additional reduction in body fat (Hedges' g = 0.19, 95% CI: 0.03 to 0.35, p = 0.031). However, no additional effects were observed for lean mass, body mass index, physical performance, or inflammatory biomarkers, including interleukin-6, tumor necrosis factor-alpha, and C-reactive protein. Subgroup analyses did not identify intervention duration, exercise modality, or weekly exercise frequency as significant moderators. The certainty of evidence ranged from low to very low. Conclusions: Polyphenol supplementation combined with exercise may provide limited additional benefits for body composition through modest reductions in body fat. Current evidence does not support routine polyphenol supplementation to enhance exercise-induced improvements in physical performance or inflammatory biomarkers among older adults. The Mediterranean dietary pattern is generally considered to offer broader health benefits than isolated polyphenol supplementation, although this comparison was not directly evaluated in the present meta-analysis. Further high-quality trials with standardized interventions and targeted participant stratification are warranted.",
+      "legalFullTextUrl": "https://doi.org/10.3390/nu18223853",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43092970/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "clinical nutrition technology",
+        "design:randomized controlled",
+        "evidence literacy",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "高齡者運動加多酚補充劑內容整理",
+      "content": "---\ntags: [research/digest, nutrition/older-adults, supplements]\ncitekey: \"Li2026PolyphenolExercise\"\ndoi: \"10.3390/nu18223853\"\njournal: Nutrients\nyear: 2026\nstudy_type: systematic review and meta-analysis\nmode: worker-batch\n---\n\n> [!summary] 30 秒掌握\n> 12 項獨立隨機試驗的合併分析顯示，高齡者做相同運動時，另加多酚補充劑的體脂減少效果很小（g=0.19，低確定性）；瘦體重、體能與血中發炎指標沒有一致加分。（§3.1、3.3）\n> - 15 篇研究報告不是 15 項獨立試驗；同一試驗的多篇報告由三層模型與群聚穩健變異處理。（§2.7、3.1）\n> - 體脂結果排除一項試驗後變成臨界，95% 預測區間跨零，不能保證每種高齡人群或配方都有益。（§3.3、3.6）\n> - 運動本身的重要性不受否定；目前證據不足以支持常規加用多酚補充劑。（§4.6、5）\n\n以下是 **5 分鐘層**，依全文順序看問題、方法、結果、應用。\n\n## 研究問題\n\n**要點**：作者要知道多酚是否在已做相同運動之外，額外改善高齡者體組成、體能與發炎指標。（§1）\n\n過去單篇試驗有正有反；多酚包含白藜蘆醇、薑黃素、槲皮素等，不宜把它們當成完全相同的介入。運動引起的短暫氧化訊號也參與適應，理論上的「抗氧化加成」不能直接當臨床結果。（§1）\n\n## 方法\n\n**要點**：只比較結構化運動相同、補充多酚與未補充多酚的隨機試驗。（§2.1–2.8）\n\n四資料庫搜尋至 2026-06-18；平均年齡 ≥60 歲、運動至少四週。最終 15 篇報告來自 12 項原試驗，每項 27–81 人、4–24 週，健康狀態、補充劑與運動處方不同。RoB2、PEDro、GRADE 評估品質；使用三層模型、群聚穩健變異與逐試驗排除敏感度分析。（§2、3.1–3.2）\n\n## 主要發現\n\n**要點**：只有體脂的平均增量有統計顯著，效果很小；其他主要結局未見穩定額外改善。（§3.3–3.6）\n\n| 結局 | 多酚加運動相對相同運動 | 怎麼讀 |\n| --- | --- | --- |\n| 體脂 | g=0.19，95% CI 0.03–0.35，p=0.031；低確定性 | 小於作者的 0.20「小效應」界線；預測區間 −0.08–0.45，排除 Osali 後 g=0.136、p=0.050。（§3.3、3.6） |\n| 瘦體重、BMI | 均 g=−0.03；CI 分別 −0.10–0.04、−0.22–0.16 | 無可靠增量，不能說已證明完全等效。（§3.3） |\n| 椅子起立、TUG、膝伸肌力 | g=−0.02、−0.04、0.08；CI 均跨零 | 未見一致體能加分；後兩者極低確定性。（§3.3） |\n| IL-6、TNF-α、CRP | g=0.42、0.18、0.05；CI 均跨零 | 休息狀態血中發炎指標無可靠額外改善。（§3.3、4.4） |\n\n時長 <12／≥12 週、抗阻／混合運動、每週頻率亞組未顯示明確修飾；某些亞組僅一效果量，不能作可靠比較。12／15 報告有 some concerns 偏誤，2 high，1 low。各結局 GRADE 低至極低。（§3.4–3.5）\n\n## 臨床意義\n\n**要點**：優先確保高齡者做適合自身狀況的運動並照顧整體飲食；不要把「多酚抗發炎」當成已證實能改善功能的處方。（§4.6、5）\n\n若討論個別補充劑，需要問清楚成分、劑量、藥物與疾病背景；本研究無法指定有效者、有效配方或臨床重要的絕對體脂變化。地中海飲食在文中屬背景討論，沒有與單一多酚補充直接頭對頭比較。（Abstract、§4.5–5）\n\n## 重要圖表重述\n\n- 圖1：4411 筆檢索紀錄經篩選後為 15 報告／12 原試驗。（§3.1）\n- 表1–2：人群、白藜蘆醇／薑黃素／槲皮素等種類，以及運動週數、型態與劑量的差異。（§3.2）\n- 圖2：體脂小效應與其餘八類主要結局的合併效果及不確定範圍。（§3.3）\n- 圖3：體脂亞組估計，沒有可靠組間差異，部分組別樣本太少。（§3.4）\n- 圖4：原研究偏誤，主要在隨機化、缺失與選擇性報告。（§3.5）\n\n## 與既有認知的對照\n\n本輪沒有可核對的 vault_search 結果，不聲稱已更新既有知識庫。品質評讀另列搜尋、偏誤與統計解讀限制。\n\n## 概念整理\n\n- **增量效果**：兩組都做相同運動，估計的是補充多酚所增加的部分，不是運動效益。（§2.2）\n- **Hedges g**：不同量尺變化的標準化平均差；g=0.19 不是體脂下降 19%。（§2.6）\n- **原試驗與報告**：同一批受試者可能發表多篇報告，不能重複算為獨立試驗。（§2.7、3.1）\n- **GRADE 低／極低**：真實效果可能與目前估計不同，需謹慎作建議。（§2.8、3.3）\n\n## 自我測驗\n\n> [!question]- Q1：15 篇報告是否等於 15 項獨立試驗？\n> 否，來自 12 項原試驗；部分報告共享受試者。（§3.1）\n\n> [!question]- Q2：體脂 g=0.19 表示體脂減少 19% 嗎？\n> 否，是標準化差異；沒有直接給出可套用每個人的百分比下降。（§2.6、3.3）\n\n> [!question]- Q3：為何不能依此例行推薦多酚補充劑改善高齡體能？\n> 椅子起立、TUG 和膝伸肌力都沒有一致增量，確定性低或極低。（§3.3、4.6）\n\n> [!question]- Q4：沒有顯著 IL-6／CRP 差異，能說任何多酚對任何人的發炎都無效嗎？\n> 不能；研究數少、配方與族群不同，且主要測休息時血中指標。（§3.3、4.4）\n\n## Reference\n\nLi J 等，*Nutrients*. 2026;18:3853。[DOI: 10.3390/nu18223853](https://doi.org/10.3390/nu18223853)。核對匹配首頁與 30 頁可讀主文；補充資料與原試驗未獨立重算，公開稿不含 PDF 或全文副本。",
+      "cards": [
+        {
+          "title": "高齡者運動加多酚",
+          "question": "15 篇報告是否代表 15 項獨立試驗？",
+          "answer": "否，15 篇報告來自 12 項原試驗，部分共享受試者。（§3.1）",
+          "tags": [
+            "older-adults",
+            "meta-analysis"
+          ]
+        },
+        {
+          "title": "高齡者運動加多酚",
+          "question": "體脂 Hedges g=0.19 是否等於體脂減少 19%？",
+          "answer": "否，這是標準化平均差，不是體脂百分比變化。（§2.6、3.3）",
+          "tags": [
+            "effect-size",
+            "body-fat"
+          ]
+        },
+        {
+          "title": "高齡者運動加多酚",
+          "question": "能否常規推薦多酚補充劑改善高齡者體能？",
+          "answer": "不能；椅子起立、TUG 和膝伸肌力無一致增量，證據低至極低確定性。（§3.3、4.6）",
+          "tags": [
+            "physical-function",
+            "practice"
+          ]
+        },
+        {
+          "title": "高齡者運動加多酚",
+          "question": "IL-6 和 CRP 無顯著差異能證明任何多酚對發炎都無效嗎？",
+          "answer": "不能；試驗少、配方與族群不同，且主要評估休息狀態血中指標。（§3.3、4.4）",
+          "tags": [
+            "inflammation",
+            "uncertainty"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-02T06:41:34.972Z"
     }
   ]
 }
