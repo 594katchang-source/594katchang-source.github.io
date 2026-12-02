@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T05:48:24.829Z",
+  "generatedAt": "2026-12-02T05:51:59.192Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -122087,6 +122087,71 @@
       "content": "---\ntags: [research/review, nutrition/aging, sarcopenia]\ncitekey: \"MercadoNieves2026ProteinFrailty\"\ndoi: \"10.3390/ijms272210136\"\njournal: International Journal of Molecular Sciences\nyear: 2026\nstudy_type: narrative review\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計／樣本**：PubMed 英文文獻與引用追溯的敘述性綜述；摘要稱 458 篇中留 48 篇，正文 §1.1／Fig. 1 稱留 47 篇，且起始搜尋年分別寫 2002／2003；收錄數與期間須以原文分開標示，不能自行擇一。（Abstract、§1.1、Fig. 1）\n> **主要判讀**：蛋白質或必需胺基酸補充對部分肌肉量、力量或功能有正面結果，常與阻力運動同時進行；對衰弱本身的整體確定效益仍不清楚。（Abstract、§2–3）\n> **確定性**：沒有正式統合分析、偏差風險／GRADE、共同效果量。臨床介入、橫斷面生物標記、動物機制混列，不能作單一處方或療效估計。（§1.1–1.2、§2）\n\n## Summary\n\n作者整理高齡蛋白質、EAA、BCAA、白胺酸、HMB 與肌少／衰弱的研究，並討論合併運動。§2 將納入內容描述為 21 項 RCT、1 項準實驗、19 項橫斷面、6 項世代，共 47 項；下段卻稱 22 項隨機試驗，分類本身不一致。16 項使用某種 BCAA 的試驗中，10 項報肌肉力量或功能某種好處、5 項未見好處、1 項未提供肌少／衰弱結果；這不是統合效應量，也不能將合併運動的結果歸於單獨補充。（§2、Table 1）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：高齡者若蛋白質不足，補足攝取並搭配適合的阻力活動可能有幫助；本文無法證明單吃白胺酸或 HMB 一定能治好衰弱。（Abstract、§2–3）\n> - **為什麼做**：高齡食慾、攝取量和肌肉合成反應改變，肌肉與功能喪失影響日常自主。（§1、§1.3–1.6）\n> - **怎麼做**：敘述性搜尋及選文，混合多種研究設計、補充組成與持續時間；沒有可合併的試驗總效果。（§1.1–1.2、§2）\n> - **主要數字**：正文 16 項 BCAA 類試驗中 10 項有某種力量／功能好處、5 項無、1 項無對應臨床資料；不能把「10/16」解讀為病人改善率。（§2）\n> - **所以呢**：先評估日常總蛋白質、能量、腎病、活動能力與真正的力量／功能，再決定補充需求，避免用胺基酸濃度或短期蛋白合成當防跌／防失能證據。（§1.7–1.12、§3）\n\n## 全文地圖\n\n| 位置 | 一句重點 |\n| --- | --- |\n| Abstract／§1 | 高齡肌少與衰弱背景及補充假說；摘要與正文的收錄數有差。 |\n| §1.1–1.2／Fig. 1 | PubMed 搜尋、選文與納入範圍；起始年和數量前後不一致。 |\n| §1.3 | Fried 衰弱表型與肌少症概念，兩者不可互換。 |\n| §1.4–1.6 | 蛋白質代謝、肌肉老化、食慾及合成反應。 |\n| §1.7 | 蛋白質／必需胺基酸、運動與功能的混合人體／動物資料。 |\n| §1.8 | 甲硫胺酸過量與限制的生理假說，不能當人體延壽建議。 |\n| §1.9 | BCAA、白胺酸、HMB 的肌肉與代謝資料，結果不一致。 |\n| §1.10 | 色胺酸／犬尿胺酸更多是衰弱生物標記研究。 |\n| §1.11–1.12 | 運動、蛋白質來源及純化補充的安全考量。 |\n| §2／Table 1 | 研究設計、組成和時間高度異質，部分有益、部分無效。 |\n| §3／Fig. 2 | 單獨補充能否改善衰弱未定，運動合併可能較重要。 |\n\n## Paper Details — Methods\n\n摘要寫 PubMed 英語文獻 2002-06 至 2024-06、458 篇中剔 410 留 48；§1.1 寫 2003-06 起、剔 411 留 47。作者依題名、摘要、族群及引用追溯選文，偏好 60 歲以上人群，卻也納入胺基酸代謝物橫斷面研究和動物機制。沒有正式系統性納排、重複篩選、風險評估、統合分析或分結局確定性判定。這些差異限制重現與因果判讀。（Abstract、§1.1–1.2、§2）\n\n## Critical Appraisal\n\n| 面向 | 判斷 | 來源 |\n| --- | --- | --- |\n| 計數／期間一致性 | 摘要 48 vs 正文 47；2002 vs 2003 起。§2 又寫 21 RCT＋1 準實驗，下一段寫 22 RCT。原文未釐清。 | Abstract、§1.1、§2 |\n| 綜述方法 | 敘述性選文，無正式偏差評估、共同效應量或 GRADE，不能以陽性試驗個數推療效機率。 | §1.1–1.2、§2 |\n| 研究異質 | 蛋白質、EAA、BCAA、白胺酸、HMB，另混有維生素、益生菌或運動；族群與時間各異。 | §1.2、§2／Table 1 |\n| 運動共介入 | 多數報告正面結果合併運動，不能把功能改善全歸於營養補充。 | Abstract、§1.7、§2–3 |\n| 結局層次 | 肌蛋白合成、肌肉量、握力、走速、Fried 衰弱和跌倒不是同一結局；代謝物關聯不是缺乏需補充證據。 | §1.3、§1.10、§2 |\n| 外推限制 | 動物的 BCAA／甲硫胺酸、機轉 mTOR 和血中濃度不能直接推出人體最佳補充量或延壽。 | §1.7–1.10 |\n| 劑量敘述 | §1.4 把 1.2–1.6 g/kg/日稱高齡 RDA，§1.7 又引 1.0–1.2；兩段口徑不同，未在本輪獨立驗證正式指南，不當作通用處方。 | §1.4、§1.7 |\n| 安全性 | 腎功能、個別胺基酸過量與產品成分仍需個別評估；有限研究無不良事件不等於長期安全已證。 | §1.8、§1.12 |\n\n**GRADE／臨床重要性**：本文未評 GRADE，也沒有可合併的衰弱或跌倒效果。不能從 10/16 試驗出現某種好處，推估病人改善率或補充劑的獨立效果。（§2–3）\n\n## Key Findings\n\n| 項目 | 本文所述 | 正確解讀 |\n| --- | --- | --- |\n| 搜尋與收錄 | 458 初得；摘要 48，正文 47 | 原文內部衝突，應保留兩種版本待核對。（Abstract、§1.1） |\n| 研究類別 | §2 稱 21 RCT＋1 準實驗＋19 橫斷面＋6 世代；同節又稱 22 RCT | 分類尚未自洽，不以此換算療效強度。（§2） |\n| BCAA 類試驗 | 16 項：10 項某種力量／功能好處、5 項無、1 項無肌少／衰弱結果 | 只是敘述性投票，沒有對照效應與偏差加權。（§2） |\n| 色胺酸／犬尿胺酸 | 血中比例與衰弱表型、握力等關聯 | 生物標記關聯不證明補色胺酸可治衰弱。（§1.10） |\n| 蛋白質與運動 | 正面研究常合併阻力運動 | 無法由混合介入分離單一補充效果。（Abstract、§2–3） |\n\n## Clinical Application\n\n先問高齡者是否真正吃不足、近期是否非自願減重，並看力量、走速、活動量、疾病與腎功能。以食物或合適營養補充補足個別蛋白質與能量，同時評估安全可行的阻力運動；追蹤功能而非只看血中胺基酸或短期肌蛋白合成。本文不能指定所有人的蛋白質 g/kg、單一 EAA／HMB 劑量，或宣稱補充品可獨立預防跌倒、失能或延壽。（§1.3、§1.7–1.12、§3）\n\n## Source\n\nMercado Nieves F 等，*International Journal of Molecular Sciences*. 2026;27:10136。[DOI: 10.3390/ijms272210136](https://doi.org/10.3390/ijms272210136)。以首頁題名、DOI、期刊引用匹配的 26 頁完整 PDF 主文與 Table 1 核對；公開稿不含全文副本。",
       "cards": [],
       "completedAt": "2026-12-02T05:46:54.821Z"
+    },
+    {
+      "id": "doi:10.3390/ijms272210136:digest",
+      "paperId": "doi:10.3390/ijms272210136",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Dietary Protein or Amino Acid Supplementation and Its Impact on Sarcopenia and Frailty: A Narrative Review.",
+      "authors": "Mercado Nieves F, Lopez I, Fulzele S, McGee-Lawrence M, Johnson M, Hamrick M, Bollag W, Isales C",
+      "journal": "Int. J. Mol. Sci.",
+      "year": "2026",
+      "doi": "10.3390/ijms272210136",
+      "abstract": "Nutrition and physical activity are crucial determinants of age-related frailty, an increasingly common condition that can coexist with sarcopenia. Since protein and amino acid supplements are relatively cheap and accessible, determining the usefulness of this intervention in treating frailty/sarcopenia would be valuable. Several clinical trials have examined the effects of protein and amino acid supplementation on frailty and sarcopenia, and results suggest that adequate dietary protein intake/supplementation can improve muscle mass, strength, and function in older adults. An English literature search was conducted using the PubMed (NLM) database from June 2002 to June 2024, and 458 studies were identified. Of these, 410 were excluded after review of their titles, abstracts and the population studied or identification as duplicate references. The remaining 48 studies investigated a variety of protein or essential amino acid (EAA) supplements in a range of settings. Reported positive results were mostly in combination with exercise, specifically resistance training. However, any overall positive effect remains unclear. More high-quality studies are needed to better understand protein/amino acid supplementation's role in preventing or treating frailty. Amino acid supplementation may be a more practical approach to increasing dietary protein content for older adults, but beneficial effects may require that it be accompanied by exercise.",
+      "legalFullTextUrl": "https://doi.org/10.3390/ijms272210136",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43091765/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "nutrition and dietary pattern",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "蛋白質與胺基酸補充對肌少衰弱的全文整理",
+      "content": "---\ntags: [research/digest, nutrition/aging, sarcopenia]\ncitekey: \"MercadoNieves2026ProteinFrailty\"\ndoi: \"10.3390/ijms272210136\"\njournal: International Journal of Molecular Sciences\nyear: 2026\nstudy_type: narrative review\nmode: worker-batch\n---\n\n> [!summary] 30 秒掌握\n> 這篇整理蛋白質、必需胺基酸、白胺酸與 HMB 用於高齡肌少和衰弱的研究；有些力量或功能結果有利，常與運動一起進行，但無法確定單獨補充能治療衰弱。（Abstract、§2–3）\n> - 本文是敘述性綜述，沒有共同效應量或正式 GRADE。（§1.1–1.2、§2）\n> - 16 項 BCAA 類試驗中 10 項報某種力量／功能好處、5 項未見、1 項未提供肌少／衰弱結果；這是研究個數，並非病人改善率。（§2）\n> - 摘要與正文對收錄篇數、搜尋起始年，正文對 RCT 數也有不一致，應保留待釐清。（Abstract、§1.1、§2）\n> - 先看實際食量、能量、力量、活動與腎病風險，再考慮是否需補充。（§1.7–1.12、§3）\n\n以下是 **5 分鐘層** 分節導讀，再看概念和測驗。\n\n## 問題與方法\n\n**要點**：高齡者的肌肉量和力量下降、食慾與營養攝取改變，作者問補蛋白質或個別胺基酸能否改善肌少及衰弱。（§1）\n\nPubMed 英文搜尋至 2024-06，加引用追溯。摘要稱起始 2002-06，458 篇剔 410 留 48；§1.1 稱起始 2003-06，剔 411 留 47。本文未用正式系統性綜述的偏差評估或統合分析，還混有臨床介入、橫斷面代謝物、世代及動物研究。這些研究不能當成同一個療效試驗。（Abstract、§1.1–1.2、§2）\n\n## 肌少、衰弱與蛋白質\n\n**要點**：肌肉量、肌力和衰弱表型相互相關，但不是同一結果。（§1.3–1.6）\n\nFried 衰弱表型涉及非自願減重、疲倦、握力弱、走速慢及低活動量；肌少症更聚焦肌力、肌肉量與表現。高齡食慾下降、攝取不足、疾病和活動減少，都可能影響肌肉與自主能力。血液胺基酸濃度或肌蛋白合成是中介資訊，不能取代跌倒、走路與日常功能的測量。（§1.3–1.6）\n\n## 補充研究說了什麼\n\n**要點**：不同補充劑、族群和運動方案的結果混合，不能由陽性研究個數推最佳產品。（§1.7、§1.9、§2）\n\n§2 將研究列為 21 項 RCT、1 準實驗、19 橫斷面及 6 世代（加總 47），但隨後又稱 22 項隨機試驗。16 項使用 BCAA 類的試驗，10 項報某種肌力／功能好處、5 項未報好處、1 項沒有肌少／衰弱結局。運動常同時進行；白胺酸或 HMB 對肌肉訊號與短期量測的可能作用，不能直接證明防失能。研究的蛋白質劑量、配方、持續時間及共補充成分差異大。（§1.7、§1.9、§2／Table 1）\n\n## 特殊胺基酸和安全界線\n\n**要點**：代謝物關聯和動物結果是研究線索，不是給所有高齡者加量的理由。（§1.8–1.12）\n\n甲硫胺酸限制的延壽研究多屬動物或機轉，過量也可能有副作用；不能據此要求人類高齡者限用或額外補充。色胺酸／犬尿胺酸比例與衰弱表型有關，但作者也認為它目前較像生物標記，並非缺乏就需補的證據。BCAA 高血中濃度與胰島素阻抗同現，因果方向未定；HMB 的作用與試驗結果亦不一致。純化補充與一般食物蛋白質的風險不同，應看腎功能、產品、份量和監測。（§1.8–1.12）\n\n## 重要圖表重述\n\n- Fig. 1：敘述性選文流程；正文 47 與摘要 48 的差異尚未釐清。（§1.1）\n- Table 1：介入、橫斷面及世代研究的族群、劑量、運動與量測結果，不能直接合併。（§2）\n- Fig. 2：作者對補充與運動共同作用的概念整理，不是統合效果圖。（§3）\n\n## 臨床怎麼做\n\n**要點**：先找出食量不足、肌力下降與活動障礙，再考慮食物、補充與安全可行的運動。（§1.3、§3）\n\n評估近期體重、每日食量及蛋白質來源、共病和腎功能，實際測握力、走速或日常活動。若有攝取不足，可依個別需求補足能量和蛋白質，並搭配適合的阻力運動、追蹤功能。本文 §1.4 將 1.2–1.6 g/kg/日稱高齡 RDA，§1.7 又引 1.0–1.2 g/kg/日，口徑不同且本輪未獨立核對指南；因此不把任何單一數字當所有高齡者通用處方。（§1.4、§1.7、§3）\n\n## 與既有認知的對照\n\n本輪沒有可核對的 vault_search 結果，未聲稱更新既有筆記。同 DOI 品質評讀詳列來源數字與偏差。\n\n## 概念整理\n\n- **EAA**：必需胺基酸；和整份食物蛋白質不是同一介入。（§1.7）\n- **BCAA**：白胺酸、異白胺酸、纈胺酸；研究有陽性和無效結果。（§1.9、§2）\n- **HMB**：白胺酸代謝物，肌肉機轉與人體結果仍有不一致。（§1.9）\n- **KYN／TRP**：犬尿胺酸與色胺酸相關量測，可作衰弱研究標記，不能直接推補充效益。（§1.10）\n\n## 自我測驗\n\n> [!question]- Q1：「16 項中 10 項陽性」是否表示六成病人補充後改善？\n> 不是。這是不同試驗的描述性個數，沒有病人層級改善率或統合效應量。（§2）\n\n> [!question]- Q2：血中犬尿胺酸／色胺酸比例與衰弱相關，是否應直接補色胺酸？\n> 不能。它較像研究中的生物標記，補充治療效果未由關聯證明。（§1.10）\n\n> [!question]- Q3：評估高齡肌少補充前應看哪些臨床資料？\n> 實際能量和蛋白質攝取、體重、肌力／走速、活動、疾病與腎功能，再選合適補充和運動。（§1.3、§1.7–1.12）\n\n> [!question]- Q4：為何不能說本文明確證明單獨補充治療衰弱？\n> 介入及族群異質、運動常共介入，無正式偏差評估或合併效應，且衰弱與肌肉量結局不同。（§1.1–1.2、§2–3）\n\n## Reference\n\nMercado Nieves F 等，*International Journal of Molecular Sciences*. 2026;27:10136。[DOI: 10.3390/ijms272210136](https://doi.org/10.3390/ijms272210136)。依首頁題名／DOI／期刊引用匹配的 26 頁完整 PDF §1–3 與 Table 1 重述；公開稿不含全文副本。",
+      "cards": [
+        {
+          "title": "蛋白質與肌少衰弱",
+          "question": "本文能證明單獨補充蛋白質或胺基酸可治療衰弱嗎？",
+          "answer": "不能。研究介入與族群異質，運動常同時進行，沒有統合效果或正式 GRADE。（§1.1–1.2、§2–3）",
+          "tags": [
+            "aging",
+            "sarcopenia",
+            "exercise"
+          ]
+        },
+        {
+          "title": "蛋白質與肌少衰弱",
+          "question": "16 項 BCAA 類試驗中 10 項有好處，是否代表 10/16 的病人改善？",
+          "answer": "不是。這是不同試驗的敘述性個數，非個別病人改善率或加權統合效應。（§2）",
+          "tags": [
+            "aging",
+            "BCAA",
+            "interpretation"
+          ]
+        },
+        {
+          "title": "蛋白質與肌少衰弱",
+          "question": "犬尿胺酸／色胺酸比例與衰弱相關，能據此補色胺酸嗎？",
+          "answer": "不能。這是生物標記關聯，沒有證明補充可改善衰弱。（§1.10）",
+          "tags": [
+            "aging",
+            "tryptophan",
+            "biomarker"
+          ]
+        },
+        {
+          "title": "蛋白質與肌少衰弱",
+          "question": "本文納入 47 還是 48 篇研究？",
+          "answer": "原文不一致：摘要說 48，§1.1／Fig. 1 說 47；須保留待核對，不自行擇一。（Abstract、§1.1）",
+          "tags": [
+            "aging",
+            "nutrition",
+            "source-quality"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-02T05:50:37.463Z"
     }
   ]
 }
