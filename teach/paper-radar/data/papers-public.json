@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T05:38:18.862Z",
+  "generatedAt": "2026-12-02T05:42:03.724Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -121996,6 +121996,73 @@
       "content": "---\ntags: [research/review, nutrition/aging, dietary-patterns]\ncitekey: \"ReytorGonzalez2026DietaryPatternsAging\"\ndoi: \"10.3389/fpubh.2026.1958511\"\njournal: Frontiers in Public Health\nyear: 2026\nstudy_type: narrative review\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計／樣本**：敘述性綜述；四庫搜尋至 2026-06-02，以 2020 年後文獻為主，保留部分較早關鍵研究。沒有預先登錄、完整可重現檢索式、正式偏差風險或 GRADE 評級，也沒有新收案或統合樣本。（§2、§8.2）\n> **主要判讀**：地中海與 DASH 型飲食的部分心血管／血壓結局有直接試驗支持；MIND、癌症與衰弱不能從關聯研究推成一致的預防療效。（§5、§8–9）\n> **適用界線**：高齡且食量少、肌肉流失或多病共存者，要先確保能量、蛋白質及可執行性；預防型飲食標籤不能蓋過當下營養需求。（§3.5、§6–9）\n\n## Summary\n\n作者以飲食型態、機制、各疾病結果及食物環境整理高齡營養。修訂後 PREDIMED 的地中海飲食在特定高心血管風險族群降低心血管複合事件；DASH 控制供餐試驗降低血壓，但不直接證明高齡衰弱者事件預防。MIND 的三年隨機試驗未優於有衛教與輕度熱量限制的活性對照。癌症要分部位、發生率、死亡及診斷後結果；衰弱證據主要是觀察性。全文強調選擇可吃、吃得夠、可取得的食物。（§5–9）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：高齡者可從蔬果、豆類、全穀、堅果等高品質飲食原則出發，但要依血壓、疾病、食量與肌肉狀態調整，不能說某個名稱的飲食能預防所有慢性病。（§3、§6、§9）\n> - **為什麼做**：高齡人口常同時面臨慢性病、營養不足、肌力下降與取餐困難。（§1）\n> - **怎麼做**：整合試驗、世代及機制研究的敘述性綜述，沒有新統合分析。（§2）\n> - **對照證據**：PREDIMED 修訂分析 7447 位 55–80 歲高風險成人，橄欖油／堅果組心血管複合事件 HR 0.69／0.72；DASH 459 人供餐 8 週血壓約下降 5.5／3.0 mmHg，受試者非專限高齡。（§5.1）\n> - **限制**：604 位 65 歲以上的三年 MIND 試驗，對活性對照的認知變化差 0.035 標準單位（95% CI −0.022 至 0.092，p=0.23），不能說 MIND 額外預防失智。（§5.4）\n\n## 全文地圖\n\n| 位置 | 一句重點 |\n| --- | --- |\n| Abstract／§1 | 定義高齡、飲食型態與慢性病／功能問題，避免把飲食分數當同一暴露。 |\n| §2 | 四庫敘述性選文，無正式風險或確定性評級。 |\n| §3／Table 1 | 地中海、DASH、MIND、植物導向與蛋白質足夠性各有目標。 |\n| §4／Fig. 1 | 發炎、腸道菌、代謝、血管機制提供合理性，非臨床療效證明。 |\n| §5.1／Table 2 | PREDIMED 心血管事件及 DASH 血壓試驗的實際比較。 |\n| §5.2 | 糖尿病關聯和多元生活型態介入需區分。 |\n| §5.3 | 癌症發生率、死亡、復發與支持照護分別看待。 |\n| §5.4 | MIND 觀察關聯與三年活性對照試驗未顯著優於對照。 |\n| §5.5–5.6／Table 3 | 衰弱及長期飲食軌跡多屬觀察，短期供餐不能等同防失能。 |\n| §6／Table 4 | 個別化能量、蛋白質、疾病、咀嚼吞嚥與備餐能力。 |\n| §7 | 費用、交通、照顧和社區供餐影響能否實際遵循。 |\n| §8–9 | 非系統性選文與外推限制；依特定結局選擇建議。 |\n\n## Paper Details — Methods\n\nPubMed、Scopus、Cochrane Library、Embase 搜尋至 2026-06-02，主要限 2020 年後英語、西班牙語及葡萄牙語，早期關鍵試驗、定義與仍適用指引保留。作者依相關性選文，沒有完整保存各庫布林檢索式，沒有前瞻系統性納排、RoB、GRADE 或新 meta-analysis。試驗、長期世代、橫斷面、機制與政策資料依用途敘述，不能把各類證據當成同等因果證明。（§2、§8.2）\n\n## Critical Appraisal\n\n| 面向 | 判斷 | 來源 |\n| --- | --- | --- |\n| 綜述本身 | 無預註冊、可重現檢索或正式偏差評估，選文完整性與強調比例無法獨立確定。 | §2、§8.2 |\n| 心血管 | PREDIMED 修訂報告處理了原分派偏差；對高風險中老年人有事件證據，不能泛化至所有衰弱或資源環境。 | §5.1、§8.1 |\n| DASH | 8 週控制供餐、保持體重與鈉不變可辨認血壓效果；不直接測量失智、衰弱或心血管事件。 | §3.3、§5.1 |\n| 糖尿病 | PREDIMED-Plus 同時改飲食、熱量、活動及行為，不能分離純飲食效果；治療期血糖不是新發糖尿病。 | §5.2 |\n| 癌症 | WHI 對乳癌及大腸癌發生率未呈顯著降低；PREDIMED 乳癌次要結果僅 35 例；存活關聯不能當復發防止。 | §5.3 |\n| 認知 | 觀察關聯與三年 MIND 隨機試驗問不同問題；後者對活性對照未顯著更好。 | §5.4、§8.1 |\n| 衰弱 | 地中海飲食與新發衰弱關聯 RR 0.66 屬世代統合；逆因果、流失及存活選擇可能存在。 | §5.5 |\n| 高齡適用 | 植物導向不可只看少肉，要確認實際食物替換、能量／蛋白質、B12、鐵與腎病個別要求。 | §3.4–3.5、§6 |\n| 機制與供餐 | 微生物、CRP、短期肌蛋白合成不是失智、癌症或失能預防；提供食物的試驗減少現實的採買障礙。 | §4、§5.6、§7 |\n\n**GRADE／臨床重要性**：本文沒有正式分結局評級，不能自行給整篇飲食型態一個總 GRADE。引用的原試驗數字屬該試驗族群與對照，未在本輪逐篇獨立核對原始研究；不把敘述性綜述當新的效應估計。（§2、§8.2）\n\n## Key Findings\n\n| 比較與結果 | 綜述所引數字 | 可支持的意思 |\n| --- | --- | --- |\n| PREDIMED 修訂分析 | 7447 位高風險、55–80 歲；心血管複合事件 HR 0.69（0.53–0.91）及 0.72（0.54–0.95） | 特定支持與比較條件下的事件試驗，原分派問題需記得。（§5.1） |\n| DASH 控制供餐 | 459 成人、8 週；相對對照收縮／舒張壓降約 5.5／3.0 mmHg | 血壓端點，不是高齡失智或事件端點。（§5.1） |\n| MIND 認知試驗 | 604 位 ≥65 歲、三年；差 0.035 標準單位（−0.022–0.092） | 對活性對照未證實額外認知優勢。（§5.4） |\n| WHI 乳癌發生 | HR 0.91（0.83–1.01） | 特定低脂介入未顯著降低發生率，不能推及所有型態。（§5.3） |\n| 地中海飲食與衰弱 | 觀察世代統合 RR 0.66（0.55–0.78） | 關聯而非隨機因果效益。（§5.5） |\n\n## Clinical Application\n\n先確認病人近期體重、食量、食慾、肌力／活動、腎病與糖尿病用藥、咀嚼吞嚥、採買及備餐能力。若有非自願減重或食量不足，優先維持足夠能量與蛋白質，再把蔬果、全穀、豆類等高品質原則調成能吃、可負擔的形式。血壓／心血管風險可考慮 DASH／地中海式選擇；不能向病人保證單一飲食標籤可防失智、所有癌症或失能。（§6–9）\n\n## Source\n\nReytor-González C 等，*Frontiers in Public Health*. 2026;14:1958511。[DOI: 10.3389/fpubh.2026.1958511](https://doi.org/10.3389/fpubh.2026.1958511)。以首頁題名、DOI、期刊與文章號匹配的完整 PDF 主文 §1–9 核對；公開稿不含原文全文或 PDF。",
       "cards": [],
       "completedAt": "2026-12-02T05:36:53.726Z"
+    },
+    {
+      "id": "doi:10.3389/fpubh.2026.1958511:digest",
+      "paperId": "doi:10.3389/fpubh.2026.1958511",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Dietary patterns and the prevention of non-communicable diseases in aging populations: a narrative review of evidence, mechanisms, and clinical implications.",
+      "authors": "Reytor-González C, Román-Galeano N, Castano Jimenez J, Jima Gavilanes D, Simancas-Racines D",
+      "journal": "",
+      "year": "",
+      "doi": "10.3389/fpubh.2026.1958511",
+      "abstract": "Population aging increases the need for dietary strategies that address chronic disease risk while preserving nutritional status and function. This narrative review examines dietary patterns in relation to cardiovascular disease, type 2 diabetes, selected cancers, cognitive decline, and frailty in older adults, integrating epidemiological findings, biological mechanisms, and clinical implications. Literature searches in four databases, primarily covering publications from 2020 through 2 June 2026, with relevant earlier studies retained, informed a descriptive narrative synthesis; no formal risk-of-bias assessment was performed. Mediterranean, Dietary Approaches to Stop Hypertension (DASH), Mediterranean-DASH Intervention for Neurodegenerative Delay (MIND), and healthful plant-forward patterns share core foods but differ in their targets and supporting evidence. Randomized comparisons support blood pressure reduction and cardiovascular event prevention in selected high-risk populations. Cohort studies associate higher diet quality with favorable diabetes, frailty, cognitive, and mortality outcomes, but confounding, measurement error, and reverse causation limit interpretation. Cancer findings depend on anatomical site and endpoint. The three-year MIND trial did not demonstrate superior cognitive outcomes over an active comparator. Inflammatory, metabolic, vascular, and microbiota pathways provide plausibility rather than proof of clinical prevention. Clinical application requires adequate energy and protein, consideration of multimorbidity and functional limitations, and culturally acceptable foods. Food environments are considered separately as implementation conditions. The narrative design limits completeness and certainty. Dietary counseling can support cardiometabolic prevention, while claims about dementia, cancer, and frailty require outcome-specific caution.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1958511/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43105480/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "chronic disease nutrition",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "高齡飲食型態與慢性病預防全文整理",
+      "content": "---\ntags: [research/digest, nutrition/aging, dietary-patterns]\ncitekey: \"ReytorGonzalez2026DietaryPatternsAging\"\ndoi: \"10.3389/fpubh.2026.1958511\"\njournal: Frontiers in Public Health\nyear: 2026\nstudy_type: narrative review\nmode: worker-batch\n---\n\n> [!summary] 30 秒掌握\n> 高齡者飲食型態的證據依結果不同：地中海與 DASH 型飲食在特定心血管／血壓試驗有直接支持；失智、癌症、衰弱多仰賴觀察研究，不能保證預防。（§5、§9）\n> - 兩種型態常強調蔬果、豆類、全穀、堅果，但應看實際替換食物與病人吃得夠不夠。（§3、§6）\n> - 三年 MIND 隨機試驗並未優於有衛教和輕度熱量限制的活性對照。（§5.4）\n> - 食量差、體重下降或肌少者，先顧能量、蛋白質及咀嚼／吞嚥和採買能力。（§3.5、§6–7）\n> - 本文是敘述性綜述，沒有正式風險評估或 GRADE，不能當成跨疾病的單一療效估計。（§2、§8.2）\n\n以下為 **5 分鐘層** 分節導讀，再看可執行重點與自我測驗。\n\n## 這篇問什麼\n\n**要點**：作者希望在高齡慢性病預防之外，同時考慮營養充足、肌力、共病與生活中能否實行。（§1）\n\n四庫搜尋至 2026-06-02，以近年研究為主，保留早期重要試驗。作者並列試驗、世代、機制與食物環境，沒有完整可重現檢索式、預註冊、正式偏差風險評估或新統合分析。因此以下數字都是各來源研究的結果，非本文重算的合併效果。（§2、§8.2）\n\n## 各種飲食型態有何不同\n\n**要點**：相似食物不表示同一研究問題。（§3／Table 1）\n\n地中海型重橄欖油、不飽和脂肪與多樣植物食物；DASH 強調降血壓的整體模式；MIND 重綠葉菜與莓果並以認知健康為研究方向；植物導向則需說清楚用什麼替換肉類，精製澱粉和甜飲仍可能落在低品質植物飲食。蛋白質與能量足夠性是額外維度，對食量差高齡者尤其重要。不能只憑飲食名稱、少肉或分數判斷品質。（§3.1–3.5）\n\n## 心血管與糖尿病\n\n**要點**：有相對直接的試驗資料，但每個數字只回答原族群、比較和終點。（§5.1–5.2）\n\nPREDIMED 修訂分析的 7447 位 55–80 歲高心血管風險成人，地中海飲食加橄欖油或堅果對複合心血管事件 HR 分別 0.69（95% CI 0.53–0.91）與 0.72（0.54–0.95），原分派偏差經修訂分析處理。DASH 的 459 位成人 8 週控制供餐，保持鈉與體重不變時，血壓相對對照降約 5.5／3.0 mmHg；這不是失智、失能或心血管事件試驗。PREDIMED-Plus 的糖尿病發生結果來自飲食、熱量限制、運動和行為支持的整套計畫，無法只歸因某個飲食名稱。（§5.1–5.2）\n\n## 癌症、認知與衰弱\n\n**要點**：依癌別、時間、原結局分開看；觀察關聯不能當介入效益。（§5.3–5.5）\n\nWHI 低脂介入對乳癌發生 HR 0.91（95% CI 0.83–1.01）及大腸癌發生 HR 1.08（0.90–1.29）未見顯著下降。癌後支持照護的營養需求也不同於初級預防。MIND 三年試驗納入 604 位 ≥65 歲成人，對活性對照的整體認知變化差 0.035 標準單位（−0.022–0.092，p=0.23），未證明額外優勢；長期世代的飲食關聯和開始介入的效果不能混為一談。地中海飲食與新發衰弱 RR 0.66（0.55–0.78）來自觀察世代統合，仍有混雜、逆因果和存活選擇。（§5.3–5.5）\n\n## 生物機制與飲食環境\n\n**要點**：發炎、腸道菌、代謝與血管路徑提供研究理由；病人能否取得和吃下食物是另一個問題。（§4、§7）\n\n短鏈脂肪酸、CRP 或微生物變化不能直接證明預防失智、癌症或衰弱。供餐試驗也代為解決購物、費用與備餐障礙；日常推行要確認收入、交通、咀嚼吞嚥、照顧者及文化食物選擇。社區餐食改善食物安全本身有價值，但不能自動宣稱慢性病事件下降。（§4、§5.6–7）\n\n## 臨床怎麼做\n\n**要點**：先問病人現在最迫切的營養和功能問題，再用可負擔食物調整飲食型態。（§6／Table 4）\n\n檢查近期非自願減重、攝取、食慾、肌力、腎功能、糖尿病用藥、牙齒及吞嚥、採買和備餐能力。若有營養不良或食量少，先維持足夠熱量與蛋白質，避免不必要的限制；高血壓可選 DASH 風格，高心血管風險可參考地中海式，但共病需個別調整鈉、鉀、蛋白質和食物質地。追蹤實際食量、體重、症狀與功能，而非只追飲食分數。（§3.5、§6–7）\n\n## 重要圖表重述\n\n- Table 1：四種飲食型態與蛋白質、發炎指數的共同與不同構面。（§3）\n- Figure 1：發炎、菌相、代謝及神經血管機制的概念圖，不是已驗證因果模型。（§4）\n- Table 2：各疾病結果與其來源試驗／世代數字及推論界線。（§5）\n- Table 3：長期世代與短期供餐研究的真正比較組，避免把基線變化當隨機效果。（§5.6）\n- Table 4：高血壓、糖尿病、認知、肌少、癌後與食物取得的個別化做法。（§6）\n\n## 與既有認知的對照\n\n本輪沒有可核對的 vault_search 結果，未聲稱更新既有筆記。同 DOI 品質評讀詳述研究設計和限制；本篇聚焦飲食型態及實務應用。\n\n## 概念整理\n\n- **飲食型態分數**：不同研究的食物項目和計分不同，不能把分數差直接互換。（§1、§3.1）\n- **活性對照**：對照組也接受衛教與熱量調整，因此試驗問的是額外優勢。（§5.4）\n- **逆因果**：健康下降先造成食慾／飲食改變，看起來像飲食造成疾病。（§5.5、§8.3）\n- **營養充足性**：食物品質之外，熱量、蛋白質及能否持續攝取也是高齡照護核心。（§3.5、§6）\n\n## 自我測驗\n\n> [!question]- Q1：DASH 試驗降血壓能直接說成預防失智嗎？\n> 不能。該 8 週試驗測量的是血壓，且不是只收高齡衰弱者。（§5.1）\n\n> [!question]- Q2：MIND 三年試驗證明額外認知優勢了嗎？\n> 沒有；604 人對活性對照的整體認知變化差未達統計顯著。（§5.4）\n\n> [!question]- Q3：高齡者吃得少又在減重，最先檢查什麼？\n> 近期體重軌跡、總能量及蛋白質、肌肉與功能、咀嚼吞嚥和備餐能力，避免預防型限制壓低攝取。（§3.5、§6）\n\n> [!question]- Q4：癌症世代研究中的較好飲食與存活關聯能證明防復發嗎？\n> 不能。癌症部位、發生率、死亡、復發與診斷後照護是不同結果，觀察研究仍有混雜。（§5.3）\n\n## Reference\n\nReytor-González C 等，*Frontiers in Public Health*. 2026;14:1958511。[DOI: 10.3389/fpubh.2026.1958511](https://doi.org/10.3389/fpubh.2026.1958511)。依首頁題名／DOI／期刊引用匹配的完整 PDF §1–9 重述；公開稿不含全文副本。",
+      "cards": [
+        {
+          "title": "高齡飲食型態",
+          "question": "DASH 8 週控制供餐試驗測到什麼？",
+          "answer": "相對對照收縮壓和舒張壓約低 5.5／3.0 mmHg；不能據此宣稱預防失智或衰弱。（§5.1）",
+          "tags": [
+            "aging",
+            "dietary-pattern",
+            "blood-pressure"
+          ]
+        },
+        {
+          "title": "高齡飲食型態",
+          "question": "三年 MIND 隨機試驗是否優於活性對照？",
+          "answer": "沒有。604 位 ≥65 歲成人整體認知變化組間差 0.035 標準單位，95% CI 跨 0。（§5.4）",
+          "tags": [
+            "aging",
+            "MIND",
+            "cognition"
+          ]
+        },
+        {
+          "title": "高齡飲食型態",
+          "question": "地中海飲食與新發衰弱 RR 0.66 可直接當飲食介入效果嗎？",
+          "answer": "不能。它來自觀察世代統合，仍有混雜、逆因果與存活選擇。（§5.5）",
+          "tags": [
+            "aging",
+            "frailty",
+            "study-design"
+          ]
+        },
+        {
+          "title": "高齡飲食型態",
+          "question": "高齡者食量不足時，套用預防型飲食前應先確認什麼？",
+          "answer": "近期體重與食量、能量和蛋白質足夠性、肌肉與功能、共病及咀嚼吞嚥和採買能力。（§3.5、§6）",
+          "tags": [
+            "aging",
+            "nutrition",
+            "clinical-care"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-02T05:40:36.897Z"
     }
   ]
 }
