@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T12:49:23.009Z",
+  "generatedAt": "2026-12-02T12:55:49.976Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -122421,6 +122421,29 @@
         }
       ],
       "completedAt": "2026-12-02T12:47:57.426Z"
+    },
+    {
+      "id": "doi:10.1167/iovs.67.13.32:review",
+      "paperId": "doi:10.1167/iovs.67.13.32",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Formulation Matters: Nutrient Availability and Label Accuracy of Supplements for Age-Related Macular Degeneration.",
+      "authors": "Alexandra (Sheila) P M de Koning-Backus, Jessica C Kiefte-de Jong, Tos J M Berendschot, Magda A Smoor, Caroline C W Klaver",
+      "journal": "Investigative Ophthalmology & Visual Science",
+      "year": "2026",
+      "doi": "10.1167/iovs.67.13.32",
+      "abstract": "AREDS2-based supplements can reduce progression to advanced AMD, but commercially available supplements can differ in characteristics. The aim of this study was to compare two AMD supplements with different coatings for their effects on serum lutein and zeaxanthin (L&Z) levels, and to analyze commercially available supplements for label accuracy and levels of AREDS2-relevant nutrients. In a randomized, open-label trial, 11 healthy adults aged 25 to 64 years received either AREDS2 formulation delivered in a softgel (B1) or a L&Z-containing herbal-coated tablet (B2) for four weeks, followed by crossover to the alternate intervention. Serum L&Z levels were measured at baseline and after each intervention. Twenty-three commercially available AMD supplements were analyzed for their content of L&Z, vitamins C and E, zinc, copper, and omega-3 fatty acids. Measured values were compared with product label claims and AREDS2 reference standards. B1 significantly increased serum levels of lutein (0.13 → 0.31 µmol/L, P = 0.003) and zeaxanthin (0.08 → 0.11 µmol/L, P = 0.003), whereas B2 produced no measurable change. Commercial supplement analysis revealed substantial variability: lutein ranged from 76%-207% and zeaxanthin from 59%-326% of declared amounts. Only four of 23 products matched AREDS2 formulation; several were overfortified, and some lacked detectable nutrient levels. This study demonstrates that dosage form significantly influences nutrient-availability after intake of AMD-supplements, and that commercial products frequently deviate from their labeled nutrient content. These findings are relevant for AMD management and underscore the need for standardized testing and stricter quality control.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13821646/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43043343/",
+      "category": "candidate",
+      "tags": [
+        "herbs phytochemicals supplements",
+        "human clinical population"
+      ],
+      "noteTitle": "黃斑部補充劑成分與標示準確性評讀",
+      "content": "---\ntags: [research/review, nutrition/supplements, eye-health]\ncitekey: \"deKoningBackus2026Formulation\"\ndoi: \"10.1167/iovs.67.13.32\"\njournal: Investigative Ophthalmology & Visual Science\nyear: 2026\nstudy_type: small randomized crossover and product assay\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計**：11 位 25–64 歲健康成人接受兩種黃斑部營養補充劑、各四週，間隔四週沖洗的開放標籤隨機交叉試驗；另分析歐美市售 23 項產品各一批。（Methods）\n> **結果**：AREDS2 型軟膠囊 B1 後血清葉黃素中位數 0.13→0.31 µmol/L、玉米黃素 0.08→0.11，兩者 p=0.003；草本包衣錠 B2 無顯著變化，但檢驗發現 B2 實含標示葉黃素僅 0.85%、玉米黃素 8%，無法把差異歸因於劑型本身。（Results）\n> **界線**：未招募 AMD 患者、未測黃斑色素或視力、無臨床疾病進展結果；產品單批分析不能推及所有品牌／批次。（Discussion）\n\n## Summary\n\n研究把「補充後血清濃度」與「產品標示是否準確」放在一起。B1 提升血清葉黃素／玉米黃素，B2 幾乎沒有；成分實測揭露 B2 的有效成分遠低於宣稱，因此這不是等劑量、只比較軟膠囊與錠劑的試驗。23 項產品成分有大幅偏差，僅 4 項與 AREDS2 配方相近，但大多數產品本來沒有宣稱等同 AREDS2。不能據此說軟膠囊普遍優於所有錠劑、或製品能改善 AMD 視力。（Methods、Results、Discussion）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：眼部營養補充劑的標示量可能與實測不符，服用後血中營養素濃度也會不同；產品品質需要核對。（Results、Discussion）\n> - **怎麼做**：11 人交叉服用兩種市售製品並量空腹血清；獨立實驗室分析 23 種市售品的葉黃素、玉米黃素和其他 AREDS2 相關成分。（Methods）\n> - **不要誤讀**：B2 的實際葉黃素非常低，無法證明相同成分／劑量下軟膠囊的吸收一定更好。（Results／Quality Control、Discussion）\n\n## 全文地圖\n\n| 位置 | 一句重點 |\n| --- | --- |\n| Abstract／Introduction | AREDS2 背景與配方、標示及血清可得性問題。 |\n| Methods／Crossover | 11 人開放標籤、兩個四週期加四週沖洗。 |\n| Methods／Measurements | 空腹血清 LC–MS/MS、產品送獨立實驗室。 |\n| Methods／Products | 23 項市售品、標示成分及歐美允許偏差的比較；法規敘述未在本輪獨立核驗。 |\n| Results／Trial、圖1–4 | B1 升高血清、B2 未顯著；B2 成分遠低標示且有殘留風險。 |\n| Results／Tables 2–4、圖5 | 各產品葉黃素、玉米黃素、維礦與脂肪酸分析，僅單批。 |\n| Discussion／Conclusions | 配方與品質可能重要，但機制及 AMD 臨床效益未在此試驗測得。 |\n\n## Paper Details — Methods\n\n11 名健康志願者隨機分兩序列，B1 軟膠囊（標示葉黃素 10 mg、玉米黃素 2 mg）和 B2 草本包衣錠（20 mg、1 mg），各服四週，中間四週沖洗；空腹血清第 0、4、8、12 週測 LC–MS/MS。無先驗樣本數估計，僅 3／11 有完整服藥紀錄。用 Wilcoxon 配對變化檢驗；第 8 週與第 0 週比較沖洗充分性。另購買歐美市售 23 項眼部補充劑並由獨立實驗室分析單一批次；葉黃素與玉米黃素三次量測，其他成分單次。（Methods、Results）\n\n## Critical Appraisal\n\n| 面向 | 判斷 | 來源 |\n| --- | --- | --- |\n| 隨機交叉 | 每人可作自身比較，但 N=11、開放標籤、無先驗 power，期別／序列效果不足以排除。 | Methods、Discussion／Limitations |\n| 劑量與成分 | B2 雖標示較多葉黃素，實測僅 0.85% 標示；兩臂不是等實際劑量，不能獨立估計劑型效果。 | Results／Quality Control、Discussion |\n| 沖洗 | B1 後第 8 週玉米黃素仍高於基線，提示殘留；四週沖洗可能不足。 | Results／Wash-out、Discussion |\n| 依從 | 3／11 完整服藥紀錄，漏服及不完整紀錄增加不確定性。 | Results／Supplement Intake |\n| 結局 | 血清濃度僅系統暴露，不是視網膜吸收、黃斑色素、視力或 AMD 進展。 | Methods、Discussion／Limitations |\n| 產品抽樣 | 23 品單批、各成分檢驗次數不同；不能估品牌批間變異或整體市場不合格率。 | Methods／Nutrient Analysis、Discussion |\n| 表述一致性 | 摘要稱 B1 實測與標示相符，正文為 112%／142%；摘要產品範圍 76–207%／59–326%，正文含 B2 為 0.85–206.93%／8–326%。使用時應採正文及表格並註明不一致。 | Abstract、Results／Quality Control、Antioxidant Nutrient Analysis |\n| 利益關係 | 文末列部分作者與補充劑公司有 consultant 關係；須配合小樣本及產品選取謹慎解讀。 | Disclosure、Discussion |\n\n**GRADE／臨床重要性**：這篇不能直接評估 AREDS2 預防 AMD 進展的介入證據；僅能評價兩產品短期血清反應與受測批次成分。作者對「劑型重要」的措辭強於等劑量比較可支持的結論。（Results、Discussion）\n\n## Key Findings\n\n| 結果 | 數字 | 解讀 |\n| --- | --- | --- |\n| B1 四週血清葉黃素 | 0.13→0.31 µmol/L，p=0.003 | 11 人短期生物標記變化。（Results／Fig. 3） |\n| B1 四週玉米黃素 | 0.08→0.11 µmol/L，p=0.003 | 有沖洗後殘留訊號。（Results／Fig. 3） |\n| B2 四週 | 葉黃素 p=0.110、玉米黃素 p=0.594 | 無顯著增加；實際成分過低。（Results） |\n| B2 實測／標示 | 葉黃素 0.85%、玉米黃素 8% | 不可把效果差歸因單一劑型。（Results／Fig. 4） |\n| 市售品 | 23 項中 4 項與 AREDS2 配方相近 | 其餘多數未宣稱 AREDS2 等效；單批分析。（Results／Table 2–4、Discussion） |\n\n## Clinical Application\n\n遇到宣稱 AREDS2 配方的產品，應核對每日劑量、標示及可取得的品質資料，不以「高含量」或劑型名稱推定人體可得性。此研究沒有比較臨床視力或 AMD 進展，不足以改寫病人的眼科處置；需由適用對象及既有臨床試驗證據決定補充策略。研究中引述的歐美標示容許範圍不是台灣法規判定，未作本地法規查核。（Discussion）\n\n## Source\n\nde Koning-Backus APM 等，*Investigative Ophthalmology & Visual Science*. 2026;67(13):32。[DOI: 10.1167/iovs.67.13.32](https://doi.org/10.1167/iovs.67.13.32)。以 PMC 完整 HTML 主文首頁、DOI、Methods、Results、Tables 1–4、Discussion 核對；未獨立重算補充檔或原始檢驗資料。公開稿不含全文副本。",
+      "cards": [],
+      "completedAt": "2026-12-02T12:54:14.977Z"
     }
   ]
 }
