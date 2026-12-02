@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:21:41.988Z",
+  "generatedAt": "2026-12-02T15:50:36.539Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -122527,6 +122527,70 @@
       "content": "---\ntags: [research/review, nutrition/older-adults, exercise]\ncitekey: \"Xu2026HypoxicExercise\"\ndoi: \"10.3389/fnut.2026.1991064\"\njournal: \"Frontiers in Nutrition\"\nyear: 2026\nauthors: \"Lingli Xu; Jilan Zhou; Lei Zhao; Lei Zhang\"\nstudy_type: \"systematic review and meta-analysis of RCTs\"\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計**：13 項 RCT、386 人（低氧運動 195、常氧運動 191）；依結局分別只有 2–6 項研究。**AMSTAR-2**：多項方法細節與研究偏差資訊不足，整體可信度低。\n> **GRADE（本次依腳本重算）**：SBP 低、DBP 極低、認知功能極低；比作者給 SBP／認知中等更保守。**註冊**：文內列 PROSPERO CRD420251180073，登錄內容未獨立讀回。\n> **一句話**：低氧與常氧運動相比，短期血壓差異可能存在，但飲食附加效益未被獨立試驗；認知結果的圖說為低氧組前後比較，不能宣稱其優於常氧。（pp. 1, 4, 6, 9–10）\n\n## Summary\n\n研究比較過重或肥胖的高齡者接受低氧或常氧運動。六項血壓研究的合併組間差為收縮壓 −4.30 mmHg（95% CI −7.38 至 −1.23，I²=0%）及舒張壓 −3.67 mmHg（−6.06 至 −1.27，I²=74%）。去掉最大效應研究後，收縮壓部分分析跨過無效果值。兩項提供飲食建議的試驗把建議同時給兩組，不能估計飲食本身的附加效果。（§3.3–3.4、§4）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：這篇把高齡過重者的低氧運動試驗合併分析，短期血壓可能比常氧運動再低一些，但證據不穩。（§3–4）\n> - **為什麼做**：一般運動能降血壓；作者想知道降低吸入氧氣濃度是否額外有益，以及飲食建議是否改變效果。（§1）\n> - **主體**：13 項 RCT 共 386 人；運動持續 4–24 週。六項血壓試驗顯示低氧相對常氧的 SBP ==−4.30 mmHg（95% CI −7.38 至 −1.23；I² 0%）==、DBP ==−3.67 mmHg（−6.06 至 −1.27；I² 74%）==。認知四項研究的 SMD 0.46（0.11 至 0.80；I² 0%），但圖 5 標明是低氧組介入前後，並非清楚的組間效果。體脂、BDNF、CRP 的信賴區間都跨無效果值。（§3.4、圖 4–5）\n> - **所以呢**：不能由探索性飲食分組建立「低氧加飲食更有效」的因果結論，也沒有心血管事件或長期安全性證據；照護上仍以適合個人的標準運動與飲食建議為主。（§4–5）\n\n## 全文地圖\n\n| 位置 | 段落重點 |\n| --- | --- |\n| p.1 摘要／首頁 | 研究問題、13 項 RCT 和主要估計；首頁確認 Front. Nutr. 13:1991064、DOI、CC BY。 |\n| p.2 §1 | 低氧運動與高齡血壓、認知的研究動機；既有研究結論分歧。 |\n| pp.2–3 §2.1–2.4 | 四資料庫搜尋、PICO、RoB 1.0／GRADE、兩人抽取；飲食建議由試驗層級編碼。 |\n| pp.3–4 §2.5–2.6 | random effects、I²、假設前後相關係數 r=0.5、敏感度與分組。 |\n| pp.4–6 §3.1–3.2、表 1 | 13 項試驗、386 人；各試驗年齡、運動和氧濃度不同；62.6% RoB 領域不明。 |\n| pp.4、6 §3.3–3.4、圖 3–5 | 血壓組間合併結果、探索性飲食／氧濃度分組；其他指標圖示為低氧組前後。 |\n| pp.6–10 §3.5–5 | 小研究數使 Egger 檢定缺乏排除發表偏差能力；討論機轉、限制與結論。 |\n| pp.11–12 | 資助與利益揭露、補充材料位置及參考文獻。 |\n\n## Paper Details — Methods\n\n作者搜尋 Web of Science、PubMed、Scopus、EBSCO 至 2025-11-01，納入平均年齡至少 60 歲、BMI 至少 25 kg/m²，低氧運動對比常氧運動的 RCT。13 項共 386 人；試驗 4–24 週、氧濃度 11.0–16.1%，部分方案還含間歇高氧及多模式活動，臨床與介入異質性明顯。用 RevMan 5.4.1 的 random-effects 合併 MD／SMD，I² 評估異質性；部分研究的變化量 SD 以 r=0.5 假設估計。兩項試驗的飲食建議同時提供給兩臂，屬試驗層級分組，不是飲食介入的隨機比較。（§2、表 1）\n\n## Critical Appraisal\n\n| AMSTAR-2／推論面向 | 判斷與依據 |\n| --- | --- |\n| 事前方案 | 🟡 文內有 PROSPERO 號及登錄日期；本輪未讀登錄原文，無法核對事後變更。（§2.1） |\n| 搜尋完整性 | 🟡 四資料庫與引用追蹤有列，但排除灰色文獻／會議摘要；完整逐庫檢索式在未取得的補充檔，無法複核。（§2.1–2.2） |\n| 選取與抽取 | 🟡 兩人搜尋／抽取和第三人仲裁有述；排除研究清單與各篇排除理由在可讀主文中未見。（§2.1、2.4、圖 1） |\n| 原研究 RoB | 🔴 62.6% 領域判為不明，分配隱藏與認知評估者盲法尤其不足；綜合估計仍可能偏倚。（§3.2、圖 2） |\n| 合併方法 | 🟡 random effects、I² 有報；前後變化 SD 用固定 r=0.5，未見對此假設的敏感度；血壓 DBP I²=74%。（§2.6、§3.4） |\n| 發表偏差 | 🟡 每結局僅 2–6 項研究，Egger p>0.05 無法排除小研究效應，作者亦承認。（§3.5） |\n| 飲食推論 | 🔴 只有兩項試驗、兩臂均給飲食建議；分組比較不能識別飲食增益。argdown_lint 的 `spin_secondary_or_subgroup` 旗標成立。（§2.4、§3.3、§4） |\n| 認知推論 | 🔴 摘要與討論有低氧優勢語氣，圖 5 卻標示低氧組前後比較；未見相同清晰度的低氧對常氧認知合併估計。（pp.1、6、9） |\n\n**GRADE（本次獨立重算）**：以 RCT 證據由 high 起算。SBP 因底層 RoB 及敏感度／樣本不精確各降一級，為 **Low**；DBP 再因 I²=74% 降一級，為 **Very low**；認知因 RoB、組內而非組間的嚴重間接性及樣本不精確降至 **Very low**。輸入收據見 `evidence/grade-fnut1991064-*.json`。作者自己的 GRADE 判定為 SBP／認知 moderate、DBP low（§3.2），此處的差異是本次方法評讀，不冒充作者原評級。\n\n**PRISMA 2020 27 項檢視**：按[官方 27 項清單](https://www.prisma-statement.org/prisma-2020-checklist)逐項對照可讀主文；題名／摘要、背景、目的、納排標準、資料庫、選取流程、風險評估、合併方法、結果、限制、資助、利益與註冊資訊有呈現。可見缺口為第 7 項完整檢索式在未取得補充檔；第 16b 項排除全文清單及原因未見；第 18 項各研究 RoB 只有圖示，細節有限；第 20d 項部分敏感度結果依賴補充檔；第 27 項抽取資料與分析程式未提供可直接取得的位址。其餘有子項的完整度未以補充檔複核，不能稱 27 項全通過。這是報告完整性檢查，與 AMSTAR-2 方法品質分開。\n\n**臨床重要性與 spin**：−4.30／−3.67 mmHg 是短期組間均數差；此文未提供個別病人的 MCID、持續性或硬終點，因此不能把統計顯著直接寫成可確定降低事件。氧濃度 14% 閾值為事後選擇。結論中「飲食可能附加利益」超出分組設計所能證實的因果範圍。（§3.3、§4–5）\n\n## Key Findings\n\n| 結局 | 合併結果 | 判讀 |\n| --- | --- | --- |\n| SBP | 6 試驗，MD −4.30 mmHg；95% CI −7.38 至 −1.23；I²=0% | 低氧相對常氧的短期差異；去除最大效應研究後不穩。（§3.3–3.4） |\n| DBP | 6 試驗，MD −3.67 mmHg；−6.06 至 −1.27；I²=74% | 異質性高，不宜用單一平均數預測個體。（§3.4） |\n| 認知 | 4 試驗，SMD 0.46；0.11 至 0.80；I²=0% | 圖 5 為低氧組前後，不能當清楚的組間優勢。（§3.4、圖 5） |\n| 體脂、BDNF、CRP | SMD 各 −0.47、−0.02、0.15；95% CI 均跨 0 | 沒有確認的額外效益；圖 5 同樣為組內前後。（§3.4） |\n| 飲食建議分組 | SBP MD −6.58、DBP MD −7.85；各僅兩試驗 | 探索性且飲食同時給兩臂，沒有飲食交互作用的確證。（§3.3、§4） |\n\n## Clinical Application\n\n這篇適合用於高齡過重者「運動處方需看比較組與安全性」的教學，不能直接轉成營養師建議病人接受低氧訓練。對衰弱、嚴重心肺疾病者外推不足；低氧運動可能需監測血氧與症狀，不能自行套用研究氧濃度。一般飲食建議及常規運動仍應依個人狀況處理，這篇沒有建立額外飲食處方或減重效果。（表 1、§4.1）\n\n## Source\n\n- DOI：[10.3389/fnut.2026.1991064](https://doi.org/10.3389/fnut.2026.1991064)\n- 已核驗全文：Frontiers in Nutrition 12 頁 CC BY PDF；`source.pdf` SHA-256 `0677b26cb34ee0a02103b638dcf75123ad277480bbf592968548ef2aff039561`；身份 DOI、首頁題名、主文節及 12 頁可讀由本輪 acquisition receipt 核對。\n- 本評讀按頁讀完全文；未取得補充檔及未獨立核對 PROSPERO 登錄原文，相關項目標為限制。",
       "cards": [],
       "completedAt": "2026-12-02T14:19:44.632Z"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1991064:digest",
+      "paperId": "doi:10.3389/fnut.2026.1991064",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Hypoxic exercise with dietary advice for cardiometabolic risk reduction in overweight and obese older adults: a systematic review and meta-analysis.",
+      "authors": "Xu L, Zhou J, Zhao L, Zhang L",
+      "journal": "Frontiers in Nutrition",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.1991064",
+      "abstract": "Elevated blood pressure is an important factor in the mortality of older adults. This study explored the effects of hypoxic exercise on blood pressure and cognitive function among overweight and obese older adults. A search for eligible studies was conducted through four databases, followed by screening. The inclusion criteria were as follows: (1) Participants were older adults aged 60 and above; (2) Eligible studies were randomized controlled trials; (3) The intervention group received hypoxic exercise, while the control group received normoxic exercise; (4) Pre- and post-test were conducted, which included systolic blood pressure (SBP), diastolic blood pressure (DBP), and cognitive function. The Cochrane bias risk assessment tool was used to evaluate the quality of the selected study. Thirteen RCTs (195 hypoxic-exercise, 191 normoxic-exercise participants) were included. Hypoxic exercise reduced SBP by a mean difference of -4.30 (95% CI: -7.38 to -1.23; n = 6) and DBP by -3.67 (95% CI: -6.06 to -1.27; n = 6) mmHg versus normoxic exercise. Cognitive function improved (SMD = 0.46, 95% CI: 0.11 to 0.80; n = 4). There was no clear evidence of additional benefit on fat mass (SMD = -0.47, 95% CI: -1.27 to 0.33), BDNF (SMD = -0.02, 95% CI: -0.53 to 0.48), or CRP (SMD = 0.15, 95% CI: -0.28 to 0.57). Sensitivity analysis indicated that the SBP estimate was not robust to exclusion of the largest trial. Subgroup analyses by oxygen content and dietary advice were exploratory, and formal tests for subgroup differences did not establish that dietary advice conferred additional benefit. Hypoxic exercise, compared with normoxic exercise, may produce modest additional reductions in SBP and DBP and may improve cognitive function in overweight and obese older adults. Evidence for fat mass, BDNF, and CRP was inconclusive. Given the small number of trials, the instability of the SBP result, and the exploratory nature of the subgroup analyses, these findings require confirmation in larger, adequately powered trials. PROSPERO, CRD420251180073.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1991064/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43094635/",
+      "category": "skipped",
+      "tags": [
+        "design:randomized controlled",
+        "human clinical population"
+      ],
+      "noteTitle": "高齡過重者低氧運動與飲食建議：全文重點與自我測驗",
+      "content": "---\ntags: [research/digest, nutrition/older-adults, exercise]\ncitekey: \"Xu2026HypoxicExercise\"\ndoi: \"10.3389/fnut.2026.1991064\"\njournal: \"Frontiers in Nutrition\"\nyear: 2026\nstudy_type: \"systematic review and meta-analysis of RCTs\"\nmode: worker-batch\n---\n\n> [!summary] 30 秒掌握\n> 13 項試驗共 386 名過重／肥胖高齡者：低氧運動比常氧運動的短期收縮壓平均低 4.30 mmHg、舒張壓低 3.67 mmHg；但舒張壓異質性高，收縮壓敏感度不穩，沒有證實飲食建議帶來額外效果。（§3–4）\n> - 介入 4–24 週，氧濃度 11.0–16.1%，運動內容與參與者差異大。（表 1）\n> - 收縮壓 MD −4.30（95% CI −7.38 至 −1.23），舒張壓 −3.67（−6.06 至 −1.27）mmHg；各 6 試驗。（§3.4）\n> - 認知 SMD 0.46（0.11 至 0.80），但圖 5 是低氧組前後變化，不能當成清楚的低氧對常氧效果。（§3.4、圖 5）\n> - 體脂、BDNF、CRP 沒有確認效益；飲食建議僅兩試驗，且兩組都接受。（§3–4）\n> 品質 → 見同篇品質評讀；本整理不取代其方法與可信度判斷。\n\n以下是依全文各節展開的 **5 分鐘層**；表格與圖說保留原研究的比較基礎。\n\n## 全文地圖\n\n**要點**：研究先說明低氧運動動機，再交代檢索、納入試驗、合併統計、各結局與限制。\n\n| 區塊 | 內容 |\n| --- | --- |\n| p.1 摘要與首頁 | 研究問題、主要結果、期刊與 DOI。 |\n| p.2 §1 | 高齡血壓、認知及運動負荷的背景；先前低氧研究有分歧。 |\n| pp.2–4 §2 | 四資料庫搜尋、BMI／年齡條件、RoB、資料抽取及 random-effects。 |\n| pp.4–6 §3、表 1／圖 3–5 | 13 項試驗、運動協定、血壓組間效果及其他指標。 |\n| pp.6–10 §4–5 | 可能機轉、飲食探索、異質性、安全外推及作者結論。 |\n| pp.11–12 | 資助、利益揭露、補充檔與參考文獻。 |\n\n## 研究問題與方法\n\n**要點**：問題是「在已運動的高齡過重者身上，低氧是否比常氧再多帶來效果」，不是運動對不運動。（§1–2）\n\n- 納入平均年齡至少 60 歲、BMI 至少 25 kg/m² 的 RCT；低氧運動 195 人、常氧運動 191 人，合計 386 人。（§2.2、§3.1）\n- 13 項試驗持續 4–24 週，氧濃度 11.0–16.1%；活動含騎車、阻力、平衡與多模式訓練，部分有間歇低氧／高氧。（表 1）\n- 作者以 random-effects 合併平均差 MD 或標準化差 SMD，報 95% CI 與 I²；某些缺少變化量 SD 的研究用前後相關係數 r=0.5 推算。（§2.6）\n- 兩項試驗把飲食建議同時給低氧與常氧組；作者僅以研究層級「有／無飲食建議」探索分組。（§2.4、表 1、§4）\n\n## 主要發現\n\n**要點**：血壓有短期組間差，認知等其他圖示是低氧組前後；不能混用兩種比較。（§3.3–3.4、圖 4–5）\n\n| 結局與比較 | 估計 | 怎麼讀 |\n| --- | --- | --- |\n| 收縮壓，低氧 vs 常氧 | 6 試驗；MD ==−4.30 mmHg==，95% CI −7.38 至 −1.23；I²=0%，p=0.006 | 差異不大；刪除最大效應研究後，部分分析 CI 跨零。（§3.3–3.4） |\n| 舒張壓，低氧 vs 常氧 | 6 試驗；MD ==−3.67 mmHg==，−6.06 至 −1.27；I²=74%，p=0.003 | 試驗間差異大，個體效果不應照搬合併平均。（§3.4） |\n| 低於 14% 氧濃度分組 | SBP −5.84（−9.94 至 −1.75）、DBP −8.21（−11.58 至 −4.85）mmHg | 14% 閾值事後選定，不能作為處方分界。（§3.4、§4） |\n| 認知，低氧組前後 | 4 試驗；SMD 0.46（0.11 至 0.80），I²=0% | 圖 5 標為低氧組前後，不能宣稱低氧優於常氧。（§3.4、圖 5） |\n| 體脂、BDNF、CRP | SMD −0.47、−0.02、0.15；各 CI 跨零 | 沒有確認改善；同為低氧組前後圖。（§3.4、圖 5） |\n| 有飲食建議的兩試驗分組 | SBP −6.58（−12.19 至 −0.97）、DBP −7.85（−14.28 至 −1.42）mmHg | 飲食建議不是獨立隨機介入，不能估附加效益。（§3.3、§4） |\n\n## 重要圖表重述\n\n**要點**：表 1 呈現各研究背景差異；圖 4 才是血壓低氧對常氧；圖 5 是低氧組前後。（pp.5–9）\n\n- 圖 1：篩選流程；主文未逐項列出所有排除全文及原因。（p.3）\n- 圖 2：底層試驗 RoB，62.6% 評分為不明，分配隱藏和認知評估者盲法特別不足。（p.4）\n- 表 1：平均年齡約 63–83 歲，不同疾病、氧濃度、運動種類、頻率與飲食建議狀態。（pp.5–6）\n- 圖 3：依飲食建議有無分組的探索性血壓效果；不能當飲食交互作用證據。（p.7）\n- 圖 4：血壓的低氧與常氧組間森林圖。（p.8）\n- 圖 5：認知、體脂、BDNF、CRP 為低氧組介入前後森林圖；比較基礎與圖 4 不同。（p.9）\n\n## 臨床意義與限制\n\n**要點**：此研究支持繼續研究低氧運動，不提供營養師可直接採用的低氧或飲食處方。（§4–5）\n\n- 短期血壓均數差不是已證實減少中風或心血管事件；研究對衰弱或嚴重心肺疾病者的可外推性有限。（§4、§4.1）\n- 多數試驗的偏差風險資訊不足；SBP 對移除單一研究敏感，DBP I²=74%。每結局僅 2–6 項研究，Egger 無顯著不能排除發表偏差。（§3.2–3.5）\n- 原文所述低氧運動的不適包括頭暈、面罩不適及暫時血壓波動；低氧訓練需專業監督，不能由合併估計推出居家方案。（§4）\n- 兩項給飲食建議的試驗沒有直接測試飲食加成，沒有飲食內容與劑量的可複製比較。（§2.4、§4）\n\n## 與既有認知的對照\n\n**要點**：同篇已完成的品質評讀進一步核對組間／組內與 GRADE；在本輪 output 依 DOI 搜尋，未找到另一份更早的同 DOI 筆記。\n\n- 本整理保留全部結果的比較基礎；可信度與方法缺口見同篇評讀 `review-fnut1991064-20261202.md`。未以其他主題筆記推導新療效。\n\n## 概念與名詞\n\n**要點**：MD 是同單位的平均差，SMD 是不同量表的標準化差，I² 描述研究結果的統計異質性。（§2.6）\n\n- **常氧對照**：兩組都運動，估計的是低氧環境的附加差異，不是運動總效益。\n- **組內前後**：同一組開始與結束的差，可能同時受時間、活動或其他因素影響；不能替代組間對照。\n- **研究層級分組**：以試驗特徵分組，沒有在同一試驗內隨機分派飲食，容易混入研究間其他差異。\n\n## 自我測驗\n\n> [!question]- Q1：為何 −4.30 mmHg 不能解釋成「運動比不運動多降 4.30」？\n> 因為比較組也做常氧運動；這是低氧相對常氧的短期組間平均差。（§3.4、§4）\n\n> [!question]- Q2：看到認知 SMD 0.46，能說低氧比常氧運動改善認知嗎？\n> 不能直接說。圖 5 標明低氧組前後，而非清楚的兩組差；評估者盲法資訊也不足。（§3.2、§3.4、圖 5）\n\n> [!question]- Q3：兩項有飲食建議的試驗血壓差較大，為何不能證明飲食加成？\n> 飲食同時給兩組，且只有研究層級探索性分組；無法分離飲食與其他試驗差異。（§2.4、§3.3、§4）\n\n> [!question]- Q4：為何不把 14% 氧濃度當作臨床安全或有效門檻？\n> 作者在看到研究資料後選此閾值；低氧方案、族群與監測不同，也沒有前瞻性門檻試驗。（§3.4、§4）\n\n## Reference\n\n- Xu L, Zhou J, Zhao L, Zhang L. *Frontiers in Nutrition* 2026;13:1991064. [DOI](https://doi.org/10.3389/fnut.2026.1991064)。本輪身份匹配、CC BY、完整 12 頁 PDF；SHA-256 `0677b26cb34ee0a02103b638dcf75123ad277480bbf592968548ef2aff039561`。",
+      "cards": [
+        {
+          "title": "高齡過重者低氧運動與飲食建議",
+          "question": "−4.30 mmHg 為何不是運動對不運動的效果？",
+          "answer": "比較組也做常氧運動；−4.30 mmHg 是低氧相對常氧的短期收縮壓組間差。（§3.4、§4）",
+          "tags": [
+            "older-adults",
+            "exercise",
+            "blood-pressure"
+          ]
+        },
+        {
+          "title": "高齡過重者低氧運動與飲食建議",
+          "question": "認知 SMD 0.46 可證明低氧優於常氧嗎？",
+          "answer": "不能直接說；圖 5 標示低氧組介入前後，組間效果未清楚呈現。（§3.4、圖 5）",
+          "tags": [
+            "older-adults",
+            "exercise",
+            "blood-pressure"
+          ]
+        },
+        {
+          "title": "高齡過重者低氧運動與飲食建議",
+          "question": "兩項有飲食建議的試驗能證明飲食加成嗎？",
+          "answer": "不能。飲食同時給兩組，且只有研究層級探索性分組，無法分離飲食的獨立效果。（§2.4、§4）",
+          "tags": [
+            "older-adults",
+            "exercise",
+            "blood-pressure"
+          ]
+        },
+        {
+          "title": "高齡過重者低氧運動與飲食建議",
+          "question": "14% 氧濃度可以當處方門檻嗎？",
+          "answer": "不能。此閾值由資料事後選出；試驗方案與族群不同，也沒有前瞻門檻驗證。（§3.4、§4）",
+          "tags": [
+            "older-adults",
+            "exercise",
+            "blood-pressure"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-02T14:24:44.659Z"
     }
   ]
 }
