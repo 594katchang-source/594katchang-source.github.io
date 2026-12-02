@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T04:00:43.011Z",
+  "generatedAt": "2026-12-02T04:04:17.578Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -121715,6 +121715,71 @@
       "content": "---\ntags: [research/review, nutrition/oncology, implementation]\ncitekey: \"Velarsan2026AyurvedicDiet\"\ndoi: \"10.1016/j.jaim.2026.101445\"\njournal: Journal of Ayurveda and Integrative Medicine\nyear: 2026\nstudy_type: single-centre prospective observational feasibility sub-study\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計／n**：印度單中心前瞻觀察性子研究，33 位不同癌別、分期及治療狀態的成人，無隨機分派或同期對照；追蹤約 1–6 個月，未預先定義正式可行性終點。（§2.2、§3.4、§4.1）\n> **主要判讀**：可證明營養師與 Ayurveda 醫師能共同設計兼顧計算營養目標與文化飲食方式的餐單；不能由建議餐單的營養計算或 PG-SGA 前後差證明這套照護改善實際攝取、癌症結果或存活。（§3.3、§4.3、§4.5、§5）\n> **確定性**：對因果療效無可估比較效果，不能給出有效的介入 GRADE 或 MCID 判定；描述性可行性仍受樣本小、選擇及追蹤偏差限制。（§2.2、§3.4、§5）\n\n## Summary\n\n研究比較 24 小時回憶的基線飲食、兩份只供分析的理論餐單，以及實際推薦的整合餐單。基線回憶的平均能量為 879 ± 329 kcal／日；整合餐單的**計算目標**為約 1418 ± 148 kcal／日。兩個數字不是相同條件下實際攝取的前後比較。33 人中 17 人自述能大幅落實建議、6 人部分落實、10 人少量落實。（§3.3、§4.3、§4.5；Fig. 3、Fig. 6）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：這篇示範如何把癌症營養目標與印度傳統飲食偏好、食物形式和耐受度合成一份餐單，但還不能證明這種做法改善病人的健康結果。（§3.3、§6）\n> - **為什麼做**：作者認為單看營養量可能難照顧食慾與腸胃耐受，因此試作跨專業餐單流程。（§1、§5）\n> - **怎麼做**：33 位癌症成人先作 24 小時回憶、PG-SGA、上臂圍及 11 題 agni 問卷；營養師與 Ayurveda 醫師設計、審核整合餐單並衛教。標準與 Ayurveda 單獨餐單只是研究中的理論比較，病人沒有被分派去吃。（§2.2、§3.1–3.4）\n> - **主要數字**：基線回憶能量 879 ± 329 kcal／日；整合餐單計算能量 1417.6 ± 147.8 kcal／日，蛋白質熱量比例 14.7 ± 1.8%；PG-SGA 平均 4.5 降至 3.3，MUAC 22.34 至 22.56 cm 未顯著改善。（§4.3、§4.5；Fig. 3、Fig. 5）\n> - **所以呢**：流程可作食物形式與營養充足性的協作範例；這些前後數字無法排除同期癌症治療、Ayurveda 藥物、自然變化和追蹤選擇偏差。（§2.2、§3.5、§5）\n\n## 全文地圖\n\n| 位置 | 一句重點 |\n| --- | --- |\n| Abstract | 33 人的流程可行性與描述性前後資料。 |\n| §1 Introduction | 提出 ESPEN 營養量與文化、食物形式和耐受度整合的問題。 |\n| §2.1–2.2 | 倫理登錄、單中心觀察子研究、收案條件與同期癌症／Ayurveda 治療。 |\n| §3.1–3.5 | agni 問卷、PG-SGA／MUAC／EORTC、四種餐單、追蹤與共同介入。 |\n| §4.1／Table 1 | 33 人癌別、分期、治療狀態與飲食背景。 |\n| §4.2／Fig. 2 | agni 類別與能量回憶的描述性關係。 |\n| §4.3–4.4／Figs. 3–4／Table 2 | 基線回憶和三種設計餐單的計算營養與食物組合。 |\n| §4.5／Figs. 5–6 | PG-SGA、MUAC、生活品質與建議落實程度。 |\n| §5 Discussion | 作者承認異質族群、共同治療、主觀 agni 及未能分離照護效果。 |\n| §6 Conclusions | 能建立跨框架餐單流程；療效與可擴大性仍需控制研究。 |\n\n## Paper Details — Methods\n\n成人 18–80 歲、不限癌別與分期，2023-07 至 2025-01 在班加羅爾 I-AIM 中心收案；一部分仍接受化療、放療或手術，另有 Ayurveda 藥物／療法，均非隨機分配。基線餐食由單次 24 小時回憶估算，DietCal／印度食物成分表分析；另外製作 Ayurveda 導向與 ESPEN 導向的**理論**餐單，最後將營養目標和個人食物形式合為向病人推薦的整合餐單。追蹤依可及性為約 1–6 個月，使用最後一次可得值作前後分析；沒有正式樣本數計算、預先定義的招募／留存／接受度指標或對照組。（§2.2、§3.3–3.5）\n\n## Critical Appraisal\n\n| 面向 | 判斷 | 來源 |\n| --- | --- | --- |\n| 研究目的 | 能初步檢查跨專業設計餐單的流程；無對照不能估計增量療效。 | §2.2、§3.4 |\n| 選擇與外推 | 需同意接受 Ayurveda 照護，33 人含多癌別／分期；10/33 為 Ayurveda-only，不能代表一般台灣腫瘤營養門診。 | §2.2、Table 1 |\n| 比較量測 | 879 kcal 是單日回憶；1418 kcal 是推薦餐單的軟體計算，非實際吃進去。把兩者稱為攝取增加會混淆估計對象。 | §3.3、§4.3、Fig. 3 |\n| 共介入 | 癌症治療、Ayurveda 藥物及療法和營養衛教並行，未標準化或分離；PG-SGA 改變不能歸因餐單。 | §2.2、§3.5、§5 |\n| 統計 | PG-SGA 同一批病人的前後值，Fig. 5 說明標示 unpaired two-tailed t-test；配對資料採未配對檢定的理由未交代。多終點與追蹤時間差異亦影響解讀。 | §3.4、§4.5、Fig. 5 |\n| 落實與流失 | 17/33 大幅、6/33 部分、10/33 少量落實；未事先設定正式接受度／留存指標，最後可得追蹤時間不同。 | §3.4、§4.5、Fig. 6 |\n| 數字一致性 | §4.5 報體重增加 49%（n=17）、不變 21%（n=7）、下降 30%；17+7 已 24，若餘數為 10 則共 34，與 n=33 不合。需作者釐清，不能自行修正。 | §4.5、Table 1 |\n| 客觀結果 | MUAC 22.34 至 22.56 cm 未顯著變化；EORTC 的 S1 有變化而 S2、S3 無顯著變化，未證明整體生活品質改善。 | §4.5、Fig. 5、Supplementary Fig. S3 |\n\n**臨床重要性／GRADE**：沒有對照效果和預先設定的臨床重要差異，不能從 PG-SGA 的 p=0.0097 或計算餐單能量推導臨床療效確定性。倫理核准號 TDU/IEC/14/2023/PR53、登錄 CTRI/2023/07/055657 見 §2.1；本輪未獨立比對登錄內容。作者在 §5 自承未能隔離共同治療和 agni 的生物學意義。\n\n## Key Findings\n\n| 項目 | 原文數值 | 可支持的意思 |\n| --- | --- | --- |\n| 族群 | n=33；女性 19/33；第 IV 期 14/33；Ayurveda-only 10/33 | 高度異質、照護途徑不同。（Table 1） |\n| 基線 agni | weak 17、irregular 13、sharp 3、optimal 0 | 問卷分類分布，非客觀消化能力生物標記。（§4.2） |\n| 基線回憶 vs 整合餐單 | 879 ± 329 vs 1417.6 ± 147.8 kcal／日 | 後者是建議餐單的計算值，不能稱實際攝取增加 67.8%。（§4.3） |\n| 餐單蛋白質 | 基線熱量 10.4 ± 3.26%；整合餐單 14.7 ± 1.80% | 計算設計比例；無實際蛋白質攝取驗證。（§4.3） |\n| PG-SGA／MUAC | 4.5 → 3.3；22.34 → 22.56 cm | 前者前後差不能歸因，後者無顯著改善。（§4.5） |\n| 建議落實 | 大幅 17、部分 6、少量 10 | 症狀及備餐困難仍是實施障礙。（§4.5） |\n\n## Clinical Application\n\n可借鏡的是在癌症營養評估後，由營養師與病人共同調整食物形式、份量、進食頻率及症狀耐受，並用既有營養標準核對熱量與蛋白質目標。本文不能支持特定香料、Ayurveda 藥物或食物組合具有抗癌療效；也不能取代常規腫瘤治療。若要移植到台灣，應另測量實際攝取、可接受性、安全性、體重／肌肉量及症狀，使用對照與一致追蹤時間，先處理癌種和共同治療差異。（§3.3–3.5、§5–6）\n\n## Source\n\nVelarsan S 等，*Journal of Ayurveda and Integrative Medicine*. 2026。[DOI: 10.1016/j.jaim.2026.101445](https://doi.org/10.1016/j.jaim.2026.101445)。依 DOI／題名匹配的 PMC 完整 HTML 主文；公開稿不含全文副本。",
       "cards": [],
       "completedAt": "2026-12-02T03:59:22.043Z"
+    },
+    {
+      "id": "doi:10.1016/j.jaim.2026.101445:digest",
+      "paperId": "doi:10.1016/j.jaim.2026.101445",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "An observational feasibility study on combining Ayurvedic dietary knowledge and modern nutrition to personalise diets for cancer patients.",
+      "authors": "Sonia Velarsan, Shaily Agarwal, N Bhargavi, Prasan Shankar, Megha",
+      "journal": "Journal of Ayurveda and Integrative Medicine",
+      "year": "2026",
+      "doi": "10.1016/j.jaim.2026.101445",
+      "abstract": "The European Society for Clinical Nutrition and Metabolism (ESPEN) guidelines provide quantitative nutrient intake targets for cancer patients. These however, do not fully account for inter-individual variability in digestion. Conversely, Ayurveda offers a robust, qualitative framework for assessing digestive capacity and personalizing food selection, yet it operates independently of modern nutrient-based metrics. Integrating these two systems addresses their respective limitations, but no established methodology currently exists for integration. This study was designed to explore the feasibility of combining ESPEN nutrient guidelines with Ayurveda-informed dietary principles for cancer patients. Consenting adult patients with any cancer type or stage were recruited. At baseline, digestive strength, dietary intake, and Patient-Generated Subjective Global Assessment (PG-SGA) scores were recorded. Treatment included diet counselling and an integrated meal plan where nutrient targets came from ESPEN and personalisation from Ayurveda. Follow-ups occurred between 4 weeks and 6 months. Additionally, two theoretical meal plans were constructed as comparators: Ayurveda-informed and a standard ESPEN-based meal plan. Data from 33 patients indicated that 52% had weak digestive strength. Baseline energy intake was ∼50% below target at 879 ± 329 kcal/day. Ayurveda-informed meal plans increased energy but were protein-insufficient; an aspect addressed in the standard plan. The integrated meal plan improved dietary quantity (1417 ± 145 kcal/day), quality, and meal frequency. Three patients achieved optimal digestive strength. Average PG-SGA score decreased on follow-up. Integrating ESPEN nutrient recommendations with Ayurveda-informed dietary principles is feasible. Assessment of digestive strength may be considered for personalizing diet therapy. CTRI/2023/07/055657.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13817769/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43068634/",
+      "category": "recommended",
+      "tags": [
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "癌症整合飲食照護可行性研究全文內容整理",
+      "content": "---\ntags: [research/digest, nutrition/oncology]\ncitekey: \"Velarsan2026AyurvedicDiet\"\ndoi: \"10.1016/j.jaim.2026.101445\"\njournal: Journal of Ayurveda and Integrative Medicine\nyear: 2026\nstudy_type: single-centre prospective observational feasibility sub-study\nmode: worker-batch\n---\n\n> [!summary] 30 秒掌握\n> 33 位印度癌症病人的研究示範了營養師和 Ayurveda 醫師如何共同設計符合營養目標與個人食物耐受的餐單；研究沒有證明此作法能改善癌症或營養結果。（§2–6）\n> - 基線單日回憶平均 879 ± 329 kcal；推薦的整合餐單計算為 1417.6 ± 147.8 kcal／日，後者不是實際吃進去的量。（§3.3、§4.3）\n> - 33 人中 17 人大幅、6 人部分、10 人少量落實建議；食慾、噁心、口腔黏膜炎及備餐困難是阻力。（§4.5、Fig. 6）\n> - PG-SGA 平均 4.5 → 3.3，但無對照且有同期癌症／Ayurveda 治療，不能歸因餐單。（§3.5、§4.5、§5）\n> - 品質判斷見同 DOI 品質評讀；本文主要提供流程示範。（§6）\n\n以下為 **5 分鐘層** 各節要點，再看完整說明與測驗。\n\n## 研究問題／背景\n\n**要點**：作者想把癌症營養量的標準與印度傳統飲食對食物形式、偏好及耐受的考量合在同一個餐單設計流程。\n\nESPEN 的能量與蛋白質目標提供計算基準；作者認為病人的食慾、腸胃症狀及文化做法還需要個別調整。研究問的是能否建立這種協作方法，未預先設定嚴格的療效或正式可行性終點。（§1、§3.4）\n\n## 方法\n\n**要點**：單中心 33 人前瞻觀察；兩份餐單是紙上比較，只有整合餐單被推薦給病人。\n\n- 2023-07 至 2025-01 收納 18–80 歲、不同癌別／分期成人。部分人同時接受常規癌症治療，亦接受不同 Ayurveda 藥物和療法。（§2.2、§3.5）\n- 基線用 24 小時回憶與 DietCal 估營養、11 題 agni 問卷、PG-SGA、上臂圍 MUAC、EORTC QLQ-C30。營養師與醫師先各設 Ayurveda 與 ESPEN 導向理論餐單，再合成考量營養量與食物形式的實際推薦餐單。（§3.1–3.3）\n- 追蹤依可及性約 1–6 個月；多人有不同追蹤次數，分析取最後可得值。未預先定義招募率、留存率、接受度或結構化依從性終點。（§3.4）\n\n## 主要發現\n\n**要點**：餐單計算可增加建議營養量，實際攝取、身體組成與臨床獲益仍未確立。\n\n| 問題 | 本文數字 | 正確解讀 |\n| --- | --- | --- |\n| 族群 | n=33；第 IV 期 14/33；Ayurveda-only 10/33 | 高度異質，照護路徑非研究分派。（Table 1） |\n| agni 基線 | weak 17、irregular 13、sharp 3、optimal 0 | 問卷與醫師確認的類別；不是客觀消化功能量測。（§4.2） |\n| 能量 | 基線回憶 879 ± 329；Ayurveda 理論餐單 1036 ± 196；標準理論餐單 1374.3 ± 127.6；整合餐單 1417.6 ± 147.8 kcal／日 | 後三項都是設計的餐單；不能把 67.8% 計算差當成實際能量攝取增幅。（§4.3、Fig. 3） |\n| 蛋白質熱量比例 | 基線 10.4 ± 3.26%；Ayurveda 理論 11.7 ± 2.08%；標準 14.4 ± 1.25%；整合 14.7 ± 1.80% | 建議餐單的成分改善，病人的實際消耗量未直接核對。（§4.3） |\n| 營養與功能 | PG-SGA 平均 4.5 → 3.3；MUAC 22.34 → 22.56 cm（無顯著改善） | PG-SGA 是無對照前後差，不能歸因餐單；上臂圍沒有顯著改變。（§4.5、Fig. 5） |\n| 實施 | 大幅 17、部分 6、少量 10 | 近半數未能大幅落實，症狀與備餐支持是關鍵。（§4.5、Fig. 6） |\n\n## 食物選擇與症狀耐受\n\n**要點**：這套流程的可取處是同時檢查營養充足、食物形式、個人耐受與實際備餐條件；各傳統概念未獲本研究的獨立療效驗證。\n\nTable 2 描述由精製穀物、有限豆類與水果，轉向較多全穀、豆類、季節蔬果、不同蛋白質來源與醫療營養補充品的建議。對食慾差、腹脹或難以吃固體食物者，餐單調整料理形式及份量；整合餐單並非單靠 Ayurveda 食物分類，仍由 ESPEN 類的營養量校核。研究沒有隨機比較不同香料、湯品或補充品的效果。（§3.3、§4.4、Table 2）\n\n## 重要圖表重述\n\n**要點**：圖表分別展示餐單製作流程、計算營養差、觀察性前後量測和落實程度。\n\n- Fig. 1：基線評估後由兩種理論餐單合成整合餐單的流程。\n- Fig. 2：agni 類別與基線單日能量回憶的描述關係；追蹤時相關不再明顯。\n- Fig. 3–4：四種餐單的能量、三大營養素比例、食物品質和用餐頻率；三種設計餐單不是病人分組。（§4.3）\n- Fig. 5：PG-SGA 前後、MUAC 和部分生活品質量測；EORTC S1 有顯著變化，S2/S3 無顯著變化。（§4.5）\n- Fig. 6：建議落實程度 17/6/10 人。（§4.5）\n\n## 臨床意義／怎麼用\n\n**要點**：能借鏡營養師與病人共同調整可吃的食物形式和份量，仍應以常規癌症營養與安全照護為核心。\n\n評估攝取不足、食慾及腸胃症狀，制定能量與蛋白質目標，再依個人文化與口感作可執行的餐單；追蹤時直接量測實際攝取與營養狀態。這篇不能支持 Ayurveda 藥物、香料或特定食物的抗癌效果，亦不能取代常規癌症治療。若要驗證效益，未來研究需要明確可行性終點、一致追蹤、對照組及共同治療紀錄。（§3.3–3.5、§5–6）\n\n## 與既有認知的對照\n\n**要點**：本輪沒有可核對的 vault_search 結果，未聲稱已更新既有筆記；本篇與同 DOI 品質評讀共用來源，但此處聚焦內容與流程。\n\n## 概念／名詞整理\n\n**要點**：區分餐單設計量、實際攝取量及健康結果，是閱讀這篇最重要的三個層次。\n\n- **Pre-study MP**：病人的單次 24 小時飲食回憶。（§3.3）\n- **Ayurveda-informed／Standard MP**：供分析的兩種理論餐單，未提供病人。（§3.3）\n- **Integrative MP**：實際向病人推薦的整合餐單；表列營養量仍是軟體計算值。（§3.3、§4.3）\n- **PG-SGA**：癌症營養風險與症狀等評估工具；前後變化不能單靠本設計歸因。（§3.2、§4.5）\n- **Agni**：研究中的傳統「消化強度」分類，透過主觀問卷與醫師確認；作者承認缺客觀生物學對照。（§3.1、§5）\n\n## 自我測驗\n\n> [!question]- Q1：1417.6 kcal／日能說成病人追蹤時實際吃進去的平均熱量嗎？\n> 不能。這是整合餐單的 DietCal 計算值；879 kcal／日才是基線單日回憶。兩者測量對象不同。（§3.3、§4.3）\n\n> [!question]- Q2：PG-SGA 4.5 降至 3.3，為何仍不能歸因整合餐單？\n> 無對照、追蹤時間不一，且癌症治療、Ayurveda 藥物／療法與營養衛教同時存在。（§2.2、§3.5、§5）\n\n> [!question]- Q3：研究中的兩種理論餐單與整合餐單有什麼差別？\n> Ayurveda 與標準 ESPEN 餐單只供比較；整合餐單由兩方協作後實際推薦給病人。研究沒有把病人隨機分派到三組。（§3.3）\n\n> [!question]- Q4：若要驗證這種服務在另一家癌症中心的效果，最先要補什麼？\n> 預先定義可行性與臨床結果、直接量測實際攝取、統一追蹤、記錄共同治療，並設適當對照。（§3.4、§5–6）\n\n## Reference\n\nVelarsan S 等，*Journal of Ayurveda and Integrative Medicine*. 2026。[DOI: 10.1016/j.jaim.2026.101445](https://doi.org/10.1016/j.jaim.2026.101445)。依身份匹配的 PMC 完整 HTML 主文重述；公開稿不含全文副本。",
+      "cards": [
+        {
+          "title": "癌症整合餐單研究",
+          "question": "整合餐單 1417.6 kcal／日可視為病人追蹤時實際攝取嗎？",
+          "answer": "不行。它是 DietCal 計算的建議餐單；879 kcal／日是基線單日回憶，測量對象不同。（§3.3、§4.3）",
+          "tags": [
+            "oncology",
+            "nutrition",
+            "feasibility"
+          ]
+        },
+        {
+          "title": "癌症整合餐單研究",
+          "question": "PG-SGA 由 4.5 降至 3.3，為何不能歸因整合餐單？",
+          "answer": "沒有對照，追蹤時間不一，常規癌症治療、Ayurveda 藥物／療法及營養衛教同時存在。（§2.2、§3.5、§5）",
+          "tags": [
+            "oncology",
+            "nutrition",
+            "confounding"
+          ]
+        },
+        {
+          "title": "癌症整合餐單研究",
+          "question": "Ayurveda 和標準 ESPEN 餐單在本研究是否真的分別提供給兩組病人？",
+          "answer": "沒有。兩份都是理論比較；只有結合後的整合餐單被推薦，病人沒有隨機分組。（§3.3）",
+          "tags": [
+            "oncology",
+            "nutrition",
+            "study-design"
+          ]
+        },
+        {
+          "title": "癌症整合餐單研究",
+          "question": "33 人中有多少人能大幅落實餐單？其餘人的障礙提示什麼？",
+          "answer": "17/33 大幅落實，6 人部分、10 人少量；食慾、噁心、黏膜炎與備餐困難顯示需要症狀處理及實際生活支持。（§4.5、Fig. 6）",
+          "tags": [
+            "oncology",
+            "nutrition",
+            "implementation"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-02T04:03:01.346Z"
     }
   ]
 }
