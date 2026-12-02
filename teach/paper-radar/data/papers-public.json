@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T05:08:24.552Z",
+  "generatedAt": "2026-12-02T05:12:06.723Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -121903,6 +121903,73 @@
       "content": "---\ntags: [research/review, nutrition/oncology, omega-3]\ncitekey: \"Hu2026LungCancerOmega3\"\ndoi: \"10.3389/fnut.2026.1892656\"\njournal: Frontiers in Nutrition\nyear: 2026\nstudy_type: exploratory systematic review and network meta-analysis\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計／樣本**：12 份報告、11 項獨立研究、728 人；7 項 RCT 用於主要網絡分析，4 項非隨機比較研究僅作補充。PROSPERO CRD420251171789。（§2、§3.1）\n> **主要判讀**：沒有任何 n-3 PUFA 方案在主要網絡分析中明確改善體重變化；部分 EPA 方案的 TNF-α、CRP 較低，不能據此選出最佳營養劑量或推論抗癌效益。（§3.4–3.6、§4–5）\n> **確定性**：體重比較均為 GRADE 極低；發炎指標的特定比較可達中／高，但網絡稀疏、沒有活性方案彼此的直接比較。（§3.3、§3.9／Table 2）\n\n## Summary\n\n本文把肺癌病人的口服 EPA／DHA 補充分成每日總量與比例不同的節點，以隨機試驗為主要網絡。六項 RCT 的體重變化分析中，五種活性方案相對對照的 95% 信賴區間都跨 0。少數 EPA 方案的 TNF-α 與 CRP 有下降訊號，但沒有 IL-6 的明確差異。各節點多由一項試驗支撐，口服營養配方還帶有額外熱量和蛋白質，無法把 EPA／DHA 的獨立作用分清楚。（§2.7–2.9、§3.3–3.9）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：現有證據不足以說肺癌病人補某個 EPA／DHA 配方會穩定增重，也不足以指定最佳劑量。（§3.4、§5）\n> - **為什麼做**：過去常把魚油混成一類，作者想比較不同總量與 EPA／DHA 組成。（§1）\n> - **怎麼做**：八個資料庫搜尋至 2025-11-05、2026-03-25 補搜；11 項研究、728 人，主要分析限 RCT。（§2.1、§3.1）\n> - **主要數字**：六項 RCT 的體重比較都不顯著；中劑量 EPA 優勢配方的 TNF-α SMD −2.55（95% CI −3.03 至 −2.07），CRP SMD −1.57（−2.03 至 −1.10）；中劑量純 EPA 的 CRP SMD −1.00（−1.55 至 −0.45）。這些是少數研究和稀疏網絡的生物指標結果。（§3.4、§3.6）\n> - **所以呢**：不把發炎數值變化當成體重、營養狀態、存活或抗癌效果；依現行營養照護需求與病人狀態處理，別由網絡排名選配方。（§4–5）\n\n## 全文地圖\n\n| 位置 | 一句重點 |\n| --- | --- |\n| Abstract／§1 | 提出不同 EPA／DHA 量及組成對肺癌營養、發炎結果的比較。 |\n| §2.1–2.5 | 八庫搜尋、納排、雙人篩選萃取與 RoB 2／ROBINS-I。 |\n| §2.6–2.8 | 體重變化／MUAC／炎症指標／全因退出的定義、事後劑量分組及隨機效應網絡。 |\n| §2.9–2.11 | 遞移性、對照類型與探索性亞組限制。 |\n| §3.1／Fig. 2／Table 1 | 12 份報告、11 項研究、728 人；RCT 與非隨機研究分開。 |\n| §3.2–3.3／Figs. 3–5 | 偏差風險與星狀稀疏網絡，無活性方案直接互比。 |\n| §3.4–3.5／Figs. 6–8 | 主要體重比較皆不顯著；MUAC 單研究訊號脆弱。 |\n| §3.6–3.8 | TNF-α、CRP 部分下降；IL-6／全因退出無明確差異。 |\n| §3.9／Table 2 | 體重證據極低，炎症結果依比較為不同確定性。 |\n| §4–5 | 網絡與配方異質、劑量分類探索性；無最佳方案結論。 |\n\n## Paper Details — Methods\n\n納入 18 歲以上肺癌成人的口服 n-3 PUFA／含 n-3 的營養配方，對照是安慰劑油、等熱量營養品或常規照護；排除靜脈給予、EPA／DHA 量不清及不可拆分的多模態介入。體重用基線變化的平均差；MUAC 用介入後值；TNF-α、IL-6、CRP 因檢驗不同採標準化平均差；全因退出另用風險比，不能視為安全性指標。隨機效應頻率派網絡及 REML 異質性；劑量分組是在找出研究後才設定，取自心衰竭研究，未在登錄方案預先指定，也未獲肺癌臨床驗證。（§2.1–2.8）\n\n## Critical Appraisal\n\n| 面向 | 判斷 | 來源 |\n| --- | --- | --- |\n| 搜尋與登錄 | 八庫、無語言限制、補搜與登錄追查；劑量分類並非 PROSPERO 預先設定。 | §2.1、§2.7 |\n| 偏差風險 | RCT 常有偏離介入、選擇報告疑慮；兩項有高風險缺失資料。非隨機研究另以 ROBINS-I 評。 | §2.5、§3.2 |\n| 網絡可信度 | 星狀網絡，活性方案無直接對頭比較、無閉環可檢查不一致；許多節點單研究。 | §2.9、§3.3 |\n| 遞移性 | 單純魚油對安慰劑油，含 EPA/DHA 的完整營養配方對等熱量配方；對照類型與配方緊密綁定。 | §2.9–2.10、§4 |\n| 體重估計 | 六項 RCT、五種活性方案的主要網絡 CI 都跨 0，GRADE 皆極低。 | §3.4、§3.9 |\n| 亞組過度解讀 | 短期、化療及完整配方的顯著純 EPA 訊號來自同一試驗，無交互作用檢定。 | §3.4.1、§4 |\n| MUAC | 高劑量 EPA 優勢方案的 MD 2.89 cm 來自單試驗，且臂別第 5 週數據是作者重建，證據極低。 | §3.5、§3.9 |\n| 安全性／臨床終點 | 全因退出不能替代不良事件；沒有腫瘤反應、無惡化存活、總存活結果。 | §2.6、§3.7、§4 |\n| 利益關係 | 一位作者受僱農業科技公司；本文另揭露多項研究經費，應維持透明解讀。 | Conflict of interest、Funding |\n\n**GRADE 與臨床重要性**：體重所有比較極低，故不能給出最佳劑量／臨床重要增重的可信結論。TNF-α 中劑量 EPA 優勢方案作者評高，兩個 CRP 比較評中，但生物指標改善不等於病人重要結局，且網絡稀疏。（§3.9／Table 2、§4）\n\n## Key Findings\n\n| 結局 | 來源數字 | 解讀 |\n| --- | --- | --- |\n| 研究規模 | 11 項獨立研究、728 人；主要網絡 7 項 RCT | 12 份報告有重複研究，不應當成 12 項獨立試驗。（§3.1） |\n| 體重變化 | 五活性方案 MD 0.20 至 2.61 kg；各 95% CI 均跨 0 | 無一致增重，全部極低確定性。（§3.4、§3.9） |\n| MUAC | 高劑量 EPA 優勢 MD 2.89 cm（0.68–5.10）；中劑量 MD 0.34 cm（−0.74–1.42） | 前者單試驗、重建數據、極低確定性。（§3.5） |\n| TNF-α | 中劑量 EPA 優勢 SMD −2.55（−3.03 至 −2.07） | 生物指標下降，不能推論增重或抗癌。（§3.6） |\n| CRP | 中劑量 EPA 優勢 SMD −1.57；中劑量純 EPA −1.00，CI 均未跨 0 | 少數研究支持部分炎症指標變化，無最佳方案證據。（§3.6） |\n| IL-6／全因退出 | 比較均未有明確差異 | 全因退出不是不良事件安全性。（§3.6–3.7） |\n\n## Clinical Application\n\n肺癌營養照護仍應直接評估攝取不足、體重與肌肉量變化、症狀、治療階段和個別風險。這篇不能用網絡 P-score、事後劑量類別或單一炎症指標，替病人指定 EPA／DHA 比例或取代常規抗癌治療；若考慮補充，需另按完整臨床背景、產品總熱量／蛋白質及安全性評估。（§2.7–2.9、§4–5）\n\n## Source\n\nHu X 等，*Frontiers in Nutrition*. 2026;13:1892656。[DOI: 10.3389/fnut.2026.1892656](https://doi.org/10.3389/fnut.2026.1892656)。以首頁題名／DOI／期刊引用匹配的完整 PDF 主文 §1–5 核對；補充資料未在本輪獨立重算，公開稿不含原文全文或 PDF。",
       "cards": [],
       "completedAt": "2026-12-02T05:06:53.874Z"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1892656:digest",
+      "paperId": "doi:10.3389/fnut.2026.1892656",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Comparative effects of different EPA/DHA supplementation regimens on nutritional and inflammatory outcomes in patients with lung cancer: an exploratory systematic review and network meta-analysis.",
+      "authors": "Hu X, Lu C, Tian C, Zheng S, Wang H, Zhao L, Fan L, Chen K, Han X, Dong S, Lu J, Hu Y, Li X, Zhang Y, Li M",
+      "journal": "Frontiers in Nutrition",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.1892656",
+      "abstract": "Lung cancer is often accompanied by malnutrition and systemic inflammation. The effects of ω-3 (n-3) polyunsaturated fatty acids (PUFAs) regimens with different doses and EPA/DHA compositions remain uncertain. This network meta-analysis (NMA) aims to compare the nutritional and inflammatory outcomes of different n-3 PUFA supplementation regimens in patients with lung cancer. This systematic review followed the PRISMA guidance. We searched eight databases, including PubMed, Embase, Cochrane Library, Web of Science, CNKI, CBM, Wanfang, and VIP, with the search cut-off date set as November 5, 2025, and a supplementary search was carried out on March 25, 2026. Supplementation regimens were classified according to total daily n-3 PUFA dose and eicosapentaenoic acid (EPA)/docosahexaenoic acid (DHA) composition. The primary outcomes were change from baseline in body weight and post-intervention mid-upper arm circumference (MUAC). Secondary outcomes were post-intervention TNF-α, IL-6, and C-reactive protein (CRP) levels. All-cause attrition was analyzed separately from adverse events. Primary network meta-analyses were restricted to randomized controlled trials (RCTs), while non-randomized comparative studies were retained as supplementary evidence. Random-effects models were used, and certainty of evidence was assessed using the GRADE approach. Twelve reports from 11 independent studies involving 728 participants were included (seven RCTs and four non-randomized comparative studies). Six RCTs contributed to the analysis of body-weight change; no regimen differed significantly from control. Findings for MUAC were limited and inconsistent. Medium-dose EPA-dominant n-3 PUFA was associated with lower TNF-α levels, while medium-dose EPA-dominant n-3 PUFA and medium-dose pure EPA were associated with lower CRP levels. No significant differences were found for IL-6 or all-cause attrition. Certainty of evidence ranged from very low to high, with very low certainty for body-weight estimates. The available evidence does not show a consistent improvement in body weight or MUAC with n-3 PUFA supplementation. Some EPA-containing regimens were associated with lower TNF-α or CRP levels, but these estimates came from sparse networks with few direct comparisons. The evidence is insufficient to identify an optimal dose or EPA/DHA composition. Larger RCTs directly comparing supplementation regimens are needed. Identifier, CRD420251171789. PROSPERO website: www.crd.york.ac.uk/PROSPERO/home.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1892656/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43104835/",
+      "category": "recommended",
+      "tags": [
+        "design:randomized controlled",
+        "evidence literacy",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "肺癌 EPA／DHA 補充研究全文整理",
+      "content": "---\ntags: [research/digest, nutrition/oncology, omega-3]\ncitekey: \"Hu2026LungCancerOmega3\"\ndoi: \"10.3389/fnut.2026.1892656\"\njournal: Frontiers in Nutrition\nyear: 2026\nstudy_type: exploratory systematic review and network meta-analysis\nmode: worker-batch\n---\n\n> [!summary] 30 秒掌握\n> 肺癌病人補充不同 EPA／DHA 方案的證據，尚無一種在主要網絡分析中顯示穩定增重；少數 EPA 方案可降低 TNF-α 或 CRP，但不足以選出最佳劑量或宣稱抗癌效果。（§3.4–3.6、§5）\n> - 12 份報告代表 11 項獨立研究、728 人；主要分析限 7 項隨機試驗。（§3.1）\n> - 六項 RCT 進入體重分析，五種活性方案相對對照的信賴區間均跨 0，GRADE 均極低。（§3.4、§3.9）\n> - TNF-α 和 CRP 的部分比較下降，IL-6 未有明確差異；生物指標不能替代營養與存活結果。（§3.6、§4）\n> - 所有網絡都沒有兩種活性方案的直接比較，也沒有閉環可檢查不一致。（§3.3）\n\n以下是 **5 分鐘層** 的分節導讀，再看臨床意義與自我測驗。\n\n## 背景與研究問題\n\n**要點**：肺癌及治療常伴隨營養與發炎問題，但各種 EPA／DHA 總量和組成的比較不清楚。研究問口服 n-3 PUFA 補充能否改善體重、上臂圍或炎症指標；網絡分析設定為探索性。（§1）\n\n## 如何找研究和分組\n\n**要點**：八庫搜尋、無語言限制，主要網絡只放隨機試驗；劑量分組是在找到研究後才定義。（§2.1–2.8）\n\n作者搜尋至 2025-11-05，於 2026-03-25 補搜，登錄 PROSPERO CRD420251171789。納入口服魚油或含魚油營養配方，對照可為安慰劑油、等熱量營養品或常規照護。事後把每日總量分為 <2 g、2 至 <2.5 g、2.5 至 <3 g、≥3 g，再依 EPA／DHA 比例分類；分界借自心衰竭文獻，不能當肺癌臨床建議量。總量和比例在資料中高度相關，無法各自分離效果。（§2.1–2.7）\n\n## 主要營養結果\n\n**要點**：沒有可靠證據顯示任何方案能穩定增加體重。（§3.4–3.5）\n\n六項 RCT 的體重變化主要網絡中，五活性方案相對對照的平均差介於 0.20 與 2.61 kg，但每個 95% 信賴區間都跨 0，證據確定性全為極低。短期、化療或完整營養配方亞組出現的純 EPA 顯著數字，實際來自同一項試驗，沒有正式交互作用檢定。三項 RCT 的 MUAC 中，高劑量 EPA 優勢方案 MD 2.89 cm（95% CI 0.68–5.10）來自單一研究及作者重建的臂別數據，GRADE 極低。（§3.4–3.5、§3.9）\n\n## 發炎結果和退出\n\n**要點**：部分 EPA 方案可令血液發炎指標下降，未證明病人比較健康或比較安全。（§3.6–3.7）\n\n三項 RCT 供應炎症終點。中劑量 EPA 優勢方案的 TNF-α SMD −2.55（95% CI −3.03 至 −2.07）；CRP 依同方案 SMD −1.57（−2.03 至 −1.10），中劑量純 EPA SMD −1.00（−1.55 至 −0.45）。IL-6 均無明確差異。七項 RCT 的全因退出比較也沒有明確差異；全因退出包含各種原因，不能代替不良事件分析。研究沒有評估腫瘤反應、無惡化存活或總存活。（§2.6、§3.6–3.7、§4）\n\n## 網絡圖、偏差與 GRADE\n\n**要點**：排名看起來明確，證據網絡卻太稀疏，不足以選方案。（§2.8–2.9、§3.2–3.3、§3.9）\n\n各方案幾乎只接到對照，沒有活性方案直接比對；沒有閉環可檢驗直接與間接證據的一致性。單純魚油通常對安慰劑油，完整營養配方則對等熱量營養品；配方中額外熱量和蛋白質本身可影響體重，削弱跨比較的遞移性。部分 RCT 有遺漏資料及報告選擇疑慮。體重比較全為極低確定性；特定 TNF-α／CRP 比較被作者評為高／中確定性，但仍只是少數研究的指標結果。（§2.9–2.10、§3.2–3.3、§3.9／Table 2）\n\n## 重要圖表重述\n\n- Fig. 2：1284 筆初得紀錄經篩選，最後 12 份報告／11 項研究。（§3.1）\n- Table 1：7 RCT、4 非隨機比較研究的劑量、配方、肺癌分期及治療差異。（§3.1）\n- Figs. 5–8：體重星狀網絡、平均差與 P-score；排名不是最佳方案證據。（§3.3–3.4）\n- Table 2：依比較與終點列 GRADE；體重全極低，發炎指標的評級較高但結局不同。（§3.9）\n\n## 臨床意義\n\n**要點**：肺癌營養支持應以實際攝取、症狀、體重及肌肉變化、治療狀態作個別評估，不應按本網絡 P-score 選 EPA／DHA 劑量。（§4–5）\n\n含魚油的完整營養配方與單獨魚油不是同一項介入；若病人需要補充，還須考量總能量、蛋白質、耐受與安全。本文沒有證明魚油可直接治療癌症，亦沒有可用的最佳 EPA／DHA 比例。需要足夠樣本、方案直接比較、明確安全及病人重要結局的隨機試驗。（§2.9、§4–5）\n\n## 與既有認知的對照\n\n本輪沒有可核對的 vault_search 結果，未聲稱更新既有筆記。同 DOI 品質評讀詳述網絡、偏差與臨床確定性。\n\n## 概念整理\n\n- **EPA／DHA**：兩種 n-3 多元不飽和脂肪酸；本分析中總量和比例高度綁定。（§2.7）\n- **網絡統合分析**：透過共同比較對象連結多種介入；沒有直接互比且無閉環時，間接比較更依賴臨床可比性假設。（§2.8–2.9、§3.3）\n- **SMD**：因實驗室量尺不同而用的標準化平均差，不能直接當 mg/L 變化。（§2.8、§3.6）\n- **全因退出**：任何原因未完成研究，並非專指副作用或耐受差。（§2.6、§3.7）\n\n## 自我測驗\n\n> [!question]- Q1：主要網絡有哪一個 EPA／DHA 方案可靠地增加體重？\n> 沒有；六 RCT 的五種活性方案相對對照信賴區間均跨 0，GRADE 極低。（§3.4、§3.9）\n\n> [!question]- Q2：TNF-α、CRP 下降可以說成抗癌或延長存活嗎？\n> 不能。本文量的是血中指標，沒有評估腫瘤反應、無惡化或總存活。（§3.6、§4）\n\n> [!question]- Q3：為何亞組中多次出現的純 EPA 增重結果不算多項獨立驗證？\n> 短期、化療與完整配方的顯著結果來自同一試驗，且沒有交互作用檢定。（§3.4.1、§4）\n\n> [!question]- Q4：全因退出無顯著差異是否證明補充安全？\n> 不行。它包括任何原因，並非不良事件終點；安全性資料不足。（§2.6、§3.7）\n\n## Reference\n\nHu X 等，*Frontiers in Nutrition*. 2026;13:1892656。[DOI: 10.3389/fnut.2026.1892656](https://doi.org/10.3389/fnut.2026.1892656)。依首頁題名、DOI 和期刊引用匹配的完整 PDF §1–5 重述；補充資料未在本輪獨立重算，公開稿不含全文副本。",
+      "cards": [
+        {
+          "title": "肺癌 EPA／DHA 補充",
+          "question": "主要網絡分析是否找出能可靠增加體重的 EPA／DHA 方案？",
+          "answer": "沒有。六項 RCT 的五種活性方案相對對照之 95% CI 都跨 0，體重證據均極低。（§3.4、§3.9）",
+          "tags": [
+            "oncology",
+            "omega-3",
+            "body-weight"
+          ]
+        },
+        {
+          "title": "肺癌 EPA／DHA 補充",
+          "question": "TNF-α 或 CRP 下降能推論魚油有抗癌或存活效益嗎？",
+          "answer": "不能。研究只分析循環發炎指標，沒有評估腫瘤反應、無惡化或總存活。（§3.6、§4）",
+          "tags": [
+            "oncology",
+            "omega-3",
+            "biomarker"
+          ]
+        },
+        {
+          "title": "肺癌 EPA／DHA 補充",
+          "question": "為何網絡 P-score 不能拿來選最佳 EPA／DHA 配方？",
+          "answer": "網絡星狀且稀疏，活性方案無直接互比，許多節點單研究；配方與對照差異亦影響間接比較。（§2.9、§3.3–3.4）",
+          "tags": [
+            "oncology",
+            "omega-3",
+            "network-meta-analysis"
+          ]
+        },
+        {
+          "title": "肺癌 EPA／DHA 補充",
+          "question": "全因退出無顯著差異是否證明各方案安全？",
+          "answer": "不能。全因退出包含任何原因，不是副作用或治療耐受專用終點。（§2.6、§3.7）",
+          "tags": [
+            "oncology",
+            "omega-3",
+            "safety"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-02T05:10:43.476Z"
     }
   ]
 }
