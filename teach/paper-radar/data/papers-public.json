@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T05:42:03.724Z",
+  "generatedAt": "2026-12-02T05:48:24.829Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -122063,6 +122063,30 @@
         }
       ],
       "completedAt": "2026-12-02T05:40:36.897Z"
+    },
+    {
+      "id": "doi:10.3390/ijms272210136:review",
+      "paperId": "doi:10.3390/ijms272210136",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Dietary Protein or Amino Acid Supplementation and Its Impact on Sarcopenia and Frailty: A Narrative Review.",
+      "authors": "Mercado Nieves F, Lopez I, Fulzele S, McGee-Lawrence M, Johnson M, Hamrick M, Bollag W, Isales C",
+      "journal": "Int. J. Mol. Sci.",
+      "year": "2026",
+      "doi": "10.3390/ijms272210136",
+      "abstract": "Nutrition and physical activity are crucial determinants of age-related frailty, an increasingly common condition that can coexist with sarcopenia. Since protein and amino acid supplements are relatively cheap and accessible, determining the usefulness of this intervention in treating frailty/sarcopenia would be valuable. Several clinical trials have examined the effects of protein and amino acid supplementation on frailty and sarcopenia, and results suggest that adequate dietary protein intake/supplementation can improve muscle mass, strength, and function in older adults. An English literature search was conducted using the PubMed (NLM) database from June 2002 to June 2024, and 458 studies were identified. Of these, 410 were excluded after review of their titles, abstracts and the population studied or identification as duplicate references. The remaining 48 studies investigated a variety of protein or essential amino acid (EAA) supplements in a range of settings. Reported positive results were mostly in combination with exercise, specifically resistance training. However, any overall positive effect remains unclear. More high-quality studies are needed to better understand protein/amino acid supplementation's role in preventing or treating frailty. Amino acid supplementation may be a more practical approach to increasing dietary protein content for older adults, but beneficial effects may require that it be accompanied by exercise.",
+      "legalFullTextUrl": "https://doi.org/10.3390/ijms272210136",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43091765/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "nutrition and dietary pattern",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "蛋白質與胺基酸補充對肌少衰弱的綜述評讀",
+      "content": "---\ntags: [research/review, nutrition/aging, sarcopenia]\ncitekey: \"MercadoNieves2026ProteinFrailty\"\ndoi: \"10.3390/ijms272210136\"\njournal: International Journal of Molecular Sciences\nyear: 2026\nstudy_type: narrative review\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計／樣本**：PubMed 英文文獻與引用追溯的敘述性綜述；摘要稱 458 篇中留 48 篇，正文 §1.1／Fig. 1 稱留 47 篇，且起始搜尋年分別寫 2002／2003；收錄數與期間須以原文分開標示，不能自行擇一。（Abstract、§1.1、Fig. 1）\n> **主要判讀**：蛋白質或必需胺基酸補充對部分肌肉量、力量或功能有正面結果，常與阻力運動同時進行；對衰弱本身的整體確定效益仍不清楚。（Abstract、§2–3）\n> **確定性**：沒有正式統合分析、偏差風險／GRADE、共同效果量。臨床介入、橫斷面生物標記、動物機制混列，不能作單一處方或療效估計。（§1.1–1.2、§2）\n\n## Summary\n\n作者整理高齡蛋白質、EAA、BCAA、白胺酸、HMB 與肌少／衰弱的研究，並討論合併運動。§2 將納入內容描述為 21 項 RCT、1 項準實驗、19 項橫斷面、6 項世代，共 47 項；下段卻稱 22 項隨機試驗，分類本身不一致。16 項使用某種 BCAA 的試驗中，10 項報肌肉力量或功能某種好處、5 項未見好處、1 項未提供肌少／衰弱結果；這不是統合效應量，也不能將合併運動的結果歸於單獨補充。（§2、Table 1）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：高齡者若蛋白質不足，補足攝取並搭配適合的阻力活動可能有幫助；本文無法證明單吃白胺酸或 HMB 一定能治好衰弱。（Abstract、§2–3）\n> - **為什麼做**：高齡食慾、攝取量和肌肉合成反應改變，肌肉與功能喪失影響日常自主。（§1、§1.3–1.6）\n> - **怎麼做**：敘述性搜尋及選文，混合多種研究設計、補充組成與持續時間；沒有可合併的試驗總效果。（§1.1–1.2、§2）\n> - **主要數字**：正文 16 項 BCAA 類試驗中 10 項有某種力量／功能好處、5 項無、1 項無對應臨床資料；不能把「10/16」解讀為病人改善率。（§2）\n> - **所以呢**：先評估日常總蛋白質、能量、腎病、活動能力與真正的力量／功能，再決定補充需求，避免用胺基酸濃度或短期蛋白合成當防跌／防失能證據。（§1.7–1.12、§3）\n\n## 全文地圖\n\n| 位置 | 一句重點 |\n| --- | --- |\n| Abstract／§1 | 高齡肌少與衰弱背景及補充假說；摘要與正文的收錄數有差。 |\n| §1.1–1.2／Fig. 1 | PubMed 搜尋、選文與納入範圍；起始年和數量前後不一致。 |\n| §1.3 | Fried 衰弱表型與肌少症概念，兩者不可互換。 |\n| §1.4–1.6 | 蛋白質代謝、肌肉老化、食慾及合成反應。 |\n| §1.7 | 蛋白質／必需胺基酸、運動與功能的混合人體／動物資料。 |\n| §1.8 | 甲硫胺酸過量與限制的生理假說，不能當人體延壽建議。 |\n| §1.9 | BCAA、白胺酸、HMB 的肌肉與代謝資料，結果不一致。 |\n| §1.10 | 色胺酸／犬尿胺酸更多是衰弱生物標記研究。 |\n| §1.11–1.12 | 運動、蛋白質來源及純化補充的安全考量。 |\n| §2／Table 1 | 研究設計、組成和時間高度異質，部分有益、部分無效。 |\n| §3／Fig. 2 | 單獨補充能否改善衰弱未定，運動合併可能較重要。 |\n\n## Paper Details — Methods\n\n摘要寫 PubMed 英語文獻 2002-06 至 2024-06、458 篇中剔 410 留 48；§1.1 寫 2003-06 起、剔 411 留 47。作者依題名、摘要、族群及引用追溯選文，偏好 60 歲以上人群，卻也納入胺基酸代謝物橫斷面研究和動物機制。沒有正式系統性納排、重複篩選、風險評估、統合分析或分結局確定性判定。這些差異限制重現與因果判讀。（Abstract、§1.1–1.2、§2）\n\n## Critical Appraisal\n\n| 面向 | 判斷 | 來源 |\n| --- | --- | --- |\n| 計數／期間一致性 | 摘要 48 vs 正文 47；2002 vs 2003 起。§2 又寫 21 RCT＋1 準實驗，下一段寫 22 RCT。原文未釐清。 | Abstract、§1.1、§2 |\n| 綜述方法 | 敘述性選文，無正式偏差評估、共同效應量或 GRADE，不能以陽性試驗個數推療效機率。 | §1.1–1.2、§2 |\n| 研究異質 | 蛋白質、EAA、BCAA、白胺酸、HMB，另混有維生素、益生菌或運動；族群與時間各異。 | §1.2、§2／Table 1 |\n| 運動共介入 | 多數報告正面結果合併運動，不能把功能改善全歸於營養補充。 | Abstract、§1.7、§2–3 |\n| 結局層次 | 肌蛋白合成、肌肉量、握力、走速、Fried 衰弱和跌倒不是同一結局；代謝物關聯不是缺乏需補充證據。 | §1.3、§1.10、§2 |\n| 外推限制 | 動物的 BCAA／甲硫胺酸、機轉 mTOR 和血中濃度不能直接推出人體最佳補充量或延壽。 | §1.7–1.10 |\n| 劑量敘述 | §1.4 把 1.2–1.6 g/kg/日稱高齡 RDA，§1.7 又引 1.0–1.2；兩段口徑不同，未在本輪獨立驗證正式指南，不當作通用處方。 | §1.4、§1.7 |\n| 安全性 | 腎功能、個別胺基酸過量與產品成分仍需個別評估；有限研究無不良事件不等於長期安全已證。 | §1.8、§1.12 |\n\n**GRADE／臨床重要性**：本文未評 GRADE，也沒有可合併的衰弱或跌倒效果。不能從 10/16 試驗出現某種好處，推估病人改善率或補充劑的獨立效果。（§2–3）\n\n## Key Findings\n\n| 項目 | 本文所述 | 正確解讀 |\n| --- | --- | --- |\n| 搜尋與收錄 | 458 初得；摘要 48，正文 47 | 原文內部衝突，應保留兩種版本待核對。（Abstract、§1.1） |\n| 研究類別 | §2 稱 21 RCT＋1 準實驗＋19 橫斷面＋6 世代；同節又稱 22 RCT | 分類尚未自洽，不以此換算療效強度。（§2） |\n| BCAA 類試驗 | 16 項：10 項某種力量／功能好處、5 項無、1 項無肌少／衰弱結果 | 只是敘述性投票，沒有對照效應與偏差加權。（§2） |\n| 色胺酸／犬尿胺酸 | 血中比例與衰弱表型、握力等關聯 | 生物標記關聯不證明補色胺酸可治衰弱。（§1.10） |\n| 蛋白質與運動 | 正面研究常合併阻力運動 | 無法由混合介入分離單一補充效果。（Abstract、§2–3） |\n\n## Clinical Application\n\n先問高齡者是否真正吃不足、近期是否非自願減重，並看力量、走速、活動量、疾病與腎功能。以食物或合適營養補充補足個別蛋白質與能量，同時評估安全可行的阻力運動；追蹤功能而非只看血中胺基酸或短期肌蛋白合成。本文不能指定所有人的蛋白質 g/kg、單一 EAA／HMB 劑量，或宣稱補充品可獨立預防跌倒、失能或延壽。（§1.3、§1.7–1.12、§3）\n\n## Source\n\nMercado Nieves F 等，*International Journal of Molecular Sciences*. 2026;27:10136。[DOI: 10.3390/ijms272210136](https://doi.org/10.3390/ijms272210136)。以首頁題名、DOI、期刊引用匹配的 26 頁完整 PDF 主文與 Table 1 核對；公開稿不含全文副本。",
+      "cards": [],
+      "completedAt": "2026-12-02T05:46:54.821Z"
     }
   ]
 }
