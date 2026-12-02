@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T06:10:34.129Z",
+  "generatedAt": "2026-12-02T06:14:28.320Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -122176,6 +122176,71 @@
       "content": "---\ntags: [research/review, nutrition/diabetes, dietary-patterns]\ncitekey: \"Cui2026EATLancetDiabetes\"\ndoi: \"10.3389/fnut.2026.1951780\"\njournal: Frontiers in Nutrition\nyear: 2026\nstudy_type: prospective observational cohort\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計／樣本**：UK Biobank 前瞻性觀察世代，155,413 位基線無第 2 型糖尿病且有至少一次 Oxford WebQ 24 小時飲食回憶和生物年齡資料者；平均 56.5 歲、95.8% 白人，追蹤中位 11.6 年，7,626 件新發 T2D。（Methods／Results）\n> **主要判讀**：EAT-Lancet 飲食分數最高四分位相對最低，完全調整後 T2D HR 約 0.83–0.85；屬關聯，不是改變飲食會降低風險的隨機效果。（Abstract、Results／Table 3）\n> **中介限制**：生物年齡採基線生物標記，飲食回憶在 2009–2012，對全部人無嚴格「飲食→生物年齡」時間順序；指標含 HbA1c 或血糖，與 T2D 結局有成分重疊。33–44% 僅探索性統計中介，不能稱已證實生物機制。（Methods／Discussion）\n\n## Summary\n\n作者用兩種 EAT-Lancet 分數（Stubbendorff 0–42、Knuppel 0–14）描述飲食，並用 KDM-BA 和 PhenoAge 的年齡殘差評估「生物年齡加速」。飲食分數較高者往往也較活躍、教育程度較高、較不吸菸等，完全調整後仍有較低新發 T2D 的關聯。生物年齡加速與 T2D 相關，但中介分析的時間順序和血糖指標重疊，使其不能建立飲食經生物年齡造成風險降低的因果鏈。（Methods、Results、Discussion）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：較符合 EAT-Lancet 型飲食的人，在這個英國世代往後發生糖尿病的比例較低，但這不是飲食介入試驗。（Abstract、Results）\n> - **怎麼做**：155,413 人至少一次 24 小時飲食回憶，兩個飲食分數、兩個生物年齡公式，醫療紀錄追蹤新發 T2D。（Methods）\n> - **主要數字**：最高對最低四分位，Knuppel HR 0.83（95% CI 0.74–0.92）、Stubbendorff HR 0.85（0.78–0.92）；生物年齡加速最高四分位對最低，KDM-BA HR 2.36、PhenoAge HR 2.84。（Abstract、Results／Table 3）\n> - **容易誤讀**：模型模擬最低分組改成最高分組的 10 年風險 4.71% vs 4.04%，差 0.67 個百分點，不是已在試驗預防約 6.7／1000 人糖尿病。（Results／Discussion）\n\n## 全文地圖\n\n| 位置 | 一句重點 |\n| --- | --- |\n| Abstract／Introduction | 提出飲食分數、生物年齡與 T2D 的關聯及中介假說。 |\n| Methods／Study population | UK Biobank 的納入排除與基線無 T2D 的 155,413 人。 |\n| Methods／Dietary assessment | Oxford WebQ 1–5 次回憶；兩套 EAT-Lancet 計分不是同一尺度。 |\n| Methods／KDM-BA and PhenoAge | 基線生物標記計算年齡殘差，含 HbA1c／血糖。 |\n| Methods／Outcome and statistics | 紀錄 ICD-10 E11、Cox、樣條、缺失插補、敏感度及探索性中介。 |\n| Results／Table 1 | 7,626 新發，較高分組健康行為與教育差異。 |\n| Results／Tables 2–3／Figs. 1–2 | 飲食分數與較低生物年齡加速及 T2D 風險關聯。 |\n| Results／Fig. 3 | 中介比例 33–44% 及共同分層關聯，無明確加性交互作用。 |\n| Results／Supplementary Table S20 | 10 年模型情境風險差，非介入實測效果。 |\n| Discussion／Conclusion | 測量、混雜、時間順序、糖代謝指標重疊及外推限制。 |\n\n## Paper Details — Methods\n\nUK Biobank 招募始於 2006–2010，飲食回憶主要於 2009–2012；至少一次有效回憶，重複者取平均。生物年齡用基線 KDM-BA（含 HbA1c）與 PhenoAge（含血糖），以對實際年齡迴歸後殘差表示加速。T2D 以住院／死亡紀錄 ICD-10 E11 辨認，從第一次飲食評估至 2022-10-31 或事件／死亡。模型調整年齡、性別、BMI、族群、教育、收入、吸菸、酒精、活動、貧困指數與既往心血管／癌症；缺失共變項用多重插補。作者作 Cox、樣條、亞組、敏感度及反事實形式中介；中介預先標探索性。（Methods）\n\n## Critical Appraisal\n\n| 面向 | 判斷 | 來源 |\n| --- | --- | --- |\n| 選樣 | 需要 WebQ 及完整生物標記，僅 155,413／原 UKB 約 50 萬；健康志願者與參與選擇可能影響外推。 | Methods／Study population、Discussion |\n| 暴露 | 至少一次 24 小時回憶，重複次數不同；即使取平均仍有回憶誤差和長期飲食改變。 | Methods／Dietary assessment、Discussion |\n| 混雜 | 高飲食分數者較活躍、教育較高、少吸菸；雖調多項因素，未測量混雜仍可能。 | Results／Table 1、Discussion |\n| 結局偵測 | T2D 以醫療紀錄 E11，較輕、未住院的病例可能漏列。 | Methods／Outcome、Discussion |\n| 中介時間順序 | 生物標記於 UKB 基線、飲食回憶於後續 WebQ；無法保證飲食先於中介，不能作因果中介。 | Methods／Statistical analysis、Discussion |\n| 指標成分重疊 | KDM-BA 內有 HbA1c、PhenoAge 內有血糖；早期糖代謝異常可同時影響「生物年齡」與糖尿病。 | Methods／Assessment、Discussion |\n| BMI 調整 | BMI 可能是混雜也可能在飲食→T2D 路徑，調整後 HR 不是唯一總因果效果。 | Methods／Sensitivity、Discussion |\n| 絕對風險模擬 | 固定共變項、假設最低分組改最高分組，沒有實際干預或驗證病人可達改變。 | Methods／Statistical analysis、Results、Discussion |\n| 外推 | 95.8% 白人、平均 56.5 歲；不能直接搬到台灣或高齡衰弱者。 | Results／Table 1、Discussion |\n\n**臨床重要性／GRADE**：這是觀察性關聯，不能對飲食改變的因果效果或中介比例作介入 GRADE。敏感度分析有助檢查穩健性，但不能補上暴露先於中介的時間證據。（Methods、Results、Discussion）\n\n## Key Findings\n\n| 結果 | 數值 | 可支持的意思 |\n| --- | --- | --- |\n| 研究樣本 | 155,413 人；7,626 新發 T2D；中位追蹤 11.6 年 | 大型長期世代，仍非隨機介入。（Results） |\n| 飲食與 T2D | Knuppel Q4 vs Q1 HR 0.83（0.74–0.92）；Stubbendorff 0.85（0.78–0.92） | 完全調整後較低風險關聯。（Abstract、Results／Table 3） |\n| 生物年齡與 T2D | KDM-BA 加速 Q4 vs Q1 HR 2.36（2.18–2.56）；PhenoAge 2.84（2.58–3.11） | 生物標記複合指數的預後關聯，含糖代謝成分。（Abstract） |\n| 統計中介 | 約 33–44% | 時間與指標重疊限制因果解讀。（Abstract、Methods、Discussion） |\n| 10 年模型情境 | 4.71% vs 4.04%，差 0.67 個百分點，約 6.73／1000 | 假設與模型輸出，不是已預防的人數。（Results／Supplementary Table S20） |\n\n## Clinical Application\n\n這篇支持研究 EAT-Lancet 風格的高品質飲食和糖尿病風險的關係，可作一般飲食評估的討論素材；不能向病人保證「改到最高四分位就可防 6.7／1000」，也不能用生物年齡中介比例指導個別處方。臨床仍應按實際飲食、體重、活動、代謝風險與文化／食物可得性制定計畫，並用干預試驗驗證效果。（Discussion、Conclusion）\n\n## Source\n\nCui Y 等，*Frontiers in Nutrition*. 2026;13:1951780。[DOI: 10.3389/fnut.2026.1951780](https://doi.org/10.3389/fnut.2026.1951780)。以首頁題名、DOI、期刊引用匹配的完整 PDF 主文與 Tables 1–3 核對；補充資料與原 UKB 資料未在本輪獨立重算，公開稿不含全文副本。",
       "cards": [],
       "completedAt": "2026-12-02T06:09:03.432Z"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1951780:digest",
+      "paperId": "doi:10.3389/fnut.2026.1951780",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "EAT-Lancet diet, accelerated biological aging, and type 2 diabetes risk: a cohort study from the UK Biobank.",
+      "authors": "Cui Y, Gao H, Zhang H, Bo Y, Liu M",
+      "journal": "Frontiers in Nutrition",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.1951780",
+      "abstract": "The EAT-Lancet planetary health diet emphasizes dietary patterns that may benefit both human health and environmental sustainability. Although adherence to this diet has been associated with lower chronic disease risk, its relationship with incident type 2 diabetes (T2D) and the potential mediating role of biological aging remain unclear. We included 155,413 UK Biobank participants without T2D at baseline who had completed at least one 24-h dietary recall and had available biological aging indicators. Adherence to the EAT-Lancet diet was assessed using the Stubbendorff and Knuppel indices. Biological aging was evaluated using Klemera-Doubal method biological age (KDM-BA) and PhenoAge acceleration. Multivariable linear regression, Cox proportional hazards models, restricted cubic splines, interaction analyses, and mediation analyses were performed, respectively. Higher adherence to both EAT-Lancet diet indices was associated with lower accelerated biological aging and lower T2D risk. In fully adjusted models, participants in the highest quartile of the Knuppel and Stubbendorff indices had lower T2D risk than those in the lowest quartile (HR 0.83, 95% CI: 0.74-0.92; and HR 0.85, 95% CI: 0.78-0.92, respectively). While, accelerated biological aging was statistically associated with higher T2D risk; the highest quartiles of KDM-BA and PhenoAge acceleration showed HRs of 2.36 (95% CI: 2.18-2.56) and 2.84 (95% CI: 2.58-3.11), respectively. Exploratory mediation analyses suggested that KDM-BA and PhenoAge acceleration statistically accounted for approximately 33-44% of the observed association between EAT-Lancet diet adherence and incident T2D. Greater adherence to the EAT-Lancet diet was associated with lower risk of incident T2D, and this association was partly mediated by slower biological aging. These findings support integrated prevention strategies that promote healthy dietary patterns and mitigate accelerated aging.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1951780/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43094505/",
+      "category": "candidate",
+      "tags": [
+        "chronic disease nutrition",
+        "human clinical population",
+        "safety and interaction"
+      ],
+      "noteTitle": "EAT-Lancet 飲食與糖尿病世代全文整理",
+      "content": "---\ntags: [research/digest, nutrition/diabetes, dietary-patterns]\ncitekey: \"Cui2026EATLancetDiabetes\"\ndoi: \"10.3389/fnut.2026.1951780\"\njournal: Frontiers in Nutrition\nyear: 2026\nstudy_type: prospective observational cohort\nmode: worker-batch\n---\n\n> [!summary] 30 秒掌握\n> 在 UK Biobank 155,413 人中，較符合 EAT-Lancet 型飲食者，新發第 2 型糖尿病風險較低；這是觀察關聯，不是已做飲食改變試驗。（Abstract、Results）\n> - 追蹤中位 11.6 年，7,626 件新發 T2D；兩種飲食分數最高對最低四分位的完全調整 HR 為 0.83 和 0.85。（Abstract、Results）\n> - 生物年齡加速與 T2D 關聯強，但指標內含 HbA1c／血糖；中介 33–44% 只能作探索性統計描述。（Methods、Discussion）\n> - 模型推算最低分組「假設」改最高分組的 10 年風險差 0.67 個百分點，不能稱已預防約 6.7／1000 人。（Results、Discussion）\n> - 研究族群 95.8% 白人、平均 56.5 歲，不能直接套用到台灣或衰弱高齡族群。（Results／Table 1）\n\n以下是 **5 分鐘層** 分節導讀，再看實務與測驗。\n\n## 研究問題\n\n**要點**：作者問 EAT-Lancet 飲食遵循分數與新發糖尿病是否相關，以及「生物年齡加速」是否可統計解釋部分關聯。（Introduction）\n\n飲食型態強調蔬菜、水果、全穀、豆類、堅果、不飽和油，並限制部分紅肉、精製食物和添加糖。研究探討的不是病人被分配吃某份固定餐單，而是不同日常飲食分數者的後續結果。（Introduction、Methods／Dietary assessment）\n\n## 人群、飲食與生物年齡如何量\n\n**要點**：用至少一次短期回憶估計飲食，用基線血液和臨床量測建生物年齡分數。（Methods）\n\nUK Biobank 納入基線無 T2D、至少一次 Oxford WebQ 24 小時回憶且有生物年齡指標的 155,413 人。多次回憶者取平均，單次者即用那次。Stubbendorff 指數 14 項各 0–3 分，共 0–42；Knuppel 指數 14 項各 0／1，共 0–14，兩種分數不能互換。KDM-BA 用 HbA1c 等九種生物標記，PhenoAge 用血糖等九種標記，對日曆年齡迴歸後的殘差表示「加速」。結果從第一次飲食評估追到 ICD-10 E11 糖尿病、死亡或 2022-10-31。（Methods）\n\n## 主要結果\n\n**要點**：高飲食分數者糖尿病風險較低，同時其行為及社經條件也不同。（Results／Tables 1–3）\n\n155,413 人平均 56.5 歲，95.8% 白人，54.5% 女性，中位追蹤 11.6 年有 7,626 件 T2D。完全調整後，Knuppel 最高對最低四分位 HR 0.83（95% CI 0.74–0.92），Stubbendorff HR 0.85（0.78–0.92）。高分者較常不吸菸、較活躍且教育程度較高；模型調整多項因素仍無法排除未量混雜。兩項生物年齡加速最高對最低四分位 HR 分別 2.36（KDM-BA）與 2.84（PhenoAge）；這些指標本身含糖代謝量測。（Abstract、Results、Discussion）\n\n## 中介和假設情境該怎麼看\n\n**要點**：「部分關聯被中介」是統計分解，不是已證實的飲食→逆轉老化→防糖尿病機制。（Methods／Statistical analysis、Results、Discussion）\n\n作者估計中介比例約 33–44%，但生物年齡取 UKB 基線量測，飲食 WebQ 於 2009–2012；對所有人無法確認飲食先於生物年齡。KDM-BA 含 HbA1c，PhenoAge 含血糖，早期糖代謝異常可能同時拉高年齡指標及後續 T2D 機會。排除前兩年發病及基線 HbA1c 高者後關聯仍在，卻無法完全解決時間與成分重疊。加性交互作用檢定也沒有明確證據。（Methods、Results／Fig. 3、Discussion）\n\n模型把最低飲食分組的同一群人，假設維持最低分組或變成最高分組，估計 10 年 T2D 風險 4.71% 與 4.04%，差 0.67 個百分點（約 6.73／1000）。這保留其他共變項不變，沒有觀察真實生活介入的可行性和成效；不能當已避免病例。（Methods、Results／Supplementary Table S20、Discussion）\n\n## 重要圖表重述\n\n- Table 1：四分位分組的人口、BMI、生活方式及社經差異。（Results）\n- Table 2／Fig. 1：飲食分數與較少生物年齡加速的關聯。（Results）\n- Table 3／Fig. 2：飲食分數與 T2D 風險、非線性關係；不是介入效果。（Results）\n- Fig. 3：探索性直接／間接關聯分解；時間與血糖成分重疊限制因果。（Methods、Discussion）\n- Supplementary Table S20：假設情境的絕對風險模型，不是實測預防數。（Results）\n\n## 臨床意義\n\n**要點**：可用這篇討論食物品質與代謝風險，不能把飲食分數或生物年齡當個別處方的因果證據。（Discussion、Conclusion）\n\n臨床仍應評估實際食物選擇、份量、體重、活動、血糖和文化／食物取得情境。尤其不能告訴病人「改到最高四分位就一定少 6.7／1000 件糖尿病」，或用 33–44% 中介比例安排治療。要回答改變飲食是否降低糖尿病並改變生物年齡，需要時間順序明確的重複量測和介入試驗。（Discussion、Conclusion）\n\n## 與既有認知的對照\n\n本輪沒有可核對的 vault_search 結果，未聲稱更新既有筆記。同 DOI 品質評讀詳細列出選樣、混雜及中介限制。\n\n## 概念整理\n\n- **飲食遵循分數**：記錄相對符合建議的程度，兩種算法尺度與項目給分不同。（Methods／Dietary assessment）\n- **HR**：在追蹤期間的相對事件率估計，不是絕對風險減少量，也不是觀察研究的因果效果。（Methods／Statistical analysis）\n- **生物年齡加速**：多種生物標記與實際年齡相比的殘差，不是一項可直接量到的衰老速度。（Methods／Assessment）\n- **統計中介**：依模型拆關聯；需時間與混雜條件才可能進一步談因果。（Methods／Statistical analysis、Discussion）\n\n## 自我測驗\n\n> [!question]- Q1：HR 0.83 代表做 EAT-Lancet 飲食介入能讓每人糖尿病風險降低 17% 嗎？\n> 不能。這是世代最高與最低分組的調整後關聯，非隨機改變飲食的個人效果。（Results／Table 3）\n\n> [!question]- Q2：為何 33–44% 中介比例不能稱已證實生物老化途徑？\n> 生物標記與飲食回憶的時間順序不一定正確，指標又含 HbA1c 或血糖，仍可能混雜和逆因果。（Methods、Discussion）\n\n> [!question]- Q3：4.71% 與 4.04% 的差是實際試驗防止糖尿病的結果嗎？\n> 不是，是固定其他共變項的假設模型情境，並未實際把最低分組改成最高分組。（Results、Discussion）\n\n> [!question]- Q4：這篇結果外推到台灣衰弱長者有何限制？\n> 研究平均 56.5 歲、95.8% 白人且為 UK Biobank 參與者，飲食與疾病風險背景不同。（Results、Discussion）\n\n## Reference\n\nCui Y 等，*Frontiers in Nutrition*. 2026;13:1951780。[DOI: 10.3389/fnut.2026.1951780](https://doi.org/10.3389/fnut.2026.1951780)。依首頁題名／DOI／期刊引用匹配的完整 PDF 主文重述；未獨立重算 UKB 或補充資料，公開稿不含全文副本。",
+      "cards": [
+        {
+          "title": "EAT-Lancet 與糖尿病",
+          "question": "最高飲食分組 HR 0.83 可直接視為飲食介入效果嗎？",
+          "answer": "不能。這是 UK Biobank 觀察世代調整後關聯，未將人隨機分派改變飲食。（Results／Table 3）",
+          "tags": [
+            "diabetes",
+            "dietary-pattern",
+            "cohort"
+          ]
+        },
+        {
+          "title": "EAT-Lancet 與糖尿病",
+          "question": "為何生物年齡中介 33–44% 不能作因果機制？",
+          "answer": "飲食回憶不一定先於基線生物標記，KDM-BA／PhenoAge 含 HbA1c 或血糖，仍可能逆因果與成分重疊。（Methods、Discussion）",
+          "tags": [
+            "diabetes",
+            "biological-age",
+            "mediation"
+          ]
+        },
+        {
+          "title": "EAT-Lancet 與糖尿病",
+          "question": "10 年 4.71% vs 4.04% 是實際避免多少病例？",
+          "answer": "不是實測預防效果，是同群人固定其他共變項下 Q1 對假設 Q4 的模型差。（Results／Supplementary Table S20）",
+          "tags": [
+            "diabetes",
+            "absolute-risk",
+            "model"
+          ]
+        },
+        {
+          "title": "EAT-Lancet 與糖尿病",
+          "question": "外推到台灣高齡衰弱者有何限制？",
+          "answer": "樣本平均 56.5 歲、95.8% 白人，且只納入有飲食回憶和生物標記的 UKB 參與者。（Results／Table 1、Discussion）",
+          "tags": [
+            "diabetes",
+            "generalizability",
+            "study-design"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-02T06:12:52.928Z"
     }
   ]
 }
