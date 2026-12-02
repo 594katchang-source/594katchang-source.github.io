@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T15:50:36.539Z",
+  "generatedAt": "2026-12-02T16:11:32.714Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -122591,6 +122591,32 @@
         }
       ],
       "completedAt": "2026-12-02T14:24:44.659Z"
+    },
+    {
+      "id": "doi:10.3390/nu18223879:review",
+      "paperId": "doi:10.3390/nu18223879",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Integrating Nutrition, Exercise and Personalised Care for Sarcopenia Prevention and Management in Older Adults: An Evidence-Informed Narrative Framework.",
+      "authors": "Teixeira-Lemos E, Oliveira J, Figueiredo A, Lima M, Lemos L, Quintas Oliveira R, Miguel D, Pinheiro J",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18223879",
+      "abstract": "Sarcopenia is a progressive, age-related condition characterised by declines in skeletal muscle mass, strength, and physical performance. It is associated with impaired mobility, loss of independence, poorer quality of life, and adverse health outcomes in older adults. Although nutrition is a cornerstone of sarcopenia prevention and management, its effectiveness is closely linked to exercise and to the individual's broader clinical, functional, and psychosocial context. This study aimed to develop an integrated, evidence-informed framework for sarcopenia prevention and management in older adults, with particular emphasis on the role of nutrition within a person-centred model of care. An evidence-informed narrative synthesis was conducted to support a three-stage framework development process comprising targeted literature identification, evidence mapping and synthesis, and operational translation. Evidence was organised into key domains covering the clinical recognition and assessment of sarcopenia, the biological mechanisms underlying muscle decline, nutritional strategies, exercise, multimorbidity and medication-related factors, and personalised multidisciplinary care. These domains were then translated into an integrated, operational model of sarcopenia care. The synthesis identified interconnected biological and clinical determinants of sarcopenia, including anabolic resistance, mitochondrial dysfunction and oxidative stress, chronic low-grade inflammation, hormonal alterations, neuromuscular ageing, and the gut-muscle axis. Nutritional strategies addressing protein quantity, quality, distribution and timing, together with selected nutrients and dietary patterns, emerged as complementary components of management within an integrated approach that also incorporates resistance and multicomponent exercise. These findings informed a care pathway progressing from multidimensional assessment and clinical stratification to personalised nutritional, exercise and clinical interventions, with consideration of multimorbidity, medication-related factors and psychosocial determinants, followed by monitoring, reassessment, and adaptation over time. The proposed evidence-informed framework translates current knowledge of sarcopenia into a coordinated, multidisciplinary, and person-centred care pathway. Rather than replacing existing diagnostic or therapeutic recommendations, it offers a structured approach to integrating nutrition with exercise and broader clinical management, tailored to individual needs and goals. Prospective evaluation is needed to assess its feasibility, applicability, and potential contribution to integrated sarcopenia care.",
+      "legalFullTextUrl": "https://doi.org/10.3390/nu18223879",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43092996/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "evidence literacy",
+        "nutrition and dietary pattern",
+        "protein and micronutrients",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "高齡肌少症：營養、運動與個人化照護整合框架評讀",
+      "content": "---\ntags: [research/review, nutrition/sarcopenia, older-adults]\ncitekey: \"TeixeiraLemos2026SarcopeniaFramework\"\ndoi: \"10.3390/nu18223879\"\njournal: \"Nutrients\"\nyear: 2026\nstudy_type: \"evidence-informed narrative framework\"\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計**：定向檢索加敘述性證據地圖，轉譯為作者提出的肌少症跨專業照護路徑；沒有新收案、對照組或前瞻效果測試。**SANRA**：臨床問題與跨領域架構清楚，證據選擇與整體效益的可重現性有限。（§2、§4.8）\n> **證據確定性**：不宜對整個新框架給單一 GRADE；個別蛋白質、運動或診斷主張需回查其所引指引與試驗。**註冊**：非系統性回顧，文內無框架驗證註冊。（§2、§4.8）\n> **一句話**：適合作為評估、營養、運動與追蹤的工作地圖；表 2 的職責、4–6 週與 3／6–12 個月追蹤是作者的實務提案，不是已驗證能改善病人結局的方案。（表 2、§4.8–5）\n\n## Summary\n\n本篇把既有肌少症診斷與營養／運動知識，串成「風險辨識→確認與分層→多面向評估→個人化介入→監測與調整」。作者採用 EWGSOP2 作表 2 的診斷順序，但同時列出 AWGS2、SDOC、GLIS 等框架的不同目的，不應將各框架數值門檻混用。營養部分強調先確保能量與蛋白質、搭配阻力運動，並按腎功能、糖尿病、營養狀態與功能調整。整體模型未經臨床前瞻驗證，不能把組件的既有證據推成整套流程的效果。（pp.2–8、14–28）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：作者畫出高齡肌少症照護路徑，把營養師、醫師、復健、藥師和社會心理支持串在一起；目前是整理與設計，不是證明這套做法有效的試驗。（§2、表 2）\n> - **為什麼做**：肌肉力量下降常同時牽涉飲食不足、活動減少、慢性病、藥物與社會因素，單獨開蛋白補充品難以處理所有問題。（§1、§3.2）\n> - **主體**：先用篩檢及握力／起立評估可能肌少症，再按採用的診斷系統測肌肉量或品質與功能；營養先看能量及蛋白質攝取、體重與腎病等共病，運動搭配阻力、心肺及平衡，之後依攝取、力量與日常功能追蹤。（§3.1、§3.3、§4、表 2）\n> - **所以呢**：可用來提醒團隊不要漏掉藥物、跌倒、憂鬱與照護障礙；不能把作者建議的追蹤週期或新興微生物／多體學測試當成標準診療。（§4.6–4.8、表 2）\n\n## 全文地圖\n\n| 位置 | 每段重點 |\n| --- | --- |\n| pp.1–3 摘要／§1 | 肌少症的多因素性與本篇建立整合框架的目的。 |\n| pp.3–5 §2 | PubMed、Scopus、Web of Science 定向檢索、證據地圖、操作化轉譯；非系統性篩選與正式 RoB。 |\n| pp.5–9 §3.1、表 1 | EWGSOP2、AWGS2、SDOC、ISarcoPRM、ESPEN/EASO、GLIS 的角色與差異；風險辨識和評估。 |\n| pp.9–13 §3.2、圖 1 | 合成阻抗、粒線體、發炎、荷爾蒙、神經肌肉與腸肌軸；圖示不等於因果全證實。 |\n| pp.14–19 §3.3 | 能量、蛋白質與品質／分布、運動、膳食型態、微量營養素、水分與新興補充品。 |\n| pp.19–24 §4、圖 2 | 多面向評估、阻力運動、共病與藥物、心理社會及分層照護。 |\n| pp.25–27 表 2 | 各風險／診斷階段的角色、行動、監測指標與作者建議的追蹤時間。 |\n| pp.24、28 §4.8–5 | 未做正式 RoB 或前瞻驗證；未宣稱整套照護可降低事件。 |\n| pp.29–35 | 縮寫與 131 項參考文獻。 |\n\n## Paper Details — Methods\n\n本篇明定為 evidence-informed narrative synthesis。三階段為定向文獻辨識、證據地圖／敘述合成、框架操作化。檢索 PubMed/MEDLINE、Scopus、Web of Science，最後更新 2026 年 8 月，主要範圍 2008 年 1 月至 2026 年 7 月、英文；優先國際共識、系統性回顧、RCT，再視需要納觀察研究。作者明言沒有逐篇系統篩選、預先登記收錄／排除數、正式 RoB 或定量合併。表 2 的診斷順序參照 EWGSOP2，而分工及追蹤間隔多屬作者判斷。（§2、表 2）\n\n## Critical Appraisal\n\n| SANRA／框架面向 | 判斷 | 依據 |\n| --- | --- | --- |\n| 目的與重要性 | 🟢 問題明確：把營養放進高齡肌少症多專業縱向照護。 | §1 |\n| 搜尋描述 | 🟡 列資料庫、年代、語言與概念，但無可完整重跑的逐庫檢索式、逐篇篩選與排除清單。 | §2.1 |\n| 引用與論點 | 🟡 兼引診斷共識、回顧和試驗；不同設計的證據未經統一 RoB／GRADE，無法給整體路徑效果的確定度。 | §2.1–2.2、§4.8 |\n| 均衡陳述 | 🟢 多處區分關聯與因果、補充品與缺乏矯正、臨床個人化與尚未可用的多體學。 | §3.3–4.6 |\n| 操作化來源 | 🟡 表 2 清楚標註 EWGSOP2 診斷依據及「作者判斷」的職責、4–6 週／3 個月／6–12 個月追蹤。這些時間不是已驗證門檻。 | 表 2 註 |\n| 外部效度 | 🟡 葡萄牙及跨國來源的照護資源、團隊編制不必然對應台灣；腎病、衰弱、共病須個別調整。 | §3.3.1、§4.6–4.8 |\n| 整體成效 | 🔴 尚無前瞻實施、可行性、對照或病人重要結局測試；不能由組件證據推算整套模型的改善幅度。 | §4.8–5 |\n\n**關鍵數值的證據邊界**：文中約 1.0–1.2 g/kg/day 指健康高齡者的一般蛋白質建議來源，不是本研究新試驗得到的有效劑量；急慢性病及腎病需依病況調整。表 2 的 4–6 週營養／運動檢視、約 3 個月和 6–12 個月複評是操作提案，沒有在本篇驗證臨床利益。（§3.3.1、表 2）\n\n**推論落差**：圖 1 的生物連結是示意，不表示每條箭頭已證實因果；圖 2 的功能獨立與生活品質是目標，不是本篇觀察到的改善。新興 HMB、creatine、益生菌及基因／多體學屬選擇性或研究階段，不應寫成人人適用的肌少症療法。（圖 1–2、§3.3.5、§4.6）\n\n## Key Findings\n\n| 主題 | 作者整理／提案 | 評讀界線 |\n| --- | --- | --- |\n| 診斷 | EWGSOP2 以低肌力辨可能、低肌量／品質確認、低體能判嚴重；AWGS2 等用途不同。 | 表 1 的框架與各自 cut-off 不互換。（pp.6–8） |\n| 營養 | 先充足能量，健康高齡者一般蛋白質參考約 1.0–1.2 g/kg/day，品質與分布、運動並考量。 | 共病／腎病、攝取耐受與目標須個別處理；非本篇試驗結果。（pp.14–16） |\n| 膳食型態與補充 | 地中海型飲食、較低 DII 與肌肉相關指標有關聯；維生素 D 缺乏管理與無缺乏的常規補充不同。 | 關聯不能證明採用飲食或補充即治癒肌少症。（pp.16–17） |\n| 新興策略 | HMB、creatine 與阻力訓練可在選定情境考慮；微生物／多體學仍待驗證。 | 不屬普遍標準配方或已驗證的個人化治療選擇器。（pp.18–19、22） |\n| 照護路徑 | 評估→分層→營養／運動／共病／社會支持→監測調整。 | 整套框架未測試；時間與分工屬作者判斷。（pp.23–28、表 2） |\n\n## Clinical Application\n\n可把表 2 當團隊討論清單：確認使用何種診斷系統；營養師記錄飲食攝取、體重、吞嚥／耐受、腎功能與目標；運動專業人員處理肌力、跌倒及運動安全；藥師與醫師檢查藥物及共病；依功能與攝取變化調整。台灣實際追蹤時間應按病況、資源與既有指引制定，不直接套用作者的週期。不要把表 2 當成新的診療指引或已證實改善死亡／住院的方案。（§4、表 2）\n\n## Source\n\n- [DOI 10.3390/nu18223879](https://doi.org/10.3390/nu18223879)；首頁實際列 *Nutrients* 2026, 18, 3879，CC BY。\n- 已核驗完整 35 頁 PDF，主文至 p.28、縮寫與參考文獻至 p.35；source SHA-256 `972249d2e7509b72d1c70c11fa96fe21169ff70c8489e7eb8c21d45ccecee288`。本輪已核對首頁、中段及末頁與逐節內容。",
+      "cards": [],
+      "completedAt": "2026-12-02T16:09:58.047Z"
     }
   ]
 }
