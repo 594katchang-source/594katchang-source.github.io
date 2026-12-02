@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T14:17:44.548Z",
+  "generatedAt": "2026-12-02T03:20:16.665Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -121604,6 +121604,31 @@
         }
       ],
       "completedAt": "2026-12-01T14:16:04.082Z"
+    },
+    {
+      "id": "doi:10.3390/nu18213530:review",
+      "paperId": "doi:10.3390/nu18213530",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Interindividual Variability in Functional Food Clinical Trials: Statistical Challenges, Responder Phenotypes, and Implications for Precision Nutrition.",
+      "authors": "Takeda R, Sawabe A",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18213530",
+      "abstract": "Interindividual variability in response to dietary and functional food interventions is increasingly being recognized as a central issue in precision nutrition. However, individuals showing large pre-post changes are frequently classified as responders without adequately considering measurement error, within-person biological variability, regression to the mean, or distinction between the observed outcome variability and true heterogeneity in treatment effect. This review critically examines responder and non-responder concepts in functional food and dietary intervention trials, focusing on statistical interpretation, clinical trial design, biological determinants, metabolomics, metabotyping, multi-omics integration, and machine-learning approaches. We highlight the limitations of threshold-based responder classification, separate within-group significance testing, post hoc subgroup analyses, and high-dimensional predictive models without appropriate validation. Evidence from representative intervention studies is organized along a progression from retrospective responder classification and biological characterization to baseline predictor identification, predictive modeling, external validation, and prospective response-guided intervention. Particular attention is given to the distinction between explaining why individuals appeared to respond and predicting response before intervention. Based on the methodological and empirical evidence reviewed, we propose a structured hierarchy for responder research, ranging from descriptive heterogeneity to prospective response-guided intervention. The key challenge for precision nutrition is therefore not simply to identify who appeared to respond, but to determine whether heterogeneous responses are reproducible, treatment-specific, prospectively predictable, and useful for improving intervention selection. Moving from retrospective classification toward validated prospective prediction will be essential for translating responder research in functional foods into rigorous and clinically meaningful precision nutrition.",
+      "legalFullTextUrl": "https://doi.org/10.3390/nu18213530",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43030159/",
+      "category": "recommended",
+      "tags": [
+        "herbs phytochemicals supplements",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "precision nutrition"
+      ],
+      "noteTitle": "機能食品試驗個體反應差異方法論評讀",
+      "content": "---\ntags: [research/review, nutrition/precision]\ncitekey: \"Takeda2026Interindividual\"\ndoi: \"10.3390/nu18213530\"\njournal: Nutrients\nyear: 2026\nstudy_type: structured narrative review\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計**：結構式敘述回顧與方法論框架；PubMed 搜尋至 2026-09-05，另查部分參考文獻與前向引文。無新收案、介入、統合效果或正式研究偏倚評估。（§2，pp3–4）\n> **人數／RoB／GRADE／登錄**：本文沒有單一樣本或合併樣本數；原始研究 RoB、介入效果 GRADE、試驗登錄均不適用於這篇敘述回顧。未提供可推算的療效估計。（§2、§12）\n> **判讀**：可作為辨識 responder 研究推論層級的教學框架；選文具代表性但非全面系統搜尋，不能用它證明任何特定機能食品有個人化臨床效益。（§2、§10–12）\n\n## Summary\n\n作者區分觀察到的反應差異、可重複的治療效果異質性、介入前預測，以及按預測選擇介入後真正改善結果這四種不同主張。單組前後差、事後切分 responder 或在一組顯著而另一組不顯著，都不足以證明個體因治療而受益的程度不同。（§3–5，pp5–10；Table 2，pp19–20）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：一個人吃某種食品後數值改善，還不能直接說他是該食品的「有效反應者」。（§1、§3–4）\n> - **為什麼做**：精準營養研究常從試驗後的變化貼上 responder 標籤，但測量誤差、自然波動、回歸平均值、依從性及其他生活改變都可能造成表面差異。（§1、§3–4）\n> - **統計與設計**：先看有無適當對照及直接組間差；若要說明治療效果因人而異，還要檢查背景變異、交互作用或重複交叉試驗。單次交叉和單組前後測各有界線。（§4–5；Table 2）\n> - **生物與預測**：代謝體、菌相和基線特徵可解釋既有反應或提出候選預測因子；事後分組的特徵不是介入前可用的預測器。模型須避免資料洩漏，與簡單臨床模型比較，再做外部驗證。（§6–9）\n> - **證據階梯**：作者列七層級，從描述差異、門檻分類、治療效果異質性、生物特徵、建立模型、獨立驗證，到前瞻以模型選介入並證實改善結果。（§10.11，p22）\n> - **所以呢**：本文提供評估框架，未產出任何食品的效果量或證明模型導引飲食優於一般照護。對外推與健康宣稱應維持謹慎。（§11.10–12，pp24–25）\n\n## 全文地圖與逐節重點\n\n| 位置 | 一句重點 |\n| --- | --- |\n| §1，pp2–3 | 說明精準營養的 responder 標籤常把觀察變化與因果效果混在一起。 |\n| §2，pp3–4 | PubMed 英文文獻的結構式敘述回顧，按方法論相關性挑代表研究，沒有系統性納入流程或統合。 |\n| §3，pp5–6 | responder 門檻依結果、時間與尺度而變，沒有重複性證據就不是固定生物屬性。 |\n| §4，pp7–8 | 變化分布、對照變異與正式交互作用的推論不同；二分法和事後多重檢定會失真。 |\n| §5，pp8–10 | 平行、交叉、重複交叉和 N-of-1 回答的問題不同，須顧及洗脫與期別效應。 |\n| §6，pp10–11 | 年齡、基線代謝、基因、菌相、飲食、藥物與依從性均可能影響表面反應，候選因子仍需驗證。 |\n| §7，pp11–13 | omega-3、莓果、益生菌、餐後血糖、飲食建議與低 FODMAP 例子跨越事後描述到預測研究。 |\n| §8，pp13–14 | 暴露／依從性生物標記與生理反應標記要分開；介入後代謝差異不等於介入前預測。 |\n| §9，pp15–16 | 多體學與機器學習需控制過度擬合和資料洩漏，證明超過簡單臨床模型的增益。 |\n| Table 1，pp17–18 | 以代表研究列示證據發展階段，非療效統合表。 |\n| Table 2，pp19–20 | 對照各分析方法能支持的推論與限制，例如 responder 比率不能證明個體治療效果異質性。 |\n| §10，pp21–23 | 提出由預先定義、測量可靠度、對照、異質性、預測到驗證與實用性的檢核順序。 |\n| §11，pp23–25 | 討論重複性、外部適用、樣本、動態測量、成本及健康宣稱所需的確認證據。 |\n| §12，p25 | 結論要求可重複、治療特異、事前可預測且實際有助於決策的差異。 |\n\n## Paper Details — Methods\n\n本文是敘述回顧，不是原始臨床試驗。作者表示在 PubMed 自建庫至 2026-09-05 使用三組 responder、代謝體／菌相、多體學／機器學習相關策略，限英文，並補查部分參考文獻和前向引文；按概念相關性選代表研究。未提供可重現的完整搜尋式、篩選數量、排除流程或逐研究正式偏倚評估；無樣本數計算與統計合併。（§2，pp3–4）\n\n## Critical Appraisal\n\n| 面向 | 判斷 | 依據 |\n| --- | --- | --- |\n| 問題與設計 | 方法論問題清楚，敘述回顧適合建立概念地圖；不適合估計療效。 | §1–2 |\n| 搜尋與選文 | 單一主要資料庫、英文限制、部分引文補查及代表性挑選，可能遺漏相反或非英文研究。 | §2 |\n| 研究品質 | 未逐篇做正式 RoB 或證據確定性評分；Table 1 案例不能視為同等可信。 | §2、Table 1 |\n| 統計推論 | 清楚指出單組前後、分組 p 值、二分法及多重檢定的限制；Table 2 明列各方法的推論目標。 | §4–5、Table 2 |\n| 預測主張 | 區分介入後相關、基線候選預測、外部驗證與前瞻決策效益；要求與簡單模型比較。 | §8–10 |\n| 框架限制 | 七層是作者提出的概念階梯，非經實證校準的評分工具；§10 同時列九個實作步驟，兩種計數目的不同。 | §10.2–10.11 |\n| 利益與資料 | 作者聲明無外部資助、無利益衝突，沒有新資料；承認使用 ChatGPT 協助文字與示意圖，科學內容由作者負責。 | p26 |\n\n**GRADE／MCID**：本篇沒有單一介入、主要結果或合併效果量，因此無可餵入 `grade_judge.py` 的具體 outcome/domain，也不能計算 MCID。這是適用性判定，不代表所引研究已有高確定性。**因果推論檢查**：`觀察到改善 → 治療造成改善 → 個體可預測受益` 每個箭頭都需額外設計和驗證；作者自己在 §4、§10 明確指出此缺口，評讀不把前後差寫成因果效益。\n\n## Key Findings and Clinical Application\n\n1. 衛教與臨床文案若使用「適合某一型人」的主張，先查 responder 的結果、時點、門檻、是否事前指定，以及個人內變異與直接組間比較。（§3–4、§10.12）\n2. 若研究只報介入組前後改善，或只比較「一組顯著、另一組不顯著」，只能作探索；需要直接組間效果與正式交互作用才能支持較強的異質性判讀。（§4.7、§5.2；Table 2）\n3. 以代謝體、菌相或 AI 選餐前，確認資料是在介入前測得、模型有內部及獨立外部驗證、校準與增量價值，並最好有前瞻決策試驗。（§8–10）\n4. 此文未驗證台灣族群、特定食品、劑量或成本效益；不宜直接導出個人化處方或健康宣稱。（§11.10–11.12）\n\n## Source\n\nTakeda R, Sawabe A. *Nutrients*. 2026;18:3530. [DOI: 10.3390/nu18213530](https://doi.org/10.3390/nu18213530)。評讀依身份匹配的 28 頁合法 PDF，原文段落與頁碼如上；公開內容為原創評論，不含全文副本。",
+      "cards": [],
+      "completedAt": "2026-12-02T03:17:55.967Z"
     }
   ]
 }
