@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T04:33:10.402Z",
+  "generatedAt": "2026-12-02T04:36:59.686Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -121808,6 +121808,75 @@
       "content": "---\ntags: [research/review, nutrition/biomarkers, inflammation]\ncitekey: \"Khan2026CAR\"\ndoi: \"10.3390/nu18223790\"\njournal: Nutrients\nyear: 2026\nstudy_type: narrative review\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計／樣本**：敘述性綜述；搜尋 PubMed/MEDLINE、Embase、Scopus、Web of Science 至 2026-08-20，未做正式偏差風險評估或統合分析，也沒有新收案樣本。（§2、§10）\n> **主要判讀**：CRP／白蛋白比值（CAR）可提示發炎與生理脆弱性；尚不能獨立診斷營養不良，也不能據以選擇營養處方。（§3–4、§8–10）\n> **確定性**：引用研究的族群、單位、測量時點與閾值高度異質。本文不是療效試驗，無可估計的營養介入效果或 GRADE 確定性。（§2、§7–10）\n\n## Summary\n\nCAR 把升高的 CRP 與下降的血清白蛋白合成比值。作者整理其與營養風險、肌少症、衰弱及各疾病預後的關聯，同時指出白蛋白受發炎、液體平衡、肝腎功能與蛋白流失影響；CAR 不能等同營養狀態。研究常以同一資料選閾值及評估效果，且與單獨 CRP 或既有指數相比，增加的臨床效益尚不穩定。（§3–4、§7–8）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：CAR 高可以是提醒進一步評估的訊號，但不能只看這個數字就判定營養不良或決定補充方案。（§4、§10）\n> - **為什麼做**：臨床容易取得 CRP 和白蛋白，作者檢視兩者的比值能否幫助辨認發炎相關的營養與功能脆弱性。（§1–3）\n> - **怎麼做**：敘述性搜尋與整合研究；沒有新病人、隨機分組或統合效應量。（§2）\n> - **主要數字**：作者所引研究的營養／功能結局 AUC 約 0.619–0.814，依族群與結局改變；這不是本文新試驗的效能，也沒有通用截點。（Abstract、§4、§8.1）\n> - **所以呢**：若 CAR 偏高，仍需連同飲食攝取、非自願體重變化、身體組成、握力、病況及個別 CRP／白蛋白判讀。（§4、§7、§9）\n\n## 全文地圖\n\n| 位置 | 一句重點 |\n| --- | --- |\n| Abstract／§1 | 問 CAR 是否比簡單發炎與營養評估提供更多可用資訊。 |\n| §2 | 四庫搜尋至 2026-08-20，採敘述性整合。 |\n| §3 | CRP、白蛋白的生理及非營養因素，界定比值的意義。 |\n| §4／Table 2 | 營養風險、肌少、衰弱與功能關聯，辨識力依場景變動。 |\n| §5 | 單位、檢驗法、抽血時點、器官功能與輸液影響可比性。 |\n| §6／Table 3 | 癌症、心血管、腎病、感染等預後資料，多為關聯。 |\n| §7／Table 4 | 與 CRP、白蛋白、PNI、GNRI、CONUT 等比較，無一致優勢。 |\n| §8／Fig. 3 | 區分推導、內部／外部驗證與真正的臨床效益。 |\n| §9／Table 5 | 標準化、營養構念、介入反應及跨中心影響研究。 |\n| §10 | CAR 目前是輔助風險指標，非營養診斷或選方工具。 |\n\n## Paper Details — Methods\n\n作者以四個資料庫及引用追溯搜尋至 2026-08-20，綜述 CAR 生物學、營養／功能關聯、跨疾病預後、替代指數及未來研究。未見系統性納入流程、預註冊、正式偏差風險評估、統合分析或可重算的總樣本數；因此各研究的數字屬敘述性例子，不能當作本文的一個合併效果。（§2、§10）\n\n## Critical Appraisal\n\n| 面向 | 判斷 | 來源 |\n| --- | --- | --- |\n| 構念效度 | 白蛋白不是飲食攝取或身體蛋白質庫的直接量測；CAR 應與 GLIM 等獨立營養診斷條件區分。 | §3–4、§9.2 |\n| 資料異質性 | CRP／白蛋白單位、白蛋白 BCG／BCP 法、抽血時點、感染／手術、液體狀態均改變比值。 | §5 |\n| 比較對象 | CAR 的關聯與預測力未一致超越 CRP 本身、白蛋白或其他營養／發炎指標；單看顯著 p 值不足。 | §7–8 |\n| 閾值過度擬合 | 各疾病研究的截點差異很大，同一資料選最佳值並評估會高估效果；不能採單一通用值。 | §8.1 |\n| 外部效度 | 術後胰臟癌 S-1 未完成風險的 0.05 截點有第二日本中心回溯驗證，但不能外推成普遍營養處方門檻。 | §8.3–8.4 |\n| 臨床效益 | 外部驗證的預測力仍不等於 CAR 導引照護能改善病人結果；介入交互作用與影響試驗欠缺。 | §8.4、§9.3–9.4 |\n| 綜述本身限制 | 敘述性選文，未正式評定納入研究偏差；有選擇與過度概括風險。 | §2、§10 |\n\n**臨床重要性／GRADE**：這篇不是營養介入比較試驗，無可計算的介入效果、MCID 或 GRADE。作者所引 AUC 或風險比只用於特定來源研究和結局，未在本輪逐篇重驗原研究。（§2、§4、§6–9）\n\n## Key Findings\n\n| 項目 | 來源所述 | 可支持的意思 |\n| --- | --- | --- |\n| 營養／功能辨識 | 選定研究 AUC 約 0.619–0.814 | 中等至依場景變動，非營養不良診斷測試。（Abstract、§4） |\n| 通用截點 | 約 0.037 至 2–5 的例子來自不同病況與算法 | 單位和情境不一致，不能跨病況套用。（§8.1） |\n| 獨立驗證例 | S-1 術後治療未完成：推導 95 人、外部 172 人，預先指定 0.05 | 只支持該特定日本術後路徑的風險分層可再現，非營養處方效益。（§8.3–8.4） |\n| 精準營養 | 尚無可重現的 CAR×營養介入差異效應或照護影響試驗 | 不能依 CAR 選擇蛋白質／能量補充。（§9.3–10） |\n\n## Clinical Application\n\n對高 CAR 的成人，可把它當成需釐清發炎／器官功能和加做營養與功能評估的線索。查原始 CRP、白蛋白、單位、測量時點及急性病況，再用實際食量、體重軌跡、肌肉量／握力和適用的營養診斷標準判斷。本文不支持單一 CAR 截點、單憑白蛋白或 CAR 診斷營養不良，亦不支持按 CAR 高低指定營養介入。（§3–5、§8–10）\n\n## Source\n\nKhan M，*Nutrients*. 2026;18:3790。[DOI: 10.3390/nu18223790](https://doi.org/10.3390/nu18223790)。以首頁 DOI／題名匹配的 40 頁完整 PDF 主文及 §1–10 核對；公開稿不含原文 PDF 或全文副本。",
       "cards": [],
       "completedAt": "2026-12-02T04:30:59.039Z"
+    },
+    {
+      "id": "doi:10.3390/nu18223790:digest",
+      "paperId": "doi:10.3390/nu18223790",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "C-Reactive Protein-to-Albumin Ratio at the Inflammation-Nutrition Interface: Clinical Evidence, Nutritional Relevance, and Translational Perspectives.",
+      "authors": "Khan M",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18223790",
+      "abstract": "The C-reactive protein-to-albumin ratio (CAR) is a readily available composite biomarker reflecting systemic inflammatory activity and changes in circulating albumin, but its nutritional interpretation and clinical utility remain incompletely defined. This narrative review critically examines the biological basis, nutritional and functional relevance, clinical evidence, comparative performance, methodological limitations, and potential precision-nutrition role of CAR. PubMed/MEDLINE, Embase, Scopus, and Web of Science Core Collection were searched from database inception through 20 August 2026, supplemented by citation tracking and relevant consensus and methodological literature. Across diverse clinical populations, higher CAR has generally been associated with adverse outcomes, while nutrition- and function-focused studies link elevated CAR with nutritional risk, frailty, sarcopenia, and impaired physical performance. Reported discrimination for nutrition- and function-related outcomes has been context dependent, with selected area under curve (AUCs) ranging from 0.619 to 0.814. Current evidence does not establish CAR as consistently superior to CRP, albumin, or established inflammatory and nutrition-related indices. Interpretation is further limited by heterogeneity in assay and calculation conventions, sampling time, organ dysfunction, fluid status, study-derived cut-offs, and limited external validation. CAR should therefore be regarded as an inflammation-associated marker of nutritional and physiological vulnerability rather than a diagnostic marker of malnutrition. Future research should prioritize standardized measurement, prospective construct validation, longitudinal and multicentre validation, incremental and clinical-utility evaluation, and randomized assessment of CAR-by-intervention effects before precision-nutrition treatment selection is considered.",
+      "legalFullTextUrl": "https://doi.org/10.3390/nu18223790",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43092907/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "design:consensus",
+        "guideline and consensus",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "precision nutrition",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "CAR 發炎與營養指標全文整理",
+      "content": "---\ntags: [research/digest, nutrition/biomarkers]\ncitekey: \"Khan2026CAR\"\ndoi: \"10.3390/nu18223790\"\njournal: Nutrients\nyear: 2026\nstudy_type: narrative review\nmode: worker-batch\n---\n\n> [!summary] 30 秒掌握\n> CAR 是 CRP 除以白蛋白，反映發炎與循環白蛋白變化。多種疾病中較高 CAR 與較差預後或功能有關，但不是營養不良的獨立診斷，也不能據此選擇營養處方。（§3–4、§10）\n> - 部分營養／功能研究的辨識 AUC 約 0.619–0.814；結局、族群、單位不同，沒有通用截點。（Abstract、§4、§8.1）\n> - 白蛋白受發炎、液體、肝腎狀態與蛋白流失影響；看比值時應同時看兩個原始數字。（§3、§5）\n> - 與單獨 CRP 或既有指標相比，CAR 增加的預測及臨床效益未確立。（§7–8）\n> - 本文是敘述性綜述，未提供營養介入的隨機療效證據。（§2、§9–10）\n\n以下為 **5 分鐘層** 的分節導讀，再看完整解說和測驗。\n\n## 研究問題與做法\n\n**要點**：作者問 CAR 能否在容易取得的檢驗數據中，補充營養及生理脆弱性的評估。（§1–2）\n\n作者搜尋 PubMed/MEDLINE、Embase、Scopus、Web of Science 至 2026-08-20，並追溯引用；敘述性整理生物機轉、營養／肌少／衰弱關聯、跨疾病預後、替代指數與研究缺口。這不是一項新臨床試驗或有合併效應量的系統性統合分析。（§2）\n\n## CAR 究竟量到什麼\n\n**要點**：CRP 是急性發炎反應的一面；白蛋白下降可由多種非營養原因造成。（§3、§5）\n\n同樣的 CAR 可來自不同 CRP、白蛋白組合。白蛋白濃度會受發炎、肝臟合成、血管滲漏、腎臟或腸道蛋白流失、輸液及檢驗法影響；短期營養治療也未必令白蛋白上升。因此不能把 CAR 高等同吃得少，更不能取代 GLIM 所需的獨立表型與病因條件。（§3、§5、§9.2）\n\n## 營養與功能證據\n\n**要點**：CAR 可能辨認發炎相關的脆弱族群，但各研究的辨識力與目標不同。（§4／Table 2）\n\n作者引述的營養風險、疑似肌少症與衰弱研究，部分 AUC 約 0.619–0.814；例如住院營養不良 AUC 0.650、老年族群 0.619、透析 0.7385；中風疑似肌少 0.814 與營養風險 0.750。這些數字來自不同來源研究，不能合成單一診斷準確度或直接套到個別病人。需比對飲食、體重變化、身體組成、握力及功能。（§4、§9.2）\n\n## 跨疾病預後與指標比較\n\n**要點**：許多關聯研究顯示 CAR 高與較差結果同現，但 CAR 的額外效益不一致。（§6–7／Tables 3–4）\n\n作者整理癌症、心血管、腎病與感染等資料。部分情境 CAR 提供預後資訊；另有研究 CRP 單獨就能提供近似訊息，或 PNI 等既有指標表現較佳。胰臟癌術後 S-1 治療未完成的 0.05 閾值，在第二個日本中心保留原值測試，屬特定路徑的外部驗證；它沒有證明依 CAR 改變營養支持或化療能改善結局。（§6–8.4）\n\n## 為何沒有通用截點\n\n**要點**：單位、算法、病況、抽血時間與同資料挑最佳值都會改變閾值。（§5、§8.1）\n\n文中例子從肝癌約 0.037、中風約 0.306–0.320、透析 2.158 到敗血症約 2–5；這些絕對值不具跨場景可比性。在同一資料集挑選並評估最佳截點，容易高估靈敏度及 AUC。研究應先連續分析 CAR，明確寫單位、檢驗法、計算公式和預先指定的臨床用途；外部驗證時保留原閾值而非再挑一次。（§8.1–8.3）\n\n## 臨床怎麼用與未來研究\n\n**要點**：目前可把 CAR 當作提醒進一步評估的輔助資訊，不作獨立診斷或處方依據。（§8.4–10）\n\n看見較高 CAR，先核對原始 CRP／白蛋白與急性病況、器官功能和水分狀態，再檢查實際攝取、非自願體重變化、肌肉量、握力與疾病風險。未來要先標準化測量，前瞻驗證其營養與功能構念，評估 CAR 是否超越簡單指標；若想稱為精準營養工具，還需隨機試驗檢驗 CAR 與營養介入效果的交互作用，最後證明 CAR 導引照護改善病人結果。（§9／Table 5、§10）\n\n## 重要圖表重述\n\n- Table 2：依不同營養／功能結局列 CAR 的關聯和辨識力，研究不能直接合併。（§4）\n- Table 3：跨疾病預後研究；有關聯不表示能指導治療。（§6）\n- Table 4：和 CRP、白蛋白及其他指數的比較，未顯示一致優勢。（§7）\n- Figure 3：推導、內部驗證、外部驗證及臨床效益是不同證據階段。（§8）\n- Table 5：測量標準化、營養構念、介入反應和多中心影響研究四項優先議題。（§9）\n\n## 與既有認知的對照\n\n本輪沒有可核對的 vault_search 結果，未聲稱已更新其他筆記。同 DOI 的品質評讀詳列方法與偏差；本篇聚焦概念及閱讀應用。\n\n## 概念整理\n\n- **CAR**：C-reactive protein-to-albumin ratio；須注明兩項原始濃度、單位及計算方式。（§3、§5）\n- **預後指標**：在不指定某項介入下，辨認結果風險高低。（§8.4、§9.3）\n- **預測介入反應指標**：辨認哪些人從特定治療得到較大或較小效果；CAR 尚未通過這項門檻。（§9.3）\n- **外部驗證**：在獨立人群沿用預先決定的算法及截點測試，不是在新資料重新選最佳值。（§8.3）\n\n## 自我測驗\n\n> [!question]- Q1：CAR 高能直接診斷營養不良嗎？\n> 不能。白蛋白及 CRP 都受非營養因素影響，仍須獨立量測飲食、體重、身體組成等。（§3–4、§9.2）\n\n> [!question]- Q2：為何不能把某篇研究的 CAR 截點照搬到另一種疾病？\n> 單位、檢驗法、抽血時點、病況和研究內挑值方式不同；沒有通用且已驗證的截點。（§5、§8.1）\n\n> [!question]- Q3：CAR 能預測不良結果，是否代表依 CAR 指定營養補充有效？\n> 不代表。預後關聯和介入效果差異是兩回事，還需要預先設計的隨機交互作用與影響研究。（§8.4、§9.3–9.4）\n\n> [!question]- Q4：臨床應先核對哪些資料？\n> 原始 CRP／白蛋白、單位與時點、感染和肝腎／液體狀態，再連同攝取、體重軌跡、肌肉與功能作營養評估。（§3–5、§9.2）\n\n## Reference\n\nKhan M，*Nutrients*. 2026;18:3790。[DOI: 10.3390/nu18223790](https://doi.org/10.3390/nu18223790)。依首頁 DOI／題名匹配的 40 頁完整主文 §1–10 重述；公開稿不含 PDF 或全文副本。",
+      "cards": [
+        {
+          "title": "CAR 發炎與營養",
+          "question": "CAR 升高可以直接診斷營養不良嗎？",
+          "answer": "不能。白蛋白受發炎、肝腎、液體與蛋白流失等影響，仍須獨立量測攝取、體重、肌肉與功能。（§3–4、§9.2）",
+          "tags": [
+            "nutrition",
+            "inflammation",
+            "assessment"
+          ]
+        },
+        {
+          "title": "CAR 發炎與營養",
+          "question": "為何不能把單篇研究的 CAR 最佳截點套到所有病人？",
+          "answer": "單位、檢驗法、抽血時點、病況及同資料選值都影響截點；尚無通用外部驗證值。（§5、§8.1）",
+          "tags": [
+            "nutrition",
+            "biomarker",
+            "threshold"
+          ]
+        },
+        {
+          "title": "CAR 發炎與營養",
+          "question": "CAR 預測不良結果是否表示能依 CAR 選擇營養補充？",
+          "answer": "不表示。預後關聯未證明特定營養介入的差異效果，還需隨機試驗及照護影響研究。（§8.4、§9.3–9.4）",
+          "tags": [
+            "nutrition",
+            "prognosis",
+            "intervention"
+          ]
+        },
+        {
+          "title": "CAR 發炎與營養",
+          "question": "外部驗證和在新資料重選最佳截點有何不同？",
+          "answer": "外部驗證保留預先決定的算法及截點，在獨立人群測試；重選最佳值只是重新推導。（§8.3）",
+          "tags": [
+            "nutrition",
+            "validation",
+            "methods"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-02T04:35:36.365Z"
     }
   ]
 }
