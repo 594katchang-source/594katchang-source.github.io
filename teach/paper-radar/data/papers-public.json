@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T01:13:22.159Z",
+  "generatedAt": "2026-12-03T01:16:53.710Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -122802,6 +122802,69 @@
       "content": "---\ntags: [research/review, nutrition/sarcopenia, muscle-metabolism]\ncitekey: \"Muscaritoli2026MuscleMetabolicDysfunction\"\ndoi: \"10.1002/jcsm.70421\"\njournal: \"Journal of Cachexia, Sarcopenia and Muscle\"\nyear: 2026\nstudy_type: \"targeted narrative review and expert panel\"\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計**：PubMed/MEDLINE 定向搜尋 2016 年 1 月至 2026 年 8 月，加上專家面對面討論的敘述性回顧；不是系統性回顧、新試驗或已驗證的診斷標準。（§2.1–2.3）\n> **資料範圍**：作者列搜尋所得 227 筆，分六組詞；未提供完整去重、逐篇納排、正式 RoB 或定量合併結果。（§2.1–2.2）\n> **核心主張**：作者建議以「sarcometabolic dysfunction」描述肌少症的代謝與內分泌面向，並提出多器官評估；文中也承認尚無標準化的肌肉代謝生物標記。（§3.1–3.3、表 2）\n> **確定性**：不對整篇敘述性框架給單一 GRADE 等級；各營養劑量、測量工具與臨床效益需回到原始研究。**一句話**：可作研究和照護的概念地圖，不能當成已驗證能改善結局的新診斷或治療方案。（§2–4）\n\n## Summary\n\n本文把肌肉從「肌量與肌力」擴展為參與葡萄糖、脂質、胺基酸代謝及器官間訊號的組織。專家組提出 `sarcometabolic dysfunction`，依免疫、肝、腦、心、腎、腸、脂肪與骨骼八個軸線整理研究，並討論 D3-creatine、相位角與個人化營養。然而搜尋只限一個資料庫且選文／品質評估不可重現，器官軸混用人類關聯與前臨床機轉；新的整合框架沒有前瞻驗證。（§2–4）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **問題**：肌肉除了讓人站起來和走路，也參與血糖、能量與器官間的訊號；只看肌量可能漏掉代謝面向。（§1、§3.1）\n> - **做法**：作者搜尋 PubMed，按四大主題整理，再由跨專業專家討論；沒有新收案。（§2、表 2）\n> - **主要內容**：提出八個肌肉與器官互動軸線，建議把功能測試、影像及研究中的代謝工具一起考慮。（§3.2–3.3）\n> - **所以呢**：現有肌少症評估仍要看肌力、肌量／品質與體能；新術語、D3Cr 與微小 RNA 等尚未被本文證明為普遍臨床門檻或可改善結局的方案。（§3.3–4）\n\n## 全文地圖\n\n| 位置 | 段落重點 |\n| --- | --- |\n| Abstract、§1 | 肌少症的功能和代謝面向，說明為何作者要提出更廣概念。 |\n| §2.1–2.3、表 1 | 一庫定向搜尋、四主題證據整理、專家面對面討論；表 1 把器官障礙與候選介質相連。 |\n| §3.1、表 2 | 提議 `sarcometabolic dysfunction`；表 2 濃縮四主題專家共識。 |\n| §3.2.1–3.2.8、圖 1 | 免疫、肝、腦、心、腎、腸、脂肪、骨骼的雙向訊號與研究類型。 |\n| §3.3 | D3Cr、相位角、TyG、代謝體與 MyomiR 等測量候選；無標準化代謝標記。 |\n| §3.4 | 阻力運動、蛋白質及其他營養／藥物研究方向；需依病況個別化。 |\n| §4、Funding／COI | 概念性結論；由 Fresenius-Kabi Italy 無限制教育補助，作者聲明無利益衝突。 |\n\n## Paper Details — Methods\n\n作者在 PubMed/MEDLINE 以 `sarcopenia`、`muscle failure`、`muscle insufficiency`、`muscle metabolic dysfunction` 及組合詞搜尋 2016-01 至 2026-08，稱檢得 227 筆，另按需要加參考文獻。文中沒有完整逐筆選文流程、重複去除、預先註冊、正式風險偏倚評估或統合分析。專家討論四主題，草稿經專家核准。227 是搜尋命中數，不是納入研究數或病人樣本量。（§2.1–2.3）\n\n## Critical Appraisal\n\n| SANRA／敘述性回顧面向 | 判斷與依據 |\n| --- | --- |\n| 問題與目的 | 🟢 明確指出 EWGSOP2 以肌力與肌量／品質為核心，本文要補充代謝與器官互動視角。（§1） |\n| 搜尋與選擇 | 🟡 提供一庫、年代和搜尋詞，卻未列逐篇納排與去重；新增參考文獻由作者判斷，完整性無法重現。（§2.1） |\n| 證據分層 | 🔴 八個器官軸混用人類觀察、試驗、動物與細胞機轉，沒有逐主張的正式 RoB 或證據等級；概念合理不等於臨床效益已證實。（§2.2、§3.2） |\n| 新術語與診斷 | 🟡 `sarcometabolic dysfunction` 是專家提議，未給經驗證的診斷 cut-off 或預後增益；作者承認無標準化代謝標記。（§3.1、§3.3） |\n| 營養／治療 | 🟡 文中引用 PROT-AGE 約 1.0–1.2 g/kg/day（一般 >65 歲）與病況較重時約 1.2–1.5 g/kg/day；這是引用建議，非本文新試驗的有效劑量，腎病等共病須個別判斷。（§3.4） |\n| 資助與利益 | 🟡 無限制教育補助由 Fresenius-Kabi Italy 提供，作者稱資助者不參與流程及寫作；應保留此背景供讀者判讀營養補充討論。（Funding、COI） |\n\n**GRADE 與推論**：本文是異質研究的敘述性綜整，沒有單一 PICO 與可合併效果，因此不給整篇單一 GRADE。`argdown_lint.py` 對「採用新框架／精準營養可改善臨床結果」標示關聯推到因果的落差；這不是說作者已進行該效果試驗。（本輪 evidence/argmap-muscle-metabolic-20261203.json）\n\n**數字界線**：`227` 是搜尋命中；§3.3 提到約 25% D3Cr 肌量流失與行動障礙風險相關，屬引用研究的關聯值，未驗證為本篇新診斷門檻；§3.4 的蛋白質與 n-3 劑量也是引述來源，不能當本篇獨立確認的普遍處方。（§2.1、§3.3–3.4）\n\n## Key Findings\n\n1. 肌肉收縮產生的 IL-6 與慢性免疫發炎中的 IL-6 情境不同；不能把同一分子一概標為有害或有益。（§3.2.1）\n2. 肝臟 MASLD、腎病、心血管病與肌少症的關係有共同風險與雙向可能，但文中大部分資料不能決定哪個方向先造成另一個。（§3.2.2、3.2.4–3.2.5）\n3. 腸肌軸與骨肌軸有前臨床機轉；例如無菌鼠與 SCFA、微重力鼠的研究，不能直接轉成高齡者益生菌或藥物療效。（§3.2.6、3.2.8）\n4. D3Cr、相位角、TyG、代謝體與 MyomiR 有研究潛力，但作者明言肌肉代謝功能沒有標準化可驗證生物標記。（§3.3）\n5. 阻力運動和確保足夠營養是目前實務核心；精準營養及藥物／粒線體策略的具體臨床效益仍需按介入與族群驗證。（§3.4）\n\n## Clinical Application\n\n台灣臨床可用本文提醒團隊同時記錄肌力、身體組成、功能、攝取與共病，尤其肝病、腎病及多重用藥病人；實際診斷仍依現行可操作的肌少症準則。沒有充足證據時，不以 D3Cr 約 25% 或相位角數值單獨確診，不因「腸肌軸」就把益生菌列為常規治療。蛋白質目標須結合腎功能、病程、能量需求與運動能力個別決定。（§3.3–4）\n\n## Source\n\n- [DOI 10.1002/jcsm.70421](https://doi.org/10.1002/jcsm.70421)；完整 PMC 文章 HTML，首頁題名與 DOI 精確匹配，合法來源 `https://pmc.ncbi.nlm.nih.gov/articles/PMC13819867/`，來源 SHA-256 `57c8a34d848b6cafd32c271f6057b73f1db73a81afefb05aba2a3efa1ad80257`。已依引言、方法、八個器官軸、評估、營養及結論分段閱讀；未公開原 HTML 全文。",
       "cards": [],
       "completedAt": "2026-12-03T01:12:23.818Z"
+    },
+    {
+      "id": "doi:10.1002/jcsm.70421:digest",
+      "paperId": "doi:10.1002/jcsm.70421",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Age- and Disease-Related Muscle Metabolic Dysfunction: A State-Of-The-Art Review.",
+      "authors": "Maurizio Muscaritoli, Gianni Biolo, Sara Carnevale, Giovambattista Desideri, Marcello Maggio, Maurizio Marra, Mauro Zamboni",
+      "journal": "Journal of Cachexia, Sarcopenia and Muscle",
+      "year": "2026",
+      "doi": "10.1002/jcsm.70421",
+      "abstract": "It is now well established that muscle is a metabolically active tissue, essential for maintaining systemic homeostasis. Recognizing and harnessing muscle's metabolic functions is crucial not only for maintaining health in normal conditions but also for preventing, managing and mitigating chronic non-communicable diseases. A targeted literature search was conducted in PubMed/MEDLINE. The available evidence was reviewed by a multidisciplinary expert panel, which formulated four key thematic areas and discussed during a structured face-to-face meeting. The available evidence and expert discussion highlighted the following points: (1) To properly define sarcopenia, it is necessary to include both quantitative loss and contractile deficits, as well as impaired metabolic and endocrine function; (2) systemic and multidimensional evaluation of elderly sarcopenic patients is crucial, given the muscle interactions with multi-organ crosstalk; (3) a multimodal diagnostic approach is necessary in sarcopenic subjects, using tools that specifically measure muscle structure, mechanical function, metabolic effects and systemic effects; and (4) precision nutrition is essential for tailoring protein intake not only by age but also by the patient's clinical features, the chronic diseases and the severity of sarcopenia. Age- and disease-related loss of muscle mass and function should be more comprehensively viewed as a 'sarcometabolic dysfunction' to emphasize the muscle's fundamental role not only in contraction but also in systemic homeostasis. This view is especially relevant in the elderly, where muscle decline intersects with comorbidities and polypharmacy, highlighting the need for multidisciplinary, holistic and personalized approaches in diagnosis, monitoring and treatment.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819867/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43113353/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "precision nutrition",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "肌肉代謝失能與肌少症：綜述內容整理",
+      "content": "---\ntags: [research/digest, nutrition/sarcopenia, muscle-metabolism]\ncitekey: \"Muscaritoli2026MuscleMetabolicDysfunction\"\ndoi: \"10.1002/jcsm.70421\"\njournal: \"Journal of Cachexia, Sarcopenia and Muscle\"\nyear: 2026\nstudy_type: \"targeted narrative review and expert panel\"\nmode: worker-batch\n---\n\n> [!summary] 30 秒掌握\n> 作者把肌少症由肌量與肌力，擴充為肌肉的代謝、內分泌與器官互動問題，提出 `sarcometabolic dysfunction` 一詞；這是證據整理與專家觀點，尚未成為已驗證診斷。（§1–4）\n> - PubMed 2016-01 至 2026-08 定向搜尋，報 227 筆命中；不是 227 位病人或正式納入研究數。（§2.1）\n> - 八個器官軸：免疫、肝、腦、心、腎、腸、脂肪、骨骼；每軸的人體與前臨床證據強度不同。（§3.2、表 1）\n> - 作者承認沒有標準化的肌肉代謝生物標記；D3Cr、相位角、TyG、代謝體與 MyomiR 仍需定位。（§3.3）\n> - 阻力運動與營養足夠是實務主軸；蛋白質目標需依疾病與腎功能個別化。（§3.4）\n> 品質 → 見同篇品質快照；此整理不把概念框架當成已證實的臨床介入效果。\n\n以下是 **5 分鐘層**：各節先列要點，再補上全文的概念、數字與適用邊界。\n\n## 全文地圖\n\n**要點**：全文由重新定義肌肉功能，走到八個器官互動、測量候選工具與營養／運動策略。（§1–4）\n\n| 區塊 | 內容 |\n| --- | --- |\n| Abstract、§1 | 肌肉除收縮外，也儲存與處理葡萄糖、脂質和胺基酸，並發出訊號。 |\n| §2、表 1 | 一庫定向搜尋、四大主題、專家討論；表 1 以器官系統和候選介質整理肌肉失能。 |\n| §3.1、表 2 | 提出 `sarcometabolic dysfunction` 及四主題專家結論。 |\n| §3.2.1–3.2.8、圖 1 | 八個器官軸，區分共同風險、關聯及機轉。 |\n| §3.3 | 肌肉代謝功能的測量缺口與研究中的 D3Cr、BIA 相位角等工具。 |\n| §3.4–4 | 阻力運動、蛋白質與個人化營養；新的藥物與粒線體策略尚待驗證。 |\n\n## 各主題重點\n\n**要點**：作者的重點是「肌肉不只會動」，但各器官軸不能當作同等強度的臨床因果證據。（§3.1–3.2）\n\n### 肌肉作為代謝與內分泌組織\n\n肌肉是胰島素促進葡萄糖利用的重要組織，也參與脂質氧化、胺基酸儲備及運動時的 myokine 訊號。作者用 `sarcometabolic dysfunction` 指肌肉量、收縮能力、代謝與內分泌功能一起受損的概念；這個術語尚無臨床驗證的 cut-off。（§1、§3.1）\n\n### 八個器官軸\n\n| 軸線 | 本文說明與證據界線 |\n| --- | --- |\n| 免疫 | 運動時短暫 IL-6 訊號與慢性發炎中的 IL-6 不同；胺基酸儲備與免疫細胞代謝相連。（§3.2.1） |\n| 肝 | 肌少症、肌肉脂肪化與 MASLD 共享胰島素阻抗、發炎及活動不足；雙向關聯不自動證明先後因果。（§3.2.2） |\n| 腦 | 肌少症與認知下降相關；活動、營養與發炎可能同時影響兩者。（§3.2.3） |\n| 心 | 肌肉量下降與多種心血管病及不良結果相關，但部分機轉推論仍待直接試驗。（§3.2.4） |\n| 腎 | CKD、透析、分解代謝與低攝取可促進肌少症；低肌力和較差結局的關聯不是單一介入效果。（§3.2.5） |\n| 腸 | SCFA、腸道菌相與肌蛋白合成相關；無菌鼠與補充實驗不能直接證明高齡者益生菌療效。（§3.2.6） |\n| 脂肪 | 肌脂肪化、脂肪激素與胰島素阻抗交互影響；褐化路徑多為機轉假說。（§3.2.7） |\n| 骨 | 機械負重與肌源／骨源訊號都可能參與；文中微重力鼠與 FNIP1–TFEB–IGF2 軸不能直接轉成臨床治療。（§3.2.8） |\n\n## 評估與營養策略\n\n**要點**：現行可操作評估仍需肌力、體能與肌量；代謝候選工具沒有被本文建立為通用標準。（§3.3–3.4）\n\n- 作者提出 SARC-F、MSRA 加功能測試與影像的多模式評估。D3-creatine dilution 可估肌肉量；文中引述的約 25% 肌量流失與行動障礙風險相關，這不是本篇驗證的診斷門檻。（§3.3）\n- BIA 相位角、TyG、代謝體與 MyomiR 有研究潛力，但作者明言缺標準化的肌肉代謝標記。（§3.3）\n- 營養段引用 PROT-AGE：一般 65 歲以上約 1.0–1.2 g/kg/day，較活躍或急慢性病約 1.2–1.5 g/kg/day；這是被引來源的建議，不是本篇試驗。腎病等共病必須另評估。（§3.4）\n- 阻力運動是作者強調的基礎；HMB、creatine、n-3 PUFA、myostatin 抑制、粒線體治療等項目分屬不同成熟度，不能列成人人適用的標準方案。（§3.4）\n\n## 機轉白話講解\n\n**要點**：肌肉可想成能量倉庫兼訊號站，但看到訊號路徑，不等於知道改變該路徑會讓病人恢復功能。（§1、§3.2）\n\n運動時肌肉從血液拿取葡萄糖、使用脂肪，也釋放 myokines 向其他器官「報告」活動狀態。腸道菌產生的短鏈脂肪酸可能反過來影響肌肉代謝；肝病、腎病或慢性發炎也會改變肌肉。這些連結幫助提出研究問題，臨床介入仍需比較組與病人重要結局。（§3.2）\n\n## 臨床意義／怎麼用\n\n**要點**：可把肌肉功能放進營養照護與共病評估，診斷和處方仍依已驗證工具及個別病況。（§3.3–4）\n\n營養師可同時記錄攝取、體重與身體組成、肌力、步行／起立功能，並注意 CKD、肝病、心血管病與多重用藥。新術語提醒不要只看體重或肌量；不能以新術語、D3Cr 約 25% 或單一菌相指標取代正式肌少症診斷。（§3.1–3.4）\n\n## 重要圖表重述\n\n**要點**：表 1 是候選器官機轉地圖，表 2 是專家討論摘要，圖 1 是系統關係示意；三者都不是療效比較。（§2.2、§3.2、表 1–2）\n\n- 表 1 列八個器官／系統、可能功能失調與 IL-6、irisin、微小 RNA 等介質；列在同表不表示證據同等確定。\n- 表 2 歸納四大主題：概念、器官互動、評估、個人化管理；它記錄專家觀點，沒有新病人結果。\n- 圖 1 的箭頭是肌肉與各器官的互動示意，不能逐條解讀為已在人體確立的干預因果。\n\n## 與既有認知的對照\n\n**要點**：與既有高齡肌少症框架筆記相比，本篇強化器官代謝視角，仍未提出可直接取代現有診斷的門檻。\n\n- 原輪次 `review-nu3879-20261203.md` 已整理 EWGSOP2／AWGS2 等診斷用途及營養／運動路徑；本篇補充八個器官軸與 D3Cr 等候選工具，兩篇都不證明整套新框架改善結局。\n- 同篇 `review-jcsm70421-20261203.md` 評讀指出選文及證據分層不足，故本整理只呈現作者主張與其邊界。\n\n## 概念／名詞整理\n\n**要點**：分清功能、代謝標記與研究假說，才不會把新術語當新診斷。（§3.1–3.3）\n\n- **myokine**：肌肉分泌的訊號分子；效應依來源、時間與疾病情境而變。\n- **myosteatosis**：肌肉內或肌間脂肪浸潤，與代謝和功能風險可能相關。\n- **D3Cr**：口服同位素標記肌酸後測尿中肌酸酐比例估肌肉量；仍需按情境驗證其臨床用途。\n- **sarcometabolic dysfunction**：本文專家提出的肌肉代謝失能概念，沒有統一操作門檻。\n\n## 自我測驗\n\n> [!question]- Q1：作者為何想在肌少症評估中增加「代謝」面向？\n> 肌肉參與葡萄糖、脂質與胺基酸代謝，也透過 myokines 與器官互動；單看肌量與收縮力可能漏掉這些功能。（§1、§3.1）\n\n> [!question]- Q2：D3Cr 約 25% 肌量流失可以直接作臨床確診門檻嗎？\n> 不可。這是文中引述研究與行動障礙風險的關聯，不是本文新驗證的標準；作者承認缺標準化代謝標記。（§3.3）\n\n> [!question]- Q3：無菌鼠的腸肌軸結果，為何不能直接支持高齡者常規益生菌治療？\n> 動物機轉不等於人體病人重要結局；還需特定介入、族群與比較試驗。（§3.2.6）\n\n> [!question]- Q4：本文引用的蛋白質 1.0–1.2 g/kg/day 是這篇新試驗的結果嗎？\n> 不是，來自被引用的 PROT-AGE 建議；病況、腎功能和實際攝取需個別評估。（§3.4）\n\n## Reference\n\n- Muscaritoli M 等，*Journal of Cachexia, Sarcopenia and Muscle*，2026。[DOI](https://doi.org/10.1002/jcsm.70421)。已核驗 PMC 完整 HTML 與精確 DOI／題名；來源 SHA-256 `57c8a34d848b6cafd32c271f6057b73f1db73a81afefb05aba2a3efa1ad80257`。原全文不隨公開筆記發布。",
+      "cards": [
+        {
+          "title": "肌肉代謝失能與肌少症",
+          "question": "為何作者認為只看肌量和肌力可能不夠？",
+          "answer": "肌肉同時處理葡萄糖、脂質與胺基酸並釋放 myokines，與多器官互動；但新術語尚無驗證診斷門檻。（§1、§3.1）",
+          "tags": [
+            "sarcopenia",
+            "muscle-metabolism"
+          ]
+        },
+        {
+          "title": "肌肉代謝失能與肌少症",
+          "question": "D3Cr 約 25% 肌量流失能直接拿來確診嗎？",
+          "answer": "不能。這是被引研究的風險關聯，本文承認肌肉代謝標記尚無標準化臨床門檻。（§3.3）",
+          "tags": [
+            "sarcopenia",
+            "assessment"
+          ]
+        },
+        {
+          "title": "肌肉代謝失能與肌少症",
+          "question": "腸肌軸的無菌鼠研究為何不足以支持高齡者常規益生菌療法？",
+          "answer": "動物機轉不能代替人體特定介入與病人重要結局的比較試驗。（§3.2.6）",
+          "tags": [
+            "gut-muscle-axis",
+            "evidence-literacy"
+          ]
+        },
+        {
+          "title": "肌肉代謝失能與肌少症",
+          "question": "本文的蛋白質 1.0–1.2 g/kg/day 數值是新試驗結果嗎？",
+          "answer": "不是；是引用 PROT-AGE 的一般高齡者建議，實際目標需按疾病與腎功能調整。（§3.4）",
+          "tags": [
+            "protein",
+            "older-adults"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-03T01:15:48.109Z"
     }
   ]
 }
