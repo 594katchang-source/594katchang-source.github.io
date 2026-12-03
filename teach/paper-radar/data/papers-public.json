@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T08:41:22.449Z",
+  "generatedAt": "2026-12-03T08:45:02.192Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -123156,6 +123156,69 @@
       "content": "---\ntags: [research/review, nutrition/older-adults, obesity/incretin]\ndoi: \"10.3389/fphar.2026.2001039\"\njournal: \"Frontiers in Pharmacology\"\nyear: 2026\nstudy_type: \"targeted narrative mini review\"\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計**：定向 PubMed 搜尋及參考文獻回溯至 2026 年 9 月，敘述性綜整試驗、事後分析、觀察資料、共識與會議摘要；沒有新收案或統合分析。（§2，頁 2）\n> **對象**：以 ≥65 歲為主；≥75 歲、衰弱、營養不良或原有肌少症者資料稀少。（§1–2、§6，頁 1–3、7）\n> **核心**：減重療效可見，但瘦體重下降不等於已證實肌少症；長期肌力、跌倒與骨折風險仍不確定。（§3–4，頁 2–6）\n> **應用**：治療前及加量中兼顧營養、肌力、活動功能和用藥；文中監測框架是實務提案，並非經驗證的藥物專屬流程。（§5，頁 6–7）\n\n## Summary\n\n本文整理 semaglutide、tirzepatide 在高齡成人的效益與安全性。年齡分層和事後分析沒有顯示 ≥65 歲療效一致下降，但最年長及脆弱族群代表性不足。身體組成、骨密度、肌力、功能及骨折證據互有差異，不能以體重或 DXA 瘦體重單一數值判定治療得失。（§2–7）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **問題**：高齡者減重時，除了體重，還要顧及營養與活動能力。（§1）\n> - **做法**：作者按主題挑選已發表研究及部分會議資料作敘述性整理，未做可重現的系統性證據合併。（§2）\n> - **結果**：藥物能減重，部分研究顯示心肺功能受益；但藥物減少的瘦體重是否造成肌少症，現有證據不能一概判定。（§3–4）\n> - **做法上的提醒**：詢問攝食、腸胃症狀、頭暈和跌倒，追蹤肌力與行動能力；需要依共病和腎功能個別安排蛋白質及運動。（§5）\n\n## 全文地圖\n\n| 位置 | 段落重點 |\n| --- | --- |\n| 摘要、§1，頁 1–2 | 高齡肥胖、治療目標及 ≥75 歲證據缺口。 |\n| §2，頁 2 | 定向搜尋；RCT、事後分析、觀察研究與會議摘要分層。 |\n| §3，頁 2–4 | semaglutide、tirzepatide 的體重、心血管／HFpEF 功能與安全資料；表 1 為跨研究描述，不能直接比藥。 |\n| §4.1，頁 4–5 | 瘦體重、肌少症、肌力與功能的不同量測及互相限制的研究。 |\n| §4.2，頁 5–6 | 骨密度、骨代謝與骨折訊號，因果及長期風險未定。 |\n| §5，頁 6–7 | 起始、加量、維持期的營養與功能監測提案。 |\n| §6–7，頁 7 | 最年長與脆弱族群證據缺口、結論、資助及利益揭露。 |\n| 參考文獻，頁 8 | 本文引用的一級試驗與二級綜整來源。 |\n\n## Paper Details — Methods\n\n作者至 2026 年 9 月定向搜尋 PubMed 並沿參考文獻回溯，納入隨機試驗的年齡亞組與事後分析、真實世界資料、共識文件及一份 STEP 年齡分層會議摘要。沒有完整逐篇納排流程、預註冊、正式偏倚評估或統合分析。文中各研究用藥劑量、病種、追蹤及事件定義不同，不能當成藥物頭對頭比較。（§2、表 1，頁 2–4）\n\n## Critical Appraisal\n\n| 面向 | 判斷與依據 |\n| --- | --- |\n| 目的 | 清楚聚焦 ≥65 歲的效益、安全與功能結果，但用高齡單一年齡門檻會掩蓋衰弱差異。（§1–2） |\n| 搜尋與選文 | 定向搜尋與回溯有助找重要研究，卻無完整檢索式、逐篇排除與 RoB；不能宣稱窮盡證據。（§2） |\n| 亞組與摘要 | pooled STEP ≥65 歲 358 人、平均 69 歲；僅 9.5% ≥75 歲且來自會議摘要，細節不足，不能當確定的 ≥75 歲療效估計。（§2，頁 2） |\n| 肌量到功能 | SURMOUNT-1 DXA 子研究 ≥65 歲藥物組僅 14 人、對照 6 人；DXA 瘦體重不等於骨骼肌或肌力。24 個月回溯研究觀察到握力及步速下降，但未充分調整飲食、運動、減重與糖尿病嚴重度，不能證明藥物造成肌少症。（§4.1，頁 5） |\n| 相反功能訊號 | STEP-HFpEF ≥75 歲 6 分鐘步行距離組間差 16.3 m（95% CI 0.9–31.7），是特定心衰竭族群整合功能指標，不能直接視為保肌證明或推到所有高齡肥胖者。（§2、§4.1，頁 2、5） |\n| 骨骼 | 52 週 n=64、平均 63 歲的骨折高風險試驗見腰椎及全髖 BMD 較低；SELECT ≥75 歲髖骨折比例 1.3% 對 0.15% 是數值不平衡，並未證明因果或精確骨折風險。（§4.2，頁 5–6） |\n| 實務建議 | 蛋白質 1.0–1.2 g/kg/day 是引用高齡照護建議，須依腎功能及病況調整；慢速加量及監測框架沒有高齡藥物專屬 RCT 驗證。（§5，頁 6–7） |\n| 利益 | 作者宣稱無資助及商業利益；一位作者為 Frontiers 編委並揭露。（頁 7） |\n\n**確定性與推論**：本文沒有單一可合併 PICO，不對整篇給一個 GRADE。對「減少瘦體重必然導致肌少症／跌倒」與「功能改善證明保住肌肉」都保留因果界線；前者混淆量測概念，後者混淆功能結果的多重成因。（§4.1–4.2）\n\n## Key Findings\n\n1. 年齡分層結果支持 ≥65 歲仍能減重；糖尿病劑量、肥胖劑量及選定 HFpEF 族群不能混成同一效果值。SELECT 的心血管結果也不能視為肌肉功能證據。（§2，頁 2–3）\n2. 胃腸不適、低攝食與脫水值得監測。STEP ≥65 歲 semaglutide 因不良事件停藥 9.3% 對安慰劑 3.6%；tirzepatide pooled ≥65 歲 13.0% 對 6.8%，兩組研究設計不同，不能據此判定哪個藥較安全。（§3、表 1，頁 3–4）\n3. SURMOUNT-1 DXA 子研究約四分之一減重來自瘦體重，但高齡子樣本極小；20 多項研究的敘述性回顧多未測 ≥65 歲功能。這些資料尚不能給出高齡者肌少症的藥物歸因風險。（§4.1，頁 5）\n4. 骨密度及骨折證據方向並不一致，且多非 ≥75 歲專屬研究；不能據單一小試驗或觀察資料推定骨折保護或傷害。（§4.2，頁 5–6）\n5. 評估治療是否成功應連同營養、肌力、步行、跌倒、生活獨立性及肥胖共病改善；尚無驗證過的高齡專屬可接受減重速率或停藥門檻。（§5–7，頁 6–7）\n\n## Clinical Application\n\n治療前了解營養風險、既有肌少症與跌倒、握力或起立能力、骨骼風險及用藥；加量期留意噁心、嘔吐、腹瀉、飲水、能量與蛋白質攝取，必要時檢視腎功能與降糖、降壓及利尿藥。維持期依臨床情況追蹤力量、活動能力與獨立性。握力男性 <27 kg、女性 <16 kg 或五次起立 >15 秒來自一般 EWGSOP2 肌少症指引，**不是**已驗證的 incretin 治療停止界線；蛋白質與運動方案仍需依個別病況決定。（§5，頁 6–7）\n\n## Source\n\n- [DOI 10.3389/fphar.2026.2001039](https://doi.org/10.3389/fphar.2026.2001039)；身份匹配的 Frontiers in Pharmacology 八頁完整 PDF，來源 SHA-256 `55989d9d8191fb7a48ecc58b2b4a04795c31f885dcbac24963398eac1c792e5b`。本輪按頁 1–8 閱讀摘要、方法、效益、安全、肌肉、骨骼、應用、限制與參考文獻；公開筆記不包含 PDF 原文。",
       "cards": [],
       "completedAt": "2026-12-03T08:40:04.761Z"
+    },
+    {
+      "id": "doi:10.3389/fphar.2026.2001039:digest",
+      "paperId": "doi:10.3389/fphar.2026.2001039",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Incretin-based therapies in older adults: current evidence and clinical considerations.",
+      "authors": "Koceva A, Janež A, Jensterle M",
+      "journal": "期刊待核實",
+      "year": "2026",
+      "doi": "10.3389/fphar.2026.2001039",
+      "abstract": "Incretin-based therapies have transformed obesity treatment, but evidence in older adults remains limited. Available analyses indicate that weight-loss efficacy is broadly preserved after the age of 65, and no consistent age-specific safety signal has emerged. However, adults aged ≥ 75 years, particularly those with frailty, sarcopenia, malnutrition, or functional impairment, remain underrepresented. Gastrointestinal adverse events may have greater clinical consequences in older adults as reduced intake, dehydration, and medication interactions may compromise physiological reserve. Weight loss also induces loss of lean tissue, although current data do not establish that this routinely translates into sarcopenia or functional decline. Clinical care should focus on net benefit rather than weight reduction alone, incorporating nutritional status, muscle strength, physical function, multimorbidity and polypharmacy. Prospective studies enriched for the oldest and frailest adults are needed to define optimal treatment intensity, monitoring, and functional outcomes.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.2001039/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115620/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "safety and interaction",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "高齡者腸泌素藥物：減重、營養與活動功能整理",
+      "content": "---\ntags: [research/digest, nutrition/older-adults, obesity/incretin]\ncitekey: \"Koceva2026IncretinOlderAdults\"\ndoi: \"10.3389/fphar.2026.2001039\"\njournal: \"Frontiers in Pharmacology\"\nyear: 2026\nmode: worker-batch\n---\n\n> [!summary] 30 秒掌握\n> 腸泌素藥物在 ≥65 歲仍可減重，但 ≥75 歲及衰弱者證據薄弱；減少瘦體重不能直接等同肌少症。（§2–4）\n> - STEP ≥65 歲 pooled 分析 358 人，僅約 9.5% ≥75 歲，且來自會議摘要，資訊有限。（§2）\n> - SURMOUNT-1 DXA 子研究體重下降約 21.3%、瘦體重約 10.9%，≥65 歲藥物組只有 14 人；沒有 ≥75 歲專屬身體組成資料。（§4.1）\n> - 腸胃不適、低攝食、脫水及功能變化是高齡照護要追蹤的事項，骨折因果風險尚未確立。（§3–5）\n> 品質界線 → 見同篇品質評讀；本文是敘述性回顧，不是新藥物試驗。\n\n## 5 分鐘層\n\n**要點**：先分清肥胖劑量與糖尿病劑量、試驗與觀察資料、≥65 與 ≥75 歲；評估減重時要一起看營養及活動功能。（§2–7）\n\n## 研究問題與全文地圖\n\n**要點**：作者問高齡者使用 semaglutide 或 tirzepatide 時，減重、心血管與日常功能利益，和腸胃、肌肉及骨骼風險如何平衡。（§1）\n\n| 位置 | 內容 |\n| --- | --- |\n| 頁 1–2，摘要、§1 | 臨床問題與最年長者證據不足。 |\n| 頁 2，§2 | PubMed 定向搜尋及不同研究設計。 |\n| 頁 2–4，§3、表 1 | 減重、HFpEF 功能、安全性；不同計畫不可直接比藥。 |\n| 頁 4–5，§4.1 | 瘦體重、肌肉量、肌力與步行能力各自的證據。 |\n| 頁 5–6，§4.2 | 骨密度、骨折數值訊號與觀察研究。 |\n| 頁 6–7，§5–7 | 起始、加量、維持期監測與證據缺口。 |\n| 頁 8 | 參考文獻。 |\n\n## 方法\n\n**要點**：這是至 2026 年 9 月 PubMed 定向搜尋及參考文獻回溯的 mini review，混合 RCT 亞組、事後分析、觀察資料及會議摘要，不是能合併效果的系統性回顧。（§2）\n\n未交代完整逐篇納排及風險偏倚流程。SEMAGLUTIDE 糖尿病劑量與肥胖 2.4 mg、tirzepatide 試驗病種及追蹤皆不同；表 1 只能描述各自研究，不能當頭對頭安全比較。（§2、表 1）\n\n## 主要發現\n\n**要點**：≥65 歲仍見效益，但功能與安全結論須按族群、終點與研究型態區分。（§2–4）\n\n| 證據 | 數字與解讀 |\n| --- | --- |\n| STEP 年齡分層 | ≥65 歲 358 人、平均 69 歲，約 9.5% ≥75 歲；68 週體重下降 15.4%，資料為會議摘要，最年長效果不確定。（§2） |\n| STEP-HFpEF | 選定肥胖 HFpEF 病人中，≥75 歲 6 分鐘步行距離組間差 16.3 m，95% CI 0.9–31.7；步行改善不等於直接測得保肌效果。（§2、§4.1） |\n| SURMOUNT-1 DXA | 體重 −21.3%、脂肪 −33.9%、瘦體重 −10.9%；≥65 歲 DXA 子樣本藥物 14 人、安慰劑 6 人，無 ≥75 歲專屬數據。（§4.1） |\n| 胃腸與停藥 | pooled STEP ≥65 歲因不良事件停藥 semaglutide 9.3% 對安慰劑 3.6%；tirzepatide pooled ≥65 歲 13.0% 對 6.8%；不可跨研究推藥物優劣。（§3、表 1） |\n| 骨骼 | 52 週 n=64 的骨折高風險試驗見全髖 BMD 較安慰劑低 2.59%；SELECT ≥75 歲髖骨折 1.3% 對 0.15% 為數值差，尚不能推定因果。（§4.2） |\n\n## 重要圖表重述\n\n**要點**：表 1 把不同試驗的年齡、事件與追蹤放在同頁，但作者明說只供描述。（頁 4）\n\n表 1 包含 semaglutide、tirzepatide 和 HFpEF 的不良事件與停藥。由於病人、事件定義及追蹤時間不同，不以表中較高百分比宣稱某藥比較危險；嚴重不良事件亦不必然由治療造成。（表 1 註）\n\n## 臨床意義與怎麼用\n\n**要點**：治療前評估營養、跌倒與肌力；加量時檢查攝食、飲水及腸胃症狀；維持期看活動功能與獨立性，而非只看體重。（§5）\n\n原有肌少症、營養不良、骨質疏鬆、腎病或多重用藥者尤其要個別化。作者引用一般高齡蛋白質建議 1.0–1.2 g/kg/day，須依腎功能、疾病及能量需求調整，並考慮阻力與多元運動。緩慢加量或較低維持劑量屬專家建議，沒有高齡專屬 RCT 證明可保肌。一般肌少症握力及起立門檻可作初步辨識，尚非藥物停藥門檻。（§5）\n\n## 與既有認知的對照\n\n**要點**：同篇品質評讀說明「瘦體重下降 ≠ 肌少症」及 HFpEF 步行改善的外推限制；外部個人筆記庫未接入，其他筆記差異未核實。\n\n## 概念與名詞整理\n\n**要點**：不同結果測量的是不同事物，不能互換。（§4–5）\n\n- **DXA 瘦體重**：包括骨骼肌以外組織與水分，不直接等於肌肉功能。\n- **肌少症**：以低肌力為核心，肌量／品質支持，體能差代表更嚴重狀況；與體重下降不是同義詞。\n- **6 分鐘步行距離**：受心衰竭症狀、心肺、體重及肌肉等共同影響的整合功能結果。\n- **會議摘要**：可提示結果，但方法與數據細節通常少於完整同行評審報告。\n\n## 自我測驗\n\n**要點**：四題練習把數字、族群與推論界線放回原研究。（§2–5）\n\n> [!question]- Q1：減重的四分之一是 DXA 瘦體重，就等於藥物造成肌少症嗎？\n> 不等於。DXA 瘦體重不是肌力或肌肉功能，≥65 歲子樣本很小，缺 ≥75 歲專屬資料。（§4.1）\n\n> [!question]- Q2：STEP-HFpEF ≥75 歲步行改善能證明所有高齡肥胖病人保住肌肉嗎？\n> 不能。這是選定 HFpEF 病人的整合功能結果，沒有直接證明肌肉量或肌力受到保護。（§2、§4.1）\n\n> [!question]- Q3：能用兩藥 pooled 停藥率直接比較安全性嗎？\n> 不能。兩個計畫的病人、事件定義及追蹤不同，表 1 只供描述。（§3、表 1）\n\n> [!question]- Q4：≥75 歲有經驗證的每週減重速度或停藥肌力門檻嗎？\n> 沒有。作者的分階段監測是實務提案，仍需個別評估營養、功能及不良反應。（§5–7）\n\n## Reference\n\nKoceva 等。*Incretin-based therapies in older adults: current evidence and clinical considerations*. Frontiers in Pharmacology. 2026;17:2001039. [DOI](https://doi.org/10.3389/fphar.2026.2001039)。本輪核驗身份匹配八頁合法全文 PDF，SHA-256 `55989d9d8191fb7a48ecc58b2b4a04795c31f885dcbac24963398eac1c792e5b`；原文不公開。",
+      "cards": [
+        {
+          "title": "高齡者腸泌素藥物的效益與功能風險",
+          "question": "DXA瘦體重下降是否就證明藥物造成肌少症？",
+          "answer": "否。DXA瘦體重不等於肌力與功能，SURMOUNT-1的≥65歲子樣本極小，無≥75歲專屬數據。（§4.1）",
+          "tags": [
+            "incretin",
+            "sarcopenia"
+          ]
+        },
+        {
+          "title": "高齡者腸泌素藥物的效益與功能風險",
+          "question": "STEP-HFpEF中≥75歲步行改善能推論所有高齡者保肌嗎？",
+          "answer": "不能。這是選定HFpEF病人的整合功能結果，受心肺、體重及肌肉等共同影響。（§2、§4.1）",
+          "tags": [
+            "functional-outcomes",
+            "generalizability"
+          ]
+        },
+        {
+          "title": "高齡者腸泌素藥物的效益與功能風險",
+          "question": "為何不能用不同試驗的停藥率直接比較semaglutide與tirzepatide？",
+          "answer": "試驗族群、事件定義及追蹤不同，表1數字只供各研究描述，不是頭對頭比較。（§3、表1）",
+          "tags": [
+            "safety",
+            "trial-design"
+          ]
+        },
+        {
+          "title": "高齡者腸泌素藥物的效益與功能風險",
+          "question": "高齡病人加量期間除體重外應追蹤哪些項目？",
+          "answer": "腸胃症狀、飲水與能量蛋白質攝取、頭暈及相關用藥耐受；依情況複查腎功能、肌力和活動能力。（§5）",
+          "tags": [
+            "nutrition-monitoring",
+            "older-adults"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-03T08:44:02.349Z"
     }
   ]
 }
