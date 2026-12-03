@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T09:04:06.410Z",
+  "generatedAt": "2026-12-03T09:07:03.140Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -123331,6 +123331,68 @@
       "content": "---\ntags: [research/review, nutrition/ibs, diet/low-fodmap]\ncitekey: \"Fehlman2026LowFODMAPExperience\"\ndoi: \"10.3389/fgstr.2026.1930300\"\njournal: \"Frontiers in Gastroenterology\"\nyear: 2026\nstudy_type: \"cross-sectional survey and qualitative focus groups\"\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計**：IFFGD 郵件名單的英文 17 題橫斷面問卷，加上兩組共 8 人訪談；招募及問卷是自選樣本，沒有飲食介入對照。（§Methods，頁 2）\n> **分母**：387 人回覆、320 人有臨床人員診斷 IBS、261 人曾嘗試低 FODMAP 飲食，三者不可混用。各題缺答另被排除，因此百分比的題目分母可能不同。（§Results，頁 2–3）\n> **發現**：曾嘗試者約 71% 自覺限制期症狀改善，70% 認為限制期至少有些困難；17% 不知道需再引入，83% 想要較簡化做法。都是自報經驗，不是療效比較。（§Results，頁 3）\n> **重點**：限制、再引入、個人化是三階段；營養師支持與完成三階段的關聯未達統計顯著，不可稱已證明營養師讓完成率提高。（表 1、圖 3，頁 3、6）\n\n## Summary\n\n這篇關心社區 IBS 患者實施低 FODMAP 飲食的實際負擔。受訪者常自述症狀改善，同時覺得限制期困難、昂貴且影響社交；許多人未獲營養師協助，部分不知道再引入階段。8 人焦點團體提出食物焦慮、外食與找食譜等主題。然而樣本來自病友組織名單，回覆率未知且回憶性自報，不能代表全部 IBS 患者，亦不能衡量低 FODMAP 飲食的實際療效或營養師介入的因果效果。（§Methods–Discussion）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **問題**：低 FODMAP 飲食在社區中從限制走到再引入、個人化有多難？（§Introduction）\n> - **做法**：問已嘗試此飲食的病友組織名單成員，另訪談 8 人。（§Methods）\n> - **看到什麼**：不少人自覺有幫助，但時間、費用、外食和害怕症狀復發妨礙完整走完三階段。（§Results）\n> - **怎麼用**：一開始就說明限制期不是長期飲食，安排再引入與個人化追蹤，注意食物焦慮與營養充分性。（§Discussion、Practice implications）\n\n## 全文地圖\n\n| 位置 | 內容 |\n| --- | --- |\n| 頁 1 | 首頁題名、DOI、摘要及 Frontiers in Gastroenterology 引用。 |\n| 頁 2 | 三階段背景、問卷／焦點團體方法及 387→320→261 篩選。 |\n| 頁 3–4、圖 1–2 | 限制、再引入、個人化的自報經驗與百分比。 |\n| 頁 3–5 | 8 人訪談的五個主題：緩解、困難、焦慮、實務負擔、簡化需求。 |\n| 頁 5–6、圖 3、表 1 | 有／無營養師支持的描述比較；多項差異不顯著。 |\n| 頁 6–7 | 討論、限制、結論與實務建議。 |\n| 頁 8 | 資助、利益與參考文獻。 |\n\n## Paper Details — Methods\n\n成人、自述有 IBS 臨床診斷及曾嘗試 LFD 為分析條件。IFFGD 名單 2024-07 至 2025-12 以英文 17 題問卷收集三階段經驗，問題新編、未報驗證；缺答題目逐題剔除。定量以描述統計與 Fisher exact 比較；之後從問卷群選 8 人、分兩個線上焦點團體，每組約 45–60 分鐘，研究團隊轉錄並用 immersion/crystallization 歸納。這是解釋型序列混合方法，不是前瞻追蹤或 LFD 療效試驗。（§Methods，頁 2）\n\n## Critical Appraisal\n\n| 面向 | 判斷與依據 |\n| --- | --- |\n| 樣本與分母 | 摘要提 387 回覆，但主要飲食經驗以 261 名曾嘗試者分析；320 名自稱有臨床診斷 IBS，其中未嘗試者不應混入主要百分比。題目缺答使實際分母再變。（§Results） |\n| 代表性 | 病友組織郵件名單、英文作答及自願參與，回覆率不明；可能偏向高度投入者，不能外推一般社區或台灣 IBS 人群。（§Methods、Limitations） |\n| 診斷與記憶 | 診斷由受訪者稱臨床人員支持，研究團隊沒有用 Rome 準則逐人確認；過去飲食階段、費用和症狀改善均回憶性自報。（§Methods、Limitations） |\n| 改善 | 71% 是受訪者自覺症狀改善，沒有基線症狀量表、盲法、對照及時間序列，不能估 LFD 相對療效。（§Results） |\n| 營養師比較 | 有營養師者三階段完成傾向 62% 對 46%，P=0.136；限制 >20 週 17.07% 對 26.79%，P=0.287，均未達顯著且有選擇混雜。討論稱營養師「減少風險」超出資料。（表 1、圖 3、頁 6–7） |\n| 質性部分 | 僅 8 人、兩組；五主題提供情境，未列飽和度、編碼者一致性或反例；不能用引言當盛行率。（§Methods、Results） |\n| 安全與利益 | 長期限制與營養缺乏、失衡飲食風險由背景文獻推論，本文未量營養素或菌相；作者稱無資助及商業利益，病友組織參與招募與訪談。（§Discussion、Funding） |\n\n**GRADE 與因果界線**：本文描述患者經驗，無隨機比較或單一療效 PICO，不為全篇給單一 GRADE。不能從自報 71% 推 LFD 有 71% 客觀成功率，也不能從 62% 對 46% 推出營養師介入效果。（§Methods、表 1）\n\n## Key Findings\n\n1. 387 人回覆，排除 67 名無臨床診斷者後 320 人，只有 261 名曾嘗試 LFD 進入主要分析。（§Results，頁 2–3）\n2. 限制期 71% 自覺症狀改善；25% 稱極困難、45% 稱有些困難，41% 認為比原飲食較貴。（§Results、圖 1）\n3. 限制期僅 30% 有營養師協助，42% 自己摸索；再引入期僅 25% 與營養師合作、17% 完全不知道此階段，41% 認為再引入困難。（§Results、圖 2）\n4. 受訪時 55% 自稱進入個人化期，其中 74% 仍避開超過五項食物；83% 希望簡化方案。題目分母有缺答，不能將所有比例都套到 387 人。（§Results、圖 2）\n5. 焦點團體提到害怕再吃回食物、外食與備餐費力及社交負擔；這些是探索性主題，不是八人以外的頻率估計。（§Qualitative data results，頁 3–5）\n\n## Clinical Application\n\n向 IBS 患者解釋低 FODMAP 飲食的限制、再引入、個人化三階段，避免把限制期變成永久的大範圍禁食；早期安排可行的再引入與個人化計畫，並問成本、外食、焦慮和營養充分性。患者是否適合此飲食及個別食物挑戰，仍需依症狀與可獲得的營養支持決定。本文支持重視執行負擔，但沒有證明某一簡化方案或營養師諮詢能提高治療成功率。（§Discussion、Practice implications）\n\n## Source\n\n- Fehlman J 等。*Irritable bowel syndrome in the community: a cross-sectional study looking at patient experiences and challenges with the low FODMAP diet*. Frontiers in Gastroenterology. 2026;5:1930300. [DOI](https://doi.org/10.3389/fgstr.2026.1930300)。首頁身份匹配的 8 頁 CC BY PDF，SHA-256 `d637b6b85377d0f96aa351687564e79a5b2ce6495842ed48c9cc0c2e3f015e44`。本輪逐頁閱讀問卷、五質性主題、圖 1–3、表 1、討論及參考文獻；原文不公開。",
       "cards": [],
       "completedAt": "2026-12-03T09:03:07.852Z"
+    },
+    {
+      "id": "doi:10.3389/fgstr.2026.1930300:digest",
+      "paperId": "doi:10.3389/fgstr.2026.1930300",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Irritable bowel syndrome in the community: a cross-sectional study looking at patient experiences and challenges with the low FODMAP diet.",
+      "authors": "Fehlman J, Peng W, Pfenning C, McCorkle H, Nee J, Chey W, Rooker C, Ballou S, Lee A, Singh P",
+      "journal": "Nutrition open-access records (PubMed / PMC route)",
+      "year": "2026",
+      "doi": "10.3389/fgstr.2026.1930300",
+      "abstract": "While a diet low in fermentable oligosaccharides, disaccharides, monosaccharides and polyols (FODMAP) is the most evidence-based dietary therapy for irritable bowel syndrome (IBS), data on patient experiences with the low FODMAP diet (LFD) remains sparse. Even less information exists examining patients' experiences with the re-introduction and personalization phases of LFD, especially in the community setting. This cross-sectional study surveyed 387 participants from the mailing list of the International Foundation for Functional Gastrointestinal Disorders (IFFGD) about their experiences with LFD. Additionally, focus groups collected qualitative data about participants' experiences with the LFD diet. Despite 70% of participants reporting perceived improvement of symptoms with FODMAP restriction, 70% of participants reported that LFD was either somewhat or extremely difficult to follow and 59% of participants reported continuing the restriction phase beyond 8 weeks. 41% of participants found the re-introduction phase somewhat or extremely difficult and two-thirds took >1 month to complete it. Only 30% and 25% of participants worked with a dietitian for restriction and re-introduction phases, with many receiving their information online or via app. Finally, over 80% of participants reported they would be interested in a simplified version of the LFD. While the LFD led to perceived symptom improvement in most IBS patients, it is associated with limitations, including its complexity and restrictiveness. Furthermore, food-related fear and anxiety, particularly during restriction and reintroduction phases, pose significant challenges. These findings underscore the practical limitations LFD has, and participants expressed a strong interest in a simpler, more convenient alternative.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/gastroenterology/articles/10.3389/fgstr.2026.1930300/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42996403/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "dietitian clinical nutrition",
+        "human clinical population",
+        "nutrition and dietary pattern"
+      ],
+      "noteTitle": "IBS 低 FODMAP 飲食的三階段、困難與自我測驗",
+      "content": "---\ntags: [research/digest, nutrition/ibs, diet/low-fodmap]\ncitekey: \"Fehlman2026LowFODMAPExperience\"\ndoi: \"10.3389/fgstr.2026.1930300\"\njournal: \"Frontiers in Gastroenterology\"\nyear: 2026\nmode: worker-batch\n---\n\n> [!summary] 30 秒掌握\n> 低 FODMAP 飲食在 IBS 患者有自覺症狀幫助，也有執行負擔；這篇病友組織問卷提醒要從短期限制走到再引入及個人化。（§Results–Discussion）\n> - 387 人回覆、320 人自稱臨床診斷 IBS、261 人曾嘗試飲食；主要經驗比例不能以 387 為分母。（§Results）\n> - 限制期 71% 自覺改善，同時 70% 認為至少有些困難；僅 30% 有營養師協助。（§Results、圖 1）\n> - 再引入期 17% 不知此階段、41% 感困難；83% 希望簡化做法。（§Results、圖 2）\n> 品質 → 見同篇品質評讀；自選橫斷面問卷不能估客觀療效。\n\n## 5 分鐘層\n\n**要點**：LFD 應分限制、再引入、個人化三階段，避免把限制期誤作永久禁食；本研究主要呈現患者經驗，沒有比較治療效果。（§Introduction、Discussion）\n\n## 研究問題與全文地圖\n\n**要點**：社區 IBS 病人實施 LFD 三階段時，症狀感受、困難、營養師支持與簡化需求如何？（§Introduction）\n\n| 位置 | 內容 |\n| --- | --- |\n| 頁 1 | 題名、DOI、摘要與 Frontiers in Gastroenterology 引用。 |\n| 頁 2 | 三階段背景、問卷與 8 人焦點團體方法。 |\n| 頁 2–4、圖 1–2 | 回覆篩選、限制及再引入／個人化經驗。 |\n| 頁 3–5 | 焦點團體五個主題。 |\n| 頁 5–6、圖 3、表 1 | 有／無營養師支持的比較。 |\n| 頁 6–8 | 討論、侷限、實務意義、資助與參考文獻。 |\n\n## 方法\n\n**要點**：英文 17 題問卷寄給 IFFGD 郵件名單，2024-07 至 2025-12 收集；自選回覆及回憶資料，另從問卷參與者選 8 人、分兩組訪談，整理主題。（§Methods）\n\n成人自報有臨床人員診斷 IBS 且曾嘗試 LFD 才進主要經驗分析；缺答題目逐題排除。問卷新編未報效度。Fisher exact 用於類別比較，焦點團體以 immersion/crystallization 歸納。沒有對照組、飲食紀錄驗證或前瞻症狀量測。（§Methods）\n\n## 主要發現\n\n**要點**：不少人自述有幫助，卻難走完整個三階段，尤其再引入與個人化。（§Results）\n\n| 位置 | 結果與界線 |\n| --- | --- |\n| 篩選 | 387 回覆，67 人無臨床人員診斷 IBS，320 人留存；其中 261 人曾試 LFD，主要經驗以此群為基礎。（頁 2–3） |\n| 限制 | 71% 自述症狀改善；25% 極困難、45% 有些困難，41% 認為更昂貴；不是相對療效估計。（圖 1） |\n| 指引來源 | 限制期僅 30% 得營養師協助，42% 自行摸索，48% 用網路資源；可複選。（§Results） |\n| 再引入 | 僅 25% 與營養師合作、17% 不知道有此階段、41% 認為困難。（圖 2） |\n| 個人化 | 55% 受訪時處於此階段，其中 74% 仍避開超過五種食物。（圖 2） |\n| 簡化 | 83% 表示有興趣，不能據此推任何簡化方案已有療效。（§Results） |\n\n## 重要圖表重述\n\n**要點**：圖 1 與圖 2 分別呈現限制、再引入／個人化負擔；表 1 不支持營養師諮詢已有因果效益。（頁 4、6）\n\n圖 3／表 1 顯示有營養師者三階段完成傾向 62% 對無營養師者 46%，P=0.136；限制超過 20 週 17.07% 對 26.79%，P=0.287。兩者未達顯著，且選擇誰找營養師可能與病況及資源相關。八人焦點團體的五主題是症狀緩解、限制與再引入困難、食物焦慮、生活與社交負擔、簡化需求；不能以八人的敘述推人口盛行率。（§Qualitative、表 1）\n\n## 臨床意義與怎麼用\n\n**要點**：一開始就排出可行的再引入與個人化階段，追蹤症狀、營養充分性及食物焦慮；不讓短期限制演變成不必要的長期廣泛排除。（§Discussion、Practice implications）\n\n病人常透過網站或 app 自學，營養師可提供簡明、可用於外食與家庭備餐的指引，並承認症狀反覆的擔心。本文沒有檢驗任何簡化版 LFD 的有效性，也未量微量營養素或菌相變化；臨床處置仍須依個人症狀與飲食情況判斷。（§Discussion）\n\n## 與既有認知的對照\n\n**要點**：同篇品質評讀指出自選樣本、分母及營養師比較不顯著；外部筆記庫未接入，其他筆記差異未核實。\n\n## 概念與名詞整理\n\n**要點**：三階段與研究分母要一起理解。（§Introduction、Results）\n\n- **限制期**：暫時限制高 FODMAP 食物以觀察症狀，並非預設永久飲食。\n- **再引入期**：逐步挑戰不同 FODMAP 食物與份量，找出個人耐受。\n- **個人化期**：按耐受範圍擴大可吃食物，兼顧營養與生活。\n- **自覺改善**：受訪者回憶認為症狀變好，沒有對照或盲法，不是客觀治療效應。\n\n## 自我測驗\n\n**要點**：四題練習辨別樣本、三階段與因果界線。（§Results、Discussion）\n\n> [!question]- Q1：這篇的 71% 自覺改善是 387 人的客觀治癒率嗎？\n> 不是；387 是回覆數，主要經驗分析是 261 名曾試 LFD 者，改善也是回憶性自報。（§Results）\n\n> [!question]- Q2：為何限制後還要再引入與個人化？\n> 要找出個人耐受並恢復較多食物選擇，避免不必要的長期廣泛限制。（§Introduction、Practice implications）\n\n> [!question]- Q3：營養師組完成率 62% 對 46%，能稱諮詢已證明有效嗎？\n> 不能；P=0.136、非隨機分組，差異不顯著且可能有選擇混雜。（表 1）\n\n> [!question]- Q4：83% 想要簡化版，能直接採某個簡化處方嗎？\n> 不能；這是偏好調查，沒有比較簡化方案療效與安全性。（§Results、Discussion）\n\n## Reference\n\nFehlman J 等。*Irritable bowel syndrome in the community: a cross-sectional study looking at patient experiences and challenges with the low FODMAP diet*. Frontiers in Gastroenterology. 2026;5:1930300. [DOI](https://doi.org/10.3389/fgstr.2026.1930300)。本輪核驗身份匹配八頁 CC BY PDF，SHA-256 `d637b6b85377d0f96aa351687564e79a5b2ce6495842ed48c9cc0c2e3f015e44`；原文不公開。",
+      "cards": [
+        {
+          "title": "IBS低FODMAP飲食的三階段",
+          "question": "本文的387、320、261分別代表什麼？",
+          "answer": "387為回覆者，320為自稱有臨床人員診斷IBS者，261為曾嘗試LFD並進主要經驗分析者。（§Results）",
+          "tags": [
+            "IBS",
+            "denominator"
+          ]
+        },
+        {
+          "title": "IBS低FODMAP飲食的三階段",
+          "question": "限制期後為何要再引入和個人化？",
+          "answer": "逐步找出個人耐受並擴大食物選擇，避免不必要的長期廣泛限制。（§Introduction、Practice implications）",
+          "tags": [
+            "FODMAP",
+            "reintroduction"
+          ]
+        },
+        {
+          "title": "IBS低FODMAP飲食的三階段",
+          "question": "營養師組完成率62%對46%是否證明諮詢有效？",
+          "answer": "不能；P=0.136，非隨機觀察比較，差異未達顯著並可能有選擇混雜。（表1）",
+          "tags": [
+            "dietitian",
+            "causality"
+          ]
+        },
+        {
+          "title": "IBS低FODMAP飲食的三階段",
+          "question": "83%希望簡化版能否證明任何簡化方案安全有效？",
+          "answer": "不能；這只是受訪者偏好，研究沒有測試簡化方案療效或安全性。（§Results）",
+          "tags": [
+            "patient-preference",
+            "evidence"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-03T09:06:07.550Z"
     }
   ]
 }
