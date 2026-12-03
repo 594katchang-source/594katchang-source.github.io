@@ -149,14 +149,33 @@
     .video-link{font-size:.88rem;font-weight:700;color:var(--green);text-decoration:none;display:inline-flex;align-items:center;gap:4px}
     .video-link:hover{text-decoration:underline}
     .course-image-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-    .course-image-grid figure{margin:0;border:1px solid var(--line);border-radius:22px;background:var(--surface);box-shadow:0 10px 30px rgba(24,33,43,.06);overflow:hidden}
-    .course-image-grid img{display:block;width:100%;height:auto}
-    .course-image-grid figcaption{padding:14px 18px;color:var(--green-dark);font-weight:900}
+    .course-image-grid figure{margin:0;border:1px solid var(--line);border-radius:22px;background:var(--surface);box-shadow:0 10px 30px rgba(24,33,43,.06);overflow:hidden;cursor:zoom-in;transition:transform .2s ease,box-shadow .2s ease}
+    .course-image-grid figure:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(24,33,43,.12)}
+    .course-image-grid img{display:block;width:100%;height:auto;transition:transform .25s ease}
+    .course-image-grid figure:hover img{transform:scale(1.02)}
+    .course-image-grid figcaption{padding:14px 18px;color:var(--green-dark);font-weight:900;display:flex;align-items:center;justify-content:space-between;gap:8px}
+    .course-image-grid figcaption::after{content:"🔍";font-size:.9rem;opacity:.65}
+    .lightbox{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(15,23,32,.88);backdrop-filter:blur(6px)}
+    .lightbox.open{display:flex}
+    .lightbox-dialog{position:relative;max-width:min(92vw,960px);max-height:90vh;display:flex;flex-direction:column;align-items:center;gap:12px}
+    .lightbox-dialog img{max-width:100%;max-height:80vh;width:auto;height:auto;border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.45);background:#fff}
+    .lightbox-caption{color:#fff;font-size:1.05rem;font-weight:800;text-align:center;margin:0}
+    .lightbox-close,.lightbox-nav{position:fixed;border:0;background:rgba(255,255,255,.16);color:#fff;cursor:pointer;display:grid;place-items:center;border-radius:999px;transition:background .18s ease}
+    .lightbox-close:hover,.lightbox-nav:hover{background:rgba(255,255,255,.28)}
+    .lightbox-close{top:18px;right:18px;width:44px;height:44px;font-size:1.4rem;line-height:1}
+    .lightbox-nav{top:50%;transform:translateY(-50%);width:46px;height:46px;font-size:1.6rem;line-height:1}
+    .lightbox-prev{left:18px}
+    .lightbox-next{right:18px}
     @media(max-width:960px){.course-image-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:640px){
       .topic-detail summary{padding:15px 18px;font-size:1.02rem}
       .topic-detail ul{padding:0 18px 18px 34px;font-size:.95rem}
       .video-grid{grid-template-columns:1fr}
+      .lightbox{padding:14px}
+      .lightbox-nav{width:38px;height:38px;font-size:1.3rem}
+      .lightbox-prev{left:8px}
+      .lightbox-next{right:8px}
+      .lightbox-close{top:12px;right:12px;width:40px;height:40px}
     }
     @media(max-width:520px){.course-image-grid{grid-template-columns:1fr}}
   </style>
@@ -535,7 +554,7 @@
     </section>
 
     <section class="section">
-      <div class="section-title"><p class="eyebrow">Series</p><h2>系列課程圖卡</h2></div>
+      <div class="section-title"><p class="eyebrow">Series</p><h2>系列課程圖卡</h2><p>點選任一圖卡可放大檢視完整課程表。</p></div>
       <div class="course-image-grid">
         <figure><img src="assets/course-pages/nutrition-series-1.jfif" alt="飲食營養系列課程 1"><figcaption>飲食營養系列課程 1</figcaption></figure>
         <figure><img src="assets/course-pages/nutrition-series-2.jfif" alt="飲食營養系列課程 2"><figcaption>飲食營養系列課程 2</figcaption></figure>
@@ -555,5 +574,75 @@
   </main>
 
   <footer>@2026 Kat Chang 凱特營養師｜中高齡營養專家 ｜ <a href="https://594katchang-source.github.io/sitemap.html" style="color:inherit;font-weight:700;">網站地圖</a></footer>
+
+  <div class="lightbox" id="courseLightbox" role="dialog" aria-modal="true" aria-label="系列課程圖卡放大檢視">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="關閉放大視窗">✕</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="上一張圖卡">‹</button>
+    <div class="lightbox-dialog">
+      <img id="lightboxImg" src="" alt="">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="下一張圖卡">›</button>
+  </div>
+
+  <script>
+    (function () {
+      const figures = Array.from(document.querySelectorAll('.course-image-grid figure'));
+      const lightbox = document.getElementById('courseLightbox');
+      const lbImg = document.getElementById('lightboxImg');
+      const lbCap = document.getElementById('lightboxCaption');
+      const btnClose = document.getElementById('lightboxClose');
+      const btnPrev = document.getElementById('lightboxPrev');
+      const btnNext = document.getElementById('lightboxNext');
+      if (!figures.length || !lightbox) return;
+
+      let currentIndex = 0;
+
+      function showImage(index) {
+        currentIndex = (index + figures.length) % figures.length;
+        const img = figures[currentIndex].querySelector('img');
+        const cap = figures[currentIndex].querySelector('figcaption');
+        lbImg.src = img.getAttribute('src');
+        lbImg.alt = img.getAttribute('alt') || '';
+        lbCap.textContent = cap ? cap.textContent : (img.getAttribute('alt') || '');
+      }
+
+      function openLightbox(index) {
+        showImage(index);
+        lightbox.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      figures.forEach(function (fig, idx) {
+        fig.setAttribute('tabindex', '0');
+        fig.setAttribute('role', 'button');
+        fig.addEventListener('click', function () { openLightbox(idx); });
+        fig.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openLightbox(idx);
+          }
+        });
+      });
+
+      btnClose.addEventListener('click', closeLightbox);
+      btnPrev.addEventListener('click', function (e) { e.stopPropagation(); showImage(currentIndex - 1); });
+      btnNext.addEventListener('click', function (e) { e.stopPropagation(); showImage(currentIndex + 1); });
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (!lightbox.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') showImage(currentIndex - 1);
+        if (e.key === 'ArrowRight') showImage(currentIndex + 1);
+      });
+    })();
+  </script>
 </body>
 </html>
