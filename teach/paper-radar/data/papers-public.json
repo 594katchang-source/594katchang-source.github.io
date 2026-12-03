@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T16:15:42.705Z",
+  "generatedAt": "2026-12-03T00:39:28.808Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -122684,6 +122684,33 @@
         }
       ],
       "completedAt": "2026-12-02T16:14:03.697Z"
+    },
+    {
+      "id": "doi:10.33029/0042-8833-2026-95-4-81-88:review",
+      "paperId": "doi:10.33029/0042-8833-2026-95-4-81-88",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "[Correction of intestinal microbiota disorders].",
+      "authors": "Burlyaeva E, Nikitina K, Usanova N, Ilyin V, Agureev A, Belakovskiy M",
+      "journal": "期刊待核實",
+      "year": "2026",
+      "doi": "10.33029/0042-8833-2026-95-4-81-88",
+      "abstract": "Exposure to various environmental factors and dietary changes can manifest as dysbiotic disorders of varying severity in all crew members who have completed both short and long-term space missions. Of particular importance is the acute adaptation phase to unfavorable environmental conditions (up to 14 days), during which the intestinal microbiome changes leading to the development of symptoms associated with functional gastrointestinal disorders. The aim of the study was to investigate the effect of a fiber-rich diet on the quantitative composition of the gut microbiota of people undergoing long-term isolation in a sealed facility with an artificial habitat. 6 apparently healthy volunteers (four women and two men, aged 26 to 37 years) participated in the study. During 120 days of isolation in a sealed facility with an artificial habitat, the diet consisted of specialized foods intended for cosmonauts and industrially produced foods similar in nutritional value and production methods. The energy value of the diet was 2900 kcal/day, with a protein, fat, and carbohydrate ratio of 15:30:55%, respectively. The menu consisted of a 14-day cycle, including all major food groups. Meals were served four times a day: three main meals and one snack. Food and dishes were available in freeze-dried, canned, and fresh forms. For the first 60 days, a dietary supplement containing arabinogalactan (5 g) and lactoferrin (10 mg iron) was included in the diet. Dietary intake was assessed for the month preceding isolation, and during isolation, by analyzing individual food diaries completed daily by the participants. Gut microbiota composition was determined by culture method. Stool samples were collected 30 days before isolation and on days 14, 30, 60, 75, 90, and 120 during isolation. Dietary modification and enrichment with arabinogalactan and lactoferrin have contributed to an increase in the quantitative indicators of Bifidobacterium species, reaching normal values in all subjects by day 30, and had a preventive effect on clinical gastrointestinal symptoms in the subjects. The study confirmed the effectiveness of dietary modification and the introduction of prebiotic components in optimizing the gut microbiome under isolation conditions. Despite the limited sample size, the data obtained support the feasibility of using this approach to prevent dysbiotic conditions in extreme and isolated conditions.",
+      "legalFullTextUrl": "https://www.voprosy-pitaniya.ru/cgi-bin/mb4bff_jnl",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43094146/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "herbs phytochemicals supplements",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "precision nutrition",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "密閉艙飲食與腸道菌數：六人單組研究評讀",
+      "content": "---\ntags: [research/review, nutrition/gut-microbiota, isolated-environment]\ncitekey: \"Burlyaeva2026MicrobiotaIsolation\"\ndoi: \"10.33029/0042-8833-2026-95-4-81-88\"\njournal: \"Voprosy pitaniia (Problems of Nutrition)\"\nyear: 2026\nstudy_type: \"single-arm repeated-measures pilot\"\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計／人數**：密閉艙隔離 120 天的單組重複量測，健康成人 6 人（4 女、2 男，26–37 歲）；沒有隨機分派或未介入對照。（pp.82–84）\n> **主要觀察**：隔離前 5/6 人的糞便 Bifidobacterium 培養菌數低於作者採用的參考範圍；第 30 天全部 6 人到達該範圍，作者報平均值相對基線 p=0.007。（pp.85–86、表 2）\n> **GRADE**：對「此方案使菌數增加」的因果主張，隔離評估為 **very low**；單組混合介入、僅 6 人、替代指標及極端場域使臨床推論很不確定。沒有研究註冊資訊可核對預設主要終點。（Methods、pp.85–86）\n> **一句話**：可描述隔離期間菌數的時間變化，不能證明阿拉伯半乳聚糖、乳鐵蛋白或飲食調整各自造成改善，更不能證明預防臨床胃腸症狀。（pp.83–86）\n\n## Summary\n\n本文在 SIRIUS 密閉艙研究的六名健康成人中，觀察飲食與腸道菌相的變化。研究同時提供預定菜單、改變實際攝取，並於前 60 天加入含阿拉伯半乳聚糖與乳鐵蛋白的補充品。糞便培養的 Bifidobacterium 菌數於第 30 天上升，作者稱維持至第 120 天；但缺對照、實際能量攝取明顯低於菜單設計，無法把變化歸因於單一成分，也沒有足夠病人重要結局支持預防功效。（pp.83–86）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **研究問題**：長期住在密閉模擬太空環境時，調整飲食並加補充品，腸道細菌數量會怎麼變？（p.83）\n> - **怎麼做**：6 名健康成人隔離 120 天；提供 14 天循環菜單，前 60 天早餐加入補充品；隔離前與第 14、30、60、75、90、120 天採糞便，使用培養法計數。（pp.82–84）\n> - **看到什麼**：第 30 天六人的 Bifidobacterium 都達作者設定的參考範圍；這是菌數指標，不是疾病減少的證明。（pp.85–86、表 2）\n> - **所以呢**：飲食和補充品同時變、也沒有比較組，只能當探索性訊號，不能拿來建議一般成人或高齡者照此劑量補充。（pp.83–86）\n\n## 全文地圖\n\n| 位置 | 內容與關鍵句意 |\n| --- | --- |\n| p.81 首頁 | 俄文原題、英文題、期刊引用、DOI、收稿／接受日期、資助與利益聲明；不是由 PubMed feed 主題推期刊。 |\n| p.82 摘要 | 交代六人、120 天、飲食與補充品及作者的正面結論；結論仍須由正文檢驗。 |\n| p.83 引言與方法 | 說明隔離環境、纖維與腸道菌相的研究動機，SIRIUS 倫理審查及六人收案。 |\n| p.84 方法、表 1 | 飲食日誌、糞便培養、採樣時點、配對 t 檢定與一日示例菜單；表 1 是設計示例，不是實際平均攝取。 |\n| p.85 結果、表 2 | 實際能量與巨量營養素比例變動、兩人減重、Bifidobacterium 個別及平均菌數。 |\n| p.86 結果與結論 | 作者報第 30–120 天菌數相對基線上升，提出三種可能機轉；未分離成分效果。 |\n| pp.87–88 | 作者資料與 10 筆參考文獻；無新增結果或附加對照組。 |\n\n## Paper Details — Methods\n\n六名健康成人（26–37 歲）在密閉人工環境隔離 120 天。設計菜單約 2,900 kcal/day、蛋白質／脂肪／碳水熱量比 15:30:55%，14 天循環。前 60 天每人早餐補充含阿拉伯半乳聚糖 5 g、乳鐵蛋白製品所標示鐵 10 mg 的一包產品，溶於 150 mL 水；這是研究方案內容，不是本文證實的臨床建議劑量。方法描述隔離前一個月的飲食頻率評估、隔離期間每日飲食日誌，以及隔離前 30 天和隔離第 14、30、60、75、90、120 天的糞便培養；以配對 t 檢定分析。（pp.82–84）\n\n## Critical Appraisal\n\n| 單組介入研究面向 | 判斷與依據 |\n| --- | --- |\n| 對照與時間趨勢 | 🔴 沒有未補充或不同飲食對照；隔離、活動、菜單與補充品同時改變，不能分離效果。（pp.83–86） |\n| 受試者與外部效度 | 🔴 6 名健康、年輕成人的密閉艙情境，無法直接外推一般臨床、高齡或慢性病族群。（p.83） |\n| 介入與遵從性 | 🟡 報設計菜單與每日飲食日誌，但實際男性／女性平均攝取約 2,082／1,531 kcal/day，低於設計 2,900 kcal/day；沒有完整個別補充遵從性與控制比較。（pp.84–85） |\n| 指標與統計 | 🔴 培養法只量部分可培養菌；六人多時點配對 t 檢定、無效果信賴區間及多重比較處理說明，p 值不能補足因果識別。（pp.84–86、表 2） |\n| 臨床結局 | 🔴 摘要稱預防胃腸症狀，正文未提供可核對的症狀量表、事件數或組間比較；菌數屬替代指標。（pp.82、85–86） |\n| 註冊與資助 | 🟡 文中載倫理審查與知情同意；未見研究註冊及預定終點。研究由研究所與 Alfasigma Rus LLC 合約支持，作者聲明無利益衝突；資助關係仍須列出。（pp.81、83） |\n\n**統計與推論**：作者報隔離前 5/6 人低於參考範圍、所有人第 30 天達 10^8–10^10 CFU/g，平均變化 p=0.007；第 14 天未見顯著差異（p=1.0）。這些是依原文與表 2 的報告值；沒有對照組、效應信賴區間或病人重要結局，不能計算臨床最小重要差異。（pp.85–86）\n\n**GRADE／推論檢查**：`grade_judge.py` 對菌數因果主張輸出 `very_low`。`argdown_lint.py` 對作者「預防菌相失調及胃腸症狀」主張標出替代指標推到臨床效益、單組關聯推到因果兩項落差；此為需在解讀中明示的警訊，不是宣稱原數據造假。（本輪 evidence/grade-microbiota-20261203.json、argmap-microbiota-20261203.json）\n\n## Key Findings\n\n1. **飲食實際變動**：隔離前男性／女性平均約 3,000／2,000 kcal/day，隔離期間約 2,082／1,531 kcal/day；兩位原本過重者分別減重 8 與 4 kg，屬作者報告的個別觀察，非減重介入試驗效應。（p.85）\n2. **菌數時間變化**：隔離前 5/6 人 Bifidobacterium 低於作者參考範圍；第 30 天 6/6 到達範圍，作者報第 30–120 天平均仍高於基線。（pp.85–86、表 2）\n3. **機轉只是推論**：阿拉伯半乳聚糖、改變飲食比例與乳鐵蛋白均被作者提出為可能原因；現有設計不能辨別各自作用。（p.86）\n\n## Clinical Application\n\n對營養專業人員，本篇可作「極端隔離環境中要同時記錄實際攝取與菌相指標」的研究案例。若談一般成人腸胃照護，應先以病人的症狀、飲食攝取與既有臨床證據決策；本文六人資料不足以建立阿拉伯半乳聚糖或乳鐵蛋白的治療劑量、適應症或預防效果。台灣場域及高齡／慢性病族群的可轉用性尚未驗證。（pp.83–86）\n\n## Source\n\n- [DOI 10.33029/0042-8833-2026-95-4-81-88](https://doi.org/10.33029/0042-8833-2026-95-4-81-88)。首頁引用為 *Voprosy pitaniia* [Problems of Nutrition] 2026;95(4):81–88；英文題名 *Correction of intestinal microbiota disorders*。（p.81）\n- 已核驗 8 頁合法 PDF，原檔 SHA-256 `5810675b72cd0715ffba095aada3b3f773329d205631a49c44a33ff2bbfc4cc7`；本輪逐頁讀取，首頁、結果表與末頁交叉核對。原文 PDF 不隨公開筆記發布。",
+      "cards": [],
+      "completedAt": "2026-12-03T00:37:52.669Z"
     }
   ]
 }
