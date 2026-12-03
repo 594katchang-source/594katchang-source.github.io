@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T09:15:08.787Z",
+  "generatedAt": "2026-12-03T09:18:16.278Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -123416,6 +123416,66 @@
       "content": "---\ntags: [research/review, nutrition/dementia, ketogenic-diet]\ncitekey: \"Deng2026KetogenicAlzheimers\"\ndoi: \"10.3389/fnut.2026.1971568\"\njournal: \"Frontiers in Nutrition\"\nyear: 2026\nstudy_type: \"narrative mini review\"\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計**：PubMed 與 Web of Science 2000–2026 年主題檢索及文獻回溯，未設正式納排或偏倚評估；是敘述性回顧。（§1，頁 2）\n> **機轉**：酮體 BHB 作腦部燃料、影響 HDAC／Kbhb、GPR109A、NLRP3 等，主要來自細胞及動物；這些靶點未在所列人體試驗中共同驗證。（§2、§5，頁 2–5、10）\n> **人體資料**：小型、異質、短期研究有功能或部分認知訊號；MCI 與確診 AD、飲食與 MCT／酮鹽／酮酯不可混為同一治療。（§3、表 1，頁 5–8）\n> **結論**：目前不足以把生酮飲食列為常規 AD 疾病修飾治療；須顧及體重、營養、血脂、腎功能與用藥。（§3.3–5）\n\n## Summary\n\n作者以腦部葡萄糖代謝下降為出發點，介紹 BHB 可作替代燃料和訊號分子的假說，並整理生酮飲食及外源酮介入的短期人體試驗。26 名 AD 病人的 12 週交叉試驗見日常功能及生活品質分數改善、認知分數未達顯著；若干 MCT 試驗報告 PET 酮利用及部分認知指標改善，但族群、劑型和主要終點不同，APOE4 分組多是小樣本或事後分析。現有研究不能證明延緩 AD 病程；限制飲食亦可能使高齡者營養不良與肌肉流失。（§2–5）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **問題**：腦部較難利用葡萄糖時，酮體能否提供燃料、改善認知？（§1）\n> - **做法**：作者整理細胞、動物和人類研究；沒有新試驗或可重現的系統性篩選。（§1）\n> - **結果**：人體試驗顯示可提高酮利用，少數小試驗有功能或認知改善訊號，但未證明疾病病理變慢。（§3、表 1）\n> - **安全**：對已易減重、營養不良或多重用藥者，不能自行嚴格限醣；應看體重、營養、血脂與藥物。（§3.3）\n\n## 全文地圖\n\n| 位置 | 段落重點 |\n| --- | --- |\n| 頁 1–2，摘要、§1 | AD 與腦部低葡萄糖代謝、搜尋方法。 |\n| 頁 2–3，§2.1、圖 1 | BHB 燃料、粒線體、自噬與星狀細胞假說。 |\n| 頁 3–5，§2.2–2.3 | HDAC、Kbhb、GPR109A、NLRP3、微膠細胞與抗氧化機轉。 |\n| 頁 5–6、§3.1–3.2 | 生酮飲食、MCT 等人體研究與 APOE4 分組。 |\n| 頁 6–8，§3.3、表 1 | 安全、依從性及逐試驗設計與終點。 |\n| 頁 9–10，§4–5 | 機轉轉譯、濃度落差、研究缺口與結論。 |\n| 頁 10–12 | 資助、利益與參考文獻。 |\n\n## Paper Details — Methods\n\n作者在 PubMed、Web of Science 用 AD、生酮飲食、BHB、MCT、酮酯及 APOE 詞搜尋，偏重 2000–2026 年，加上相關回顧引用；沒有正式納排條件或風險偏倚評估。本文並列細胞、鼠模型、MCI、確診 AD 的隨機與非隨機研究及二級回顧。因介入包括嚴格生酮、低醣、MCT 飲品、酮鹽及酮酯，曝露量、熱量及其他作用不同，不可合併為單一治療效果。（§1、§3，表 1）\n\n## Critical Appraisal\n\n| 面向 | 判斷與依據 |\n| --- | --- |\n| 搜尋與選擇 | 兩庫與年代透明，但無完整選文流程、正式 RoB 或一致分母，敘述結論有選擇偏倚風險。（§1） |\n| 機轉外推 | HDAC、Kbhb、GPR109A、NLRP3 多屬細胞／動物；人體試驗未同步測靶點。實驗 BHB 常用高毫莫耳濃度，與可達的營養性酮症不一定相同。（§2、4.2、5） |\n| AD 飲食試驗 | 26 人 12 週交叉研究 ADCS-ADL +3.13、QOL-AD +3.37，ACE-III +2.12 未顯著；只有評估者盲、受 COVID 影響，不足以定論臨床長期效益。（§3.1、表 1） |\n| 混用族群 | 52 名 MCI 的 MCT 試驗見腦酮利用 +230% 與部分認知改善，主要終點是 PET，不能當成確診 AD 病程減慢。部分 MCT 試驗 APOE4 非攜帶者事後訊號須驗證。（§3.2、表 1） |\n| 二級證據 | 引述 10 研究、691 人統合分析 MMSE 均差 +1.20，臨床重要性不明；回顧沒有重做各試驗偏倚與重疊檢查，不能當本文獨立驗證。（§3.1） |\n| 依從與安全 | 人類試驗 15–152 人，多 6 週至 6 個月，部分流失 32–38%；胃腸、LDL、減重、營養不良和肌少症值得注意，>12 月安全資料不足。（§3.1–3.3、表 1） |\n| 疾病修飾 | 部分認知效果在洗脫後消失，可能是短期燃料或症狀效應；未證實 Aβ／tau 病程或失智進展改變。（§3.1–3.2、§5） |\n| 利益 | 作者聲明無資助與商業利益。（Funding、COI，頁 10） |\n\n**GRADE 與因果界線**：本篇混合機轉及異質人體試驗，沒有單一 PICO，不能給整篇單一 GRADE。BHB 在試管中調控 Kbhb 或 NLRP3 不等於患者吃生酮飲食後認知會改善；MCT 試驗也不能直接推成嚴格生酮飲食療效。（§2–5）\n\n## Key Findings\n\n1. 腦部酮體轉運與利用可在部分 AD 研究中保留，但細胞類型可能不同；替代供能的合理性不證明可減慢病程。（§2.1）\n2. BHB 可能影響去乙醯酶、Kbhb、自噬及炎症訊號，但大部分是前臨床結果，人體試驗未作靶點接合驗證。（§2.2–2.3、§5）\n3. 26 名 AD 病人改良生酮飲食 12 週，ADCS-ADL +3.13、QOL-AD +3.37，ACE-III 未達顯著；樣本及盲法限制明顯。（§3.1、表 1）\n4. MCT 飲品在 52 名 MCI 受試者的研究使 PET 腦酮利用約 +230%，葡萄糖攝取未變；認知結果有訊號，但主要終點為影像且不可推至所有 AD 病人。（§3.2、表 1）\n5. APOE4 非攜帶者較可能受益的線索來自小樣本／分組；不能拿基因型當確定處方門檻。SGLT2 抑制劑、血脂、營養、腎功能及照顧者負擔需考慮。（§3.2–3.3、§4.3）\n\n## Clinical Application\n\n目前不把生酮飲食或外源酮當 AD 的常規疾病修飾治療。若在專業照護或試驗中考慮，先評估體重、營養、吞嚥與進食支持、血脂、腎功能、糖尿病及 SGLT2 用藥、照顧者可行性；監測胃腸症狀與非預期減重。不要用試驗平均 BHB 0.95 mmol/L 推出認知療效目標濃度，作者明言最佳濃度和長期安全未確立。（§3.3、4.2、5）\n\n## Source\n\n- Deng Y、Hu B。*Ketogenic diet and ketone body metabolism in Alzheimer's disease: mechanisms, clinical evidence, and emerging perspectives*. Frontiers in Nutrition. 2026;13:1971568. [DOI](https://doi.org/10.3389/fnut.2026.1971568)。首頁身份匹配的 12 頁 CC BY PDF，SHA-256 `db110d3454ba6b7c290e4db5ab44202f079b01ca4dfe685aca56f470df8540a3`；本輪按頁 1–12 閱讀機轉、表 1 全部試驗、臨床安全、討論與參考文獻；原文不公開。",
       "cards": [],
       "completedAt": "2026-12-03T09:14:15.784Z"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1971568:digest",
+      "paperId": "doi:10.3389/fnut.2026.1971568",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Ketogenic diet and ketone body metabolism in Alzheimer's disease: mechanisms, clinical evidence, and emerging perspectives.",
+      "authors": "Deng Y, Hu B",
+      "journal": "Frontiers in Nutrition",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.1971568",
+      "abstract": "Alzheimer's disease (AD), the most common neurodegenerative disorder, is associated with progressive cognitive impairment, β-amyloid (Aβ) aggregation, and tau hyperphosphorylation, while currently available treatments provide only partial symptomatic relief or modestly slow disease progression. Cerebral glucose hypometabolism and neuronal energy deficiency can occur early in AD, making metabolic dysfunction a potential therapeutic target. The ketogenic diet (KD) restricts carbohydrate intake to stimulate hepatic ketogenesis and increase the availability of ketone bodies; its principal circulating metabolite, β-hydroxybutyrate (BHB), may influence AD-related processes through metabolic, epigenetic, and immunomodulatory pathways. This review summarizes proposed mechanisms and clinical evidence for ketogenic dietary interventions and exogenous ketone strategies in AD and mild cognitive impairment (MCI). BHB may provide an alternative oxidative substrate, influence mitochondrial and autophagy-related signaling, serve as a substrate for β-hydroxybutyrylation (Kbhb), inhibit selected histone deacetylases (HDACs), and modulate inflammatory pathways involving GPR109A and the NLRP3 inflammasome. These mechanisms are supported mainly by preclinical studies and have not been jointly validated in clinical trials. Human studies remain limited by small samples, heterogeneous interventions, short follow-up, and variable blinding and adherence. We therefore discuss safety, methodological limitations, and priorities for biomarker-informed clinical studies, while emphasizing that the clinical relevance of the proposed mechanisms remains to be established.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1971568/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43047907/",
+      "category": "candidate",
+      "tags": [
+        "precision nutrition",
+        "safety and interaction"
+      ],
+      "noteTitle": "阿茲海默症生酮與酮體：全文整理及自我測驗",
+      "content": "---\ntags: [research/digest, nutrition/dementia, ketogenic-diet]\ncitekey: \"Deng2026KetogenicAlzheimers\"\ndoi: \"10.3389/fnut.2026.1971568\"\njournal: \"Frontiers in Nutrition\"\nyear: 2026\nmode: worker-batch\n---\n\n> [!summary] 30 秒掌握\n> 酮體可作腦部替代燃料，且在細胞／動物模型有多種訊號作用；人體小試驗有部分短期認知或功能訊號，尚未證明生酮飲食能延緩阿茲海默症。（§2–5）\n> - 26 人 AD 交叉試驗 12 週，日常功能 +3.13、生活品質 +3.37，ACE-III 認知 +2.12 未顯著。（§3.1、表 1）\n> - 52 人 MCI MCT 飲品試驗，PET 腦酮利用約 +230%，但主要終點是影像，MCI 不等於確診 AD。（§3.2、表 1）\n> - 對高齡者要注意非預期減重、營養不良、血脂、腎功能、用藥及照顧者負擔。（§3.3）\n> 品質 → 見同篇品質評讀。\n\n## 5 分鐘層\n\n**要點**：機轉、短期人體訊號、疾病修飾效果是三個不同層級；本文未證明最後一項。（§2–5）\n\n## 研究問題與全文地圖\n\n**要點**：AD 腦部葡萄糖利用較低，BHB 能否提供燃料或透過訊號減少病理？人類研究真正觀察到了什麼？（§1）\n\n| 位置 | 內容 |\n| --- | --- |\n| 頁 1–2 | 摘要、搜尋及腦部代謝背景。 |\n| 頁 2–3 | BHB 燃料、粒線體、自噬與細胞類型。 |\n| 頁 3–5 | Kbhb、HDAC、GPR109A、NLRP3 等前臨床機轉。 |\n| 頁 5–8、表 1 | 飲食、MCT、其他外源酮臨床研究及安全。 |\n| 頁 9–10 | 轉譯濃度、研究設計缺口與結論。 |\n| 頁 10–12 | 資助、利益及參考文獻。 |\n\n## 方法\n\n**要點**：作者以 PubMed 和 Web of Science 的 AD、生酮飲食、BHB、MCT、酮酯及 APOE 詞定向搜尋，偏重 2000–2026 年並回溯引用；未做正式納排或偏倚評估。（§1）\n\n這是敘述性 mini review，混合細胞、鼠、MCI、確診 AD、飲食及外源酮研究。嚴格生酮、改良生酮、MCT 飲品、酮鹽及酮酯的曝露與非酮作用不相同；不可當作同一介入。（§2–3）\n\n## 主要發現\n\n**要點**：短期可提高酮供能，部分小研究有功能或認知訊號，但病程改變、最佳劑量及長期安全仍未知。（§3–5）\n\n| 證據 | 可說與不可說 |\n| --- | --- |\n| AD 改良生酮交叉試驗 | n=26，12 週，ADCS-ADL +3.13、QOL-AD +3.37，ACE-III +2.12 未達顯著；僅評估者盲，無長期病程資料。（§3.1、表 1） |\n| 引述統合分析 | 10 研究、691 人，MMSE 均差 +1.20（95% CI 0.40–2.00）；是他人二級分析，臨床重要性不明。（§3.1） |\n| MCI MCT 飲品 | n=52，PET 腦酮利用 +230%，葡萄糖利用未變，部分認知指標改善；主要終點為 PET，不可推成 AD 病程改善。（§3.2、表 1） |\n| AC-1202 | n=152，部分 APOE4 非攜帶者短期 ADAS-Cog 訊號，洗脫後效果消失；APOE4 分組需前瞻驗證。（§3.2、表 1） |\n| 安全 | 腸胃不適、血脂變化、減重與依從性問題；部分試驗流失達 32–38%，>12 月安全資料薄弱。（§3.3） |\n\n## 重要圖表重述\n\n**要點**：表 1 的族群、介入、主要終點及盲法各不相同，避免只挑顯著 P 值。（頁 7–8）\n\n表 1 同時列 26 人 AD 飲食試驗、15–20 人無對照試驗、23 人 MCI 低醣試驗、52 與 122 人 MCI MCT 試驗及 152 人 AD AC-1202 試驗。某些研究主要是 PET 或菌相而非認知；小樣本、短期、未完全盲法及流失率使正向結果不穩。圖 1 為作者機轉示意，不是人體藥效驗證。（圖 1、表 1）\n\n## 臨床意義與怎麼用\n\n**要點**：不把生酮飲食、MCT 或酮補充品當已證實的 AD 常規治療。若研究或專業照護中考慮，先評估體重、營養、吞嚥、血脂、腎功能、糖尿病與 SGLT2 用藥，以及照顧者是否能執行。（§3.3、5）\n\n試驗平均 BHB 約 0.95 mmol/L 不是已驗證的認知療效目標。細胞試驗常使用較高濃度；作者明言機轉在臨床可達濃度是否啟動尚不清楚。（§4.2）\n\n## 與既有認知的對照\n\n**要點**：同篇品質評讀把前臨床機轉、MCI 和確診 AD 研究分開；外部筆記庫未接入，其他筆記差異未核實。\n\n## 概念與名詞整理\n\n**要點**：酮產生、酮利用與臨床改善是不同測量。（§2–4）\n\n- **BHB**：β-羥丁酸，能作替代燃料及實驗訊號分子。\n- **Kbhb**：蛋白質賴胺酸 β-羥丁醯化，前臨床研究的調節途徑，非臨床已證實治療標記。\n- **MCI**：輕度認知障礙，不等於確診 AD。\n- **疾病修飾**：改變長期病理進展，而非短期認知測驗或代謝量測改善。\n\n## 自我測驗\n\n**要點**：四題辨別終點、族群、機轉和安全。（§2–5）\n\n> [!question]- Q1：BHB 在細胞中抑制 NLRP3 是否證明生酮飲食能治療 AD？\n> 不能；人體試驗未共同驗證此靶點與臨床結果。（§2.3、5）\n\n> [!question]- Q2：26 人交叉試驗的 ACE-III 認知分數顯著改善嗎？\n> 沒有；+2.12 點為未達顯著的方向訊號，功能和生活品質分數則報告顯著。（§3.1、表 1）\n\n> [!question]- Q3：MCI 飲品試驗腦酮利用 +230% 能說 AD 病程變慢嗎？\n> 不能；主要是 PET 代謝終點，MCI 不是確診 AD，也沒有長期進展證據。（§3.2、表 1）\n\n> [!question]- Q4：為何高齡 AD 患者不能自行嚴格限醣？\n> 有營養不良、肌肉流失、血脂及用藥相關風險，長期安全與最佳濃度未確立。（§3.3、4.2）\n\n## Reference\n\nDeng Y、Hu B。*Ketogenic diet and ketone body metabolism in Alzheimer's disease: mechanisms, clinical evidence, and emerging perspectives*. Frontiers in Nutrition. 2026;13:1971568. [DOI](https://doi.org/10.3389/fnut.2026.1971568)。本輪核驗身份匹配 12 頁 CC BY PDF，SHA-256 `db110d3454ba6b7c290e4db5ab44202f079b01ca4dfe685aca56f470df8540a3`；原文不公開。",
+      "cards": [
+        {
+          "title": "生酮與阿茲海默症證據界線",
+          "question": "細胞中BHB抑制NLRP3能證明生酮飲食治療AD嗎？",
+          "answer": "不能；人體試驗未共同量測該靶點和臨床結果。（§2.3、5）",
+          "tags": [
+            "BHB",
+            "mechanism"
+          ]
+        },
+        {
+          "title": "生酮與阿茲海默症證據界線",
+          "question": "26人AD交叉試驗的ACE-III認知改善達顯著嗎？",
+          "answer": "沒有；+2.12點未達顯著，日常功能與生活品質分數則報告顯著改善。（§3.1、表1）",
+          "tags": [
+            "AD",
+            "trial"
+          ]
+        },
+        {
+          "title": "生酮與阿茲海默症證據界線",
+          "question": "MCI試驗PET腦酮利用增加230%是否代表AD病程變慢？",
+          "answer": "不是；主要是代謝影像結果，MCI與確診AD不同，沒有長期病程證據。（§3.2、表1）",
+          "tags": [
+            "MCI",
+            "surrogate-endpoint"
+          ]
+        },
+        {
+          "title": "生酮與阿茲海默症證據界線",
+          "question": "高齡AD患者考慮限制飲食時需先注意什麼？",
+          "answer": "體重與營養、肌力、血脂、腎功能、糖尿病用藥及照顧者負擔；長期安全未確立。（§3.3）",
+          "tags": [
+            "safety",
+            "nutrition"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-03T09:17:17.710Z"
     }
   ]
 }
