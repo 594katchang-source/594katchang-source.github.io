@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T09:24:36.527Z",
+  "generatedAt": "2026-12-03T13:41:04.853Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -123505,6 +123505,72 @@
       "content": "---\ntags: [research/review, nutrition/clinical-decision-support, ai/evaluation]\ncitekey: \"Goz2026LLMMultimorbidityDiet\"\ndoi: \"10.3390/nu18213674\"\njournal: \"Nutrients\"\nyear: 2026\nstudy_type: \"simulation-based model evaluation\"\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計**：76 個合成病例 × 土耳其文／英文 × 9 個模型＝1,368 份回答；依營養師事前審過的 816 個逐病例檢查項目，由模型評審團評分，再抽 24 份回答由一位營養師盲評。（§2，頁 3–9）\n> **結果**：專有模型的加權清單涵蓋 0.81–0.92；衝突解決項目較弱，土耳其文平均低 0.020，主要在有指引衝突的病例與部分開放權重模型。（表 4–6）\n> **安全**：GPT／Claude 在此設計的安全重大旗標約 5–8%；旗標由模型評審團決定，人類僅抽評 24 份且安全陽性 8 份，不能轉成臨床安全率。（§3.3、圖 3）\n> **邊界**：合成病例不是病人；11/24 腎病病例肌酐與 eGFR 不一致，22 痛風病例兩語版本發作史不同。營養師審過規則不等於個別真實病人的正確處方。（§2.1–2.2、§4.3）\n\n## Summary\n\n這項模擬研究問大語言模型在合併糖尿病、非透析 CKD、高血壓、肥胖、痛風和乳糜瀉時，能否同時滿足病人特定營養目標與相互衝突的指引，並觀察土耳其文和英文差異。研究的清單評分顯示高階模型通常能涵蓋大部分項目，但衝突解決分數較低，腎病熱量、蛋白質、鉀及用藥仍有錯誤。人類盲評在 300 個項目上與模型評審團一致 90.3%，但安全旗標評分者彼此一致性低。結論適合「營養師逐項核對草稿，尤其衝突與數值」，不能說模型可直接對真實病人獨立開處方。（§2–5）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **問題**：同一患者同時有多種疾病時，飲食建議可能互相打架，例如肥胖的較高蛋白與 CKD 蛋白限制。（§1）\n> - **做法**：用合成病例請九種模型產生雙語建議，以事前規則和檢查項目評分；一位營養師抽評一小部分。（§2）\n> - **看到什麼**：大模型大多涵蓋清單，但衝突解決比一般項目差；土耳其文落差視模型與病例而變。（§3）\n> - **所以呢**：高分不等於無危害；真實病人的資料更亂，營養師要查熱量、蛋白質、腎病與藥物相關限制。（§4）\n\n## 全文地圖\n\n| 位置 | 段落重點 |\n| --- | --- |\n| 頁 1–3，摘要、§1 | 多病共存指引衝突、語言與模型評分問題。 |\n| 頁 3–5，§2.1–2.2、圖 1、表 1–2 | 76 合成病例、53 規則、816 清單項、腎病數值和雙語版本差異。 |\n| 頁 6–9，§2.3–2.5、表 3 | 九模型、提示、評審團排除同家族、人類抽評與統計。 |\n| 頁 10–12，§3.1–3.2、表 4–6、圖 2 | 涵蓋率、衝突解決、語言交互作用和敏感度分析。 |\n| 頁 12–14，§3.3、表 7–8、圖 3 | 安全旗標、文化適配及人機評分一致性。 |\n| 頁 14–17，§4–5 | 評估意義、臨床邊界及限制。 |\n| 頁 18–21 | 資助、利益、資料與參考文獻。 |\n\n## Paper Details — Methods\n\n以六病種構成 24 單病、32 衝突雙病、8 一致雙病與 12 三病案例，病人皆合成，英文與土耳其文各一版。病例含年齡、體位、檢驗、用藥、素食或齋戒等修飾；一位營養師審 53 條目標規則（49 原樣核准、4 修正）與 35 項模板（32 核准），產出 816 個檢查項，安全及核心數值項權重 2。九模型在 2026 年 10 月各答一次，共 1,368 份。不同開發者評審模型逐項投票，排除同家族；有爭議的重大項另裁決。抽 12 病例雙語共 24 答、300 項由一位營養師盲評。線性模型依病例群聚估標準誤，並做同文 54 病例、排除截斷、排除不一致 CKD 和去除評審者等敏感度分析。（§2，頁 3–9）\n\n## Critical Appraisal\n\n| 面向 | 判斷與依據 |\n| --- | --- |\n| 基準 | 條目有指引引用、營養師事前修正，是可追溯的操作評分；有些範圍是本研究規則或專家選擇，未以真實病人結果驗證。（§2.2） |\n| 合成病例品質 | 11/24 CKD 病例的肌酐與 eGFR 相差 >10 mL/min/1.73m²；22/24 痛風病例雙語發作史不一致。雖有排除敏感度分析，主分析語言比較受到輸入差異影響。（§2.1、2.5） |\n| 評審可靠性 | 評審團逐項 ordinal α=0.793，但安全旗標 binary α=0.33；人類盲評一致 271/300（90.3%）只來自一位營養師及 24 份回答，8 個安全陽性使敏感度 8/8 的 95% CI 寬至 0.63–1.00。（§3.3） |\n| 涵蓋率 | 0.81–0.92 是加權清單涵蓋，非營養達標率、準確率或臨床安全率。衝突項目只給完全符合才計分，須分開讀。（§2.5、表 4） |\n| 模型與語言 | 全體土耳其文平均低 0.020，但逐模型 Holm 校正後僅 Llama 3.3 70B 與 Cosmos-8B 差異顯著；專有模型沒有一致語言劣勢。不能推到繁體中文。（表 5–6） |\n| 安全 | 旗標屬模型評審團多數決，臨床危害與數值偏離分型；0 旗標不是安全證明。CKD 個案尤其集中危害，且某些合成 CKD 值不一致。（§2.4、3.3、圖 3） |\n| 外推 | 只有結構完整的合成病例、六疾病、兩語言、一次提示和 2026-10 模型版本，沒有真實醫療紀錄、實際進食及臨床結局；不能推部署後表現。（§2.3、4.3） |\n| 利益 | 無外部資助；一位作者任職 KOU Teknopark，使用 Claude 協助程式與語言編修並揭露。（頁 18） |\n\n**GRADE 與推論**：這是模型評估而非患者介入試驗，不用臨床療效 GRADE。檢查項涵蓋、評分一致和病人安全是三個不同終點。研究顯示此測試集中的錯誤型態，沒有證明任一模型可無監督照護。（§2–5）\n\n## Key Findings\n\n1. 專有模型及 DeepSeek V4 Pro 加權涵蓋約 0.81–0.92；GPT-6.1 Sol 0.90 英文／0.92 土耳其文，Claude Opus 5.5 0.91／0.90。此為研究 2026-10 的版本與提示，不是現在各產品規格。（表 3–4）\n2. 衝突項目的完全符合率低於禁止項目；GPT-6.1 Sol 衝突解決英文 0.89／土耳其文 0.86，其餘模型差異更大。高總分仍可漏核心衝突。（表 4）\n3. 平均土耳其文涵蓋低 0.020（95% CI 0.013–0.028），衝突雙病語言交互項 −0.028（95% CI −0.046 至 −0.009）；三病交互效果去掉某些評審或不一致 CKD 後不穩。（表 5、§3.2）\n4. 全模型安全重大旗標英文 27.8%、土耳其文 36.4%；GPT／Claude 約 5.3–7.9%。評審者安全旗標 α=0.33，故這些是「多數模型評審認為有危害」比例，不能當真實事故率。（§3.3、圖 3）\n5. 人類營養師與最終評審項目一致 90.3%（271/300），但只評 24 份回答和 8 個安全陽性；文化適配分數接近滿分，量尺有天花板效應。（§3.3、表 8）\n\n## Clinical Application\n\n若以模型協助起草多病共存飲食建議，營養師應先核對疾病間衝突、CKD 熱量／蛋白質／鉀、實際檢驗與用藥，再核對總能量、營養及個人可行性。這篇的土耳其文差異、文化評分與模型排名不能直接移植台灣繁體中文情境；本地需要使用真實但去識別、資料一致的病例與專業人員逐例評估。任何生成的餐單仍只是草稿。（§4.2–4.3）\n\n## Source\n\n- Göz B 等。*Large Language Model Dietary Recommendations for Multimorbidity with Conflicting Guidelines in Turkish and English*. Nutrients. 2026;18:3674. [DOI](https://doi.org/10.3390/nu18213674)。首頁題名、期刊與 DOI 匹配的 21 頁 CC BY PDF，SHA-256 `9376cb5c1e97e26dc5a52313c1b47a1c412f7a7f81d484f92d7f1b1102f17038`；本輪逐頁閱讀方法、表 1–8、圖 1–3、侷限與參考文獻；原文不公開。",
       "cards": [],
       "completedAt": "2026-12-03T09:23:42.035Z"
+    },
+    {
+      "id": "doi:10.3390/nu18213674:digest",
+      "paperId": "doi:10.3390/nu18213674",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Large Language Model Dietary Recommendations for Multimorbidity with Conflicting Guidelines in Turkish and English.",
+      "authors": "Göz B, Dikilitaş Y, Göz F, Sayar A",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18213674",
+      "abstract": "Background/Objectives: Patients with multimorbidity often receive conflicting dietary guideline recommendations, and large language models (LLMs) increasingly draft dietary advice. In this study, we evaluated nine LLMs, including two Turkish-adapted models, on 76 synthetic patient vignettes in Turkish and English. Methods: The vignettes combined type 2 diabetes, chronic kidney disease, hypertension, obesity, gout and celiac disease as single conditions, conflicting pairs, concordant pairs and triples. An LLM judge panel graded the responses against key-feature checklists approved by a dietitian, whose blinded ratings of a subset agreed with the panel on 90% of items. Results: The proprietary models covered 81% to 92% of the weighted checklist and fully resolved 57% to 89% of the guideline conflicts. Their coverage did not differ significantly between Turkish and English in any of these models, whereas across all models Turkish responses covered 2 percentage points less, mainly in conflicting-pair vignettes and in the open-weight models. The GPT and Claude models had the fewest safety-critical flags, 5% to 8% in both languages, and the proprietary models' Turkish advice was rated 4.9 to 5.0 out of 5 for cultural appropriateness. Conclusions: Expert review of LLM drafts can therefore focus on conflict resolution, and the checklist procedure provides a reusable audit.",
+      "legalFullTextUrl": "https://doi.org/10.3390/nu18213674",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43030301/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "design:guideline",
+        "dietitian clinical nutrition",
+        "guideline and consensus",
+        "human clinical population",
+        "obesity and metabolism",
+        "safety and interaction",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "多病共存飲食建議模型評估：衝突處理與安全檢查",
+      "content": "---\ntags: [research/digest, nutrition/clinical-decision-support, ai/evaluation]\ncitekey: \"Goz2026LLMMultimorbidityDiet\"\ndoi: \"10.3390/nu18213674\"\njournal: \"Nutrients\"\nyear: 2026\nmode: worker-batch\n---\n\n> [!summary] 30 秒掌握\n> 九種模型在 76 個雙語合成病例回答多病共存飲食問題；高階模型清單涵蓋多，但「指引衝突怎麼處理」仍易漏。這不是對真實病人的安全驗證。（§2–5）\n> - 76 病例 × 2 語 × 9 模型＝1,368 答；816 個病例清單項，營養師抽評 24 答、300 項。（§2）\n> - 專有模型加權涵蓋 0.81–0.92；土耳其文平均低 0.020，但模型間差異大。（表 4–6）\n> - 安全重大旗標來自模型評審團，多數問題集中 CKD 的熱量、蛋白質、鉀與用藥；人類抽評安全陽性僅 8 答。（§3.3）\n> 品質 → 見同篇品質評讀。\n\n## 5 分鐘層\n\n**要點**：清單得分、衝突解決、安全旗標及病人結局是不同層次。把模型輸出用作草稿時，先查高風險衝突及數值。（§2–4）\n\n## 研究問題與全文地圖\n\n**要點**：糖尿病、CKD、高血壓、肥胖、痛風、乳糜瀉並存時，模型能否調和指引？土耳其文和英文是否不同？（§1）\n\n| 位置 | 內容 |\n| --- | --- |\n| 頁 1–3 | 問題、既有研究、四項研究假設。 |\n| 頁 3–6 | 合成病例、53 規則、816 項、腎病資料矛盾與雙語差異。 |\n| 頁 6–9 | 九模型與提示、模型評審團、人類抽評及統計。 |\n| 頁 10–12 | 涵蓋率、衝突解決及語言差異。 |\n| 頁 12–14 | 安全旗標、文化評分與人機一致性。 |\n| 頁 14–18 | 侷限、實務意義、結論與揭露。 |\n| 頁 19–21 | 參考文獻。 |\n\n## 方法\n\n**要點**：24 單病、32 衝突雙病、8 一致雙病和 12 三病病例，皆為資料完整的合成病人；每例有土耳其文及英文，九模型各作答一次。（§2.1–2.3）\n\n一名營養師事前審 53 條規則並修正 4 條、審 35 模板批准 32 條。評審團由不同開發者模型投票，排除同家族模型評自己，重大爭議另裁決。人類營養師盲評 12 病例雙語 24 答、300 項。主分析依病例聚集標準誤，另做排除雙語內容不同、CKD 值不一致、截斷回答及去掉個別評審等敏感度分析。（§2.2–2.5）\n\n## 主要發現\n\n**要點**：高階模型可覆蓋大部分清單，但在衝突項目及腎病關鍵數值仍需專家檢查。（§3）\n\n| 項目 | 數字與界線 |\n| --- | --- |\n| 清單涵蓋 | 五個專有模型約 0.81–0.92；GPT-6.1 Sol 英文 0.90／土耳其文 0.92；Claude Opus 5.5 為 0.91／0.90。是此提示、病例、2026-10 版本的清單分數。（表 3–4） |\n| 衝突解決 | GPT-6.1 Sol 0.89／0.86；不同模型落差大。衝突項完全符合才給分，和一般涵蓋率不等義。（表 4） |\n| 語言 | 土耳其文平均低 0.020；衝突雙病交互項 −0.028，三病項在敏感度分析較不穩；逐模型校正後只有 Llama 與 Cosmos 差異顯著。（表 5–6） |\n| 安全旗標 | 全模型英文 27.8%、土耳其文 36.4%；GPT／Claude 在此研究約 5.3–7.9%，是模型評審的旗標比例，不是臨床事故率。（§3.3、圖 3） |\n| 人類核對 | 一位營養師與最終模型評分一致 271/300 項（90.3%）；安全陽性只 8/24 答，估計範圍寬。（§3.3） |\n\n## 重要圖表重述\n\n**要點**：表 4 顯示總分與衝突分可能不同，表 7 分開臨床危害與熱量／蛋白質目標偏差；圖 3 是評審旗標。（頁 10、13）\n\n表 2 的肥胖合併 CKD 範例中，草稿避開高蛋白但給了低於研究計算範圍的 1500 kcal，因此部分項目過關仍被標安全旗標。表 8 土耳其文化分數高且大量滿分，量尺有天花板；不能證明所有患者飲食可負擔或可長期遵從。模型評審對逐項判斷 α=0.793，對安全旗標 α=0.33，後者共識較弱。（§2.2、3.3）\n\n## 臨床意義與怎麼用\n\n**要點**：生成式餐單先由營養師核對指引衝突及 CKD 熱量、蛋白質、鉀、藥物交互作用；再核對病人的完整病史、檢驗、文化、財務與實際進食。（§4.2–4.3）\n\n11/24 CKD 病例的肌酐與 eGFR 不一致，22/24 痛風病例兩語發作史不同；本研究有敏感度分析，但主分析仍受輸入品質限制。研究只有土耳其文和英文，不能推論繁體中文表現。臨床部署需本地真實去識別病例、專業審核與前瞻結果測試。（§2.1、4.3）\n\n## 與既有認知的對照\n\n**要點**：同篇品質評讀強調清單涵蓋不等於營養充足或安全，模型評審需人類驗證；外部個人筆記庫未接入，其他筆記差異未核實。\n\n## 概念與名詞整理\n\n**要點**：先知道每個指標量的是什麼。（§2.4–2.5）\n\n- **加權涵蓋率**：檢查項依權重與部分符合計分，不是臨床正確率。\n- **衝突解決分**：只計完全處理互斥指引的項目，部分答對不給分。\n- **安全重大旗標**：多數模型評審認為有危害的回答，不等於實際傷害事件。\n- **人類盲評**：一位營養師不知道回答出自哪模型，抽評 24 答；驗證範圍有限。\n\n## 自我測驗\n\n**要點**：四題辨別分數、語言、評審與臨床外推。（§2–5）\n\n> [!question]- Q1：加權涵蓋 0.92 可解讀為臨床餐單 92% 安全嗎？\n> 不能；這只是合成病例檢查項得分，不是營養驗證或病人安全率。（§2.5、4.3）\n\n> [!question]- Q2：土耳其文平均低 0.020 是否表示所有模型都較差？\n> 不是；逐模型差異不同，校正後只有 Llama 3.3 70B 和 Cosmos-8B 達顯著。（表 6）\n\n> [!question]- Q3：評審團與人類在 90.3% 項目一致，就足以無監督部署嗎？\n> 不足；人類只抽 24 答，安全陽性 8 答，且安全旗標評審間 α=0.33。（§3.3、4.3）\n\n> [!question]- Q4：CKD 病例特別該先查哪些內容？\n> 熱量、蛋白質、鉀、液體與用藥，且先確認肌酐和 eGFR 等輸入資料相符。（§2.1、3.3、4.2）\n\n## Reference\n\nGöz B 等。*Large Language Model Dietary Recommendations for Multimorbidity with Conflicting Guidelines in Turkish and English*. Nutrients. 2026;18:3674. [DOI](https://doi.org/10.3390/nu18213674)。本輪核驗首頁身份匹配 21 頁 CC BY PDF，SHA-256 `9376cb5c1e97e26dc5a52313c1b47a1c412f7a7f81d484f92d7f1b1102f17038`；原文不公開。",
+      "cards": [
+        {
+          "title": "多病共存飲食建議模型評估",
+          "question": "加權清單涵蓋0.92能代表餐單92%安全嗎？",
+          "answer": "不能；它是合成病例檢查項分數，不是營養充足或真實病人安全率。（§2.5、4.3）",
+          "tags": [
+            "LLM",
+            "measurement"
+          ]
+        },
+        {
+          "title": "多病共存飲食建議模型評估",
+          "question": "土耳其文平均低0.020是否所有模型都較差？",
+          "answer": "不是；逐模型差異不同，Holm校正後只有Llama3.3與Cosmos-8B顯著。（表6）",
+          "tags": [
+            "language",
+            "evaluation"
+          ]
+        },
+        {
+          "title": "多病共存飲食建議模型評估",
+          "question": "人類與評審團90.3%項目一致就可無監督部署嗎？",
+          "answer": "不能；人類僅抽評24答，安全陽性8答，安全旗標評審間一致性低。（§3.3、4.3）",
+          "tags": [
+            "validation",
+            "safety"
+          ]
+        },
+        {
+          "title": "多病共存飲食建議模型評估",
+          "question": "CKD合併肥胖病例應優先核對什麼？",
+          "answer": "先核對肌酐與eGFR輸入是否一致，再查熱量、蛋白質、鉀、用藥及指引衝突。（§2.1、4.2）",
+          "tags": [
+            "CKD",
+            "conflict-resolution"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-03T13:31:48.564Z"
     }
   ]
 }
