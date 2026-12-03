@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:29:54.196Z",
+  "generatedAt": "2026-12-03T07:34:12.145Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -122892,6 +122892,70 @@
       "content": "---\ntags: [research/review, nutrition/hypertension]\ncitekey: \"Nweke2026HypertensionNigeria\"\ndoi: \"10.3389/fcvm.2026.1903260\"\njournal: \"Frontiers in Cardiovascular Medicine\"\nyear: 2026\nstudy_type: \"systematic review and meta-analysis of observational studies\"\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計與樣本**：22 篇奈及利亞成人研究、47,262 人；21 篇橫斷面、1 篇病例對照。作者統合 21 個與高血壓相關的因素。（§Results: Study selection、Table 1）\n> **RoB**：作者以 JBI 計 17 篇低、3 篇中、2 篇高；但主要合併值是粗 OR，混雜和時間先後仍未解決。（§Methods: Risk of bias、§Results: Risk of bias）\n> **GRADE**：年齡 ≥50 歲及中心型肥胖為 low；高鹽攝取及其餘因素為 very low。用安裝技能的 `grade_judge.py` 依兩項主要解讀的五個 domain 重算，分別得 low、very_low；不把整篇當成單一等級。（Table 2、Table 3；本輪 grade 收據）\n> **一句話**：年齡與中心型肥胖在奈及利亞樣本的關聯方向較穩定，飲食鹽分的合併關聯不穩，所有 OR 均不可直接解讀為減鹽介入的因果效果。（§Results、§Discussion）\n\n## Summary\n\n本系統性回顧搜尋至 2026-01-07，納入 22 篇奈及利亞成人觀察研究，將各研究的暴露比較方向統一後，以 REML 隨機效應和 Hartung–Knapp–Sidik–Jonkman 信賴區間合併 OR，並報預測區間。年齡 ≥50 歲 OR 4.39（95% CI 3.14–6.14；95% PI 2.23–8.66）、中心型肥胖 OR 3.06（1.94–4.82；PI 1.61–5.83），是僅有的兩個 PI 未跨 1 的因素，確定性仍只有 low。高鹽攝取 OR 2.44（1.02–5.85；PI 0.86–6.97；k=3），確定性 very low，排除重建計數後的敏感性分析 CI 跨 1。（§Methods: Data synthesis、§Results: Meta-analysis、Table 2–3）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：作者整理奈及利亞成人研究，問哪些特徵與高血壓同時出現，以及這些關聯在不同場域是否一致。（§Introduction）\n> - **為什麼做**：既有研究對年齡、體型、行為和社會條件的估計不一樣，單看統計顯著無法決定照護優先順序。（§Introduction）\n> - **主體**：共 22 篇觀察研究、47,262 人。年齡 ≥50 歲、中心型肥胖的關聯在新場域預測區間仍大於 1；整體肥胖、過重、血脂異常、家族史、婚姻狀態、教育、吸菸、高鹽攝取及活動不足雖有平均關聯，研究間差異或不精確使確定性多為 very low。糖尿病結果不確定。（§Results、Table 2–3）\n> - **所以呢**：血壓測量及腰圍評估可受此證據提醒；高鹽攝取 OR 不是治療效果。作者另作風險排序，但未經個人層級驗證，不能用作臨床預測工具。（§Discussion、§Conclusion）\n\n## 全文地圖\n\n| 來源位置 | 內容與核對重點 |\n| --- | --- |\n| p.1 摘要與期刊引用 | 題名、DOI、期刊、22 篇／47,262 人及主要估計；此頁也是來源身份依據。 |\n| pp.2–3 Introduction、Methods | 目的、PROSPERO CRD420261281259、成人 PECODTL、四庫搜尋及估計值調和；研究限縮至奈及利亞是在搜尋後、統合前。 |\n| pp.4–5 Table 1、Figure 1 | 22 篇原研究的設計、族群和高血壓定義；圖示搜尋流程。 |\n| p.6 Methods | JBI RoB、REML／HKSJ、PI、GRADE domain；48 次 meta-regression 及多項敏感性分析屬修稿新增。 |\n| p.7 Results、Table 2 | 20,266 筆搜尋至 22 篇納入，GRADE 摘要；年齡與中心型肥胖 low，其餘 very low。 |\n| pp.8–9 Results、Table 3 | 21 項合併因素、年齡調整後婚姻 OR 下降、糖尿病結果不確定及飲食／活動因素與敏感性分析。 |\n| pp.10–11 Discussion | 作者對年齡、體脂、社會及行為因素的解釋；粗 OR、異質性、抽樣地區和資料擷取限制。 |\n| p.12 Conclusion、聲明 | 臨床與公共衛生含意、資助、COI 與生成式 AI 使用聲明；未報新試驗結果。 |\n| pp.13–14 References | 原文引用清單；未另行查核每筆被引研究。 |\n\n## Paper Details — Methods\n\n搜尋 PubMed、MEDLINE、CINAHL Complete、Academic Search Complete 至 2026-01-07，另外檢查參考文獻。奈及利亞成人 ≥18 歲，納入有高血壓比較與可計算關聯的橫斷面、病例對照或世代研究。兩人獨立篩題名／全文；資料擷取由一人做、第二人核對，修稿時曾發現並修正錯值，之後以 AI 協助重擷取並由第一作者逐值檢查。22 篇中 21 篇橫斷面，且多數合併值取粗 OR（188 個估計中 161 個由計數重算、22 個原研究粗 OR、5 個調整後 OR）。作者用 REML 隨機效應、HKSJ 95% CI、95% PI、I²、留一法、分組和 meta-regression；48 次 meta-regression 未預先指定。（§Methods、Table 1）\n\n## Critical Appraisal\n\n| 系統性回顧面向 | 判斷與全文依據 |\n| --- | --- |\n| 問題、註冊、搜尋 | 🟢 問題與成人 PECODTL 清楚，PROSPERO 號碼有載；四庫與截止日有報。（pp.2–3） |\n| 選文與資料擷取 | 🟡 兩人獨立篩選，但資料不是雙人獨立擷取；修稿才修正前版錯值。原搜尋涵蓋西非，統合前限縮奈及利亞，需注意事後範圍變動。（p.3） |\n| 原研究 RoB | 🟡 作者以 JBI 檢查橫斷面與病例對照，17/22 列低風險；JBI 總分未充分化解每個暴露的混雜與時間先後。（p.6、p.8） |\n| 合併與異質性 | 🟡 HKSJ 和 PI 有助反映不確定性；14/21 因素 I² >75%，多數 PI 跨 1，跨場域外推有限。（pp.6–11） |\n| 混雜與因果 | 🔴 粗 OR 為主，且 21/22 是橫斷面。婚姻關聯經年齡調整後大幅縮小，實例顯示不能把其他粗 OR 當因果。（pp.3、8、11） |\n| 鹽攝取測量及精確度 | 🔴 高鹽攝取只有 3 個估計，OR 2.44 的 CI 下限 1.02；排除重建計數後 CI 0.93–9.26。沒有介入比較，不能由此算減鹽效益或 MCID。（pp.8–9、Table 3） |\n| 次要探索框架 | 🔴 作者的 CRI 分層僅是假說產生，未用個人資料驗證；48 次 meta-regression 也有多重比較風險。（pp.6–7、11） |\n| 資助與 AI | 🟡 Heart and Stroke Foundation South Africa 資助；作者聲明無商業利益衝突。ChatGPT 用於初稿、Claude 用於修稿擷取／R 分析／GRADE，作者稱逐值核對並負責；原始補充數據與程式未在本次逐項重跑。（p.12） |\n\n**PRISMA 檢查**：主文可核對題名／摘要、註冊、資格、來源、搜尋日期、選文流程、擷取者、RoB 工具、合併法、異質性、certainty、結果與限制。完整搜尋字串、個別研究擷取及逐 outcome GRADE 細表分別指向 Supplementary Files 1、2、7；本輪僅核對 14 頁主文，未把 27 項逐項連同補充檔驗證完成。Figure 1 在抽文中只保留圖說，流程數以正文 p.7 為據。\n\n**GRADE 與推論檢查**：`grade_judge.py` 以觀察證據起始 low，年齡 ≥50 歲未另降級，結果 low；高鹽攝取因不精確降一級，結果 very_low，與 Table 2 一致。`argdown_lint.py` 對「鹽攝取關聯 OR 可直接換算減鹽預防效果」標出 association_to_causation。這是解讀防呆，沒有否定其他介入研究可能支持減鹽。（Table 2；本輪 evidence）\n\n## Key Findings\n\n1. **年齡及腰圍**：年齡 ≥50 歲 OR 4.39（CI 3.14–6.14；PI 2.23–8.66；k=8），中心型肥胖 OR 3.06（CI 1.94–4.82；PI 1.61–5.83；k=4），確定性均 low。（Table 2–3）\n2. **鹽與其他生活因素**：高鹽攝取 OR 2.44（CI 1.02–5.85；PI 0.86–6.97；k=3），very low；身體活動不足 OR 1.32（1.11–1.58；k=8），very low。水果蔬菜攝取偏低的 CI 0.09–31.14，不能判定無效或有害。（p.8–9、Table 3）\n3. **混雜示例**：目前已婚粗 OR 3.03、曾婚 5.18；以年齡調整的研究另合併後降為 1.77、1.78。糖尿病 OR 3.15（0.95–10.45）不確定，且受一項 72 人自報糖尿病研究影響。（p.8）\n\n## Clinical Application\n\n這篇支持在成人營養與慢病照護中同時留意血壓和腰圍，並將飲食、活動與社會條件放進風險評估。臨床仍要依個別血壓測量、整體心血管風險和既有介入證據制定減鹽與體重管理方案；本文不能提供減鹽的治療效果或劑量。研究只涵蓋奈及利亞，地區取樣不均，不能直接將粗 OR 搬到台灣病人，尤其不能以未驗證的 CRI 為個人做風險分級。（§Discussion: Strengths and limitations、Implications）\n\n## Source\n\n- [DOI 10.3389/fcvm.2026.1903260](https://doi.org/10.3389/fcvm.2026.1903260)。核對全文首頁引用：*Frontiers in Cardiovascular Medicine* 2026;13:1903260，題名與 DOI 精確吻合。（p.1）\n- 本輪取得 14 頁合法 OA PDF，SHA-256 `0b7754cdba66ab9e0c39f00a5189e70ec4d547844955fa708387b531a0aef3ba`；原文 PDF 不隨公開筆記發布。",
       "cards": [],
       "completedAt": "2026-12-03T07:27:50.917Z"
+    },
+    {
+      "id": "doi:10.3389/fcvm.2026.1903260:digest",
+      "paperId": "doi:10.3389/fcvm.2026.1903260",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Factors associated with hypertension in Nigeria: a systematic review and m​eta-analysis with an exploratory risk stratification framework.",
+      "authors": "Nweke M, Pillay J",
+      "journal": "Nutrition open-access records (PubMed / PMC route)",
+      "year": "2026",
+      "doi": "10.3389/fcvm.2026.1903260",
+      "abstract": "Hypertension is a growing public health problem in Nigeria, associated with several demographic, metabolic, behavioural, and socioeconomic factors. Because these associations vary in magnitude and direction, prevention priorities remain unclear. To identify and quantify the factors associated with hypertension in Nigeria. Following the PRISMA 2020 statement, we searched PubMed, MEDLINE, CINAHL Complete, and Academic Search Complete from inception to January 2026. Two reviewers independently screened records and full texts. Study-level odds ratios (ORs) were brought to common comparisons, recalculated as crude ORs from reported counts where possible, and pooled using random-effects models (REML with Hartung-Knapp-Sidik-Jonkman confidence intervals) with 95% prediction intervals (PIs). Heterogeneity was explored with subgroup analyses and meta-regression. GRADE certainty started at low for observational evidence. An exploratory prioritisation framework is reported as a hypothesis-generating supplement. Twenty-two studies (47,262 participants; 21 cross-sectional, 1 case-control) were included, and 21 factors were pooled. Hypertension was associated with age ≥50 years (4.39, 3.14-6.14), central obesity (3.06, 1.94-4.82), obesity (3.00, 1.63-5.49), overweight (1.97, 1.44-2.69), dyslipidaemia (3.59, 1.49-8.63), family history (1.97, 1.31-2.97), being currently married (3.03, 2.01-4.55) or once married (5.18, 2.80-9.58), no formal education (1.78, 1.04-3.07), smoking/tobacco use (1.70, 1.12-2.57), high salt intake (2.44, 1.02-5.85), and physical inactivity (1.32, 1.11-1.58). After age adjustment, the marital-status associations fell to 1.77 and 1.78, respectively. The diabetes result was inconclusive (3.15, 0.95-10.45; I2 = 87%) and rested mainly on 72 participants with self-reported diabetes in one study. Heterogeneity was substantial for most factors; setting explained part of it for marital status, family history, and smoking. Certainty was low for age ≥50 years and central obesity, the only factors whose PIs excluded 1, and very low for all other factors. In Nigeria, older age and central obesity are consistently associated with hypertension, with low certainty. Associations with other adiposity measures, dyslipidaemia, family history, marital status, education, smoking, salt intake, and physical inactivity are of very low certainty and vary across settings. The association with diabetes was inconclusive. Prospective studies with standardised measurements are required.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.1903260/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115728/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "design:systematic review",
+        "evidence literacy",
+        "human clinical population",
+        "obesity and metabolism",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "奈及利亞高血壓相關因素：全文內容整理",
+      "content": "---\ntags: [research/digest, nutrition/hypertension]\ncitekey: \"Nweke2026HypertensionNigeria\"\ndoi: \"10.3389/fcvm.2026.1903260\"\njournal: \"Frontiers in Cardiovascular Medicine\"\nyear: 2026\nmode: worker-batch\n---\n\n> [!summary] 30 秒掌握\n> 奈及利亞成人 22 篇觀察研究的統合分析顯示：年齡 ≥50 歲與中心型肥胖的高血壓關聯在不同場域較一致；多數其他因素的估計很不穩定。（Table 2–3）\n> - 22 篇、47,262 人；21 篇為橫斷面，合併值主要是粗 OR。（§Methods、§Results）\n> - 年齡 ≥50 歲 OR 4.39（95% CI 3.14–6.14）、中心型肥胖 OR 3.06（1.94–4.82），確定性 low。（Table 2）\n> - 高鹽攝取 OR 2.44（1.02–5.85；k=3）為 very low，預測區間跨 1；不能當減鹽治療效果。（Table 2–3）\n> - 作者的探索性風險排序沒有個人層級驗證。（§Methods: Exploratory analysis、§Discussion）\n> 品質 → 見同篇品質評讀的品質快照。\n\n## 5 分鐘層\n\n**要點**：先讀年齡、腰圍與鹽攝取的 OR／PI，再看研究主要是橫斷面、粗 OR 及地區不均，便能理解為何多數因素只有 very low 確定性。（§Methods、Table 2–3）\n\n## 研究問題與全文地圖\n\n**要點**：作者想比較奈及利亞成人不同人口、代謝、行為與社會因素與高血壓的關聯，以及跨場域的穩定程度。（§Introduction）\n\n| 區塊 | 本篇依次交代 |\n| --- | --- |\n| pp.1–2 摘要與引言 | 高血壓負擔、以關聯與預測區間幫助理解異質性的目的。 |\n| pp.2–6 方法 | PROSPERO 註冊、資格與四庫搜尋、粗 OR 調和、JBI、REML/HKSJ、GRADE、探索性 CRI。 |\n| pp.7–9 結果 | 20,266 筆搜尋至 22 篇，21 因素的統合表及敏感性分析。 |\n| pp.10–12 討論／結論 | 年齡、肥胖、飲食及社會因子的解釋、限制、臨床提示、資助與 AI 聲明。 |\n| pp.13–14 | 參考文獻；沒有額外研究結果。 |\n\n## 方法\n\n**要點**：以四個資料庫搜尋至 2026-01-07，納入奈及利亞成人觀察研究，合併各因素與高血壓的 OR，並用預測區間表示新場域可能出現的範圍。（§Methods）\n\n- 兩位研究者獨立篩選；資料由一人擷取、第二人核對，修稿時重核並改正錯誤。22 篇共有 47,262 人，21 篇橫斷面、1 篇病例對照；高血壓定義與場域不完全相同。（pp.3–8、Table 1）\n- 188 個合併估計中，161 個由計數重算粗 OR，22 個為原研究粗 OR，5 個為調整後 OR。用 REML 隨機效應、Hartung–Knapp–Sidik–Jonkman CI 與 95% PI；GRADE 由觀察證據 low 起始。（pp.3、6）\n- 婚姻狀態另用部分研究的年齡調整 OR；多項敏感性及 48 次 meta-regression 是修稿新增，後者只用於提出假說。（pp.6–9）\n\n## 主要發現\n\n**要點**：只有年齡及中心型肥胖的預測區間未跨 1；飲食鹽分、體重、活動和社會因素的平均關聯多伴隨低確定性與跨場域變化。（Table 2–3）\n\n| 比較／因素 | 合併 OR（95% CI）；研究數 | 95% PI／GRADE | 怎麼讀 |\n| --- | --- | --- | --- |\n| 年齡 ≥50 vs <50 歲 | 4.39（3.14–6.14）；k=8 | 2.23–8.66；low | 方向較一致；不是年齡單獨的因果效果。 |\n| 中心型肥胖 vs 正常腰圍／腰臀比 | 3.06（1.94–4.82）；k=4 | 1.61–5.83；low | 身體組成可與血壓一同評估。 |\n| BMI 肥胖 vs 正常 | 3.00（1.63–5.49）；k=14 | 0.39–22.98；very low | 平均 OR 明顯，但場域預測範圍極寬。 |\n| 高鹽攝取 vs 非高鹽 | 2.44（1.02–5.85）；k=3 | 0.86–6.97；very low | 排除重建計數後 CI 跨 1；不是減鹽效果量。 |\n| 身體活動不足 vs 非不足 | 1.32（1.11–1.58）；k=8 | 0.96–1.82；very low | 平均關聯小，PI 跨 1。 |\n| 糖尿病 vs 無糖尿病 | 3.15（0.95–10.45）；k=5 | 0.20–50.08；very low | 結果不確定，受一項 72 人自報糖尿病研究影響。 |\n\n- 目前已婚與曾婚的粗 OR 分別為 3.03、5.18；部分研究用年齡調整後，分別為 1.77、1.78，顯示原比較受年齡影響。（p.8）\n- 低水果蔬菜攝取 OR 1.67 的 CI 0.09–31.14；資料極不精確，不能把「未達顯著」解讀為沒有關係。（Table 3）\n- 限縮至低 RoB 或由計數直接得粗 OR 的研究後，吸菸、未受正式教育、血脂異常與高鹽攝取中的一些 CI 跨 1。（pp.8–9）\n\n## 重要圖表重述\n\n**要點**：圖表讓讀者辨別「找到很多來源」、「真正納入的研究」及「平均關聯是否能推到新場域」。（Figure 1、Tables 1–3）\n\n- **Figure 1**：主文寫 20,266 筆搜尋紀錄，去重後篩 16,850，讀 95 份全文，最後納入 22 篇；抽出的圖本身只有圖說，數字取自 p.7 正文。\n- **Table 1**：逐篇列研究設計、地區、樣本、高血壓定義；地理集中西南與南南，北東及南東主要只由全國調查涵蓋。\n- **Table 2**：GRADE 摘要；僅年齡與中心型肥胖 low，其餘列 very low。\n- **Table 3**：21 因素的 OR、CI、PI、I² 與 Egger 結果；PI 跨 1 提醒新場域可能沒有同方向的關聯。\n\n## 臨床意義與怎麼用\n\n**要點**：在成人營養照護中，測量血壓和腰圍有實務意義；飲食處置仍須依介入研究及病人狀況，不能把本篇粗 OR 當成介入效果。（§Discussion: Implications）\n\n本篇可用於教學：區分 BMI 與腰圍、解釋為何要看預測區間，以及用婚姻狀態的年齡調整案例示範混雜。作者提到人口層次減鈉、活動環境和健康食物可及性，但該建議並非由本篇 3 項高鹽觀察估計獨立驗證。CRI 排序只是假說產生，不可代替標準血壓測量及心血管評估。奈及利亞樣本的粗 OR 不能直接套到台灣個人。（pp.10–12）\n\n## 與既有認知的對照\n\n**要點**：本輪已完成同 DOI 的品質評讀，可直接對照其關於粗 OR、低確定性與未驗證 CRI 的解讀；本輪未連接外部 vault 搜尋，其他既有筆記關係尚未核實。\n\n## 概念與名詞整理\n\n**要點**：讀統合分析要同時看 OR、CI、PI、研究設計與 GRADE，而非只看 p 值。（§Methods、Tables 2–3）\n\n- **OR**：暴露組相對比較組的高血壓勝算比；本篇多是未調整混雜的粗 OR。\n- **95% CI 與 95% PI**：CI 表示平均合併關聯估計的不確定性；PI 試估新研究場域的關聯可能落在哪，異質性大時通常較寬。\n- **中心型肥胖**：本文合併高腰圍或高腰臀比與正常值的比較；不同原研究門檻可能不同。\n- **GRADE low／very low**：表示對所估關聯的確定性有限；不等於個別受試者一定有／沒有風險。\n\n## 自我測驗\n\n**要點**：用四題練習辨別穩定關聯、混雜及不能由觀察結果推算的介入效果。\n\n> [!question]- Q1：為什麼中心型肥胖比一般 BMI 肥胖更能支持「在不同奈及利亞場域也可能相關」？\n> 中心型肥胖 PI 為 1.61–5.83，未跨 1；BMI 肥胖 PI 0.39–22.98 跨 1，場域變化大。兩者仍是觀察關聯。（Table 2–3）\n\n> [!question]- Q2：高鹽攝取 OR 2.44 是否表示減鹽可把高血壓風險降低相應比例？\n> 不行。這是 3 項觀察研究的粗 OR，CI 1.02–5.85、PI 0.86–6.97，且敏感性分析失去顯著；沒有直接比較減鹽介入。（pp.8–9、Table 3）\n\n> [!question]- Q3：婚姻狀態粗 OR 很大，為何不能作因果解釋？\n> 年齡調整後，目前已婚由 3.03 降到 1.77、曾婚由 5.18 降到 1.78；較年長者更可能已婚／曾婚，顯示混雜。（p.8）\n\n> [!question]- Q4：作者的 CRI 探索性排序能直接用於個人門診分層嗎？\n> 不能。排序未用個人層級資料驗證，可能重複計算相關風險，且多數原研究是橫斷面；作者明說只供假說產生。（pp.6–7、11）\n\n## Reference\n\nNweke M, Pillay JD. *Factors associated with hypertension in Nigeria: a systematic review and meta-analysis with an exploratory risk stratification framework*. Frontiers in Cardiovascular Medicine. 2026;13:1903260. [DOI](https://doi.org/10.3389/fcvm.2026.1903260)。本輪合法 PDF 14 頁，SHA-256 `0b7754cdba66ab9e0c39f00a5189e70ec4d547844955fa708387b531a0aef3ba`，未公開原文。",
+      "cards": [
+        {
+          "title": "奈及利亞高血壓相關因素",
+          "question": "為何中心型肥胖的跨場域關聯比一般 BMI 肥胖更穩定？",
+          "answer": "中心型肥胖 95% PI 1.61–5.83 未跨1；BMI肥胖 PI 0.39–22.98 跨1。兩者仍屬觀察關聯。（Table 2–3）",
+          "tags": [
+            "hypertension",
+            "adiposity"
+          ]
+        },
+        {
+          "title": "奈及利亞高血壓相關因素",
+          "question": "高鹽攝取 OR 2.44 為何不能換算成減鹽的預防效果？",
+          "answer": "僅三項觀察研究的粗OR，PI 0.86–6.97跨1；沒有減鹽介入比較，敏感性分析CI也跨1。（pp.8–9、Table 3）",
+          "tags": [
+            "sodium",
+            "inference"
+          ]
+        },
+        {
+          "title": "奈及利亞高血壓相關因素",
+          "question": "婚姻狀態的關聯怎樣示範混雜？",
+          "answer": "目前已婚粗OR 3.03、曾婚 5.18；年齡調整後分別降為1.77、1.78，表示較高年齡解釋了部分關聯。（p.8）",
+          "tags": [
+            "hypertension",
+            "confounding"
+          ]
+        },
+        {
+          "title": "奈及利亞高血壓相關因素",
+          "question": "作者提出的 CRI 排序能直接用於個人門診風險分層嗎？",
+          "answer": "不能。未經個人層級驗證、粗OR可能重複計算相關風險，作者只列為假說產生。（pp.6–7、11）",
+          "tags": [
+            "risk-stratification",
+            "evidence-literacy"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-03T07:32:57.818Z"
     }
   ]
 }
