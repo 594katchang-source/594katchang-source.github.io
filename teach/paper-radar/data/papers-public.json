@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T08:45:02.192Z",
+  "generatedAt": "2026-12-03T08:51:16.073Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -123219,6 +123219,31 @@
         }
       ],
       "completedAt": "2026-12-03T08:44:02.349Z"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1947784:review",
+      "paperId": "doi:10.3389/fnut.2026.1947784",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Interaction between dietary patterns and air pollution on depressive symptoms: a prospective cohort analysis.",
+      "authors": "Yuan M, Jiang R, Cao S, Shao J, Zhou Y, Zhang Q, Li L",
+      "journal": "Frontiers in Nutrition",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.1947784",
+      "abstract": "Previous research has revealed an established association between certain air pollutants and the risk of depressive symptoms. Nonetheless, evidence in Chinese older adults is lacking. Potential effect modifiers are also poorly recognized. The purpose of this study was to investigate the associations of four air pollutants, including nitrogen dioxide (NO2), ozone (O3), fine particulate matter (PM2.5), and inhalable particulate matter (PM10), with depressive symptoms among Chinese older adults, and to identify the potential effect modification of the Chinese version of the Mediterranean-DASH Intervention for Neurodegenerative Delay (cMIND), Dietary Diversity Score (DDS), Plant-based Diet Index (PDI), and Healthy Eating Index (HEI). Utilizing data from the Chinese Longitudinal Healthy Longevity Survey (CLHLS) between 2011 and 2018, our research estimated air pollutant exposure using a 1 km × 1 km gridded dataset derived from satellite remote sensing. Associations between air pollutants and depressive symptoms were evaluated by binary logistic regression models. Dose-response relationships were assessed using restricted cubic splines (RCS) analyses, and possible effect modification was evaluated through subgroup and interaction analyses. Among the 4,596 older adults enrolled in this study, 1,131 (24.61%) developed depressive symptoms during the follow-up period. The risk of depressive symptoms increased by 1.8, 1.3, 1.7 and 1.0% for a per-unit increase in NO2, O3, PM2.5, and PM10 concentrations, respectively. O3 showed a roughly linear association with the risk of depressive symptoms (p for nonlinear = 0.089), whereas significant threshold effects were observed for NO2, PM2.5, and PM10 (p for likelihood test < 0.001). Interaction analysis results indicate that HEI significantly modifies the associations between all four air pollutants and the risk of depressive symptoms; DDS significantly modifies the associations of PM2.5 and PM10 with the risk of depressive symptoms; and PDI significantly modifies the association of NO2 with the risk of depressive symptoms (all p for interaction < 0.05). This research suggests that mental health problems associated with air pollutant exposure warrant greater attention, and improving diet quality may serve as a potential strategy to mitigate the adverse mental health consequences of air pollution.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1947784/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43116055/",
+      "category": "recommended",
+      "tags": [
+        "design:prospective cohort",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "safety and interaction"
+      ],
+      "noteTitle": "飲食型態、空污與高齡者憂鬱症狀：世代研究的關聯與限制",
+      "content": "---\ntags: [research/review, nutrition/dietary-patterns, mental-health]\ncitekey: \"Yuan2026AirPollutionDietDepression\"\ndoi: \"10.3389/fnut.2026.1947784\"\njournal: \"Frontiers in Nutrition\"\nyear: 2026\nstudy_type: \"prospective observational cohort analysis\"\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計**：中國 CLHLS 2011–2018 世代資料，基線無憂鬱症狀的 4,596 位 ≥65 歲長者；居住地空污模型、簡化飲食資料及後續 CES-D-10 症狀。（§2，頁 3–4）\n> **主要結果**：1,131 人（24.61%）後續達 CES-D-10 ≥10；四種污染物在調整模型中與較高症狀勝算相關；HEI 與四項污染物有統計交互作用。（§3，表 2、圖 3）\n> **重要限制**：研究是觀察性、飲食與症狀自報、住址估算暴露；交互作用不能證明改變飲食會抵銷污染危害。表 3 有點估計落在所列 95% CI 外的內部不一致，部分 BMI 分類也需原資料核對。（表 1、3）\n> **一句話**：可作研究線索，不能直接當成對高齡者的抗空污飲食處方。（§4–5）\n\n## Summary\n\n研究以中國長壽健康追蹤調查分析空污與後續憂鬱症狀，並探索 cMIND、飲食多樣性、植物性飲食及 HEI 是否改變關聯。調整後 NO₂、O₃、PM₂.₅、PM₁₀ 每單位增加的 OR 分別為 1.018、1.013、1.017、1.010；作者報告 HEI 與四種空污均有交互作用。但統計顯著不等於保護效果的大小或方向已清楚，且沒有飲食介入、個人污染測量或憂鬱症臨床診斷。（§2–5，頁 3–12）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **問題**：空氣污染與長者憂鬱症狀是否相關？不同飲食分數會不會讓關聯看起來不同？（§1）\n> - **做法**：用 2011–2018 年追蹤資料；住址對應前三年空污估算，飲食由問卷計分，症狀以 CES-D-10 分類。（§2）\n> - **看到什麼**：四種污染物的調整後 OR 略高於 1；HEI 與四種污染物的交互作用達統計顯著。（§3、表 2、圖 3）\n> - **不能說什麼**：沒有證明多吃特定食物能預防污染造成的憂鬱；也不能把症狀量表當臨床憂鬱症診斷。（§2、§4）\n\n## 全文地圖\n\n| 位置 | 段落重點 |\n| --- | --- |\n| 頁 1–2，摘要、§1 | 空污、飲食型態與高齡者心理健康的研究動機。 |\n| 頁 3–4，§2.1–2.6、圖 1 | 世代納排、CES-D-10、1 km 住址暴露估算、四飲食指數、協變數、迴歸與交互作用。 |\n| 頁 5–6，表 1 | 4,596 人基線特徵及飲食分布；BMI 類別有疑點。 |\n| 頁 7–9，§3、表 2、圖 2–3 | 四污染物 OR、非線性、交互作用、媒介及敏感度分析。 |\n| 頁 10–11，表 3–4 | 媒介表有點估計與信賴區間不一致；Poisson 敏感度分析。 |\n| 頁 9–12，§4–5 | 機轉討論、量測與自報限制；結論用語超出觀察性設計。 |\n| 頁 12–15 | 資料、倫理、資助、參考文獻與名詞。 |\n\n## Paper Details — Methods\n\nCLHLS 涵蓋中國 23 省，分析 2011–2018 年基線無憂鬱症狀且飲食、結果及協變數完整的 4,596 人；排除缺值者，未見缺值機制與失訪加權充分說明。CES-D-10 ≥10 定義為「憂鬱症狀」，不是臨床診斷。住址前三年平均 NO₂、O₃、PM₂.₅、PM₁₀ 以 1 km 網格衛星、測站與機器學習估算，搬家日期取兩次訪視中點。飲食以簡化頻率資料計 cMIND（0–12）、DDS（0–13）、PDI（16–80）、HEI（0–50）；本研究未再驗證該簡化 FFQ 的重測可靠性及效度。Model 3 調整人口、生活與健康變項；另做 RCS、門檻、FDR 交互作用、PROCESS moderated mediation、Poisson 和其他敏感度分析。（§2，頁 3–4）\n\n## Critical Appraisal\n\n| 面向 | 判斷與依據 |\n| --- | --- |\n| 時間順序 | 基線排除已有症狀，有後續結果，優於單次橫斷面；但飲食、住址暴露和後續變化未能完全掌握。（§2.1–2.4） |\n| 暴露 | 住址 1 km 網格模型不是個人吸入量，室內外活動、搬家日期假設及家庭燃料會造成錯分；雖有燃料及不同暴露窗敏感度分析，仍有殘餘混雜。（§2.3、3.6、4） |\n| 結果 | CES-D-10 ≥10 的量表內部一致性 α=0.911，但只是症狀篩檢，不能稱發生經醫師診斷的憂鬱症。（§2.2） |\n| 飲食 | 四分數由簡化自報頻率計算；沒有重新評估 FFQ 效度；多樣性與整體品質也可能代表社經及照護條件。（§2.4、4） |\n| 效果量 | Model 3 四污染物 OR 1.018、1.013、1.017、1.010 是每單位**勝算**關聯，摘要與正文稱「risk increased 1–1.8%」易被誤當相對風險。Poisson Model 3 RR 約 1.012、1.007、1.010、1.007，仍是觀察性關聯。（表 2、4） |\n| 交互作用 | 圖 3 報 HEI 四項、DDS 對 PM₂.₅／PM₁₀、PDI 對 NO₂ 的交互作用顯著且做 FDR；然而未見足以支持實際飲食介入效果的試驗或清楚絕對風險差。（§3.4、圖 3） |\n| 報表一致性 | 表 3 有「間接效果 0.01，95% CI 0.02–0.03」等點估計落在區間外，以及同類型數列；原 PDF 即如此，不能引用作可信媒介效果。表 1 的 BMI <18.5 為 2,339/4,596（50.89%），與同表中位年齡 82 歲及其他分布相比異常，需原資料／分類核對，不能自行改值。（表 1、3，頁 6、10） |\n| 推論 | 有未量測社經、居住環境、共病等混雜；多重交互作用與機轉只是生成假說。作者「改善飲食可緩解污染心理影響」超出本研究觀察性證據。（§2.5–2.6、§4–5） |\n\n**GRADE 與因果界線**：這是多暴露、多飲食交互作用的觀察研究，不為全篇給單一 GRADE。研究支持「在樣本中有調整後關聯」，不能支持「飲食改變已證明防止空污所致憂鬱」。未檢驗介入，並無可信機轉證實。（§2–5）\n\n## Key Findings\n\n1. 4,596 位納入者中 1,131 人（24.61%）於追蹤期間達 CES-D-10 症狀門檻，樣本以農村居民為主（72.02%）。（§3.1、表 1）\n2. Model 3 每單位暴露的 NO₂ OR 1.018（95% CI 1.008–1.028）、O₃ 1.013（1.006–1.021）、PM₂.₅ 1.017（1.010–1.023）、PM₁₀ 1.010（1.006–1.013）；單位效應小，應避免轉為個人可預測的百分比。（表 2）\n3. RCS 顯示 O₃ 近線性，其餘三者非線性；所報 23.513、27.845、46.455 只是資料估計的轉折，不能作通用臨床或法規門檻。（§3.3、圖 2）\n4. HEI 與四項、DDS 與 PM₂.₅／PM₁₀、PDI 與 NO₂ 的交互作用達顯著；cMIND 未顯著。交互作用不等於已證實某飲食可抵銷污染。（§3.4、圖 3、§4）\n5. 作者做 Poisson、收入／燃料、不同暴露窗和 CHAP 替代資料等敏感度分析，但表 3 的媒介數值內部不一致；媒介機轉不得當成驗證結果。（§3.5–3.6、表 3–4）\n\n## Clinical Application\n\n可把飲食品質、污染暴露及高齡者情緒一起納入健康問診，症狀達篩檢門檻者仍須按臨床途徑評估。一般健康飲食建議不需依本研究改成特定「抗空污」處方；不讓飲食建議取代減少空污暴露或正式心理健康照護。對台灣病人的污染量、飲食指數及社會環境也不能直接套用中國 CLHLS 的轉折值或 OR。（§4–5）\n\n## Source\n\n- Yuan M 等。*Interaction between dietary patterns and air pollution on depressive symptoms: a prospective cohort analysis*. Frontiers in Nutrition. 2026;13:1947784. [DOI](https://doi.org/10.3389/fnut.2026.1947784)。首頁與 DOI 匹配的 15 頁 CC BY PDF，來源 SHA-256 `28892c730c84f6e79ea3143633447534cfb6aee37089235ba68a5411a6ce0f72`；本輪按頁 1–15 閱讀並核對表 1–4、圖 1–3、討論、限制及參考文獻；原文不公開。",
+      "cards": [],
+      "completedAt": "2026-12-03T08:50:11.362Z"
     }
   ]
 }
