@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T08:18:26.964Z",
+  "generatedAt": "2026-12-03T08:22:05.138Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -123068,6 +123068,68 @@
       "content": "---\ntags: [research/review, nutrition/energy-assessment]\ncitekey: \"Pourova2026DietitianREE\"\ndoi: \"10.3389/fnut.2026.2014802\"\njournal: \"Frontiers in Nutrition\"\nyear: 2026\nstudy_type: \"cross-sectional online survey\"\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計／n**：2026 年 1–3 月捷克營養師線上橫斷面問卷，196 份回覆中 181 份合格；729 封電郵外加社群／學會公開傳播，整體回覆率無法計算。（§Materials and methods: Participants）\n> **RoB**：便利與公開招募、單次自報、未驗證為單一構面的 7 題知識分數及小分組，代表性與自報偏差明顯；未直接觀察公式計算是否正確。（§Instrument、§Limitations）\n> **GRADE**：這是執業現況調查，無臨床介入效果或共同 outcome 的證據體可供逐 outcome GRADE；不對整篇給單一等級。\n> **一句話**：受訪者多用 Harris–Benedict、較少能取得 IC，顯示教育與設備議題，但不能把這 181 人推成所有捷克或台灣營養師，也不能由問卷證明哪條公式對病人較準。（§Results、§Limitations）\n\n## Summary\n\n181 位合格捷克營養師中，28 位（15.5%）自報可取得間接熱量測定（IC）；可取得者中 17/28 在少於 40% 的病例使用。7 題知識平均 3.40±1.36 分，只有 7.2% 答對「列出的預測公式沒有一條可讓 90% 白人成年人落在 IC ±10% 內」。Harris–Benedict 被 71.3% 視為有用、84.5% 自報使用；公式重要性感受與使用頻率相關（調整 OR 4.54，95% CI 3.24–6.38），並無時間或介入證據證明感受導致使用。（§Results、Tables 2–6）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：研究者問捷克營養師怎麼估靜息能量消耗、是否用得上 IC，以及是否了解預測公式的誤差。（§Introduction）\n> - **為什麼做**：臨床常因沒有 IC 而用公式，但公式在個人身上可能偏差；懂公式名稱不等於了解適用族群。（§Introduction）\n> - **主體**：線上問卷得 181 名合格回覆，IC 可及僅 15.5%，Harris–Benedict 自報使用 84.5%；知識測驗平均 3.40/7，只有 7.2% 認出題目設定下各公式都無法達到 90% 個人估計在 ±10% 內。（§Methods、§Results）\n> - **所以呢**：能量需求評估應考慮病人特徵、公式驗證族群及個體誤差，必要時量測並追蹤實際反應；本問卷沒比較病人結局或驗證哪條公式在台灣最好。（§Discussion、§Conclusion）\n\n## 全文地圖\n\n| 位置 | 本文內容 |\n| --- | --- |\n| p.1 | 題名、DOI、Frontiers 期刊引用、摘要與主要數字。 |\n| pp.2–3 | 背景、招募、問卷七題、內容效度與統計方法。 |\n| pp.3–5 | 樣本、IC 可及性、知識、感受與公式使用的正文結果。 |\n| pp.4–12、Tables 1–5 | 樣本特徵、IC、知識及多組感受分層表；分組數不宜當普遍差異。 |\n| pp.13–16、Figures 2–6、Table 6 | 公式偏好、使用、相關性與序位邏輯迴歸；圖在抽文只留圖說，數字取正文。 |\n| pp.15–17 | 討論、限制、結論、資助與 AI 使用聲明。 |\n| p.18 | 參考文獻，無新增研究結果。 |\n\n## Paper Details — Methods\n\n符合捷克註冊營養師、成年及同意者參與。以公開聯絡方式寄出 729 邀請，加兩次提醒，並用 Facebook 社群與學會通訊發放；196 回覆、15 不合資格，181 納入。問卷四部：執業特徵、七題知識、感受、使用。三位營養師審內容、七人先試填；七題 KR-20=0.343，單因子擬合差，作者將總分視為不同知識面向的索引。使用 Mann–Whitney、Kruskal–Wallis、卡方／Fisher、Phi 相關及序位邏輯迴歸；調整教育、年資、IC 可及性。多重回答欄百分比不應加總為 100%。（§Materials and methods）\n\n## Critical Appraisal\n\n| JBI 橫斷面面向 | 判定與依據 |\n| --- | --- |\n| 納入條件與測量 | 🟢 註冊資格、年齡與同意條件清楚；問卷經小型專家與試填檢查。（pp.2–3） |\n| 招募與代表性 | 🔴 電郵加開放社群的分母不明，不能算整體回覆率；自選參與者可能對公式更有興趣。樣本不能代表全部捷克營養師。（pp.2、15–16） |\n| 曝露／結果 | 🟡 感受、使用與 IC 可及性都自報；沒有查實病例紀錄、設備使用或計算正確性，可能有回憶與社會期許偏差。（pp.3、15） |\n| 知識工具 | 🔴 七題 KR-20=0.343 且非單一構面，平均 3.40/7 不宜當經驗證的單一能力尺度。（p.3） |\n| 混雜與模型 | 🟡 序位模型調整教育、年資、IC 可及性，但未消除工作場域、軟體、教學背景或自報偏差；許多分組小且比較多。（pp.3、5、16） |\n| 橫斷面推論 | 🔴 認為公式重要與用得多同時相關（aOR 4.54），不能確定認為重要導致使用，亦可能因常使用而認為重要。（Table 6） |\n| 對病人的意義 | 🟡 研究的是營養師回答，不是病人 REE 誤差、處方準確性或臨床結局；文中引用其他驗證研究不能當本問卷自身效果。（§Discussion） |\n| 資助與 COI | 🟡 捷克衛生部相關計畫支持；作者聲明無商業／財務衝突，生成式 AI 僅語言校對。（p.17） |\n\n**統計與推論**：`argdown_lint.py` 對「提高重要性感受會讓公式使用增加」標出 association_to_causation。aOR 是序位使用頻率與問卷感受的關聯，不是增加一分後的實際介入效果。無病人重要結局或 MCID 可算，也未測公式個人誤差，不能從本研究推薦某單一公式。（Table 6、§Limitations）\n\n## Key Findings\n\n1. IC 自報可及 28/181（15.5%）；可及者 17/28（60.7%）在少於 40% 病例使用，3/28（10.7%）在超過 90% 病例使用。IC 在重症病人的使用與指引有落差，但問卷未確認這 47 位是否都照護需要 IC 的插管病人。（Table 2、p.9）\n2. 七題平均 3.40±1.36；Harris–Benedict 變數題正確 93.4%，題設的公式個人精確度題僅 7.2% 答對。這反映知識題表現，不是直接測量公式操作。（§Results、Figure 1）\n3. Harris–Benedict 71.3% 認有用、84.5% 自報使用；最常用於減重管理 80.1%，腫瘤 35.9%，糖尿病 32.0%。（p.5、Figures 3–5）\n4. 公式重要性感受每增加一點與較高使用頻率相關，aOR 4.54（3.24–6.38）；身體組成變化限制公式適用性的認同也相關，aOR 2.21（1.27–3.86），都不能作因果解讀。（Table 6）\n\n## Clinical Application\n\n可用此問卷設計營養師教育：區分 IC 量測、BIA 裝置推估與預測公式；選公式時核對病人的年齡、肥胖、疾病與驗證族群，並留意個體誤差。無 IC 時，公式估計是起點，仍要按體重、攝取、耐受性和臨床變化調整；IC 可用且符合情境時應考慮量測。這篇不提供台灣 IC 可及率或公式排名，不應套用捷克百分比，也不能把 Harris–Benedict 的高使用率當成最佳準確性的證據。（§Discussion、§Conclusion）\n\n## Source\n\n- [DOI 10.3389/fnut.2026.2014802](https://doi.org/10.3389/fnut.2026.2014802)。首頁精確題名、*Frontiers in Nutrition* 2026;13:2014802 與 DOI 核對。（p.1）\n- 已讀 18 頁合法 OA PDF，SHA-256 `59c1c200045d089291643f2223a345b75dac7d93e4365d01e503a7f985b1ef13`；原文 PDF 不公開。",
       "cards": [],
       "completedAt": "2026-12-03T08:17:07.911Z"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.2014802:digest",
+      "paperId": "doi:10.3389/fnut.2026.2014802",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "How do dietitians estimate resting energy expenditure? A national survey of knowledge, perceptions and utilisation of metabolic rate equations.",
+      "authors": "Pourová V, Krobot M, Riad A",
+      "journal": "Frontiers in Nutrition",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.2014802",
+      "abstract": "Metabolic-rate prediction equations remain widely used when indirect calorimetry (IC) is unavailable, despite recognised limitations in their accuracy across patient populations. Evidence on how dietitians understand and apply these tools in practice remains limited. To assess knowledge, perceptions, and utilisation of metabolic-rate prediction equations among dietitians in the Czech Republic, including IC accessibility and factors associated with equation utilisation. A nationwide cross-sectional online survey was conducted between January and March 2026. The survey assessed IC accessibility, knowledge of metabolic-rate equations, perceptions of their importance and accuracy, perceived barriers, and utilisation practices. Among 181 eligible respondents, IC was accessible to 15.5% of respondents, and most users applied it in fewer than 40% of cases. Mean knowledge score was 3.40 ± 1.36/7, with no significant overall differences by education, practice duration, setting, or IC accessibility. Only 7.2% correctly recognised that none of the listed prediction equations achieved estimates within ±10% of IC measurements in 90% of White adults. Harris-Benedict was the dominant equation in both perceived usefulness and practice, being considered useful by 71.3% and reported as utilised by 84.5% of respondents. Weight-loss management was the most common indication for equation use (80.1%), followed by oncological patients (35.9%) and patients with diabetes (32.0%). Greater perceived importance of equations (aOR = 4.54, 95% CI 3.24-6.38) was independently associated with more frequent utilisation. Czech dietitians showed limited knowledge of equation limitations, low IC access, and substantial reliance on Harris-Benedict. Updated education and improved access to objective metabolic assessment may strengthen evidence-based dietetic practice.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.2014802/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43121332/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "clinical nutrition technology",
+        "dietitian clinical nutrition",
+        "human clinical population"
+      ],
+      "noteTitle": "營養師如何估算靜息能量消耗：全文內容整理",
+      "content": "---\ntags: [research/digest, nutrition/energy-assessment]\ncitekey: \"Pourova2026DietitianREE\"\ndoi: \"10.3389/fnut.2026.2014802\"\njournal: \"Frontiers in Nutrition\"\nyear: 2026\nmode: worker-batch\n---\n\n> [!summary] 30 秒掌握\n> 捷克 181 位營養師的問卷顯示：間接熱量測定（IC）可及率低，Harris–Benedict 公式使用普遍，但對各公式個體誤差的認識不足。（§Results）\n> - IC 可取得 28/181（15.5%）；其中 17/28 在少於 40% 的病例使用。（Table 2）\n> - 7 題知識平均 3.40±1.36；只有 7.2% 答對題設的「沒有公式能讓 90% 白人成年人估計值落在 IC ±10% 內」。（§Results、Figure 1）\n> - Harris–Benedict 71.3% 認為有用、84.5% 自報使用；這不代表其對個人最準。（§Results、Figures 3–4）\n> - 感受公式重要性與較常使用相關，aOR 4.54（95% CI 3.24–6.38），是問卷關聯而非介入效果。（Table 6）\n> 品質 → 見同篇品質評讀的品質快照。\n\n## 5 分鐘層\n\n**要點**：這是營養師自報的執業現況，不是公式驗證試驗；先記 IC 可及、知識題、常用公式三個數字，再看招募與自報限制。（§Methods、§Results）\n\n## 研究問題與全文地圖\n\n**要點**：研究關心營養師如何選用靜息能量消耗預測公式及為何用，和設備可及性、知識與感受是否相關。（§Introduction）\n\n| 位置 | 內容 |\n| --- | --- |\n| p.1 摘要 | 核心結果、期刊、題名、DOI。 |\n| pp.2–3 方法 | 招募、7 題知識、感受及使用問卷、統計。 |\n| pp.3–5 結果 | 181 人、IC、知識、使用與模型結果。 |\n| pp.4–12 Tables 1–5 | 多重回答的人群與分組、IC、知識及感受。 |\n| pp.13–16 Figures 2–6、Table 6 | 公式偏好、使用、相關及調整後 OR；圖抽文保留圖說，數字以正文核對。 |\n| pp.15–17 討論／結論 | 代表性、自報和教育意義、資助與 COI。 |\n| p.18 | 參考文獻。 |\n\n## 方法\n\n**要點**：以捷克註冊營養師為對象的線上橫斷面調查，不能得出認知造成使用改變的因果結論。（§Materials and methods）\n\n2026 年 1–3 月寄 729 封電郵，另經 Facebook 社群和學會通訊公開傳播；196 回覆中 181 合格，整體回覆率無從計算。問卷涵蓋工作條件、IC 可及性、7 題知識、公式重要／準確感受及使用。七題總分 KR-20=0.343，並非良好的單一構面尺度。序位邏輯迴歸調整學歷、年資與 IC 可及性；結果仍是同時自報的關聯。（pp.2–3、Table 6）\n\n## 主要發現\n\n**要點**：IC 少、公式多，最常見的是 Harris–Benedict；受訪者知道其變數，卻較少知道預測公式的個體誤差。（§Results）\n\n| 項目 | 實際數值 | 解讀界線 |\n| --- | --- | --- |\n| IC 可及 | 28/181，15.5%；可及者 17/28 在少於 40% 病例使用 | 自報設備與使用，未核對設備紀錄。（Table 2） |\n| 知識 | 平均 3.40±1.36/7；Harris–Benedict 變數題 93.4% 正確 | 知道公式內容不等於會評估個體誤差。（§Results） |\n| 精確度題 | 7.2% 答對「沒有列示公式達到 90% 個人落在 IC ±10%」 | 題目限定白人成年人，不能推為所有人群的單一數值。（§Results） |\n| Harris–Benedict | 71.3% 認有用、84.5% 自報使用 | 使用率不是準確率。（Figures 3–4） |\n| 使用場景 | 減重 80.1%、腫瘤 35.9%、糖尿病 32.0% | 多選題，百分比不加總為 100%。（Figure 5） |\n| 重要性感受與使用頻率 | aOR 4.54，95% CI 3.24–6.38 | 同時自報的調整關聯，非提高認知的教育效果。（Table 6） |\n\n## 重要圖表重述\n\n**要點**：Table 2 說明 IC 可及與實際使用差距，Table 6 說明感受與使用的橫斷面關聯。（Tables 2、6）\n\nTable 1 列受訪者學歷、場域和服務族群；Table 2 對 28 位可得 IC 者分使用頻率；Table 3 的 7 題知識分數在學歷、年資等主要分組沒有穩定差異；Tables 4–5 是重要性、教育需求及方法準確度的主觀評分；Figures 3–5 顯示 Harris–Benedict 偏好與使用占主導；Table 6 提供序位模型的未調整和調整 OR。圖表不含病人的能量供給或臨床結局。（pp.4–16）\n\n## 臨床意義與怎麼用\n\n**要點**：把公式當作估算起點，核對適用族群與可能誤差；IC 可行且符合臨床情境時量測，並依病人反應調整營養處方。（§Discussion、§Conclusion）\n\n教學時可用這篇問卷提醒：IC 是用呼吸氣體估 REE，BIA 儀器顯示的 BMR 仍可能是演算法推估，Harris–Benedict、Mifflin–St Jeor 等公式也依驗證人群不同而變。研究沒有測個案實際公式誤差，不能用此結果判斷台灣某一公式最準。重症病人的 IC 指引需依患者是否符合機械通氣等條件，不把受訪者所有重症照護自報都視為指引違反。（pp.9、13–17）\n\n## 與既有認知的對照\n\n**要點**：本輪同篇品質評讀指出自選樣本、低 KR-20 和自報限制；外部 vault 未連接，其他筆記差異尚未核實。\n\n## 概念與名詞整理\n\n**要點**：理解量測與預測的差異，才能把估計值放回正確的臨床位置。（§Introduction、§Discussion）\n\n- **REE／RMR**：休息時的能量消耗，是總能量消耗的重要部分。\n- **IC**：以氧氣消耗與二氧化碳產生估 REE；需設備、操作及合適測量條件。\n- **預測公式**：用年齡、性別、身高、體重或身體組成估 REE，個人誤差可能大於群體平均差。\n- **BIA 螢幕上的 BMR**：儀器由體組成與內建公式推估，不等同直接量測代謝率。\n- **aOR 4.54**：在調整指定變項後，問卷重要性分數與較常使用公式的勝算關聯，不是教育介入的效果。\n\n## 自我測驗\n\n**要點**：四題練習區分量測、預測、使用與因果。\n\n> [!question]- Q1：營養師常用 Harris–Benedict，能說它對所有病人最準嗎？\n> 不能。84.5% 是自報使用率；本研究沒有直接比較病人 IC 誤差，公式適用性需看驗證族群。（§Results、§Discussion）\n\n> [!question]- Q2：為何「能取得 IC」不等於常用 IC？\n> 只有 28 人可取得，其中 17 人在少於 40% 的病例使用；可能還有操作、條件與訓練等阻礙，這些原因非本問卷實驗確認。（Table 2、§Discussion）\n\n> [!question]- Q3：aOR 4.54 可以解讀為教育後使用率會增加 4.54 倍嗎？\n> 不行。重要性感受和使用是同一時間自報的關聯，沒有教育介入或時間先後測量。（Table 6）\n\n> [!question]- Q4：知識平均 3.40/7 可以當作經驗證的單一專業能力分數嗎？\n> 不宜。七題 KR-20=0.343，平行分析顯示多構面，作者只把它當各面向的合計索引。（§Instrument）\n\n## Reference\n\nPourová V, Krobot M, Riad A. *How do dietitians estimate resting energy expenditure? A national survey of knowledge, perceptions and utilisation of metabolic rate equations*. Frontiers in Nutrition. 2026;13:2014802. [DOI](https://doi.org/10.3389/fnut.2026.2014802)。本輪核驗 18 頁合法 OA PDF，SHA-256 `59c1c200045d089291643f2223a345b75dac7d93e4365d01e503a7f985b1ef13`；原文不公開。",
+      "cards": [
+        {
+          "title": "營養師估算靜息能量消耗",
+          "question": "Harris–Benedict有84.5%自報使用，能證明它對所有人最準嗎？",
+          "answer": "不能。使用率不是準確率，本問卷沒有對病人做IC對照驗證，公式需依族群和個體誤差判斷。（§Results、§Discussion）",
+          "tags": [
+            "REE",
+            "prediction-equations"
+          ]
+        },
+        {
+          "title": "營養師估算靜息能量消耗",
+          "question": "為何IC可及率15.5%不能等同IC實際使用率？",
+          "answer": "可取得IC的28人中17人在少於40%的病例使用；設備可及與常規操作是不同問題。（Table 2）",
+          "tags": [
+            "indirect-calorimetry",
+            "practice"
+          ]
+        },
+        {
+          "title": "營養師估算靜息能量消耗",
+          "question": "aOR 4.54是否代表提高重要性感受能使公式使用增加？",
+          "answer": "不能。感受與使用同時自報，序位模型只顯示調整後關聯，沒有教育介入或時間先後。（Table 6）",
+          "tags": [
+            "cross-sectional",
+            "causality"
+          ]
+        },
+        {
+          "title": "營養師估算靜息能量消耗",
+          "question": "為何七題知識平均3.40分不宜視為單一能力量尺？",
+          "answer": "KR-20僅0.343且單因子結構不佳，作者將總分視為不同知識面向的合計索引。（§Instrument）",
+          "tags": [
+            "measurement",
+            "survey"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-03T08:20:45.380Z"
     }
   ]
 }
