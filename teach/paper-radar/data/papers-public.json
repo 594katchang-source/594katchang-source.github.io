@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T08:00:17.497Z",
+  "generatedAt": "2026-12-03T08:04:04.213Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -122981,6 +122981,68 @@
       "content": "---\ntags: [research/review, nutrition/diabetes, gut-brain-axis]\ncitekey: \"Albasheer2026DiabetesDepressionMicrobiome\"\ndoi: \"10.3389/fendo.2026.1982147\"\njournal: \"Frontiers in Endocrinology\"\nyear: 2026\nstudy_type: \"systematic review with narrative synthesis\"\nreview_depth: quick\nmode: focused-quick\n---\n\n> [!info] 品質快照\n> **設計**：系統性回顧與質性綜整；八庫搜尋至 2026-08-27，直接證據僅 5 份報告：3 份第一型糖尿病觀察資料、2 份第二型糖尿病飲食隨機試驗；其中 2 份第一型報告可能共用受試者。（§Methods、§Results、Table 3）\n> **RoB**：作者以 NOS、JBI、RoB 2 分別評估不同設計；Ren 試驗的憂鬱結局為 some concerns，Chen 為 high risk。高維菌相結果與小樣本需要外部驗證。（§3.7、Table 4）\n> **確定性**：未統合單一效應量，5 份研究的族群、憂鬱與菌相測法差異很大；不給整篇單一 GRADE，不能把相關性升格為已證實的菌相中介作用。（§2.12、§4）\n> **一句話**：有值得研究的菌相、代謝與情緒並行訊號，尚無重複出現的診斷菌群或以調菌治療糖尿病憂鬱的臨床證據。（§4.4–5）\n\n## Summary\n\n這篇把「同一批人同時有糖尿病、憂鬱評估、腸道菌相資料」設為直接證據門檻。1,354 筆資料庫／試驗登錄紀錄去重、篩選後，94 份全文中只有 5 份符合。三份第一型糖尿病報告描述菌相、多樣性、代謝物或神經生理指標差異；兩份第二型糖尿病飲食試驗見情緒、血糖、菌相等並行改變。Petrak 與 Flasbeck 可能是重疊樣本。沒有一致可重現的菌相標誌，也沒有證明菌相改變是情緒改善的中介。（§3、Table 3–4）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：作者問糖尿病與憂鬱同時存在時，腸道菌相是否也不同，以及是否有足夠人體證據串起原因。（§1）\n> - **為什麼做**：糖尿病、憂鬱與菌相的兩兩研究不少，但三者在同一批人身上被同時測量的研究很少。（§1）\n> - **主體**：只找到 5 份直接人體報告；第一型糖尿病的菌群結果各異，第二型糖尿病兩篇飲食介入也同時改變血糖和其他路徑，無法分離菌相的作用。（§3、Table 3）\n> - **所以呢**：糖尿病照護仍要評估及處理憂鬱；目前不宜因本篇做常規糞便菌相檢查、菌相診斷或把益生菌／移植當成憂鬱療法。（§4.4–5）\n\n## 全文地圖\n\n| 來源 | 逐段內容 |\n| --- | --- |\n| pp.1–3 Abstract、§1 | 背景、三者可能路徑與「同一受試者樣本」的研究問題。 |\n| pp.3–5 §2、Tables 1–2 | PECO、八庫搜尋、選文、擷取、NOS／JBI／RoB 2、質性綜整與未註冊。 |\n| pp.5–6 §3.1–3.6 | 1,354→857→94→5 的選文流程、族群／測法與候選菌相、代謝結果。 |\n| p.7 Table 3 | 五篇原研究的樣本、憂鬱工具、菌相方法、飲食介入與主要發現。 |\n| p.8 §3.7–3.8、Table 4 | 各原研究依設計的偏倚判斷，不跨工具合併一個總分。 |\n| pp.8–10 §4 | 雙向與混雜的可能、臨床和研究意義、樣本與方法限制。 |\n| pp.11–12 Figures、§5、聲明 | 兩張圖的圖說、結論、資助與 COI；抽文未保留圖中細節。 |\n| pp.13–14 | 參考文獻，沒有附加直接研究結果。 |\n\n## Paper Details — Methods\n\n八個資料庫搜尋 2014-01-01 至 2026-08-27，另查 ClinicalTrials.gov、Google Scholar、HINARI、參考及前向引用。納入條件：同一人體樣本有糖尿病、憂鬱／症狀與腸道或糞便菌相；只有兩兩關聯者僅做背景資料。單一主要審查者篩選，第二作者核對潛在納入與不確定的全文；擷取由一人做、另一人核對。異質性太高未做 meta-analysis，依糖尿病型別與設計質性綜整。回顧未前瞻註冊、無公開 protocol。（§2）\n\n## Critical Appraisal\n\n| 面向 | 判定與依據 |\n| --- | --- |\n| 問題與直接證據 | 🟢 PECO 與同樣本三條件明確，把 14 份背景研究與 5 份直接報告分開。（§2.3–2.4、§3.1） |\n| 搜尋與選文 | 🟡 八庫、登錄及補查廣；只有一人初篩，第二人核對部分全文。未前瞻註冊與公開 protocol，無法獨立確認所有決策預先指定。（§2.5–2.13） |\n| 獨立性 | 🔴 Petrak n=60、Flasbeck n=58 可能為同一德國隊列的 companion 報告，不能把 5 份當成 5 個完全獨立樣本。（§3.1、Table 3） |\n| 偏倚工具 | 🟡 NOS、JBI、RoB 2 按設計分開使用是合理的；細部 domain 在 Supplementary Table S3，主文僅摘要，這次未核對附檔逐項判斷。（§2.11、§3.7） |\n| 第一型觀察研究 | 🔴 小樣本、橫斷面、藥物／飲食／血糖殘餘混雜及高維多重比較，不能確定菌相改變在憂鬱之前。（Table 3–4、§4.6） |\n| 第二型飲食試驗 | 🔴 Ren 50 隨機、45 分析，飲食無法盲化且情緒為多項次要結果；Chen 僅 17 人、open-label，情緒結局 RoB 2 high risk。飲食、血糖、發炎及菌相同時變動，未測中介效果。（Table 3–4） |\n| 標誌與臨床外推 | 🔴 Liu 的五菌屬模型 AUC 0.73（95% CI 0.58–0.87）只是研究樣本中的探索分類，未經獨立外部驗證；不同研究的菌屬不一致。（§3.4、§4.6） |\n| 資助與 COI | 🟡 Jazan University RP2026-022 資助，作者聲明無商業或財務衝突；作者聲明 GPT-4 僅協助語言編修，未做搜尋或分析。（pp.12–13） |\n\n**PRISMA／GRADE 界線**：主文可核對問題、資格、搜尋來源與日期、選文數、偏倚工具、綜整、結果及限制；完整搜尋字串與原研究 RoB 細表指向補充資料，本輪未逐項驗證 27 項。因沒有可共同統合的單一效應量與一致 outcome，不用 `grade_judge.py` 替全篇生成假 GRADE；原試驗情緒結局的 RoB 2 判斷保留。（§2、Table 4）\n\n**推論檢查**：安裝的 `argdown_lint.py` 對「調菌能改善糖尿病憂鬱」指出觀察關聯推成因果。兩篇飲食試驗即使有隨機分派，也沒有單獨操縱菌相或驗證中介，不能排除直接飲食、血糖、發炎或其他途徑。（§3.5、§4.2）\n\n## Key Findings\n\n1. Petrak 60 人：第一型糖尿病加憂鬱者 Megasphaera 較高；多樣性主要區分糖尿病與健康對照，不明顯區分有無憂鬱。Flasbeck 58 人的 LDAEP 是間接神經生理指標，且與前者可能樣本重疊。（Table 3）\n2. Liu 101 人：第一型糖尿病加憂鬱組的 Shannon、Chao1、ACE 較低，報 17 個差異菌屬與 14 個血中代謝物；五菌屬模型 AUC 0.73（0.58–0.87）未外部驗證。（§3.4–3.5、Table 3）\n3. Ren 第二型糖尿病試驗：50 隨機、45 分析，56 g/day 杏仁取代 150 g/day 主食與低脂飲食比較，約 3 個月後情緒、HbA1c、GLP-1 與菌相並行變化；不能單指菌相是原因。（Table 3）\n4. Chen 第二型糖尿病試驗：高纖與對照共 17 人，兩組均用 acarbose 100 mg 一日三次；高纖組另含全穀、益生元與中藥食物。情緒、代謝及菌相結果同時變動，樣本太少且情緒結局高偏倚風險。（Table 3–4）\n\n## Clinical Application\n\n糖尿病成人仍應例行辨識憂鬱症狀、評估用藥與飲食自我管理障礙，必要時轉介合適的心理／精神照護。營養師可關注纖維品質、攝取、血糖與藥物背景，但本篇不能提供治療憂鬱的菌相型態、益生菌菌株與劑量，也不支持常規糞便菌相檢查或 FMT。第一型與第二型資料不能混為同一機轉，沙烏地作者的綜述納入德國與中國小樣本，對台灣門診外推尚未驗證。（§4.4–5）\n\n## Source\n\n- [DOI 10.3389/fendo.2026.1982147](https://doi.org/10.3389/fendo.2026.1982147)。首頁引用核對 *Frontiers in Endocrinology* 2026;17:1982147，題名與 DOI 匹配。（p.1）\n- 本輪完整 14 頁合法 OA PDF，SHA-256 `5efd914f7442803dc961d018fde12d8994e9c9142d3873b456785b92c6e7607e`；原文 PDF 不公開。",
       "cards": [],
       "completedAt": "2026-12-03T07:58:55.328Z"
+    },
+    {
+      "id": "doi:10.3389/fendo.2026.1982147:digest",
+      "paperId": "doi:10.3389/fendo.2026.1982147",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Gut microbiome alterations and depression in patients with diabetes mellitus: a systematic review and narrative synthesis of the gut-metabolic-brain axis.",
+      "authors": "Albasheer O, Ahmed A, Awaf A, Hamdi A, Alharbi A, Medani I, Mohamed A, Madkhaly F, Omer A, Nogdalla M, Ibrahim W, Alqassimi S, Shabanh E, Bajawi A, Ibrahim E",
+      "journal": "",
+      "year": "",
+      "doi": "10.3389/fendo.2026.1982147",
+      "abstract": "Diabetes mellitus and depression frequently coexist and may share inflammatory, metabolic, neuroendocrine, and behavioral pathways. The intestinal microbiome may represent a biological interface linking metabolic dysfunction with depressive symptoms, but direct human evidence in populations with diabetes remains limited. To systematically synthesize direct human evidence on intestinal microbiome alterations associated with depression or depressive symptoms among people with diabetes and interpret the findings within a gut-metabolic-brain axis framework. This systematic review followed PRISMA 2020, with search reporting informed by PRISMA-S. Eight databases were searched through August 27, 2026, supplemented by ClinicalTrials.gov, Google Scholar, Research4Life/HINARI, reference lists, and citation tracking. Eligible studies assessed diabetes, depression or depressive symptoms, and intestinal/fecal microbiome data within the same participant sample. Contextual studies not meeting these criteria were considered separately. Owing to substantial clinical and methodological heterogeneity, findings were synthesized qualitatively rather than by meta-analysis. Database searches identified 1,293 records, with 61 additional unique records from ClinicalTrials.gov. After removing 497 duplicates, 857 records were screened, 94 full-text reports were assessed, and five eligible reports met the eligibility criteria. Three involved type 1 diabetes populations, while two were randomized dietary intervention studies in type 2 diabetes. Across studies, depression or depressive symptoms were associated with differences in intestinal microbial composition and microbiome-related metabolic or neurobiological measures; however, findings varied considerably according to study design, population, depression assessment, and microbiome methodology. Direct human evidence suggests that depression or depressive symptoms in people with diabetes may be associated with alterations in the intestinal microbiome and related metabolic and neurobiological measures. However, the direct evidence base remains small and heterogeneous, and the available findings are better regarded as hypothesis-generating biological signals than evidence of a consistent microbial signature or causal microbiome-mediated pathway. Larger longitudinal, multi-omics, and intervention studies using standardized microbiome methods, validated depression measures, rigorous confounder adjustment, and mediation analyses are needed.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.1982147/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43115131/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "design:systematic review",
+        "human clinical population",
+        "precision nutrition"
+      ],
+      "noteTitle": "糖尿病、憂鬱與腸道菌相：全文內容整理",
+      "content": "---\ntags: [research/digest, nutrition/diabetes, gut-brain-axis]\ncitekey: \"Albasheer2026DiabetesDepressionMicrobiome\"\ndoi: \"10.3389/fendo.2026.1982147\"\njournal: \"Frontiers in Endocrinology\"\nyear: 2026\nmode: worker-batch\n---\n\n> [!summary] 30 秒掌握\n> 糖尿病、憂鬱與腸道菌相在同一批人身上被同時研究的直接人體報告只有五份，現階段沒有一致菌相標誌或可用的調菌療法。（§3、§5）\n> - 八庫加試驗登錄搜尋，1,354 筆初始紀錄、94 份全文、5 份直接證據；另有 14 份背景文獻不算直接證據。（§2.5、§3.1）\n> - 三份第一型糖尿病觀察報告中，兩份可能共用受試者；兩份第二型糖尿病飲食試驗都很小。（§3.1、Table 3）\n> - 第一型研究報菌相或代謝物差異，Liu 的五菌屬分類 AUC 0.73（95% CI 0.58–0.87）未外部驗證。（§3.4、Table 3）\n> - 第二型試驗見情緒、血糖與菌相並行改變，但未證明情緒改善是由菌相造成。（§3.5、§4.2）\n> 品質 → 見同篇品質評讀的品質快照。\n\n## 5 分鐘層\n\n**要點**：先看五份直接研究的族群及設計，再讀菌相差異、兩項飲食介入和共同變動的限制，最後看作者為何不建議常規菌相檢測或調菌治療。（Table 3、§4–5）\n\n## 全文地圖\n\n**要點**：本文依研究問題、嚴格同樣本納入、三類直接證據、機轉解釋與臨床界線展開。\n\n| 位置 | 段落重點 |\n| --- | --- |\n| pp.1–3 摘要與引言 | 糖尿病與憂鬱的共同負擔，菌相可影響代謝、免疫與神經訊號的假說。 |\n| pp.3–5 方法 | PECO、同樣本三條件、八庫搜尋、偏倚工具及質性綜整；未註冊。 |\n| pp.5–8 結果、Tables 3–4 | 五份直接報告、第一型觀察資料、第二型飲食試驗與偏倚評估。 |\n| pp.8–12 討論／結論 | 雙向與混雜可能、實務不採常規菌相療法、研究設計需求。 |\n| pp.13–14 | 資助／AI 聲明、補充表說明與參考文獻。 |\n\n## 各主題重點\n\n**要點**：直接證據很少、互不相同，不能把不同菌屬串成同一治療機轉。\n\n### 直接證據怎麼選\n\n必須在同一人體樣本測糖尿病、憂鬱／症狀與腸道菌相。1,354 筆資料庫與登錄紀錄去掉 497 重複後篩 857，94 份全文中納入 5 份；其中 Petrak、Flasbeck 可能為重疊隊列。14 份只涉及部分關係的研究另作背景，不計入直接證據。（§2.4、§3.1）\n\n### 第一型糖尿病的觀察訊號\n\nPetrak 60 人中，糖尿病加憂鬱組的 Megasphaera 較高，但整體多樣性主要分開糖尿病與健康對照。Flasbeck 58 人以 LDAEP 作中樞血清素活動的間接指標，與 Petrak 可能樣本重疊。Liu 101 人報憂鬱組多樣性較低、17 個差異菌屬、14 個血中代謝物；五菌屬隨機森林在原研究內 AUC 0.73（0.58–0.87），未外部驗證。（§3.4–3.5、Table 3）\n\n### 第二型糖尿病的飲食試驗\n\nRen 以 56 g/day 杏仁取代 150 g/day 主食的低醣飲食對照低脂飲食，50 人隨機、45 人分析，約 3 個月後情緒、HbA1c、GLP-1 與部分短鏈脂肪酸相關菌屬共同改變。Chen 高纖與對照僅 17 人，兩組都接受 acarbose 100 mg 每日三次；高纖組還包含全穀、益生元及中藥食物，情緒、發炎、代謝與菌相一起變動。Chen 的情緒結果 RoB 2 為 high risk。（Table 3–4）\n\n### 藥物與方法為何重要\n\nMetformin、GLP-1 藥物、胰島素、抗憂鬱藥、抗生素、益生菌、飲食、BMI 與 HbA1c 都可能影響菌相或情緒。五份研究使用不同憂鬱量表、16S 方法及族群，作者因此只做質性綜整。（§2.9–2.12、§3.6）\n\n## 機轉白話講解\n\n**要點**：腸道、代謝與腦彼此可能雙向影響，但這篇的直接人體研究還沒有把哪個環節「先改變、再導致情緒改善」接起來。（§4.2）\n\n腸道菌與食物共同產生短鏈脂肪酸、轉化膽汁酸與色胺酸代謝物；這些分子可能牽涉腸道屏障、發炎、GLP-1 與神經訊號。同時糖尿病藥物、血糖、飲食和壓力又會回過頭改變腸道環境。好比一個多人同時轉動的控制台：看到菌相與情緒一起變化，只能說兩個指示燈同時亮，不能確定是菌相那個旋鈕單獨造成情緒變化。本文也提醒血中代謝物不一定由菌直接產生，可能來自宿主、飲食或藥物。（§1、§3.5、§4.2）\n\n## 重要圖表重述\n\n**要點**：Tables 3–4 比單一菌名更能讓人看出樣本重疊、設計差異和結局偏倚。\n\n- Figure 1 是選文流程，數字以 §3.1 正文核對；抽出的 PDF 文字只保留圖說，圖中細節未逐格擷取。\n- Figure 2 是糖尿病、菌相與憂鬱的概念路徑圖，屬假說框架，不是直接人體中介驗證。（圖說、§4.2）\n- Table 3 逐項列 5 報告的樣本數、糖尿病型別、憂鬱評估、菌相與混雜；Table 4 依 NOS、JBI、RoB 2 分別列偏倚，不把不同工具混成總分。\n\n## 臨床意義與怎麼用\n\n**要點**：糖尿病照護應留意憂鬱、飲食與用藥，但本篇不足以把糞便菌相檢測、益生菌或菌相移植用作糖尿病憂鬱的常規處置。（§4.4–5）\n\n營養專業人員可從飲食纖維、血糖與自我管理角度支持整體照護，同時使用經驗證的憂鬱評估與轉介。不要用 Liu 的五菌屬模型替個人診斷，也不要從 Ren／Chen 的並行變化宣稱「杏仁或高纖是透過菌相治療憂鬱」。在台灣實務的適用性，仍需更大、多中心、標準化且有中介分析的研究。（§4.4–4.6）\n\n## 與既有認知的對照\n\n**要點**：同篇品質評讀已將五份直接報告、可能樣本重疊及未證因果的限制列清；本輪未接外部 vault 搜尋，其他既有筆記關係尚未核實。\n\n## 概念與名詞整理\n\n**要點**：讀懂 direct evidence、16S、LDAEP、AUC 與 mediation，便能避免把關聯當治療證據。（§2–4）\n\n- **同樣本直接證據**：糖尿病、憂鬱與腸道菌相在同一受試者組被評估，不從不同人群拼接機轉。\n- **16S rRNA**：辨識菌群分類的測序方法；不同流程與資料庫會影響菌屬結果。\n- **LDAEP**：聽覺誘發電位響度依賴，本文用作血清素相關活動的間接神經生理指標，不是腦內血清素直接測量。\n- **AUC 0.73**：Liu 模型在原研究中的區辨能力，無外部驗證不能當臨床檢測效能。\n- **中介分析**：要檢驗介入是否先改變菌相，再由該改變帶動情緒結果，並考慮血糖、體重等其他路徑。\n\n## 自我測驗\n\n**要點**：四題聚焦直接證據與因果界線。\n\n> [!question]- Q1：為何本篇只把五份報告算直接證據？\n> 因為必須在同一人體樣本同時評估糖尿病、憂鬱／症狀和腸道菌相；只研究其中兩項的 14 份文獻僅作背景。（§2.4、§3.1）\n\n> [!question]- Q2：Petrak 和 Flasbeck 為何不能當成兩個完全獨立人群？\n> 兩篇德國報告的受試者、隊列背景及人數接近，作者判為可能重疊的 companion reports；重複計數會放大證據量。（§3.1、Table 3）\n\n> [!question]- Q3：Ren 和 Chen 的飲食試驗為何沒有證明「菌相改變造成憂鬱改善」？\n> 飲食、血糖、GLP-1、發炎及菌相同時改變；沒有單獨操縱菌相或做足夠的時間與中介驗證，Chen 僅 17 人且情緒結局偏倚高。（Table 3–4、§4.2）\n\n> [!question]- Q4：Liu 的五菌屬 AUC 0.73 能當診斷檢測嗎？\n> 不能。95% CI 0.58–0.87，來自小樣本探索模型，尚未在獨立族群驗證，其他研究也未複製相同菌相標誌。（§3.4、§4.6）\n\n## Reference\n\nAlbasheer O et al. *Gut microbiome alterations and depression in patients with diabetes mellitus: a systematic review and narrative synthesis of the gut-metabolic-brain axis*. Frontiers in Endocrinology. 2026;17:1982147. [DOI](https://doi.org/10.3389/fendo.2026.1982147)。本輪核驗 14 頁合法 OA PDF，SHA-256 `5efd914f7442803dc961d018fde12d8994e9c9142d3873b456785b92c6e7607e`；未公開原文。",
+      "cards": [
+        {
+          "title": "糖尿病、憂鬱與腸道菌相",
+          "question": "為何五份報告不等於五個完全獨立的人群？",
+          "answer": "Petrak與Flasbeck可能是同一德國隊列的companion報告，直接證據仍只有五份報告且部分樣本重疊。（§3.1、Table 3）",
+          "tags": [
+            "diabetes",
+            "evidence-literacy"
+          ]
+        },
+        {
+          "title": "糖尿病、憂鬱與腸道菌相",
+          "question": "飲食試驗中情緒與菌相一起改善，為何不能說菌相是原因？",
+          "answer": "飲食、血糖、GLP-1、發炎等也同時變動，沒有驗證菌相的時間先後和中介作用。（§3.5、§4.2）",
+          "tags": [
+            "gut-brain-axis",
+            "causality"
+          ]
+        },
+        {
+          "title": "糖尿病、憂鬱與腸道菌相",
+          "question": "Liu五菌屬模型AUC 0.73可用來替糖尿病患者診斷憂鬱嗎？",
+          "answer": "不能。這是小樣本內探索結果，95%CI 0.58–0.87，無獨立外部驗證。（§3.4、Table 3）",
+          "tags": [
+            "microbiome",
+            "diagnostic-evidence"
+          ]
+        },
+        {
+          "title": "糖尿病、憂鬱與腸道菌相",
+          "question": "哪些研究才算本文的直接證據？",
+          "answer": "同一人類受試者樣本必須同時有糖尿病、憂鬱或症狀與腸道菌相資料；兩兩研究只作背景。（§2.4）",
+          "tags": [
+            "systematic-review",
+            "PECO"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-03T08:02:44.143Z"
     }
   ]
 }
