@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T05:51:54.254Z",
+  "generatedAt": "2026-12-05T06:34:25.049Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -123923,6 +123923,72 @@
         }
       ],
       "completedAt": "2026-12-05T05:46:39.555Z"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1953137:digest",
+      "paperId": "doi:10.3389/fnut.2026.1953137",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Association of combined nutrition and exercise management with frailty progression, functional performance, and cardiovascular outcomes in community-dwelling older adults: a retrospective cohort study.",
+      "authors": "Meng R, Li X, Yu Y",
+      "journal": "Nutrition open-access records (PubMed / PMC route)",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.1953137",
+      "abstract": "Frailty is a multifactorial geriatric syndrome associated with functional decline, cardiovascular impairment, hospitalization, and mortality. To investigate the association between combined nutrition-exercise management and frailty progression, functional performance, and cardiovascular outcomes in older adults. This retrospective cohort study used electronic health records (January 2020-December 2024) of community-dwelling adults aged ≥60 years followed at the geriatric outpatient clinic of a tertiary hospital in Beijing , China. Of 1,820 eligible adults, 1,584 with complete baseline and six-month data were analyzed. They were grouped by documented lifestyle management: combined nutrition and exercise (CNE, n = 480), exercise only (EX, n = 425), nutrition only (NU, n = 375), and standard care (CON, n = 304). Primary outcomes were frailty progression and cardiac dysfunction at six months. Secondary outcomes included activities of daily living (ADL), grip strength, gait speed, skeletal muscle mass, falls, hospitalizations, emergency department visits, left ventricular ejection fraction (LVEF), heart rate variability (HRV), NT-proBNP, and blood pressure. Adjusted odds ratios (ORs) with 95% confidence intervals (CIs) were estimated using multivariable logistic regression. Demographic and clinical characteristics were generally balanced. However, protein intake, caloric intake, and serum albumin (and, to a lesser extent, CRP, zinc, and diastolic blood pressure) differed significantly across groups, so serum albumin was included as a covariate. At six months, the CNE group showed the greatest reduction in frailty score (-0.18 ± 0.66) vs. EX (-0.11 ± 0.73), NU (-0.09 ± 0.75), and CON (+0.06 ± 0.82; p < 0.001). Frailty progression was lowest with CNE (14.2%) vs. EX (21.5%), NU (23.8%), and CON (36.4%; p < 0.001). CNE participants also had greater improvements in ADL, grip strength, gait speed, skeletal muscle mass, LVEF, HRV, NT-proBNP, and blood pressure. They also had fewer falls, hospitalizations, and emergency visits (all p < 0.001). In multivariable analyses, CNE was independently associated with lower odds of frailty progression (adjusted OR 0.62, 95% CI 0.51-0.78) and cardiac dysfunction (adjusted OR 0.58, 95% CI 0.45-0.73). Over six months, combined nutrition and exercise management was associated with reduced frailty progression, improved physical function, and better cardiovascular outcomes compared with single interventions or standard care.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1953137/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43129774/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "營養與運動整合管理：衰弱、功能與心血管結果",
+      "content": "---\ncitekey: Meng2026FrailtyCNE\ndoi: \"10.3389/fnut.2026.1953137\"\nauthors: \"Rui Meng; Xiangnan Li; Yan Yu\"\njournal: \"Frontiers in Nutrition\"\nyear: 2026\naliases:\n  - \"Association of combined nutrition and exercise management with frailty progression, functional performance, and cardiovascular outcomes in community-dwelling older adults: a retrospective cohort study\"\ntags: [research/digest, aging, frailty, nutrition, exercise, cardiovascular]\n---\n\n# 營養與運動整合管理：衰弱、功能與心血管結果\n\n> [!info] 品質快照（配對全文評讀）\n> 單中心回溯性世代，1,584 人；整體偏差風險嚴重。GRADE：衰弱進展與心臟功能障礙皆 Very low。主要限制是非隨機分組、對照組完整案例流失較多、基線蛋白質與熱量差異未納入調整模型。\n\n> [!summary] 30 秒層 — 一句話 + 重點\n> 在這個六個月觀察性世代中，同時接受營養與運動管理的長者，衰弱進展較少、功能與多項心臟指標較佳；研究只能支持關聯，不能證明整合介入造成改善。\n> - 分析 1,584 位 ≥60 歲門診長者：整合組 CNE 480 人，運動 EX 425 人，營養 NU 375 人，常規照護 CON 304 人。\n> - 衰弱進展：CNE 14.2%，CON 36.4%；調整後 CNE 對 CON OR 0.62（95% CI 0.51–0.78）。\n> - 心臟功能障礙複合結果：CNE 對 CON 調整後 OR 0.58（95% CI 0.45–0.73）；沒有提供組別絕對事件數及各組件頻率。\n> - CNE 對 EX 或 NU 的 CFS 平均變化差異未達統計顯著，不能說已證明整合組優於單一介入。\n> 品質 → 見上方品質快照\n\n## 5 分鐘層｜全文要點\n\n**要點**：掃讀下列五點即可掌握研究問題、分組、主要數字與限制；詳細依據與臨床解讀見後續各節。\n\n- 這是單一北京門診的回溯性研究，不是隨機試驗；照護型態依臨床實務選擇。\n- 1,820 位符合條件者中，1,584 位有完整六個月資料；CON 組排除比例 29.3%，高於其他三組約 7.6–8.5%。\n- CNE 衰弱進展 14.2%，CON 36.4%；調整 OR 0.62。心臟複合結果調整 OR 0.58，但缺絕對事件數與組件拆分。\n- CNE 的 CFS 平均變化優於 CON，但與 EX、NU 的兩兩差異未顯著；多項功能、心臟及營養變化屬觀察結果。\n- 基線蛋白質與熱量差異未進調整模型、六個月追蹤、病歷資料不完整，故研究不能確定因果或長期效果。\n\n## 全文地圖\n\n**要點**：文章從衰弱與心血管共病的背景，依序說明非隨機臨床介入、六個月結果與研究限制。\n\n- **摘要與首頁（PDF pp.1–2）**：研究目的、四組樣本、主要與次要結果；首頁 DOI、題名與作者一致。首頁另有排版標記 `<city>Beijing</city>`，保留為來源瑕疵。\n- **§1 前言（p.2）**：說明衰弱和心血管問題的交互關聯，提出營養與運動整合可能有助長者功能，但真實臨床資料仍有限。\n- **§2 方法（pp.2–9）**：回溯 2020–2024 年病歷；定義族群、照護暴露、衰弱與心臟結果、統計模型及倫理審查。\n- **§3 結果（pp.9–13）**：呈現基線與照護差異、六個月功能和心臟結果、調整後關聯及子群分析。\n- **§4 討論與限制（pp.13–14）**：將觀察結果放回既有研究，指出混雜、病歷資料、完整案例選擇及短期追蹤的限制；Cardio-Somatic Axis 是作者提出的假說，未在本研究直接測量。\n- **§5 結論及聲明（p.14–15）**：結論使用「相關」而非因果；作者聲明無商業或財務利益衝突。資助列為院內 2023 年計畫，計畫名稱涉及老年低血壓與藥物，與本研究的關係未交代。\n- **參考文獻（pp.15–16）**：列出衰弱背景、運動、營養與整合介入文獻；本整理只記錄作者引用脈絡，未逐篇重做評讀。\n\n## 研究問題 / 背景\n\n**要點**：作者想了解日常門診中，同時有營養與運動管理是否和六個月後較少衰弱進展、較佳功能及心臟指標相關。\n\n- 研究族群是社區居住、年齡至少 60 歲、在北京單一三級醫院高齡門診追蹤者；不是一般社區隨機抽樣。\n- 四種病歷記載的照護型態：營養加運動（CNE）、運動（EX）、營養（NU）、常規照護（CON）。醫療人員依臨床需要、資源與個人偏好安排，並非隨機分派。\n- 假說是多面向生活管理可能同時關聯於衰弱、身體功能與心臟結果。觀察到的同步變化並未直接驗證生物機轉。\n\n## 方法\n\n**要點**：這是以病歷暴露分組的回溯性完整案例分析；照護選擇與追蹤資料缺失都可能影響組間差異。\n\n- **資料與樣本**：2020 年 1 月至 2024 年 12 月的電子病歷；1,820 位符合條件者中，1,584 位具有完整基線與六個月資料並納入分析。分析組別為 CNE 480、EX 425、NU 375、CON 304 人。研究觀察窗是五年資料期間，實際結果追蹤為六個月。\n- **完整案例流失**：常規照護組原有 430 位合格者，126 位未進入分析（29.3%），其中 85 位缺六個月評估；其餘三組排除率約 7.6–8.5%。差異可能造成選擇偏差。\n- **CNE 方案**：病歷記載中等強度有氧、阻力、平衡與伸展，每次 30–45 分鐘、每週 3–5 天，漸進調整；另有個別飲食衛教。營養組方案列出蛋白質目標 1.2–1.5 g/kg/day、個別化熱量、維生素 D、鈣與水分管理，並有每月營養師追蹤。這是研究中描述的方案，不是本篇建立的通用處方。\n- **結果定義**：衰弱以 Clinical Frailty Scale（CFS，1–9 分）衡量；進展定義為增加至少 1 分。心臟功能障礙是複合指標，任一項即算：LVEF 下降至少 5%、NT-proBNP 上升至少 20%、新發心律不整、舒張功能障礙或左心室肥厚。\n- **統計**：以多變項 logistic regression 調整年齡大於 75 歲、性別、基線 CFS、糖尿病、心衰竭、慢性腎病、吸菸、久坐、遵從度及白蛋白偏低等。基線蛋白質與熱量攝取雖有組間差異，未納入模型；未報樣本數規劃或模型校準與辨識能力。\n\n## 主要發現\n\n**要點**：CNE 相對常規照護的衰弱與心臟複合結果較佳，但非隨機設計、差異性流失及未調整的基線營養差異限制因果解讀。\n\n| 結果 | CNE | EX | NU | CON | 研究報告 |\n|---|---:|---:|---:|---:|---|\n| CFS 平均變化 | −0.18 ± 0.66 | −0.11 ± 0.73 | −0.09 ± 0.75 | +0.06 ± 0.82 | 整體 p<0.001；CNE 對 CON 差 −0.24（95% CI −0.38 至 −0.10）；對 EX 差 −0.07（p=0.478）、對 NU 差 −0.09（p=0.282）均未顯著 |\n| 衰弱進展 | 14.2% | 21.5% | 23.8% | 36.4% | 整體 p<0.001；CNE 對 CON 調整 OR 0.62（95% CI 0.51–0.78） |\n| 心臟功能障礙複合結果 | — | — | — | — | CNE 對 CON 調整 OR 0.58（95% CI 0.45–0.73）；文章未列四組事件數及組件別結果 |\n| 日常功能與肌力（六個月變化） | ADL +6.8；握力 +3.4 kg；步速 +0.10 m/s | +4.2；+2.1 kg；+0.06 m/s | +3.8；+1.8 kg；+0.05 m/s | +1.1；+0.5 kg；+0.01 m/s | 表 4；組間整體比較報告 p<0.001，仍是觀察資料 |\n| 心臟指標（六個月變化） | LVEF +3.2 個百分點；NT-proBNP −45 pg/mL | +2.0；−28 | +1.6；−22 | −0.8；+18 | 表 5；各指標整體比較報告 p<0.001；不等同硬性臨床事件減少 |\n| 飲食指標（六個月變化） | 蛋白質 +12.8±8.6 g/day；熱量 +260±210 kcal/day | +8.3；+180 | +13.3；+262 | +4.1±8.4；+55±185 | 表 12；病歷中觀察到的變化，不能解讀為隨機劑量效果 |\n\n- **調整後模型**：表 6 顯示，CNE 相對 CON 的衰弱進展與心臟功能障礙勝算較低；這是調整後關聯，勝算比不等於絕對風險降低比例。\n- **次要結果**：表 4 另列肌肉量、跌倒、住院與急診；表 5 列 HRV、血壓及其他心臟測量。多項次要與子群檢定增加偶然發現的可能，不能逐項當成已確認療效。\n- **子群**：表 7 報告不同年齡、性別、基線衰弱及共病分層的變化。子群內差異不等於介入效果確實因族群而異；需看交互作用檢定，且資料仍為探索性。\n\n## 臨床意義 / 怎麼用\n\n**要點**：可把研究視為整合照護的假說生成訊號，不能把組間關聯改寫為處方或療效保證。\n\n- 對長者營養與活動的教學，可說明研究觀察到兩者並行管理與較佳六個月結果相關；不能因此推論每位長者都適用相同運動量或蛋白質目標。\n- 先注意研究的對照組流失、非隨機分組與基線蛋白質／熱量不平衡。作者只在模型中調整白蛋白，故 CNE 優勢可能部分來自基線差異或其他未測因素。\n- CFS 平均變化對 EX、NU 的組間差異未顯著；如要說「整合照護優於單項照護」，需有更直接且設計更強的比較證據。\n- 六個月內 LVEF、NT-proBNP 等變化不是長期心血管事件或存活證據。心臟複合結果缺少組別絕對事件數與組件拆分，臨床大小不易判斷。\n- 文章結論也建議以標準化介入、較完整混雜控制及更長追蹤的前瞻研究確認結果。\n\n## 重要圖表重述\n\n**要點**：表 4–8 支撐主要結果與分層比較，表 12 描述營養指標；表格中的差異仍受研究設計限制。\n\n- **Figure 1**：研究納入與分析流程，應與 1,820 位符合條件者、1,584 位完整案例及四組人數一併閱讀。\n- **Table 4**：呈現衰弱及身體功能結果；其中 CNE 對常規照護較佳，但對單一介入的 CFS 平均差並未證明顯著優勢。\n- **Table 5**：呈現心臟指標與生物標記變化；不能將每一個替代指標都當作臨床事件。\n- **Table 6**：調整後 logistic regression，提供 CNE 對 CON 的主要 OR 與信賴區間。\n- **Table 7**：子群分析；不要把子群內 p 值當成交互作用證據。\n- **Table 8**：CFS 變化的事後兩兩比較及比例檢定調整結果。\n- **Table 12**：基線到六個月的營養指標變化，屬病歷觀察值。\n- **版面核對提醒**：正文部分段落的表號指涉與實際表題似有不一致；以上依 PDF 中表格本身標題標示，不以正文錯置引用重排數字。\n\n## 與既有認知的對照\n\n**要點**：本機公開筆記索引找到同 DOI 的全文評讀；這次沒有在索引中找到其他同核心詞筆記。\n\n- 搜尋 `available-site-notes.json` 的 2,998 筆文章列，以同 DOI、frailty、cardio、exercise、nutrition management 為線索，找到本 DOI 的 review；沒有找到其他匹配核心詞的文章標題。\n- 配對評讀指出：整體偏差風險嚴重、兩項主要結果 GRADE Very low；對照組排除 29.3%，且基線蛋白質與熱量未納入調整。此 digest 的數字與限制沿用同一身份匹配全文。\n- 這是公開站文章索引搜尋，不代表已搜尋私人 Zotero 或使用者本機完整 vault。\n\n## 概念 / 名詞整理\n\n**要點**：理解分組、量表與效應量，才能避免把相關性誤讀成療效。\n\n- **CNE / EX / NU / CON**：營養加運動／僅運動／僅營養／常規照護，依病歷記錄而定，不是隨機組別。\n- **CFS**：Clinical Frailty Scale，本文以增加至少 1 分定義衰弱進展；組平均變化小於 1 分，與個別事件定義不同。\n- **調整 OR**：在模型納入若干共變項後，兩組結果勝算的比值；不能直接當作風險比或絕對風險差。\n- **心臟功能障礙複合結果**：多種影像、實驗室或心電圖指標任一達門檻即算事件；因組件別資料未完整呈現，無法判斷由哪一類事件主導。\n- **完整案例分析**：只分析有完整基線及追蹤資料者；當排除率在組間差異大，結果可能偏離原始符合條件族群。\n\n## 自我測驗\n\n**要點**：用研究設計與結果邊界回答，練習把「看起來較好」與「已證明有效」分開。\n\n> [!question]- Q1：為什麼 CNE 組結果較佳，仍不能說營養加運動造成改善？\n> 因為照護由臨床選擇而非隨機分派，且 CNE 與其他組在基線營養上有差異；模型未調整蛋白質和熱量。未測混雜與選擇偏差都可能解釋部分差異。\n\n> [!question]- Q2：衰弱進展比例與 CFS 平均變化，分別告訴我們什麼？\n> 進展比例計算 CFS 個人增加至少 1 分者；平均變化呈現整組平均分數變動。CNE 對 CON 的平均差為 −0.24 分，但 CNE 對 EX、NU 的差異未顯著，不能把兩種指標混為一談。\n\n> [!question]- Q3：為什麼對照組 29.3% 完整案例排除值得注意？\n> 其排除率遠高於其他組約 7.6–8.5%，其中 85 人缺六個月評估。若是否完成追蹤與健康狀況或照護方式有關，分析留下來的人可能不再代表原始組別，形成選擇偏差。\n\n> [!question]- Q4：OR 0.58 的心臟複合結果可以怎麼說、不能怎麼說？\n> 可以說調整後 CNE 與較低心臟功能障礙勝算相關（95% CI 0.45–0.73）。不能說心血管事件風險已降低 42%，也不能知道是哪一種複合組件造成差異，因文章未列各組事件數與組件別結果。\n\n## Reference\n\n**要點**：下列來源回到同一篇全文；附上的背景文獻是作者的引用脈絡，不代表本次已逐篇評讀。\n\n- Meng R, Li X, Yu Y. Association of combined nutrition and exercise management with frailty progression, functional performance, and cardiovascular outcomes in community-dwelling older adults: a retrospective cohort study. *Frontiers in Nutrition*. 2026;13:1953137. doi: [10.3389/fnut.2026.1953137](https://doi.org/10.3389/fnut.2026.1953137)。[出版社全文](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1953137/full)\n- 作者背景引用：Wleklik et al. 2020, “Multidimensional approach to frailty,” doi: [10.3389/fpsyg.2020.00564](https://doi.org/10.3389/fpsyg.2020.00564)；Stewart 2019, “Cardiovascular disease and frailty: what are the mechanistic links?”, doi: [10.1373/clinchem.2018.287318](https://doi.org/10.1373/clinchem.2018.287318)；Afilalo et al. 2014, “Frailty assessment in the cardiovascular care of older adults,” doi: [10.1016/j.jacc.2013.09.070](https://doi.org/10.1016/j.jacc.2013.09.070)。僅列作者在本文參考文獻中的背景來源。\n- 作者引用的介入研究：Park et al. 2023, doi: [10.2147/CIA.S391700](https://doi.org/10.2147/CIA.S391700)；Hsieh et al. 2019, doi: [10.1186/s12966-019-0855-9](https://doi.org/10.1186/s12966-019-0855-9)；Teh et al. 2022, doi: [10.1016/S2666-7568(22)00124-6](https://doi.org/10.1016/S2666-7568(22)00124-6)。這些是本文引用的前人研究，本文的回溯性資料不能取代其各自設計與結果。\n- 全文核對依據：合法 OA PDF 16 頁；PDF SHA-256 `d1bef9533891d60668bf1731d6a0435555a2e18bca6ebf76f6df2ff17b9f207f`；原生文字 SHA-256 `f84e352fbd06bfe7eb032bbbc420f62623e71ed6af16fd8f1b872b5cc96d2781`。全文各頁已讀；第 1、8、16 頁影像與文字抽取核對收據見本輪 `evidence/pdf-visual-check-10.3389-fnut-2026-1953137.json`。",
+      "cards": [
+        {
+          "title": "辨別關聯與因果",
+          "question": "為什麼 CNE 組結果較佳，仍不能說營養加運動造成改善？",
+          "answer": "照護由臨床選擇而非隨機分派，基線蛋白質與熱量也有差異且未納入模型。未測混雜與差異性完整案例排除都可能影響組間差異。",
+          "tags": [
+            "衰弱",
+            "觀察性研究",
+            "因果推論"
+          ]
+        },
+        {
+          "title": "分清兩種衰弱結果",
+          "question": "衰弱進展比例與 CFS 平均變化各代表什麼？",
+          "answer": "進展比例是個人 CFS 增加至少 1 分者；平均變化呈現整組分數變動。CNE 對 EX、NU 的平均差未顯著，因此不能把比例較低直接說成已證明優於單項介入。",
+          "tags": [
+            "CFS",
+            "衰弱",
+            "結果解讀"
+          ]
+        },
+        {
+          "title": "理解對照組流失",
+          "question": "為什麼常規照護組 29.3% 完整案例排除會影響研究解讀？",
+          "answer": "其他三組排除率約 7.6–8.5%，但常規照護組為 29.3%，且 85 人缺六個月評估。若追蹤完整性和健康狀況相關，留下分析的人可能不再代表原始組別。",
+          "tags": [
+            "缺失資料",
+            "選擇偏差",
+            "世代研究"
+          ]
+        },
+        {
+          "title": "解讀心臟複合 OR",
+          "question": "調整 OR 0.58 的心臟複合結果可以支持什麼，還缺什麼？",
+          "answer": "它支持 CNE 與較低心臟功能障礙勝算相關（95% CI 0.45–0.73），不能解讀為事件風險已降低 42%。文章未提供組別絕對事件數及組件別頻率，無法知道差異由何者主導。",
+          "tags": [
+            "心臟功能",
+            "OR",
+            "複合結果"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-05T06:27:56.429Z"
     }
   ]
 }
