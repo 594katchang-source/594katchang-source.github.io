@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T11:05:44.808Z",
+  "generatedAt": "2026-12-05T11:19:02.322Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -124292,6 +124292,83 @@
       "content": "---\ntags:\n  - source/journal\ncitekey: \"\"\ndoi: \"10.3389/fnut.2026.2004129\"\nzotero: \"\"\njournal: \"Frontiers in Nutrition\"\nyear: 2026\nauthors: \"Octavian Vasiliu\"\nstudy_type: \"narrative perspective\"\npmid: \"43134956\"\nreview_depth: \"quick\"\n---\n\n> [!info] 品質快照\n> **設計**：聚焦式非系統性 Perspective｜**n**：無新收案（不適用）｜**SANRA**：質性檢視，未計數值分；主要限制為非系統性搜尋、未正式評估證據品質、未經專家或病友共識驗證\n> **GRADE**：不適用（無主要結果或新效果估計）｜**登錄**：非試驗，n.a.；文中未報告預先登錄\n> **一句話 verdict**：把胰島素行為、動機、心理表現與醫療嚴重度分開記錄，有助避免把所有漏打胰島素都貼成同一診斷；這套框架與八項研究報告清單仍是待驗證的概念提案。\n\n# Key Points\n\n## Summary\n\n> ✅ 已讀核驗全文（PMC HTML；DOI 與題名一致）\n\n- 作者提出以 insulin-related disordered eating behavior（IRDEB）作為上位行為描述，再分層記錄胰島素行為、動機與情境、心理表現、醫療嚴重度。這是臨床紀錄與研究整理提案，不是經驗證的診斷或分流工具。\n- 本文是 **Perspective**，以非系統性文獻整理為基礎，沒有新收案或主要療效結果。作者提出的框架與最低研究報告集尚未經 Delphi／專家共識、病友參與、信度測試或前瞻性研究驗證。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽（繁體中文白話）\n> - **一句話**：文章建議不要只用「diabulimia」統稱所有漏打胰島素，而是先釐清行為、原因、心理狀態與身體危險度。\n> - **為什麼做**：現有研究對「漏打胰島素」「飲食疾患」及減重動機的定義不一致，所以盛行率不能直接互相比較；也有漏打胰島素是因為怕低血糖、倦怠、取得藥物困難或非故意。\n> - **主體**：IRDEB 框架分四層：胰島素怎麼使用；當事人的動機與情境；有沒有飲食疾患或其他心理特徵；目前的代謝與營養風險。文章另提八項研究報告資料，讓未來研究較能對照。\n> - **所以呢**：這個架構可提醒團隊更完整地問問題，但目前沒有證據證明它能改善診斷或治療。自傷／自殺風險與急性代謝不穩定必須先依臨床急迫性處理，不能等分類完成。\n\n## 逐段大綱與閱讀定位\n\n下表依全文 HTML 主文順序編號；P1–P44 是本次抽取的定位號，並非出版社段落編號。每項均為意譯摘要，方便回到原文核對。\n\n| 定位 | 章節／段落重點 |\n|---|---|\n| P1–P2 | 摘要提出 IRDEB 分層框架及八項報告集，明確稱其尚未驗證；列出主題關鍵字。 |\n| P3 | 說明 T1D 中胰島素限制的危險機轉與既有預後訊號。 |\n| P4 | 現行 DSM／ICD 沒有單獨的 diabulimia 診斷；各研究的定義和用語差異很大。 |\n| P5 | 文章目標是先描述表型與醫療風險，不新增診斷類別。 |\n| P6–P7 | 搜尋 PubMed/MEDLINE、Scopus、Google Scholar 至 2026 年 8 月；整理非系統性，無正式證據分級、專家／病友參與或實測。 |\n| P8 | 認為 diabulimia 一詞有助大眾理解及讓當事人感到被看見。 |\n| P9 | 指出單次漏打不必然有飲食疾患動機；IRDEB 須有飲食疾患功能，其他原因應分開記。 |\n| P10 | 建議把行為、動機、心理表現和醫療嚴重度分層描述。 |\n| P11、表 1 | 列出四層的記錄目標、例子與臨床用途。 |\n| P12 | 強調框架不是診斷或分流工具；危急的精神或代謝風險不能等分類。 |\n| P13 | 彙整不同定義的盛行率資料，提醒終生與近一年估計不可直接比較。 |\n| P14 | 將量化關聯與質性線索分開，不把相關因素寫成病因。 |\n| P15 | 要直接評估自傷、自殺意圖及接受嚴重醫療傷害的程度。 |\n| P16 | DEPS-R 是常用糖尿病專用篩檢工具；一般飲食疾患工具在 T1D 也有解讀限制。 |\n| P17 | 異常 HbA1c、反覆 DKA 等屬進一步評估線索，不是診斷標準；CGM 資料應支持共同討論。 |\n| P18 | 僅在完整符合 DSM 條件時才記正式診斷；危險的胰島素限制本身不等於 OSFED。 |\n| P19 | 提出體重／身形動機胰島素限制的描述子草案，並與緊急程度分開判斷。 |\n| P20–P22 | 以既有糖尿病與飲食疾患照護指引為基礎，說明跨團隊及營養師的角色；不是此文驗證的新療法。 |\n| P23 | 將預防研究與已形成 IRDEB 的治療區分；特定治療證據仍少。 |\n| P24 | 說明四層架構如何回應定義異質性並導出研究報告清單。 |\n| P25–P26、表 2 | 提出八項最低報告資訊，並再次說明它不是已驗證的標準。 |\n| P27 | 建議以共識、信度、可行性及前瞻性研究驗證框架。 |\n| P28 | 作者承認非系統性、無正式證據品質評估與病友／專家參與，且外部效度有限。 |\n| P29 | 結論回到精確描述與急性風險處置優先，並提出後續驗證方向。 |\n| P30–P33 | 作者聲明無研究經費，並列編輯與審查資訊。 |\n| P34–P38 | 列縮寫、資料可得性、作者貢獻與利益衝突；作者另揭露投稿時為期刊編輯委員。 |\n| P39–P40 | 作者揭露使用生成式 AI 協助文字編修及部分表格初稿；AI 輔助替代文字也有說明。 |\n| P41–P44 | 出版者聲明、補充材料連結及資料可得性資訊。 |\n\n# Clinical Application\n\n- **用途**：可作為臨床訪談與團隊交班的描述架構；不是診斷、風險分級或治療流程。\n- **評估**：分別記錄胰島素行為和頻率、本人說明的動機與情境、飲食疾患／其他心理表現，以及代謝與營養狀態。篩檢分數或裝置資料不能單獨推定動機。\n- **急迫性**：自殺意圖、接受嚴重醫療傷害、疑似 DKA、嚴重低血糖或其他急性不穩定，依精神與醫療風險立即處理，不等待 IRDEB 標籤。\n- **團隊**：文章主張糖尿病照護、精神醫療／心理、營養照護共同參與；飲食評估需區分必要的糖尿病飲食管理與僵化、恐懼驅動的限制。\n- **台灣適用性**：本文沒有台灣族群或健保評估。此框架尚未在非西方族群、不同年齡及不同照護環境驗證，不能直接當成台灣正式準則。\n\n# Paper Details\n\n## Methods\n\n- **文章類型**：Perspective；作者稱為聚焦、非系統性文獻評讀，不是系統性或範疇回顧。\n- **資料來源與時段**：PubMed/MEDLINE、Scopus、Google Scholar，自資料庫建置起至 2026 年 8 月；以 diabulimia、胰島素限制／省略、T1D、飲食失調及 DEPS-R 等詞組合搜尋，另查關鍵文獻參考文獻。\n- **優先納入的文獻類型**：系統性回顧／統合分析、術語或診斷定義、縱向／登錄資料、預防或治療試驗、質性研究、診斷或臨床指引。\n- **框架建構**：作者從定義混雜、動機未明、篩檢分數被當成診斷、心理與代謝資料分開呈現、樣本不具代表性，以及預防與治療證據混用等反覆問題，整理四層框架及八項報告內容。\n- **未報告／未執行**：沒有可重現的完整檢索式、明確納入／排除流程或正式證據品質評估；沒有專家小組、Delphi、病友參與或經驗驗證。沒有新樣本、介入、對照組、統計分析、樣本數計算或主要結果。\n\n## Critical Appraisal\n\n### SANRA 導向的質性檢視（未計總分）\n\n| 面向 | 評語 |\n|---|---|\n| 臨床重要性與目的 | 清楚指出危險行為與定義缺口；提出的目標具體。 |\n| 文獻搜尋透明度 | 有列資料庫、搜尋概念及截止月份；未提供完整檢索策略與選文流程，無法重現取捨。 |\n| 證據品質與綜合 | 文章本身明言未做正式證據分級。文中有提醒研究異質性及相關不等於因果，但引用研究未在 quick review 中逐篇獨立查核。 |\n| 架構與推論 | 四層架構能把行為、動機、心理表現及醫療嚴重度分開，也明確阻止篩檢分數或裝置數據被當成診斷。 |\n| 原創性與實用性 | 將 IRDEB 上位概念轉成紀錄層次與研究報告項目；可作為討論框架，尚非可直接採用的標準。 |\n| 確認與可行性 | 沒有專家共識、病友參與、信度／效度或臨床結果測試；主要結論的實際效益仍未知。 |\n\n- **整體判斷**：對術語及研究報告問題的整理有用；證據整合可信度受非系統性方法限制。四層架構及八項清單應標示為作者提案，不能寫成已驗證準則。\n- **設計與統計**：沒有本文自己的樣本或效果估計；不能計算 MCID、GRADE 或臨床效果。文中盛行率數字來自不同族群、量表與回憶期間，作者也提醒不可合併成單一「diabulimia 盛行率」。\n- **因果與結論**：作者將多數觀察性關聯表述為關聯，並提醒不能由橫斷資料判定因果。本文結論主要是概念框架和研究建議；沒有顯示此架構改善診斷或結果。\n- **Funding/COI/AI**：作者聲明本研究／出版未獲經費支持；否認商業或財務利益衝突，並揭露投稿時為 Frontiers 編輯委員且稱未影響審查。另揭露使用 ChatGPT 6 Astra 協助文字編修及部分表格初稿，作者表示已核對並負責最終稿。\n- **本文限制與未解問題**：作者承認非系統性文獻評讀、沒有正式品質評估、樣本與動機異質、部分研究橫斷且自陳可能低報、尚未驗證於男性／年長者／非西方族群或不同技術環境。另無法判斷框架是否適用混合或變動的動機，也尚無研究證明其臨床效益。\n\n## Key Findings\n\n### 作者提出的四層記錄框架（Table 1）\n\n1. **胰島素行為**：具體類型、是否刻意、方向、頻率與持續時間；不先猜動機。\n2. **動機與情境**：體重／身形管理、進食補償或其他飲食疾患功能；同時記下恐低血糖、糖尿病倦怠、取得障礙、認知因素或非故意錯誤。動機未明時就記為未明。\n3. **心理表型**：飲食疾患特徵、情緒與自傷／自殺風險；正式診斷需另依診斷標準確認。\n4. **醫療嚴重度**：血糖、酮體／DKA、低血糖、營養與體重、併發症、急診使用及功能影響；與診斷名稱分開判斷急迫性。\n\n### 研究報告最低項目（Table 2）\n\n作者建議每篇研究明列：胰島素行為及測量工具、回憶期間與頻率門檻、動機是否評估、飲食疾患診斷／篩檢、同步代謝嚴重度資料、樣本組成、預防或治療定位，以及如何處理非故意錯誤與取得障礙。此為待共識與實證檢驗的草案。\n\n### 文中引用的流行病學數字（非本文新結果）\n\n- 2024 年統合分析納入 45 項研究，報告 insulin-dependent diabetes 族群的飲食疾患症狀約 24%、胰島素省略約 21%；估計受工具與樣本女性比例影響（本文 §4；引用 28）。\n- 加拿大 BETTER 登錄 1,150 位成人中，7.3% 曾為減重而省略胰島素；另一項 225 人調查中，8.9% 回報前一年曾因體重控制而限制／省略胰島素。回憶期間不同，不能直接比較（本文 §4；引用 29–30）。\n- 兩項 Diabetes Body Project 預防試驗樣本數為 55 與 293，報告年輕女性 T1D 的飲食疾患症狀等指標改善；這是預防證據，不是已形成 IRDEB 的治療試驗（本文 §7；引用 51–52）。\n\n# Resource\n\n## Vault Integration\n\n- 相關筆記：本次 quick review 未做 vault 搜尋；沒有加入未核實的內部連結。\n- 補充到：本 Worker run 的閱讀與公開流程。\n\n## Source\n\n- [DOI](https://doi.org/10.3389/fnut.2026.2004129)\n- [PubMed](https://pubmed.ncbi.nlm.nih.gov/43134956/)\n- [PMC 全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13830036/)\n- 全文核驗：PMC article HTML，10.3389/fnut.2026.2004129，題名匹配；Frontiers in Nutrition，2026；PMID 43134956。\n- 本機全文：[local path removed]\n- 格式／大小／SHA-256：text/html; charset=utf-8；204,497 bytes；9427e7c6e9d830b027a9e738b550d51e4acda45c151d4c3ad308ceac73f6e34e\n- 本文有 Abstract、Introduction、Methods、Discussion、Limitations、Conclusion、兩張表與 References；主文抽取 44 個 HTML 段落區塊及 2 張表。P1–P44 為本次讀取定位號。\n- 來源依據：本文 §§1–10、Tables 1–2；盛行率數字見 §4，照護與營養團隊討論見 §7。文內引用未在 quick review 中逐篇查核。",
       "cards": [],
       "completedAt": "2026-12-05T11:00:52.435Z"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.2004129:digest",
+      "paperId": "doi:10.3389/fnut.2026.2004129",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Diabulimia and insulin-related disordered eating in type 1 diabetes: a phenotype-first perspective.",
+      "authors": "Octavian Vasiliu",
+      "journal": "Frontiers in Nutrition",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.2004129",
+      "abstract": "The informal term \"diabulimia\" was first used in media discourse and later explored in scientific literature in relation to the voluntary restriction or omission of insulin administration as a means of regulating body weight or shape in patients with type 1 diabetes (T1D). However, this term currently lacks formal diagnostic criteria, a recognized nosographic status, a validated etiological model, and clear epidemiologic data. This Perspective, based on a focused, non-systematic appraisal of the literature, examines these diagnostic challenges and proposes a phenotype-first framework for insulin-related disordered eating behavior (IRDEB), defined as intentional insulin manipulation that is functionally related to disordered eating. Meta-analyses document a high burden of eating-disorder symptoms and insulin omission in T1D, whereas reviews of terminology show that \"diabulimia\" gathers heterogeneous behaviors, motives, and psychopathology under one label, with prevalence estimates that depend on how these are defined and measured. The framework documents insulin behavior, motivation and context, psychopathological phenotype, and medical severity as separate layers, records weight-motivated insulin restriction as a specific descriptor within the IRDEB umbrella, and is complemented by a proposed minimum reporting set for research. Both proposals are conceptual, have not been empirically validated, and do not replace established diagnostic criteria, treatment protocols, or emergency care, which must be guided by acute medical and psychiatric risk. Screening should combine diabetes-specific instruments, clinical interviews, and metabolic data, whereas therapeutic management should involve a multidisciplinary team of diabetologists, psychiatrists, psychologists, and nutritionists. Expert consensus, reliability testing, and prospective evaluation are now needed to establish whether this approach improves clinical documentation and the comparability of research.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830036/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43134956/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "design:consensus",
+        "guideline and consensus",
+        "human clinical population",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "胰島素相關飲食疾患行為：四層表型框架與研究報告要點",
+      "content": "---\ntags:\n  - research/digest\n  - diabetes\n  - insulin\n  - eating-disorders\ncitekey: \"Vasiliu2026_IRDEB\"\ndoi: \"10.3389/fnut.2026.2004129\"\naliases:\n  - \"Diabulimia and insulin-related disordered eating in type 1 diabetes: a phenotype-first perspective\"\npaper_kind: \"Perspective\"\nmode: \"worker-batch\"\n---\n\n> [!summary] 30 秒層｜一句話 + 重點\n> 不要只靠「diabulimia」標籤推測漏打胰島素的原因；先分開記錄行為、動機與情境、心理表型、醫療嚴重度。\n> - 作者把 insulin-related disordered eating behavior（IRDEB）提出為描述性上位概念：胰島素行為須有飲食疾患功能；框架尚未經驗證。\n> - 不同研究的用語、工具、族群與回憶期不同，文獻盛行率不能合併成單一「diabulimia 盛行率」。\n> - DEPS-R、HbA1c、DKA 或 CGM 資料可提供篩檢／評估線索，不能單獨判定動機或診斷。\n> - 急性代謝不穩定、自殺意圖或接受嚴重醫療傷害的風險，須依急迫性先處理，不等分類完成。\n> 品質 → 見配對評讀的品質快照；本篇是內容整理，不是獨立可信度評讀。\n\n# 胰島素相關飲食疾患行為：四層表型框架與研究報告要點\n\n## 全文地圖\n**要點**：全文由名稱與定義問題，走到流行病學、心理與醫療風險、評估、照護及待驗證框架。\n- 摘要：提出 IRDEB 四層記錄方式與八項研究報告建議，並明示尚未實證驗證。\n- §1 Introduction：說明 T1D 中胰島素操弄的危險，以及「diabulimia」被當成診斷使用時的問題。\n- §2 Methods：描述截至 2026 年 8 月的聚焦式、非系統性文獻搜尋與框架整理方式。\n- §3 Terminology：辨析用語及飲食疾患動機；以 Table 1 提出四層表型。\n- §4 Epidemiology：彙整定義與回憶期不同的盛行率估計，提醒不可直接相比。\n- §5 Psychopathology：整理飲食疾患表現、其他心理狀況與自傷／自殺風險。\n- §6 Screening and diagnosis：討論 DEPS-R、一般飲食疾患工具、臨床訪談及代謝資料的用途與界線。\n- §7 Treatment：說明跨專業照護，並區分預防研究與既有 IRDEB 的治療證據。\n- §8 Discussion：回顧四層框架與 Table 2 八項研究最低報告資訊。\n- §9 Limitations：作者承認搜尋、證據評估、代表性及驗證方面的限制。\n- §10 Conclusion：主張精確描述行為、動機與嚴重度，並優先處理急性風險。\n\n## 5 分鐘層｜各主題重點\n**要點**：本文的中心不是建立新診斷，而是把相近但不同的胰島素行為、動機和風險拆開描述。\n\n### 名稱與行為邊界（§3；Table 1）\n- 「diabulimia」在媒體與研究中被用來指和體重／身形有關的胰島素限制，但沒有單獨的 DSM／ICD 正式診斷條目；不同研究的定義不一。\n- 作者提出 IRDEB，指有意操弄胰島素，且該行為具有飲食疾患功能。它是描述框架，不是已驗證診斷。\n- 行為層可包括部分限制、完全省略（含校正劑量），以及胰島素過量使用（多打或在需要時未減量）；記錄方向、型態、頻率與持續時間，不先推測原因。\n- 體重／身形控制、補償進食或為增加攝食而操弄胰島素，屬定義性飲食疾患動機。怕低血糖、糖尿病倦怠、取得／負擔障礙、認知困難、非故意錯誤或適當劑量調整，可單獨或同時存在。\n- 若只有替代原因、沒有定義性飲食疾患動機，不分類為 IRDEB；若動機未明，先記「未明」，日後再評估。其他原因與飲食疾患動機並存時，仍需分別記錄。\n\n### 數字與盛行率（§4；Table 2）\n**要點**：數字呈現的是不同研究定義下的估計，並非同一種行為的可直接比較盛行率。\n| 本文引用的資料 | 報告值 | 解讀界線 |\n|---|---:|---|\n| 2024 年統合分析，45 項研究 | 飲食疾患症狀約 24%；胰島素省略約 21% | 受工具、樣本及定義影響；不是本文新收案結果 |\n| 加拿大 BETTER 登錄，成人 n=1,150 | 7.3% 曾為減重而省略胰島素 | 終生回憶估計 |\n| 另一項調查 n=225 | 8.9% 回報前一年曾為體重控制而限制／省略胰島素 | 回憶期與上一列不同，不可直接比較 |\n| Table 2 所回顧的既有估計範圍 | 約 7%–45% | 差異可能來自行為定義、工具、參與者與場域等，不可視為單一疾病率 |\n\n### 心理表型與安全風險（§5）\n- 評估可涵蓋食物／碳水限制、僵化規則、暴食、催吐、過度運動、身體意象困擾，以及體重／身形過度受重視；是否達正式 DSM-5-TR 診斷要另行判定。\n- 憂鬱、焦慮、糖尿病困擾、創傷、自傷、自殺意圖，以及接受嚴重醫療傷害的程度，也需和胰島素行為分開描述。\n- 自殺或急性代謝風險是處置急迫性的依據；不能等待 IRDEB 名稱或飲食疾患診斷才處理。\n\n### 篩檢與診斷（§6）\n- DEPS-R 是常用的糖尿病專用飲食疾患篩檢量表；一般飲食疾患量表也有 T1D 情境下的解讀限制。\n- 篩檢異常應引出臨床訪談與進一步評估，不等於正式診斷。胰島素省略單一題目或量表 cutoff 也不足以推定飲食疾患。\n- HbA1c 異常、反覆 DKA、CGM 趨勢或幫浦紀錄可以提供代謝線索，但不能單獨推論當事人的動機。作者主張以合作、不責備的方式與本人討論裝置資料。\n- 正式診斷仍依完整診斷準則；有危險行為不會自動等於 OSFED。\n\n### 照護與證據定位（§7）\n- 作者支持糖尿病照護、精神科／心理、營養專業共同評估與照護；營養討論需能辨認必要的糖尿病飲食管理和飲食疾患相關限制之差異。\n- 文中提及 Diabetes Body Project 兩項預防研究，樣本數 55 與 293，報告飲食疾患症狀等指標改善；這些是預防研究，不是已形成 IRDEB 的治療試驗。\n- 對既有 IRDEB 的特定治療證據有限，部分建議沿用飲食疾患照護經驗；不能把預防結果寫成已證實治療成效。\n\n### 四層記錄架構（§3、§8；Table 1）\n**要點**：四層回答不同問題，可共同形成個案描述，但不是四個診斷階段或已驗證的評分工具。\n1. **胰島素行為**：記何種行為、意圖、方向、型態、頻率與持續時間。\n2. **動機與情境**：記主要／次要原因、預期效果及造成行為的環境；原因不明就保留未明。\n3. **心理表型**：記飲食疾患表現及其他相關心理狀況；正式診斷須按準則評定。\n4. **醫療嚴重度**：記當前與累積的代謝、營養及功能後果，例如高血糖、酮體／DKA、低血糖、體重／營養、電解質、HbA1c／CGM 趨勢、急診使用、併發症及功能影響。\n- 第四層可獨立決定監測與照護急迫性；心理急症與代謝嚴重度不受前三層標籤限制。\n\n### 八項研究最低報告資訊（§8；Table 2）\n**要點**：作者希望不同研究能說清楚「測了什麼、誰被納入、如何定義行為，以及預防或治療的是什麼」。\n1. 精確說明評估的胰島素行為，以及使用的工具或訪談。\n2. 列出回憶期間與頻率門檻。\n3. 說明是否評估動機；未評估也要明說。\n4. 飲食疾患診斷／篩檢應與胰島素行為題目分開測量。\n5. 同時報告代謝嚴重度，例如 HbA1c、CGM 型態、酮體、DKA 及嚴重低血糖史。\n6. 描述樣本組成，包括性別／性別認同、年齡、T1D 病程與胰島素輸注方式。\n7. 明確標示研究是預防或治療。\n8. 說明 IRDEB 統計如何處理非故意劑量錯誤及取得障礙。\n\n### 作者承認的限制與待驗證項目（§2、§9）\n- 這是聚焦式非系統性文獻評讀；未提供可完整重現的檢索式與選文流程，也沒有正式評估所引用證據的品質。\n- 沒有專家共識或 Delphi、病友參與、信度／效度測試、前瞻性研究或臨床效益驗證。\n- 部分資料為橫斷與自陳；研究族群、動機定義、量表及照護環境異質，可能低估或錯分行為。\n- 男性、年長者、非西方族群與不同技術環境的代表性不足。動機混合或改變時如何分類，也仍待研究。\n- 因此四層框架與八項研究報告建議目前只適合當概念提案與研究設計提示，不能當成既定準則。\n\n## 機轉白話講解\n**要點**：理解本篇時，先分清楚「做了什麼」和「為什麼做」，再獨立判斷心理表現與身體危險度。\n- 先描述胰島素行為；不要從一次省略就直接推定是為了減重。\n- 接着記動機和當下情境：可能是體重／身形或補償進食，也可能是怕低血糖、倦怠、取得困難或非故意失誤。\n- 再確認心理表型與代謝後果；量表、裝置紀錄和診斷標籤各回答不同問題。\n- 如果有自殺意圖或急性代謝不穩，先按風險處理；即使原因暫時不明，也不必等框架分類完才照護。\n\n## 臨床意義 / 怎麼用\n**要點**：可用作訪談、研究紀錄與跨專業交班的提問順序，不能取代既有診斷、治療或緊急處置。\n- 個案紀錄可分別詢問胰島素行為、本人說明的原因、飲食疾患／心理表現、代謝與營養狀態。\n- 篩檢量表、HbA1c、CGM 或幫浦資料應與當事人共同解讀；不要由單一分數或裝置趨勢推定動機。\n- 自傷／自殺意圖、DKA、嚴重低血糖或其他急性不穩定，依醫療與精神風險即時處理，不等待 IRDEB 分類。\n- 照護由糖尿病醫療、精神科／心理與營養專業合作。本文沒有台灣族群或健保資料，框架也未在不同地區驗證，不應直接當成台灣正式準則。\n\n## 重要圖表重述\n**要點**：兩張表分別把「個案如何被描述」及「研究應報告哪些資料」具體化。\n- **Table 1**：四層為胰島素行為、動機與情境、心理表型、醫療嚴重度。表格重點是分層而非推測；只有飲食疾患定義性動機才符合 IRDEB，急迫性則按心理及醫療風險獨立判斷。\n- **Table 2**：八項最低報告資訊使研究能比較行為定義、工具、回憶期、動機、心理篩檢、代謝嚴重度、樣本、研究目的及非故意／取得因素。\n- 上述都是作者提出的記錄與報告草案，本文沒有驗證它們改善診斷、治療或臨床結果。\n\n## 與既有認知的對照\n**要點**：本機公開筆記索引已用題名與主題詞查詢，除同一篇配對評讀外，未找到相關其他筆記。\n- 搜尋來源：available-site-notes.json（2026-12-05 11:05 UTC，3,006 筆）；排除本 DOI 後，符合「diabulimia／insulin omission or restriction／T1D eating disorder」的其他筆記 0 筆。\n- 此為現有公開閱讀筆記索引的本機查詢；未連接 Papers／Medicine vault，因此不添加未核實的內部連結。\n\n## 概念 / 名詞整理\n**要點**：以下詞語的區分能避免把行為描述、動機、篩檢與正式診斷混為一談。\n- **Diabulimia**：非正式用語；文中指出它沒有獨立正式診斷地位，且常把不同行為和動機混在一起。\n- **IRDEB**：作者提出的上位描述概念；有意操弄胰島素，且此行為具有飲食疾患功能。\n- **Insulin restriction / omission**：胰島素限制或省略；是行為描述，單獨不足以證明飲食疾患動機。\n- **Insulin inflation**：多打胰島素或需要時未減量；Table 1 列為行為型態之一。\n- **DEPS-R**：糖尿病專用飲食疾患篩檢工具；篩檢提示不等於診斷。\n- **DKA**：糖尿病酮酸中毒；屬醫療嚴重度線索，緊急處置依當下臨床風險。\n- **CGM**：連續血糖監測；提供血糖趨勢，不單獨說明行為動機。\n- **HbA1c**：文中作為代謝評估線索；異常值不是 IRDEB 診斷標準。\n\n## 自我測驗\n**要點**：用情境題檢查是否能分辨行為、動機、診斷和急迫性。\n> [!question]- Q1：為什麼一次漏打胰島素不能直接稱作 diabulimia？\n> 因為省略只是行為描述；可能和飲食疾患動機有關，也可能來自怕低血糖、倦怠、取得障礙或非故意錯誤。IRDEB 還要求行為具有飲食疾患功能。\n\n> [!question]- Q2：如果當事人有減重動機，也同時怕低血糖，四層框架應怎麼記？\n> 分別記行為、主要／次要動機與情境、心理表型、醫療嚴重度。定義性飲食疾患動機仍是 IRDEB 分類條件；怕低血糖可同時記錄，不應被抹去。\n\n> [!question]- Q3：為什麼 7.3% 與 8.9% 不能直接說哪一群風險較高？\n> 兩者來自不同樣本與回憶期；前者是成人登錄中的終生減重省略，後者是另一項調查的前一年體重控制限制／省略。研究定義與測量也不同。\n\n> [!question]- Q4：DEPS-R 分數偏高，又有異常 CGM 趨勢，能直接診斷 IRDEB 嗎？\n> 不能。量表是篩檢，CGM 是代謝趨勢；需要臨床訪談釐清行為、動機、心理表型及醫療風險，正式診斷則另依準則。\n\n> [!question]- Q5：為什麼 Diabetes Body Project 預防試驗不能當成既有 IRDEB 的治療證據？\n> 文章描述的兩項試驗屬預防研究，樣本數為 55 與 293；預防族群的結果不能直接證明治療已形成、可能嚴重的胰島素操弄有效。\n\n## Reference\n**要點**：本整理依本篇全文及兩張表，不把引用研究的數字當成本文新結果。\n- Vasiliu O. *Diabulimia and insulin-related disordered eating in type 1 diabetes: a phenotype-first perspective.* Frontiers in Nutrition. 2026. DOI: 10.3389/fnut.2026.2004129.\n- [PMC 全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13830036/)｜[PubMed](https://pubmed.ncbi.nlm.nih.gov/43134956/)｜[DOI](https://doi.org/10.3389/fnut.2026.2004129)\n- 章節定位：§1–10、Tables 1–2；本文引用的流行病學數字見 §4，預防研究見 §7。本文引用研究未在本次 digest 中逐篇重做系統性評讀。\n- 全文身份：DOI、題名均匹配 PMC article HTML；來源 SHA-256：9427e7c6e9d830b027a9e738b550d51e4acda45c151d4c3ad308ceac73f6e34e。\n- 配對可信度評讀：[Vasiliu2026 - Diabulimia and IRDEB](./Vasiliu2026%20-%20Diabulimia%20and%20IRDEB.md)。",
+      "cards": [
+        {
+          "title": "胰島素行為與動機",
+          "question": "為什麼一次漏打胰島素不足以判定為 IRDEB？",
+          "answer": "漏打是行為，不能單獨推定動機。IRDEB 還要求該行為具有飲食疾患功能；怕低血糖、倦怠、取得障礙或非故意失誤等需另行記錄。",
+          "tags": [
+            "diabetes",
+            "insulin",
+            "eating-disorders"
+          ]
+        },
+        {
+          "title": "四層風險描述",
+          "question": "四層框架分別記錄什麼？急性風險為什麼要獨立看？",
+          "answer": "分記胰島素行為、動機與情境、心理表型、醫療嚴重度。自殺意圖或急性代謝不穩定決定當下急迫性，不必等待前三層完成分類。",
+          "tags": [
+            "diabetes",
+            "clinical-assessment",
+            "risk"
+          ]
+        },
+        {
+          "title": "盛行率的比較界線",
+          "question": "為什麼不同研究報出的胰島素省略比例不能直接合併？",
+          "answer": "研究使用的行為定義、工具、族群與回憶期不同。文中列出終生與近一年估計，提醒這些數字不能當成同一種行為的可比盛行率。",
+          "tags": [
+            "epidemiology",
+            "diabetes",
+            "methods"
+          ]
+        },
+        {
+          "title": "篩檢不等於診斷",
+          "question": "DEPS-R、HbA1c 與 CGM 趨勢各能回答什麼，不能回答什麼？",
+          "answer": "DEPS-R 可作飲食疾患篩檢；HbA1c、CGM 提供代謝線索。它們不能單獨確定動機或正式診斷，需配合訪談和完整臨床評估。",
+          "tags": [
+            "screening",
+            "CGM",
+            "DEPS-R"
+          ]
+        },
+        {
+          "title": "預防與治療證據",
+          "question": "作者為什麼把 Diabetes Body Project 的結果歸為預防證據？",
+          "answer": "文中引用的兩項研究（n=55 與 n=293）評估預防介入，不是針對已形成 IRDEB 的治療試驗。研究目的不同，不能把預防結果外推成治療有效。",
+          "tags": [
+            "prevention",
+            "treatment",
+            "evidence"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-05T11:17:23.138Z"
     }
   ]
 }
