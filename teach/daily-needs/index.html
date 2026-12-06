@@ -1,0 +1,1179 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日營養與熱量需求計算器 (TDEE / BMR / 三大巨量營養素 / DRIs) ｜ Kat Chang 凱特營養師</title>
+  <meta name="description" content="免費 TDEE 每日總消耗熱量與 BMR 基礎代謝率線上計算器：採用臨床實證 Mifflin-St Jeor 代謝公式，透明展示橫式計算算式、三大巨量營養素配比圖表與台灣衛福部國人膳食營養素參考攝取量（DRIs 第八版）膳食纖維、維生素D、鎂、鐵、鋅、鉀個人化建議。">
+  <meta name="keywords" content="TDEE計算機, BMR基礎代謝率, Mifflin-St Jeor公式, 每日熱量需求計算, 三大巨量營養素, DRIs國人膳食營養素參考攝取量, 蛋白質需求, 維生素D, 膳食纖維, 減重熱量赤字, Kat Chang, 張雁雲營養師">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://594katchang-source.github.io/teach/daily-needs/">
+  <link rel="stylesheet" href="../../styles.css?v=20260728-mobile">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="每日營養與熱量需求計算器 ｜ Kat Chang 凱特營養師">
+  <meta property="og:description" content="精準計算 TDEE、BMR、三大巨量營養素配比與台灣衛福部 DRIs 第八版個人化營養建議，Mifflin-St Jeor 公式算式全公開。">
+  <meta property="og:url" content="https://594katchang-source.github.io/teach/daily-needs/">
+  <meta property="og:image" content="https://594katchang-source.github.io/assets/og/og-teach-hub.png">
+  <meta property="og:site_name" content="Kat Chang 凱特營養師">
+  <meta property="og:locale" content="zh_TW">
+
+  <!-- Chart.js 視覺化圖表庫 -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "每日營養與熱量需求計算器 (TDEE / BMR / 三大巨量營養素)",
+          "applicationCategory": "HealthApplication",
+          "operatingSystem": "Web",
+          "url": "https://594katchang-source.github.io/teach/daily-needs/",
+          "description": "精準計算 TDEE、BMR 基礎代謝率，提供 Mifflin-St Jeor 透明橫式算式、三大巨量營養素克數與台灣衛福部 DRIs 第八版個人化微量營養素建議。",
+          "author": {
+            "@type": "Person",
+            "name": "張雁雲營養師",
+            "url": "https://594katchang-source.github.io/about.html"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "TWD"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首頁",
+              "item": "https://594katchang-source.github.io/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "互動衛教工具",
+              "item": "https://594katchang-source.github.io/teach/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "每日營養與熱量需求計算器",
+              "item": "https://594katchang-source.github.io/teach/daily-needs/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "什麼是 TDEE 與 BMR？本計算器採用何種代謝公式？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "BMR（基礎代謝率）是指人體在靜止狀態下維持生命所需消耗的最低熱量。本計算器採用國際臨床醫學實證公認精準度極高的 Mifflin-St Jeor 公式；TDEE（每日總熱量消耗）則是將 BMR 乘上個人的日常身體活動強度係數，代表一天真正消耗的總熱量。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "減重時熱量赤字應該設定多少最適當？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "建議每日熱量赤字設定在 300 至 500 大卡之間（約為 TDEE 的 80%~85%），每週約可健康減重 0.3~0.5 公斤，切勿長期低於 BMR 基礎代謝率，以防肌肉流失與代謝減緩。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "什麼是三大巨量營養素？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "三大巨量營養素包含全榖碳水化合物（每公克提供 4 大卡）、優質蛋白質（每公克提供 4 大卡）與優質脂肪（每公克提供 9 大卡）。本工具可根據均衡、地中海、低碳等多種飲食模式精算適合您的每日克數目標。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "長輩或高齡者每天該吃多少蛋白質？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "健康長輩為了預防肌少症與衰弱症，蛋白質建議攝取量為每公斤體重 1.2 至 1.5 公克；若有慢性腎臟病則需由專業醫師與營養師評估適度限制。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+
+  <style>
+    .calc-container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 20px 0 60px;
+    }
+    .hero-header {
+      margin-bottom: 32px;
+      text-align: center;
+    }
+    .hero-header h1 {
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 900;
+      color: var(--green-dark);
+      margin-bottom: 12px;
+    }
+    .hero-header .lead {
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 1.15rem;
+      max-width: 820px;
+      line-height: 1.6;
+    }
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: clamp(24px, 4vw, 40px);
+      box-shadow: var(--shadow);
+      margin-bottom: 36px;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .form-group label {
+      font-weight: 800;
+      color: var(--ink);
+      font-size: 1.05rem;
+    }
+    .form-group input, .form-group select {
+      padding: 14px 16px;
+      border: 1.5px solid #cfd8d2;
+      border-radius: 14px;
+      font-size: 1.1rem;
+      font-family: inherit;
+      background: #fdfdfd;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .form-group input:focus, .form-group select:focus {
+      outline: none;
+      border-color: var(--green);
+      box-shadow: 0 0 0 4px rgba(31, 122, 91, 0.15);
+    }
+    .btn-calc {
+      width: 100%;
+      min-height: 54px;
+      background: linear-gradient(135deg, var(--green-dark), var(--green));
+      color: #fff;
+      border: none;
+      border-radius: 16px;
+      font-size: 1.25rem;
+      font-weight: 900;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(31, 122, 91, 0.25);
+      transition: transform .18s, box-shadow .18s;
+    }
+    .btn-calc:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(31, 122, 91, 0.35);
+    }
+    .result-section {
+      margin-top: 36px;
+      padding-top: 32px;
+      border-top: 2px dashed var(--line);
+    }
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 900;
+      color: var(--green-dark);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* KPI 核心摘要卡片 */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .kpi-card {
+      background: #f7faf7;
+      border: 1.5px solid #dce8df;
+      border-radius: 20px;
+      padding: 22px 18px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    }
+    .kpi-card .kpi-label {
+      font-size: 1rem;
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .kpi-card .kpi-val {
+      font-size: clamp(2.2rem, 4vw, 2.8rem);
+      font-weight: 950;
+      color: var(--green-dark);
+      line-height: 1.1;
+    }
+    .kpi-card .kpi-unit {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-top: 6px;
+      font-weight: 600;
+    }
+
+    /* 三大巨量營養素與圓形圖排版 */
+    .macro-section {
+      background: #fff;
+      border: 1.5px solid #dce8df;
+      border-radius: 24px;
+      padding: clamp(20px, 3vw, 32px);
+      margin-bottom: 30px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.03);
+    }
+    .macro-doughnut-layout {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 28px;
+      align-items: center;
+      margin-top: 20px;
+    }
+    .macro-cards-col {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .macro-card-item {
+      padding: 16px 20px;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1.5px solid transparent;
+      transition: transform .2s ease;
+    }
+    .macro-card-item:hover {
+      transform: translateX(4px);
+    }
+    .macro-card-item.protein {
+      background: #eff9f4;
+      border-color: #bee3ce;
+      color: #0c4d38;
+    }
+    .macro-card-item.carbs {
+      background: #f1f7fd;
+      border-color: #c9e1fa;
+      color: #124b80;
+    }
+    .macro-card-item.fat {
+      background: #fff9ee;
+      border-color: #f7dfb8;
+      color: #925807;
+    }
+    .macro-info-left h4 {
+      margin: 0 0 4px;
+      font-size: 1.15rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .macro-info-left .sub-desc {
+      font-size: 0.9rem;
+      opacity: 0.85;
+      font-weight: 600;
+    }
+    .macro-info-right {
+      text-align: right;
+    }
+    .macro-info-right .grams {
+      font-size: 2rem;
+      font-weight: 950;
+      line-height: 1.1;
+    }
+    .macro-info-right .cals {
+      font-size: 0.95rem;
+      font-weight: 700;
+      opacity: 0.85;
+      margin-top: 4px;
+    }
+    .chart-container {
+      position: relative;
+      height: 260px;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* 橫式 一條 一條 公式算式展示區 */
+    .formula-section {
+      background: #f9fbf9;
+      border: 1.5px solid #d8e6dc;
+      border-left: 6px solid var(--green);
+      border-radius: 24px;
+      padding: clamp(20px, 3vw, 30px);
+      margin-bottom: 30px;
+    }
+    .formula-title {
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: var(--green-dark);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .formula-row-card {
+      background: #ffffff;
+      border: 1.5px solid #dce8df;
+      border-radius: 18px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+      transition: all .2s ease;
+    }
+    .formula-row-card:last-child {
+      margin-bottom: 0;
+    }
+    .formula-row-card:hover {
+      border-color: var(--green);
+      box-shadow: 0 4px 14px rgba(31, 122, 91, 0.08);
+    }
+    .formula-row-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed #e2ede5;
+    }
+    .step-badge {
+      background: linear-gradient(135deg, var(--green-dark), var(--green));
+      color: #fff;
+      font-size: 0.88rem;
+      font-weight: 900;
+      padding: 4px 12px;
+      border-radius: 8px;
+      letter-spacing: 0.5px;
+      white-space: nowrap;
+    }
+    .formula-row-header h4 {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: var(--ink);
+    }
+    .formula-lines {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .formula-line {
+      font-size: 1.02rem;
+      line-height: 1.65;
+      color: #24352b;
+      word-break: break-word;
+      display: block;
+    }
+    .formula-line b {
+      color: var(--green-dark);
+      margin-right: 2px;
+    }
+    
+    /* 算式最後結果數字鮮明顏色高亮標記 */
+    .highlight-num {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 1.25rem;
+      font-weight: 950;
+      padding: 2px 10px;
+      border-radius: 8px;
+      display: inline-block;
+      margin: 0 4px;
+      vertical-align: middle;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+    .highlight-num.green {
+      background: #e6f7ee;
+      color: #0b6b47;
+      border: 1.5px solid #a3dfbc;
+    }
+    .highlight-num.blue {
+      background: #eaf3fd;
+      color: #125596;
+      border: 1.5px solid #afd3fa;
+    }
+    .highlight-num.coral {
+      background: #fdf0ec;
+      color: #cb431d;
+      border: 1.5px solid #f7bfad;
+    }
+    .highlight-num.amber {
+      background: #fdf6ea;
+      color: #b06503;
+      border: 1.5px solid #f9dcb0;
+    }
+    .formula-line .unit {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-left: 2px;
+    }
+
+    /* 衛福部 DRIs 第八版個人化營養建議卡片 (6 顆指定重要營養素) */
+    .dris-section {
+      background: #ffffff;
+      border: 1.5px solid #dce8df;
+      border-radius: 24px;
+      padding: clamp(20px, 3vw, 32px);
+      margin-bottom: 30px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.03);
+    }
+    .dris-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+    .dris-card {
+      background: #fafdfa;
+      border: 1.5px solid #e2ede5;
+      border-radius: 18px;
+      padding: 18px 20px;
+      text-align: left;
+      transition: all .2s ease;
+    }
+    .dris-card:hover {
+      border-color: var(--green);
+      box-shadow: 0 4px 12px rgba(31, 122, 91, 0.08);
+      transform: translateY(-2px);
+    }
+    .dris-header-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .dris-icon {
+      font-size: 1.6rem;
+    }
+    .dris-name {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .dris-val {
+      font-size: 1.7rem;
+      font-weight: 950;
+      color: var(--green-dark);
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+    .dris-val small {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .dris-hint {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* 貼心提醒 */
+    .elder-notice {
+      background: #effaf4;
+      border-left: 6px solid var(--green);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-top: 24px;
+      font-size: 1.05rem;
+      line-height: 1.75;
+    }
+    .elder-notice b { color: var(--green-dark); }
+    
+    .nav-breadcrumbs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+    .nav-breadcrumbs a { text-decoration: none; color: var(--green-dark); }
+
+    .faq-block {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 32px;
+      margin-top: 36px;
+    }
+    .faq-block h3 { color: var(--green-dark); font-size: 1.35rem; margin-bottom: 16px; font-weight: 900; }
+    .faq-item { margin-bottom: 16px; }
+    .faq-item summary { font-weight: 800; cursor: pointer; font-size: 1.1rem; color: var(--ink); padding: 8px 0; }
+    .faq-item p { margin-top: 8px; color: var(--muted); line-height: 1.7; font-size: 1.02rem; }
+
+    @media (max-width: 860px) {
+      .macro-doughnut-layout {
+        grid-template-columns: 1fr;
+      }
+      .chart-container {
+        height: 240px;
+        margin-top: 10px;
+      }
+    }
+    @media (max-width: 600px) {
+      .calc-container { padding: 12px 10px 40px; }
+      .calc-card { padding: 20px 16px; border-radius: 20px; }
+      .form-grid { grid-template-columns: 1fr; gap: 14px; }
+      .kpi-grid { grid-template-columns: 1fr; gap: 12px; }
+      .dris-grid { grid-template-columns: 1fr; gap: 12px; }
+      .formula-row-card { padding: 16px; border-radius: 14px; }
+      .formula-line { font-size: 0.98rem; }
+      .highlight-num { font-size: 1.15rem; padding: 2px 6px; }
+      .faq-block { padding: 20px 16px; border-radius: 18px; }
+      .btn-calc { min-height: 48px; font-size: 1.15rem; }
+    }
+  </style>
+</head>
+<body class="teach-directory">
+  <header class="site-header">
+    <a class="brand" href="../../">
+      <img src="../../assets/profile/kat-avatar.jpg" alt="Kat Chang 凱特營養師">
+      <span>Kat Chang</span>
+    </a>
+    <nav>
+      <a href="../../index.html">首頁</a>
+      <a href="../../about.html">簡介</a>
+      <a href="../../class.html">授課</a>
+      <a href="../../index.html#services">服務</a>
+      <a href="../">教具總覽</a>
+      <a href="../../blog/">文章</a>
+      <a href="https://zcal.co/katchang" target="_blank" rel="noopener">聯絡</a>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="calc-container">
+      <div class="nav-breadcrumbs">
+        <a href="../../">首頁</a> &gt; <a href="../">互動衛教工具</a> &gt; <span>每日營養與熱量需求計算器</span>
+      </div>
+
+      <div class="hero-header">
+        <p class="eyebrow">Nutrition Assessment Tool</p>
+        <h1>每日營養與熱量需求計算器</h1>
+        <p class="lead">採用臨床公認高精準度之 <b>Mifflin-St Jeor 公式</b>，透明條列展開橫式計算算式，並對接衛生福利部最新發布之《國人膳食營養素參考攝取量（DRIs 第八版）》標準，為您精算三大巨量營養素與 6 大關鍵微量營養素。</p>
+      </div>
+
+      <div class="calc-card">
+        <form id="tdeeForm" onsubmit="event.preventDefault(); calculateTDEE();">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="gender">生理性別</label>
+              <select id="gender" required>
+                <option value="male" selected>男性 (Male)</option>
+                <option value="female">女性 (Female)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="age">年齡 (歲)</label>
+              <input type="number" id="age" min="1" max="120" value="45" required>
+            </div>
+            <div class="form-group">
+              <label for="height">身高 (公分 cm)</label>
+              <input type="number" id="height" min="80" max="250" step="0.1" value="168" required>
+            </div>
+            <div class="form-group">
+              <label for="weight">體重 (公斤 kg)</label>
+              <input type="number" id="weight" min="20" max="300" step="0.1" value="65" required>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="activity">日常活動強度</label>
+              <select id="activity" required>
+                <option value="1.2">久坐生活（辦公室工作、幾乎不運動）× 1.200</option>
+                <option value="1.375" selected>輕度活動（每週輕度運動 1–3 天、多步行）× 1.375</option>
+                <option value="1.55">中度活動（每週運動 3–5 天、中強度肌力/有氧）× 1.550</option>
+                <option value="1.725">高度活動（每週劇烈運動 6–7 天、運動愛好者）× 1.725</option>
+                <option value="1.9">極高活動（重度勞力工作、每日高強度競技運動）× 1.900</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="goal">目標體位設定</label>
+              <select id="goal" required>
+                <option value="maintain" selected>維持現狀體重（熱量平衡 100%）</option>
+                <option value="lose">健康溫和減重（熱量赤字 -15%）</option>
+                <option value="gain">健康增肌增重（熱量盈餘 +10%）</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="dietPattern">飲食型態配比</label>
+              <select id="dietPattern" required>
+                <option value="balanced" selected>均衡飲食（碳 55% / 蛋 20% / 脂 25%）</option>
+                <option value="mediterranean">地中海飲食（碳 47% / 蛋 18% / 脂 35%）</option>
+                <option value="low_carb">低碳飲食（碳 25% / 蛋 30% / 脂 45%）</option>
+                <option value="high_protein">高蛋白飲食（碳 40% / 蛋 35% / 脂 25%）</option>
+                <option value="vegetarian">蔬食素食（碳 55% / 蛋 18% / 脂 27%）</option>
+                <option value="keto">生酮飲食（碳 5% / 蛋 20% / 脂 75%）</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-calc">立即精算我的每日熱量、三大巨量營養素與 DRIs 建議</button>
+        </form>
+
+        <div id="results" class="result-section" style="display:none;">
+          
+          <!-- 1. 核心指標摘要卡片 -->
+          <h2 class="section-title">📊 您的專屬熱量與代謝評估結果</h2>
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div class="kpi-label">BMI 身體質量指數</div>
+              <div class="kpi-val" id="resBmi">--</div>
+              <div class="kpi-unit" id="resBmiStatus">正常體位</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">BMR 基礎代謝率</div>
+              <div class="kpi-val" id="resBmr">--</div>
+              <div class="kpi-unit">kcal / 日</div>
+            </div>
+            <div class="kpi-card" style="background:#eff9f4; border-color:#bce5cf;">
+              <div class="kpi-label">目標每日攝取熱量</div>
+              <div class="kpi-val" id="resTdee" style="color:var(--green-dark);">--</div>
+              <div class="kpi-unit">kcal / 日</div>
+            </div>
+          </div>
+
+          <!-- 2. 三大巨量營養素配比與圓餅圖 -->
+          <div class="macro-section">
+            <h3 style="margin:0; font-size:1.35rem; color:var(--ink); font-weight:900;">🥗 三大巨量營養素每日建議克數與熱量分佈</h3>
+            <p style="margin:6px 0 0; color:var(--muted); font-size:0.98rem;" id="dietPatternName">依據【均衡飲食】配比</p>
+            
+            <div class="macro-doughnut-layout">
+              <!-- 左側：卡片列表 -->
+              <div class="macro-cards-col">
+                <div class="macro-card-item protein">
+                  <div class="macro-info-left">
+                    <h4>🥩 優質蛋白質</h4>
+                    <span class="sub-desc" id="resProteinRatio">佔比 20% ｜ 每公斤體重約 1.3 g</span>
+                  </div>
+                  <div class="macro-info-right">
+                    <div class="grams" id="resProtein">-- <span style="font-size:1.1rem;">g</span></div>
+                    <div class="cals" id="resProteinCal">-- kcal</div>
+                  </div>
+                </div>
+
+                <div class="macro-card-item carbs">
+                  <div class="macro-info-left">
+                    <h4>🍚 全榖碳水化合物</h4>
+                    <span class="sub-desc" id="resCarbsRatio">佔比 55% ｜ 腦力與日常活動主能源</span>
+                  </div>
+                  <div class="macro-info-right">
+                    <div class="grams" id="resCarbs">-- <span style="font-size:1.1rem;">g</span></div>
+                    <div class="cals" id="resCarbsCal">-- kcal</div>
+                  </div>
+                </div>
+
+                <div class="macro-card-item fat">
+                  <div class="macro-info-left">
+                    <h4>🥑 優質油脂與堅果</h4>
+                    <span class="sub-desc" id="resFatRatio">佔比 25% ｜ 維持荷爾蒙與細胞膜健康</span>
+                  </div>
+                  <div class="macro-info-right">
+                    <div class="grams" id="resFat">-- <span style="font-size:1.1rem;">g</span></div>
+                    <div class="cals" id="resFatCal">-- kcal</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 右側：Chart.js 環形圖 -->
+              <div class="chart-container">
+                <canvas id="macroChart"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. 完整計算公式與代入算式解析 (預設收合) -->
+          <details class="formula-section">
+            <summary class="formula-title" style="cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center;">
+              <span style="display:flex; align-items:center; gap:10px;">🧮 完整計算公式與代入算式解析</span>
+              <span style="font-size:0.9rem; font-weight:700; color:var(--green-dark); background:#e8f5ed; padding:4px 12px; border-radius:10px;">點擊展開 / 收合</span>
+            </summary>
+            
+            <div style="margin-top:20px;">
+              <!-- 步驟 1 橫式卡片 -->
+              <div class="formula-row-card">
+                <div class="formula-row-header">
+                  <span class="step-badge">步驟 1</span>
+                  <h4>BMR 基礎代謝率（Mifflin-St Jeor 臨床代謝公式）</h4>
+                </div>
+                <div class="formula-lines" id="formulaStep1Lines">
+                  <!-- 動態注入橫式 lines -->
+                </div>
+              </div>
+
+              <!-- 步驟 2 橫式卡片 -->
+              <div class="formula-row-card">
+                <div class="formula-row-header">
+                  <span class="step-badge">步驟 2</span>
+                  <h4>TDEE 每日總能量消耗與個人目標熱量</h4>
+                </div>
+                <div class="formula-lines" id="formulaStep2Lines">
+                  <!-- 動態注入橫式 lines -->
+                </div>
+              </div>
+
+              <!-- 步驟 3 橫式卡片 -->
+              <div class="formula-row-card">
+                <div class="formula-row-header">
+                  <span class="step-badge">步驟 3</span>
+                  <h4>三大巨量營養素每日克數與熱量分配</h4>
+                </div>
+                <div class="formula-lines" id="formulaStep3Lines">
+                  <!-- 動態注入橫式 lines -->
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <!-- 4. 衛福部國人膳食營養素參考攝取量 (DRIs 第八版) 重要微量營養素建議 (膳食纖維, 維生素D, 鎂, 鐵, 鋅, 鉀) -->
+          <div class="dris-section">
+            <h3 style="margin:0; font-size:1.35rem; color:var(--ink); font-weight:900;">💊 衛福部國人膳食營養素參考攝取量（DRIs 第八版）關鍵營養素建議</h3>
+            <p style="margin:6px 0 0; color:var(--muted); font-size:0.98rem;" id="drisTargetDesc">依據您的性別與年齡，由衛生福利部國民健康署最新發布《國人膳食營養素參考攝取量（DRIs 第八版）》標準對照：</p>
+
+            <div class="dris-grid">
+              <!-- 膳食纖維 -->
+              <div class="dris-card">
+                <div class="dris-header-row">
+                  <span class="dris-icon">🌾</span>
+                  <div class="dris-name">膳食纖維 (Dietary Fiber)</div>
+                </div>
+                <div class="dris-val" id="driFiber">-- <small>g / 日</small></div>
+                <div class="dris-hint" id="driFiberHint">衛福部 DRIs 第八版建議量。</div>
+              </div>
+
+              <!-- 維生素 D -->
+              <div class="dris-card">
+                <div class="dris-header-row">
+                  <span class="dris-icon">☀️</span>
+                  <div class="dris-name">維生素 D (Vitamin D)</div>
+                </div>
+                <div class="dris-val" id="driVitD">-- <small>μg / 日</small></div>
+                <div class="dris-hint" id="driVitDHint">促進鈣質吸收、維持骨骼健康與免疫平衡。</div>
+              </div>
+
+              <!-- 鎂 -->
+              <div class="dris-card">
+                <div class="dris-header-row">
+                  <span class="dris-icon">⚡</span>
+                  <div class="dris-name">鎂 (Magnesium)</div>
+                </div>
+                <div class="dris-val" id="driMagnesium">-- <small>mg / 日</small></div>
+                <div class="dris-hint" id="driMagnesiumHint">調節心臟跳動、神經傳導與放鬆肌肉。</div>
+              </div>
+
+              <!-- 鐵 -->
+              <div class="dris-card">
+                <div class="dris-header-row">
+                  <span class="dris-icon">🩸</span>
+                  <div class="dris-name">鐵 (Iron)</div>
+                </div>
+                <div class="dris-val" id="driIron">-- <small>mg / 日</small></div>
+                <div class="dris-hint" id="driIronHint">紅血球血紅素主要原料，維持全身氧氣供應。</div>
+              </div>
+
+              <!-- 鋅 -->
+              <div class="dris-card">
+                <div class="dris-header-row">
+                  <span class="dris-icon">🛡️</span>
+                  <div class="dris-name">鋅 (Zinc)</div>
+                </div>
+                <div class="dris-val" id="driZinc">-- <small>mg / 日</small></div>
+                <div class="dris-hint" id="driZincHint">強化免疫防護、維持正常味覺與蛋白質合成。</div>
+              </div>
+
+              <!-- 鉀 -->
+              <div class="dris-card">
+                <div class="dris-header-row">
+                  <span class="dris-icon">🥑</span>
+                  <div class="dris-name">鉀 (Potassium)</div>
+                </div>
+                <div class="dris-val" id="driPotassium">-- <small>mg / 日</small></div>
+                <div class="dris-hint" id="driPotassiumHint">維持細胞滲透壓與血壓平衡，促進多餘鈉排出。</div>
+              </div>
+            </div>
+
+            <div style="margin-top:16px; font-size:0.9rem; color:var(--muted); text-align:right;">
+              資料來源：<a href="https://www.hpa.gov.tw/Pages/ashx/GetFile.ashx?lang=c&type=2&sid=a309f81456b9416ea458a6e9025546a4" target="_blank" rel="noopener" style="color:var(--green-dark); font-weight:700;">衛生福利部國民健康署《國人膳食營養素參考攝取量》第八版總表 ↗</a>
+            </div>
+          </div>
+
+          <!-- 5. 營養師貼心提醒 -->
+          <div class="elder-notice">
+            <b>凱特營養師貼心叮嚀：</b><br>
+            • <b>每日水分補足</b>：成人每日基本建議飲水量約為體重(kg) × 25–35 ml（以目前體重計算約需 <span id="resWater" style="font-weight:900; color:var(--green-dark);">--</span> 毫升），請少量多次補充、避免等到口渴才飲水。<br>
+            • <b>中高齡肌少防護（熟齡長輩）</b>：若年齡大於 65 歲，建議每日蛋白質攝取量維持在每公斤體重 1.2–1.5 公克，並平均分配於三餐，更有助於刺激肌肉蛋白合成並預防肌少症。<br>
+            • <b>慢性疾病族群須知</b>：若患有慢性腎臟病（CKD）、心臟衰竭或需嚴格限鉀/限鈉者，微量元素與水分攝取請遵照專科醫師與營養師之個別化門診指引。
+          </div>
+
+          <!-- 一鍵前往智慧餐食與份數分配器 -->
+          <div style="margin-top:24px; text-align:center;">
+            <a id="btnGoMealPlanner" href="../meal-planner/" class="btn-calc" style="text-decoration:none; display:inline-flex; align-items:center; justify-content:center; gap:10px; padding:14px 28px; width:auto; font-size:1.15rem;">
+              🍽️ 帶入此熱量與比例，前往「智慧餐食與份數分配器」規劃各餐份數 ➔
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-block">
+        <h3>常見問題與營養知識解析</h3>
+        <details class="faq-item">
+          <summary>為什麼本計算器採用 Mifflin-St Jeor 公式？</summary>
+          <p><b>Mifflin-St Jeor 公式</b>於 1990 年提出，相較於 1919 年的舊版 Harris-Benedict 公式，在現代臨床營養學與美國營養飲食學會（AND）的多項大型實證研究中，已被證實是估算現代人靜止基礎代謝率（BMR）最為精準且可靠的臨床公式，能有效避免代謝率高估的偏差。</p>
+        </details>
+        <details class="faq-item">
+          <summary>什麼是三大巨量營養素？與微量營養素有何不同？</summary>
+          <p><b>三大巨量營養素（Macronutrients）</b>包括碳水化合物、蛋白質與脂肪，是人體維持生命代謝與活動能量的主要來源，需要以「公克（g）」為單位每日攝取；而<b>微量營養素（Micronutrients）</b>雖然每日需求量以「毫克（mg）」或「微克（μg）」計算，卻是體內代謝、骨質密度、神經傳導與心血管健康不可或缺的調節之鑰。</p>
+        </details>
+        <details class="faq-item">
+          <summary>減重時熱量赤字設定在多少最適當？</summary>
+          <p>建議將熱量赤字設定在每日 300 至 500 大卡之間（約為 TDEE 的 80%~85%），每週約可健康減重 0.3~0.5 公斤。嚴禁長期攝取低於個人的 BMR 基礎代謝率，否則會引發甲狀腺與荷爾蒙失調、肌肉大量流失與基礎代謝永久減緩。</p>
+        </details>
+      </div>
+
+      <!-- 授課與講座反哺導流區 (class.html) -->
+      <div style="margin-top:28px; background:#fff; border:2px solid #c8e4d3; border-radius:18px; padding:20px 24px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; box-shadow:0 6px 18px rgba(24,59,43,0.06);">
+        <div style="max-width:720px;">
+          <div style="font-weight:900; color:#183b2b; font-size:1.12rem; margin-bottom:4px; display:flex; align-items:center; gap:6px;">
+            <span>🎤</span> 想為單位規劃「精準體態管理、三高飲食與職場減壓抗疲勞講座」？
+          </div>
+          <div style="color:#495057; font-size:0.96rem; line-height:1.55;">
+            張雁雲營養師（食品營養博士）提供企業 EAP 員工健康、社區樂齡肌少症與減重工作坊，結合本站計算工具與實作餐盤規劃，生動幽默零冷場！
+          </div>
+        </div>
+        <a href="../../class.html" class="btn" style="background:#183b2b; color:#fff; font-weight:800; padding:10px 20px; border-radius:10px; text-decoration:none; white-space:nowrap; display:inline-flex; align-items:center; gap:6px;">
+          邀約營養師授課 ｜ 檢視實績 ➔
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer style="text-align:center; padding:28px; color:var(--muted); border-top:1px solid var(--line); font-size:1rem;">
+    @2026 Kat Chang 凱特營養師｜中高齡營養專家 ｜ <a href="../../sitemap.html" style="color:inherit; font-weight:700;">網站地圖</a> ｜ <a href="../" style="color:var(--green-dark); font-weight:700;">返回教具總覽</a>
+  </footer>
+
+  <script>
+    const dietPresets = {
+      balanced: { name: '均衡飲食', protein: 20, fat: 25, carbs: 55 },
+      mediterranean: { name: '地中海飲食', protein: 18, fat: 35, carbs: 47 },
+      low_carb: { name: '低碳飲食', protein: 30, fat: 45, carbs: 25 },
+      high_protein: { name: '高蛋白飲食', protein: 35, fat: 25, carbs: 40 },
+      vegetarian: { name: '蔬食素食', protein: 18, fat: 27, carbs: 55 },
+      keto: { name: '生酮飲食', protein: 20, fat: 75, carbs: 5 }
+    };
+
+    let macroChartInstance = null;
+
+    function calculateTDEE() {
+      const gender = document.getElementById('gender').value;
+      const age = parseFloat(document.getElementById('age').value);
+      const height = parseFloat(document.getElementById('height').value);
+      const weight = parseFloat(document.getElementById('weight').value);
+      const activity = parseFloat(document.getElementById('activity').value);
+      const goal = document.getElementById('goal').value;
+      const diet = document.getElementById('dietPattern').value;
+
+      if (!age || !height || !weight) return;
+
+      // 1. BMI 計算
+      const hM = height / 100;
+      const bmi = weight / (hM * hM);
+
+      // 2. BMR (改回 Mifflin-St Jeor 臨床代謝公式)
+      // 男性：10 × 體重(kg) + 6.25 × 身高(cm) - 5 × 年齡(歲) + 5
+      // 女性：10 × 體重(kg) + 6.25 × 身高(cm) - 5 × 年齡(歲) - 161
+      const wPart = 10 * weight;
+      const hPart = 6.25 * height;
+      const aPart = 5 * age;
+      const sPart = (gender === 'male') ? 5 : -161;
+      const sPartStr = (gender === 'male') ? "+ 5" : "- 161";
+
+      const bmrRaw = wPart + hPart - aPart + sPart;
+      const bmr = Math.round(bmrRaw);
+
+      // 步驟 1 橫式一行一行生成 (• 換行在開頭，結果數字鮮明顏色)
+      const step1Lines = [
+        `• <b>臨床公式原型</b>：10 × 體重(kg) + 6.25 × 身高(cm) - 5 × 年齡(歲) ${gender === 'male' ? '+ 5 (男性常數)' : '- 161 (女性常數)'}`,
+        `• <b>個人數值代入</b>：10 × ${weight}kg + 6.25 × ${height}cm - 5 × ${age}歲 ${sPartStr}`,
+        `• <b>分項相乘計算</b>：${wPart.toFixed(1)} + ${hPart.toFixed(1)} - ${aPart.toFixed(1)} ${sPartStr}`,
+        `• <b>基礎代謝率判定</b>：BMR 臨床評估結果為 <span class="highlight-num green">${bmr.toLocaleString()}</span> <span class="unit">kcal / 日</span>`
+      ];
+
+      // 3. TDEE 與目標熱量
+      const tdeeBaseline = bmr * activity;
+      let goalFactor = 1.0;
+      let goalText = "維持現狀體重 (100% 平衡)";
+      if (goal === 'lose') {
+        goalFactor = 0.85;
+        goalText = "健康溫和減重 (85% 赤字 -15%)";
+      } else if (goal === 'gain') {
+        goalFactor = 1.10;
+        goalText = "健康增肌增重 (110% 盈餘 +10%)";
+      }
+      const targetCalories = Math.round(tdeeBaseline * goalFactor);
+
+      // 步驟 2 橫式一行一行生成
+      const step2Lines = [
+        `• <b>活動強度加權</b>：BMR 基礎代謝率 (${bmr.toLocaleString()} kcal) × 日常活動強度係數 (${activity})`,
+        `• <b>基準 TDEE 消耗</b>：${bmr.toLocaleString()} × ${activity} = <span class="highlight-num blue">${Math.round(tdeeBaseline).toLocaleString()}</span> <span class="unit">kcal / 日</span>`,
+        `• <b>個人體位目標調整</b>：基準 TDEE × 目標因子 (${goalFactor} ｜ ${goalText})`,
+        `• <b>每日建議目標熱量</b>：${Math.round(tdeeBaseline).toLocaleString()} × ${goalFactor} = <span class="highlight-num coral">${targetCalories.toLocaleString()}</span> <span class="unit">kcal / 日</span>`
+      ];
+
+      // 4. 三大巨量營養素計算
+      const preset = dietPresets[diet] || dietPresets.balanced;
+      const pCal = Math.round(targetCalories * (preset.protein / 100));
+      const fCal = Math.round(targetCalories * (preset.fat / 100));
+      const cCal = targetCalories - pCal - fCal; // 精確湊整
+
+      const pGrams = Math.round(pCal / 4);
+      const fGrams = Math.round(fCal / 9);
+      const cGrams = Math.round(cCal / 4);
+      const pPerKg = (pGrams / weight).toFixed(2);
+
+      // 步驟 3 橫式一行一行生成 (刪除後方括號說明)
+      const step3Lines = [
+        `• <b>優質蛋白質 (${preset.protein}%)</b>：${targetCalories.toLocaleString()} kcal × ${preset.protein}% = ${pCal.toLocaleString()} kcal ÷ 4 kcal/g = <span class="highlight-num green">${pGrams}</span> <span class="unit">g</span>`,
+        `• <b>全榖碳水化合物 (${preset.carbs}%)</b>：${targetCalories.toLocaleString()} kcal × ${preset.carbs}% = ${cCal.toLocaleString()} kcal ÷ 4 kcal/g = <span class="highlight-num blue">${cGrams}</span> <span class="unit">g</span>`,
+        `• <b>優質油脂與堅果 (${preset.fat}%)</b>：${targetCalories.toLocaleString()} kcal × ${preset.fat}% = ${fCal.toLocaleString()} kcal ÷ 9 kcal/g = <span class="highlight-num amber">${fGrams}</span> <span class="unit">g</span>`
+      ];
+
+      // 5. 衛福部 DRIs 第八版 6 大指定關鍵營養素動態標準 (膳食纖維, 維生素D, 鎂, 鐵, 鋅, 鉀)
+      // 官方總表依年齡分層：19-30, 31-50, 51-70, 71+
+      let fiberVal = 25;
+      let fiberDesc = "衛福部標準建議量";
+      let vitDVal = 10;
+      let vitDDesc = "1~50歲建議攝取量 (相當於 400 IU)。";
+      let magVal = 320;
+      let magDesc = "神經與肌肉代謝需求量。";
+      let ironVal = 10;
+      let ironDesc = "紅血球血紅素合成基本量。";
+      let zincVal = 12;
+      let zincDesc = "成人建議攝取量 (蛋白質合成與免疫防護)。";
+      let potVal = 2500;
+      let potDesc = "成人充足攝取量 (AI)，有助維持正常血壓與排除多餘鈉。";
+
+      // 膳食纖維 (DRIs 第八版適度活動標準)
+      if (gender === 'male') {
+        if (age < 51) {
+          fiberVal = 34;
+          fiberDesc = "19~50歲成年男性適度活動標準（約 3 份蔬菜 + 2 份水果 + 未精製全穀）。";
+        } else if (age <= 70) {
+          fiberVal = 32;
+          fiberDesc = "51~70歲熟齡男性標準量，維持腸道蠕動與血糖血脂穩定。";
+        } else {
+          fiberVal = 30;
+          fiberDesc = "71歲以上高齡男性標準量，配合充足水分改善排便順暢。";
+        }
+      } else {
+        if (age < 51) {
+          fiberVal = 27;
+          fiberDesc = "19~50歲育齡女性適度活動標準，預防代謝症候群。";
+        } else if (age <= 70) {
+          fiberVal = 25;
+          fiberDesc = "51~70歲熟齡女性標準量，輔助膽固醇代謝。";
+        } else {
+          fiberVal = 24;
+          fiberDesc = "71歲以上高齡女性標準量，多攝取溫軟高纖雜糧。";
+        }
+      }
+
+      // 維生素 D (DRIs 第八版：51歲以上提高為 15μg)
+      if (age >= 51) {
+        vitDVal = 15;
+        vitDDesc = "51歲以上熟齡長輩骨質流失加劇，衛福部提高至 15 μg (600 IU)。";
+      }
+
+      // 鎂 (DRIs 第八版：男 380/360/350；女 320/310/300)
+      if (gender === 'male') {
+        if (age < 51) magVal = 380;
+        else if (age <= 70) magVal = 360;
+        else magVal = 350;
+        magDesc = "男性神經傳導與放鬆肌肉能量代謝標準。";
+      } else {
+        if (age < 51) magVal = 320;
+        else if (age <= 70) magVal = 310;
+        else magVal = 300;
+        magDesc = "女性神經安撫與鈣質協同吸收代謝標準。";
+      }
+
+      // 鐵 (DRIs 第八版：育齡女性 15mg，男及停經後 10mg)
+      if (gender === 'female' && age < 51) {
+        ironVal = 15;
+        ironDesc = "育齡女性因每月經期生理流失，衛福部建議提高至 15 mg。";
+      } else {
+        ironVal = 10;
+        ironDesc = gender === 'female' ? "51歲以上停經後女性需求量回降至 10 mg。" : "成人男性紅血球日常造血與氧氣輸送標準量。";
+      }
+
+      // 鋅 (DRIs 第八版：男 15mg，女 12mg)
+      if (gender === 'male') {
+        zincVal = 15;
+        zincDesc = "成年男性建議攝取量（維持生殖機能、味覺敏銳與傷口修復）。";
+      } else {
+        zincVal = 12;
+        zincDesc = "成年女性建議攝取量（免疫酵素活化與膠原蛋白合成）。";
+      }
+
+      // 鉀 (DRIs 第八版：男 2800mg，女 2500mg)
+      if (gender === 'male') {
+        potVal = 2800;
+        potDesc = "成年男性充足攝取量 (2.8g)，維持心臟跳動與神經肌肉興奮性。";
+      } else {
+        potVal = 2500;
+        potDesc = "成年女性充足攝取量 (2.5g)，促進體內鈉離子排出、消水腫。";
+      }
+
+      // 水分計算 (25–35 ml / kg)
+      const waterMin = Math.round(weight * 25);
+      const waterMax = Math.round(weight * 35);
+
+      // 6. 渲染至 DOM
+      document.getElementById('resBmi').textContent = bmi.toFixed(1);
+      let bmiStatus = '正常體位 (18.5–24)';
+      if (bmi < 18.5) bmiStatus = '體位過輕 (< 18.5)';
+      else if (bmi >= 24 && bmi < 27) bmiStatus = '體位過重 (24–27)';
+      else if (bmi >= 27) bmiStatus = '肥胖等級 (≥ 27)';
+      document.getElementById('resBmiStatus').textContent = bmiStatus;
+
+      document.getElementById('resBmr').textContent = bmr.toLocaleString();
+      document.getElementById('resTdee').textContent = targetCalories.toLocaleString();
+
+      document.getElementById('dietPatternName').textContent = `依據【${preset.name}】配比：蛋白質 ${preset.protein}% ｜ 碳水化合物 ${preset.carbs}% ｜ 脂肪 ${preset.fat}%`;
+      
+      document.getElementById('resProtein').innerHTML = `${pGrams} <span style="font-size:1.1rem;">g</span>`;
+      document.getElementById('resProteinCal').textContent = `${pCal.toLocaleString()} kcal`;
+      document.getElementById('resProteinRatio').textContent = `佔比 ${preset.protein}% ｜ 每公斤體重約 ${pPerKg} g`;
+
+      document.getElementById('resCarbs').innerHTML = `${cGrams} <span style="font-size:1.1rem;">g</span>`;
+      document.getElementById('resCarbsCal').textContent = `${cCal.toLocaleString()} kcal`;
+      document.getElementById('resCarbsRatio').textContent = `佔比 ${preset.carbs}% ｜ 腦力與日常活動主能源`;
+
+      document.getElementById('resFat').innerHTML = `${fGrams} <span style="font-size:1.1rem;">g</span>`;
+      document.getElementById('resFatCal').textContent = `${fCal.toLocaleString()} kcal`;
+      document.getElementById('resFatRatio').textContent = `佔比 ${preset.fat}% ｜ 維持荷爾蒙與細胞膜健康`;
+
+      // 渲染橫式條列公式算式
+      document.getElementById('formulaStep1Lines').innerHTML = step1Lines.map(l => `<div class="formula-line">${l}</div>`).join('');
+      document.getElementById('formulaStep2Lines').innerHTML = step2Lines.map(l => `<div class="formula-line">${l}</div>`).join('');
+      document.getElementById('formulaStep3Lines').innerHTML = step3Lines.map(l => `<div class="formula-line">${l}</div>`).join('');
+
+      // 渲染 DRIs 6 大關鍵營養素建議
+      document.getElementById('drisTargetDesc').textContent = `依據您的條件【${gender === 'male' ? '男性' : '女性'}，${age} 歲，${weight} kg】，由台灣衛福部《國人膳食營養素參考攝取量（DRIs 第八版）》標準比對生成：`;
+      document.getElementById('driFiber').innerHTML = `${fiberVal} <small>g / 日</small>`;
+      document.getElementById('driFiberHint').textContent = fiberDesc;
+
+      document.getElementById('driVitD').innerHTML = `${vitDVal} <small>μg / 日</small>`;
+      document.getElementById('driVitDHint').textContent = vitDDesc;
+
+      document.getElementById('driMagnesium').innerHTML = `${magVal} <small>mg / 日</small>`;
+      document.getElementById('driMagnesiumHint').textContent = magDesc;
+
+      document.getElementById('driIron').innerHTML = `${ironVal} <small>mg / 日</small>`;
+      document.getElementById('driIronHint').textContent = ironDesc;
+
+      document.getElementById('driZinc').innerHTML = `${zincVal} <small>mg / 日</small>`;
+      document.getElementById('driZincHint').textContent = zincDesc;
+
+      document.getElementById('driPotassium').innerHTML = `${potVal.toLocaleString()} <small>mg / 日</small>`;
+      document.getElementById('driPotassiumHint').textContent = potDesc;
+
+      document.getElementById('resWater').textContent = `${waterMin.toLocaleString()} ~ ${waterMax.toLocaleString()}`;
+
+      // 7. 渲染 Chart.js 環形圖 (Doughnut Chart)
+      renderMacroChart(preset.name, pCal, cCal, fCal, targetCalories);
+
+      // 動態更新前往「智慧餐食與份數分配器」之連結參數
+      const mealPlannerBtn = document.getElementById('btnGoMealPlanner');
+      if (mealPlannerBtn) {
+        mealPlannerBtn.href = `../meal-planner/?cal=${targetCalories}&p=${preset.protein}&c=${preset.carbs}&f=${preset.fat}`;
+      }
+
+      // 顯示結果並滾動
+      const resBox = document.getElementById('results');
+      resBox.style.display = 'block';
+      resBox.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function renderMacroChart(dietName, pCal, cCal, fCal, totalCal) {
+      const ctx = document.getElementById('macroChart').getContext('2d');
+      if (macroChartInstance) {
+        macroChartInstance.destroy();
+      }
+
+      macroChartInstance = new Chart(ctx, {
+        type: 'doughnut',
+        data: {
+          labels: ['優質蛋白質', '全榖碳水化合物', '優質油脂與堅果'],
+          datasets: [{
+            data: [pCal, cCal, fCal],
+            backgroundColor: [
+              '#10b981', // 翡翠綠 (蛋白質)
+              '#3b82f6', // 知性藍 (碳水)
+              '#f59e0b'  // 琥珀橘 (油脂)
+            ],
+            borderColor: '#ffffff',
+            borderWidth: 3,
+            hoverOffset: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: {
+                boxWidth: 14,
+                padding: 12,
+                font: {
+                  family: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+                  size: 13,
+                  weight: 'bold'
+                },
+                color: '#2d3748'
+              }
+            },
+            tooltip: {
+              callbacks: {
+                label: function(context) {
+                  const val = context.raw;
+                  const pct = ((val / totalCal) * 100).toFixed(1);
+                  return ` ${context.label}: ${val.toLocaleString()} kcal (${pct}%)`;
+                }
+              }
+            }
+          },
+          cutout: '62%'
+        }
+      });
+    }
+  </script>
+</body>
+</html>
