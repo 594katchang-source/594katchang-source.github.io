@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T06:29:14.916Z",
+  "generatedAt": "2026-12-08T05:09:33.212Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -124638,6 +124638,31 @@
         }
       ],
       "completedAt": "2026-12-06T06:27:41.467Z"
+    },
+    {
+      "id": "doi:10.3760/cma.j.cn501225-20261008-00386:review",
+      "paperId": "doi:10.3760/cma.j.cn501225-20261008-00386",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "[Emphasizing the early diagnosis and intervention of malnutrition in burn patients].",
+      "authors": "Peng Xi, Su Sen",
+      "journal": "Chinese Journal of Burns and Wounds",
+      "year": "2026",
+      "doi": "10.3760/cma.j.cn501225-20261008-00386",
+      "abstract": "Malnutrition is a common complication in patients with severe burns and directly affects their prognosis. Early diagnosis and intervention of malnutrition can significantly enhance the efficacy of nutritional therapy and improve clinical outcomes. However, its implementation remains a subject of debate, and the standardization of clinical practice is still to be improved. This review examines the advances in malnutrition diagnosis, the diagnostic algorithms and strategies for malnutrition in burn patients, and early nutritional intervention methods. Based on the latest guidelines or consensus statements, and clinical experience, it focuses on analyzing and discussing key issues, including assessing skeletal muscle mass and function, setting nutritional targets, and strategies for parenteral and enteral nutrition, and proposes corresponding recommendations, aiming to provide a clinical practice framework that can serve as a reference for enhancing the efficacy of nutritional therapy and improving clinical outcomes.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819789/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43144849/",
+      "category": "recommended",
+      "tags": [
+        "design:consensus",
+        "guideline and consensus",
+        "human clinical population",
+        "nutrition and dietary pattern"
+      ],
+      "noteTitle": "燒傷病人的營養不良：提早辨識，避免急性期過量餵養",
+      "content": "---\ndoi: \"10.3760/cma.j.cn501225-20261008-00386\"\njournal: \"中華燒傷與創面修復雜誌\"\nyear: 2026\nauthors: \"彭曦；蘇森\"\nstudy_type: \"narrative review / expert commentary\"\nreview_depth: \"quick\"\nmode: \"focused-quick\"\ncitekey: \"\"\npmid: \"\"\nzotero: \"\"\n---\n\n# 燒傷病人的營養不良：提早辨識，避免急性期過量餵養\n\n> [!info] 品質快照\n> **設計**：敘述性評論，沒有新收案、比較組或統合分析。**n**：不適用。**偏差風險**：文獻檢索與選文方法未報告，屬專家論證，不能當系統性證據。**GRADE**：全文整體不適用；未逐篇重評所引研究的特定結果。**登錄**：不適用。**判斷**：可幫臨床團隊梳理篩查、評估及餵養決策；文內具體門檻與時程仍須與正式共識、病況及耐受度核對。\n\n## Summary\n\n✅ 已閱讀 DOI／題名匹配的完整主文 HTML。本文將燒傷營養照護分成早期辨識與早期介入，並反覆提醒：傷後初期的高能量消耗，不等於應立即把相同熱量灌入病人。原文見 DOI 主文第 1–4 節與展望；本評讀沒有新的療效估計。\n\n## 全文結構與逐段閱讀\n\n段號依本次原始 HTML 的 h1/h2/h3/p 元素順序；引用的是本文所在段落，不是引用文獻的原始試驗結果。\n\n- **前言，p24**：提出重症燒傷後營養不良、傷口修復及感染風險的臨床問題；主張建立較及時的診斷流程。\n- **診斷概念，p26**：介紹 GLIM 先篩查、再以至少一項表現型加一項病因型條件診斷的兩階段框架。\n- **風險與疾病的區別，p29**：強調「營養風險」是預警概念，「營養不良」才是診斷；篩查陽性不能直接等同確診。\n- **篩查工具，p30–31**：討論 NRS-2002 與 mNUTRIC；燒傷嚴重度、急救流程會影響工具的使用和篩查時點。\n- **營養不良評估，p33–36**：列出 SGA、人體組成及肌肉測量；水腫和創面妨礙周徑與皮褶判讀，床旁超音波可作動態追蹤。p36 同時列出傳統血液與體格門檻，但本文沒有在新病人樣本中驗證其診斷準確度。\n- **早期介入，p38–40**：把問題拆成開始時間、目標、途徑。作者轉述成人燒傷共識「爭取」傷後 24 小時內啟動腸內營養，同段明確要求循環基本穩定與消化道耐受，不能把 24 小時當硬性時限。\n- **能量與蛋白目標，p42–43**：主張急性期循序增加供給，避免把實測消耗量直接當即刻供給量；文內的百分比及蛋白建議是作者綜合引用與臨床判斷，並非本文試驗得出的比較效果。\n- **餵養途徑，p45–46**：優先評估胃腸道能否供給；有腸內禁忌或不足時，討論腸外營養的補充角色。文內傷後第 3／5 日等時點仍須按病況判斷。\n- **展望，p48**：承認既有量測對代謝轉折的辨識仍滯後，提出多組學與 AI 可能的研究方向；沒有提供已驗證的臨床預測工具。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：重症燒傷病人要早點發現營養問題，但初期餵養要看循環與腸胃是否承受得住。\n> - **為什麼寫**：燒傷後水腫、創面及急性代謝變化，讓一般體重或篩查分數不容易直接解讀。\n> - **主題一／先辨識**：先用合適工具找出高風險者，再結合攝食、體重、肌肉與病況評估，避免把篩查結果當診斷。\n> - **主題二／看肌肉**：追蹤肌肉流失比單看體重更有意義，但超音波、CT 等方法有可用性與解讀限制。\n> - **主題三／循序餵養**：作者支持早期嘗試腸內營養，同時明說循環不穩或胃腸症狀明顯時應延後；初期不追求立刻補足全部能量消耗。\n> - **所以呢**：這篇可作團隊討論的架構，不能把作者列出的時點、劑量或血液門檻當成對所有病人的固定處方。\n\n## Clinical Application\n\n- **適用情境**：成人重症燒傷的營養照護討論；本文不是兒童或一般門診族群的介入試驗。\n- **實務流程**：記錄傷前攝食與體重、疾病嚴重度及復甦狀態；篩查陽性後做完整評估，尤其留意水腫對體重和人體測量的干擾。此為對文內流程的整理，非本文驗證的新量表。\n- **餵養決策**：腸內營養的開始與增加速度依循環穩定、消化道症狀與耐受度調整；如有禁忌或供給不足，由臨床團隊評估補充性腸外營養。不要將作者的「爭取 24 小時」或第 3／5 日視為硬性醫囑。\n- **在地適用性**：文中討論中國成人燒傷共識與重症照護。台灣實務仍須依本地流程、資源與個別病況調整；本文沒有比較兩地成效。\n\n## Paper Details\n\n### Methods\n\n- **類型**：敘述性評論／專家觀點，非前瞻收案研究、RCT 或系統性回顧。\n- **樣本量、統計與效應值**：本文沒有新樣本、統計分析、預先指定主要結果或可計算的介入效應。\n- **資料來源**：作者引用 GLIM、燒傷共識與危重症營養研究；未報告系統檢索、納入排除、品質評估或證據表。\n\n### Critical Appraisal\n\n| 面向 | 判斷 | 理由 |\n|---|---|---|\n| 問題與臨床脈絡 | 有用 | 明確區分篩查、診斷及介入，並討論燒傷特有的水腫和復甦條件。 |\n| 選文完整性 | 不明 | 沒有搜尋策略與納入條件；無法判定是否漏掉相反證據。 |\n| 主張與證據的距離 | 需保留 | 多處將共識與作者經驗寫成建議；本文自身未估計淨效益或傷害。 |\n| 外推性 | 有限 | 聚焦重症燒傷與特定醫療情境，不能直接套用其他族群。 |\n\n- **RoB／GRADE**：沒有可套用的單一試驗或系統性綜論結果；不給虛構的整體 GRADE 分數。若要採用具體能量、蛋白或營養途徑處方，應回查各項原始研究與正式指引。\n- **統計與 spin**：無 p 值、信賴區間、MCID 或 ITT 可核；摘要的「改善結局」屬對引文的概括，本文沒有自己的因果比較可證實該效果。\n- **資助／利益衝突**：出版社頁列出研究補助；本次主文未見可量化的資助者影響分析，亦不由此推定結論偏向。\n- **重要限制**：p36 的血漿蛋白等門檻可能受急性發炎及液體變化影響；本文未提供診斷敏感度／特異度，不能單獨作為病人的確診規則。\n\n## Key Findings\n\n1. 本文提出「篩查 → 診斷／分級 → 依耐受度介入 → 動態監測」的照護架構（第 2–3 節）。\n2. 傷後早期的營養啟動時點必須讓位於循環穩定與胃腸道耐受（§3.1）。\n3. 急性期避免按能量消耗立即等量供給，是作者反覆強調的主要臨床判斷；本文未提供新的比較組數據（§3.2）。\n4. 文內的具體門檻、百分比與日數應視為待依正式指引與個案驗證的建議，而非本文證明的治療效應（§2.2、§3.2–3.3）。\n\n## Sources\n\n- 原始可讀全文：[PMC 主文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13819789/)，DOI `10.3760/cma.j.cn501225-20261008-00386`；本輪 Worker 已核對題名／DOI、主文結構與來源 SHA。\n- [期刊正式頁](https://zhsszz.xml-journal.net/cn/article/doi/10.3760/cma.j.cn501225-20261008-00386)；期刊、作者與出版資訊另以全文末尾正式引用核對。",
+      "cards": [],
+      "completedAt": "2026-12-08T05:05:06.163Z"
     }
   ]
 }
