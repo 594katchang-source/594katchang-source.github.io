@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T05:49:01.518Z",
+  "generatedAt": "2026-12-08T06:16:57.621Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -124905,6 +124905,32 @@
         }
       ],
       "completedAt": "2026-12-08T05:47:35.384Z"
+    },
+    {
+      "id": "doi:10.1016/j.obpill.2026.100358:review",
+      "paperId": "doi:10.1016/j.obpill.2026.100358",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Association of dietary index for gut microbiota and food addiction in adults with overweight or obesity: the potential role of body roundness index - a cross-sectional study.",
+      "authors": "Amirhossein Habibi Bina, Atoosa SaidPour",
+      "journal": "Obesity Pillars",
+      "year": "2026",
+      "doi": "10.1016/j.obpill.2026.100358",
+      "abstract": "Obesity and food addiction (FA) involve interacting neurobehavioral and metabolic factors. Although dietary patterns may relate to microbiota-gut-brain and adiposity-related pathways, associations between the Dietary Index for Gut Microbiota (DI-GM), FA, and the potential statistical role of Body Roundness Index (BRI) remain poorly characterized. We examined these associations in adults with overweight or obesity. This was an observational cross-sectional study of 120 adults aged 18-65 years with body mass index (BMI) ≥ 25 kg/m2. Habitual dietary intake was assessed using a validated food frequency questionnaire (FFQ) and 24-h dietary recall; FA was assessed using the Yale Food Addiction Scale (YFAS). BRI was calculated from standard anthropometric measurements, and plasma high-sensitivity C-reactive protein (hs-CRP) was measured by ELISA. Multivariable regression assessed DI-GM-FA associations, restricted cubic splines examined nonlinearity, and mediation analysis explored whether BRI statistically accounted for part of the association. FA was present in 39.2% of participants. Each one-unit increase in DI-GM was associated with 20.5% lower adjusted odds of FA (OR = 0.795; 95% CI: 0.689-0.907; P = 0.001), without evidence of nonlinearity. An exploratory analysis suggested a statistically significant indirect association between DI-GM and FA through BRI, with an estimated proportion of the total association of 14.7% (95% CI: 0.79%-54.31%; P = 0.036); however, the wide confidence interval indicates substantial uncertainty in this estimate. Higher DI-GM scores were inversely associated with hs-CRP concentrations, whereas higher hs-CRP levels were positively associated with YFAS scores. Greater adherence to a dietary pattern considered supportive of gut microbial health, as assessed by DI-GM, was associated with lower odds of FA among adults with overweight or obesity. An exploratory analysis suggested that BRI statistically accounted for part of this association, although this estimate was uncertain and should be interpreted with caution. The observed relationships with hs-CRP suggest that adiposity-related and inflammatory pathways warrant further investigation. These findings provide hypothesis-generating evidence of associations among dietary patterns, central adiposity, systemic inflammation, and FA-related behaviors. Longitudinal and mechanistic studies are needed to clarify the temporal ordering and potential pathways underlying these relationships.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13835002/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43141427/",
+      "category": "recommended",
+      "tags": [
+        "design:longitudinal",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "飲食腸道菌相指標與食物成癮：橫斷面研究品質評讀",
+      "content": "---\ndoi: \"10.1016/j.obpill.2026.100358\"\njournal: \"Obesity Pillars\"\nyear: 2026\nauthors: \"Amirhossein Habibi Bina; Atoosa SaidPour\"\nstudy_type: \"cross-sectional observational study\"\nreview_depth: \"quick\"\nmode: \"focused-quick\"\n---\n\n# 飲食腸道菌相指標與食物成癮：橫斷面研究品質評讀\n\n> [!info] 品質快照\n> **設計**：德黑蘭營養門診及附屬醫療中心便利取樣的橫斷面研究。**樣本**：BMI≥25 的成人 120 人，47 人符合 YFAS 食物成癮分類。**主要關聯**：DI-GM 每高 1 分，調整後食物成癮勝算比 0.795（95% CI 0.689–0.907）。**偏差風險**：飲食與症狀自陳、選樣偏差、未充分量測心理及生活因素；同時點資料無法確認先後或因果。**判斷**：可作假說，不能說提高 DI-GM 可治療食物成癮，亦未實際測量腸道菌相。\n\n## Summary\n\n✅ 已核對 DOI／題名匹配的完整 PMC HTML 主文。120 名過重或肥胖成人中，較高 DI-GM 與較低 YFAS 食物成癮分類勝算相關；BRI 的「中介」是探索性統計分解，不是已證實的生物路徑（§3.3–3.5）。\n\n## 全文結構與逐節閱讀\n\n- **背景，§1、主文段 19–23**：說明飲食型態、體型與食物成癮症狀的研究假說；作者明確說時間順序未知。\n- **研究對象，§2.1–2.2、段 25–35**：150 人受篩，120 人進分析；18 人不符納入、6 人有排除條件、4 人拒絕、2 人資料不完整。樣本量以假定中等效應的中介模型模擬估計，假定效應不等於實測效應。\n- **暴露與量表，§2.3–2.5、段 36–45**：伊朗版 FFQ 問過去一年飲食；酪梨、綠茶另用未驗證問題補問。DI-GM 由 14 種食物／飲食成分計分，是「與腸道菌相相關的飲食指標」，不是實測菌相。BRI 由腰圍及身高計算，不直接測內臟脂肪；食物成癮依波斯語版 YFAS 自陳症狀及功能損害分類。另測 hs-CRP。\n- **統計，§2.6–2.7、段 46–82**：主模型調整年齡、性別、教育、吸菸、活動；另以熱量、BRI 等做敏感性分析，樣條檢查非線性，中介模型用 5,000 次 bootstrap。未量測的壓力、睡眠、情緒與整體飲食品質仍可能混雜。\n- **樣本分布，§3.1–3.2、段 84–95**：平均年齡 43.85 歲、BMI 30.54；47/120（39.2%）達 YFAS 分類。DI-GM 高四分位的能量與食物組成與低四分位不同，故單一分數並非孤立的營養素效果。\n- **主要關聯，§3.3、段 96–97、表 3**：調整後每 1 分 DI-GM 的 OR 0.795（95% CI 0.689–0.907，P=0.001）；加總熱量後 OR 0.808（95% CI 0.697–0.928）。OR 不是風險比，也不能解讀成每個人減少 20.5% 食物成癮機率。\n- **探索分析，§3.4–3.6、段 98–110**：BRI 模型估算的統計間接比例 14.69%，95% CI 0.79%–54.31%，很不精確；橫斷面無法證實「由 BRI 中介」。hs-CRP 與 DI-GM 關聯的調整後 P=0.046，接近門檻；未測菌相。各亞組正式交互作用未顯著，不能說只有某性別或 BMI 組有效。\n- **討論與限制，§4–5、段 112–150**：作者承認逆因果、便利取樣、自陳飲食與 YFAS、未驗證補充食物問卷、殘餘混雜；沒有菌相測序、菌代謝物或介入。主文的腸腦與發炎路徑是先前文獻的機轉假說。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：在這批門診成人中，飲食型態分數較高者較少符合食物成癮量表分類；不知道哪個因素先發生。\n> - **量到什麼**：問卷飲食、腰身高推算體型、YFAS 及 hs-CRP；沒有量腸道細菌本身。\n> - **不能說什麼**：不能把 BRI 中介百分比當作飲食改變造成症狀改善的證據，也不能用 DI-GM 作單獨臨床診斷。\n\n## Clinical Application\n\n- 可以在研究設計上探索飲食型態、身體脂肪分布和進食症狀的共同變化；需要前瞻隊列或隨機介入及菌相測量才能驗證時間與機轉（§4.8–4.9）。\n- 本樣本是伊朗營養門診的 BMI≥25 成人，不能把 39.2% 當一般人口盛行率，也不能直接套用台灣臨床。\n- 不以單一 DI-GM、BRI 或 hs-CRP 分數作食物成癮診斷或治療決策；作者亦明示尚未證實臨床效用（§4.9）。\n\n## Paper Details\n\n### Methods\n\n- **PICO／PECO**：過重或肥胖成人；較高與較低 DI-GM；YFAS 分類及症狀，探索 BRI／hs-CRP。沒有介入、隨機分配或治療比較。\n- **統計與效應**：多變項邏輯斯回歸、樣條、bootstrap 中介統計及線性回歸；OR、95% CI 見表 3，BRI 統計分解見圖 3。使用 120 人完整案例；47 個食物成癮事件，複雜模型和多亞組精確度有限。\n- **登錄**：橫斷面研究不以臨床試驗登錄判定；原文有倫理核准 IR.SBMU.NNFTRI.REC.1404.051。\n\n### Critical Appraisal\n\n| 面向 | 判斷 | 理由 |\n|---|---|---|\n| 取樣 | 有選擇偏差風險 | 單一城市便利取樣、門診來源（§2.1、§4.8）。 |\n| 暴露量測 | 有誤分類風險 | 一年 FFQ 自陳，兩項食物另用未驗證問題；未測菌相（§2.3、§4.8）。 |\n| 結果量測 | 有限制 | YFAS 自陳；波斯語版效度證據在部分族群（§2.5、§4.8）。 |\n| 混雜 | 未排除 | 雖調整多項共變數，情緒、睡眠、壓力及其他飲食品質未充分量測。 |\n| 因果／中介 | 不成立 | 全部主要變數同時測量，時間順序及無未量測混雜假設無法成立。 |\n\n- **RoB／GRADE**：觀察性橫斷面設計對因果主張風險高；不給這篇單一研究一個虛構的整體 GRADE 療效分數。\n- **統計解讀**：OR 0.795 是調整後勝算比，不是發生風險下降 20.5%；BRI 14.69% 統計間接比例的 CI 寬，且不是因果中介比例。\n- **Spin**：題名用 potential role，內文多次明示探索性。仍須警惕把 DI-GM 指標名稱誤讀為測到菌相，或把關聯寫成治療效果。\n\n## Key Findings\n\n1. DI-GM 與 YFAS 食物成癮分類有調整後反向關聯（§3.3、表 3）。\n2. BRI 相關的統計間接比例不精確且不能作因果中介解讀（§3.5、圖 3）。\n3. DI-GM 與 hs-CRP、hs-CRP 與症狀分數也有調整後關聯，但不能推出腸道菌相機轉（§3.6、表 4）。\n4. 便利取樣與同時點量測限制了外推與臨床應用（§4.8–4.9）。\n\n## Sources\n\n- [PMC 可讀主文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13835002/)，DOI `10.1016/j.obpill.2026.100358`；本輪已核對題名、完整主文與來源 SHA。",
+      "cards": [],
+      "completedAt": "2026-12-08T06:15:39.116Z"
     }
   ]
 }
