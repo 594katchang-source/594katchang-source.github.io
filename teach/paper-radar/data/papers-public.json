@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T05:30:29.031Z",
+  "generatedAt": "2026-12-08T05:45:28.593Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -124820,6 +124820,30 @@
         }
       ],
       "completedAt": "2026-12-08T05:29:00.115Z"
+    },
+    {
+      "id": "doi:10.3389/fmed.2026.1983455:review",
+      "paperId": "doi:10.3389/fmed.2026.1983455",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "A randomized, placebo-controlled, double-blinded clinical trial: evaluating the effects of Cistanche deserticola Y.C.Ma and Osmanthus fragrans (Thunb.) Lour. extracts on aging-related skin conditions in healthy women.",
+      "authors": "Zhang Y, Dai D, Li Y, Huang Q, Wang Z, Shi B, Lu B",
+      "journal": "Frontiers in Medicine",
+      "year": "2026",
+      "doi": "10.3389/fmed.2026.1983455",
+      "abstract": "Skin aging is a multifactorial process driven by oxidative stress and inflammation, leading to deterioration of barrier function and visible morphological changes. Although Cistanche deserticola and Osmanthus fragrans possess documented antioxidant and anti-inflammatory properties, their combined effects on aging-related skin conditions have not been clinically evaluated. This randomized, double-blind, placebo-controlled clinical trial aimed to evaluate the efficacy and safety of a dietary supplement containing C. deserticola and O. fragrans extracts in improving skin barrier function and aging-related skin parameters. A 28-day randomized, double-blind, placebo-controlled clinical trial was conducted to evaluate skin trans-epidermal water loss, pH, glossiness, thickness and chromaticity of a dietary supplement containing C. deserticola and O. fragrans extracts among 48 healthy women aged 26∼45 years. After 28 days of supplementation, the experimental group demonstrated significant improvements than the placebo group in all measured skin parameters. For the primary outcome, EP produced a significantly greater reduction in TEWL of the cheek (95%CI: -1.919 - -0.326, P = 0.007) and the inner forearm (95%CI: -0.872 - -0.228, P = 0.001) than PP group. Additionally, skin pH was significantly increased in EP group compared with PP (95%CI: 0.191-0.403, P < 0.001). The glossiness on both the cheek (95%CI: 4.239-8.485, P < 0.001) and the inner forearm (95%CI: 0.536-2.995, P = 0.006) was significantly increased in EP group than PP. EP also showed a greater reduction in the epidermal thickness (95%CI: -23.895 - -3.414, P = 0.010) and a significantly increase in the dermis thickness (95%CI: 22.171-140.888, P = 0.008) than PP group. Furthermore, brightness on both the cheek (95%CI: 0.785-2.273, P < 0.001) and the inner forearm (95%CI: 0.351-1.142, P < 0.001) was greatly increased by EP treatment than PP, while redness on both the cheek (95%CI: -2.232 - -0.486, P = 0.003) and the inner forearm (95%CI: -1.123 - -0.285, P = 0.001) was significantly lowered. No adverse events were reported throughout the study. These findings suggest that C. deserticola and O. fragrans extracts combination may serve as a safe and effective nutraceutical intervention that improves skin barrier function and several aging-related skin parameters over a 28-day period. Future longer-term trials with extended follow-up or withdrawal phase are needed to confirm durability and long-term clinical relevance.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1983455/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140556/",
+      "category": "recommended",
+      "tags": [
+        "herbs phytochemicals supplements",
+        "human clinical population",
+        "safety and interaction"
+      ],
+      "noteTitle": "肉蓯蓉加桂花萃取物與皮膚指標：28 天試驗品質評讀",
+      "content": "---\ndoi: \"10.3389/fmed.2026.1983455\"\njournal: \"Frontiers in Medicine\"\nyear: 2026\nauthors: \"Zhang Y; Dai D; Li Y; Huang Q; Wang Z; Shi B; Lu B\"\nstudy_type: \"randomized placebo-controlled double-blind trial\"\nreview_depth: \"quick\"\nmode: \"focused-quick\"\n---\n\n# 肉蓯蓉加桂花萃取物與皮膚指標：28 天試驗品質評讀\n\n> [!info] 品質快照\n> **設計**：單中心、雙盲、安慰劑對照隨機試驗。**樣本**：49 人隨機，48 人完成；皆為 26–45 歲中國健康女性且有敏感、發紅等入選條件。**主要終點**：第 28 天相對基線的經皮水分流失（TEWL）變化。**偏差風險**：報告電腦亂數、獨立保管分配及相同包裝，但未公開前瞻登錄；一人退出後的分析集及多重比較校正不夠清楚。**判斷**：短期客觀皮膚指標有組間差異；不足以證實長期「抗老」、一般人群效益或安全性。\n\n## Summary\n\n✅ 已核對 DOI／首頁題名與 11 頁可讀 PDF 主文。試驗比較每天兩包含肉蓯蓉及桂花萃取物的配方與外觀相同的安慰劑，持續 28 天。主要終點 TEWL 的臉頰及前臂組間變化均偏向介入組（Results，PDF 第 5 頁），但主要終點預先指定的部位及多重比較策略未能由公開註冊核對。\n\n## 全文結構與逐段閱讀\n\n- **摘要與背景，PDF 第 1–2 頁**：提出植物成分可能影響皮膚屏障的假說；細胞及其他產品研究不等於此配方在人體的證據。\n- **產品，PDF 第 3 頁、表 1**：每包 1.5 g，含肉蓯蓉萃取物 50 mg、桂花萃取物 300 mg，另有賦形劑；每天兩包，安慰劑用額外 γ-環糊精替換活性萃取物。這是試驗配方，不能直接套用市售不同產品。\n- **受試者與流程，PDF 第 3–4 頁、圖 1／表 2**：49 人分組，介入組 25、人安慰劑組 24；一人退出後各 24 人完成。年齡 26–45 歲，臉部及前臂發紅，乳酸刺痛試驗陽性；排除孕／哺乳及慢性皮膚病等。\n- **分組與遮蔽，PDF 第 3–4 頁**：獨立統計者產生電腦隨機序列，順序編碼容器，受試者、研究者及評估者稱維持盲態；未提供盲態成功量測。\n- **終點與統計，PDF 第 4–5 頁**：主要終點為基線至第 4 週 TEWL 變化；其他包括 pH、光澤、厚度、亮度、紅度。組內用成對檢定，組間用基線調整 ANCOVA；P<0.05，未見多終點校正。\n- **主要結果，PDF 第 5 頁、圖 3**：介入組臉頰及前臂 TEWL 較基線下降 8.53% 及 5.37%。與安慰劑的組間差之 95% CI 分別為 -1.919 至 -0.326、-0.872 至 -0.228；P=0.007、0.001。單位應回圖及原數據核實，不能把組內百分比當作組間效果。\n- **其他結果，PDF 第 5–6 頁、圖 4–6**：光澤、表皮／真皮厚度、亮度及紅度在多個部位有組間差異；這些屬多個次要或探索性指標，臨床重要性與多重比較需保留。臉部 pH 升高的益害，作者自己也說不確定。\n- **討論與限制，PDF 第 7–10 頁**：作者承認無公開前瞻登錄、28 天短、沒有停用後追蹤、單中心及樣本小；也說皮膚指標改善尚不能證實抗老效益。沒有直接測試分子或結構性老化指標。\n- **資助與利益，PDF 第 10 頁**：列浙江省研發計畫資助；兩名作者任職 Shiseido China。商業關聯須揭露，但不單憑關聯推定數據無效。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：這款特定雙植物配方在 48 名完成試驗的女性中，28 天後某些皮膚儀器數值比安慰劑好；尚不能說能長期抗老。\n> - **可信處**：隨機、安慰劑、雙盲、客觀儀器及組間比較都有報告。\n> - **保留處**：沒公開預先登錄、樣本小、時間短，且許多部位與終點同時檢驗；長期效果、不同人群和產品未驗證。\n\n## Clinical Application\n\n- 不把此配方當作皮膚疾病治療或「抗老已證實」宣稱。若討論使用，只能說短期皮膚屏障相關替代指標有初步訊號（Results，圖 3–6）。\n- 試驗排除孕期／哺乳者；研究結果不可延伸到這些族群、男性、老年人或有皮膚病者。\n- 「無不良事件」只涵蓋 48 名完成者的 28 天觀察，不能證明罕見或長期安全。\n\n## Paper Details\n\n### Methods\n\n- **PICO**：有敏感及發紅入選條件的健康女性；特定肉蓯蓉＋桂花萃取物配方；外觀匹配安慰劑；第 28 天 TEWL 變化及多項皮膚指標。\n- **樣本規劃**：G*Power 設 α=0.05、80% power、Cohen d=0.85，估每組 23 人，預留流失目標每組 25 人（PDF 第 3 頁）。較大假定效應使小樣本設計對真實較小效果不穩。\n- **分析**：組內成對 t／Wilcoxon；組間基線調整 ANCOVA。沒有公開註冊可獨立核實所有預指定分析；未報告完整 ITT 敏感性分析。\n\n### Critical Appraisal\n\n| 面向 | 判斷 | 理由 |\n|---|---|---|\n| 隨機與分配隱蔽 | 部分支持 | 電腦序列與順序編碼容器有描述；實際執行仍依報告（PDF 第 3 頁）。 |\n| 遮蔽 | 有設計，成功程度不明 | 相同包裝並宣稱受試者、研究者、評估者盲態；沒有盲態測量。 |\n| 結果選擇 | 有疑慮 | 主終點稱在內部方案預定，但無公開前瞻登錄；多項次終點未見校正。 |\n| 缺失資料 | 有疑慮 | 49 隨機、48 完成；退出者的完整分析處置不清楚。 |\n| 精確度與外推 | 有限 | 每組約 24 完成人、28 天、單中心、特定女性。 |\n\n- **GRADE**：本篇不以單一小型試驗替整個療法給整體 GRADE；TEWL 是替代指標，不等於生活品質或長期皮膚疾病結果。\n- **MCID／臨床意義**：未見預先定義的 TEWL 最小臨床重要差異；不能只憑 P 值判定實際改善程度。\n- **Spin**：結論把皮膚指標連到抗老候選用途；作者亦承認需更長追蹤及直接老化生物標記（Discussion）。\n\n## Key Findings\n\n1. 主要 TEWL 相關組間變化在臉頰及前臂偏向介入組（PDF 第 5 頁、圖 3）；組內百分比與組間 CI 應分開讀。\n2. 多個次要皮膚指標亦有統計差異，但多重檢驗與臨床重要性未充分解決（PDF 第 5–6 頁、圖 4–6）。\n3. 28 天內未報告不良事件，不能外推長期安全（PDF 第 3、10 頁）。\n4. 未公開前瞻登錄、單中心小樣本、短期無追蹤是主要決策限制（PDF 第 9–10 頁）。\n\n## Sources\n\n- [期刊完整主文](https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1983455/full)，DOI `10.3389/fmed.2026.1983455`；本輪 Worker 已核對原 PDF 11 頁、首頁題名／DOI 與來源 SHA。",
+      "cards": [],
+      "completedAt": "2026-12-08T05:44:00.808Z"
     }
   ]
 }
