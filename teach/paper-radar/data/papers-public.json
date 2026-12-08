@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T06:35:46.601Z",
+  "generatedAt": "2026-12-08T06:39:11.107Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -125019,6 +125019,68 @@
       "content": "---\ndoi: \"10.7759/cureus.119097\"\njournal: \"Cureus\"\nyear: 2026\nauthors: \"Ekta Arora; Shreya Jain; Bharti Bhandari; Rupali Kalsi; Prerna Agarwal\"\nstudy_type: \"prospective before-after observational study\"\nreview_depth: \"quick\"\nmode: \"focused-quick\"\n---\n\n# 齋月禁食後的體重、水分與肌量：小型前後研究品質評讀\n\n> [!info] 品質快照\n> **設計**：印度單中心、便利取樣、無未禁食對照組的前後觀察研究。**樣本**：40 人納入，36 人完成前後量測，平均年齡 26.6 歲。**結果**：體重、BIA 推估骨骼肌量與細胞內／外水分較低，脂肪量未見顯著差異。**偏差風險**：量測時點、飲水與進食、活動及睡眠未充分控制；BIA 肌量會受水分變化影響，不能直接證明真實肌肉蛋白流失。**判斷**：支持這批受試者前後 BIA 數值改變，不足以把變化全歸因於齋月禁食或推論代謝適應。\n\n## Summary\n\n✅ 已核對 DOI／首頁引用與完整 7 頁 PDF 主文。36 名完成者在齋月前後體重平均由 65.79 降至 63.60 kg；BIA 推估骨骼肌量由 26.77 降至 25.18 kg，ICW 由 22.1 降至 21.8、ECW 由 13.3 降至 13.1（PDF 第 3–4 頁，表 1–2）。但所有體組成都來自同一 BIA 裝置，且水分也同時變動，不能以此獨立證實肌肉組織真正流失。\n\n## 全文結構與逐頁閱讀\n\n- **摘要與背景，第 1–2 頁**：提出齋月期間飲食、飲水、睡眠與活動變化可能影響體重及 BIA 水分讀數；既有研究結果不一致。\n- **對象與流程，第 2–3 頁**：18–45 歲、每日禁食約 13–14 小時且至少 24 天的健康成人；由附近大學及醫院病人親屬便利招募。排除孕婦等。40 人納入，4 人未回訪；量測日期為禁食前 2 天與禁食結束後 1 週內。\n- **量測，第 2–3 頁**：InBody 570 多頻 BIA 估體脂、骨骼肌量、水分及 RMR；量測前要求短時禁食、避飲料與劇烈運動。未測血／尿滲透壓或直接用熱量測定量 RMR。\n- **統計，第 3 頁**：大多數指標配對 t 檢定，內臟脂肪用 Wilcoxon；多個指標同時檢定，未見多重比較校正。\n- **體重與 BMI，第 3 頁、表 1**：體重平均差 -2.18 kg，P<0.001；表列 BMI 23.38→23.01，平均差 -0.37。但以表列身高 167.6 cm 和前後體重重新計算，後測 BMI 約 22.64，與表列 23.01 不相稱。群體平均 BMI 不能僅由平均身高與體重精確重算，原始個別資料未提供，故只列為待釐清的數據一致性疑點，不自行改寫原表。\n- **體組成，第 4 頁、表 2**：BIA 推估骨骼肌量差 -1.59 kg，ICW -0.28、ECW -0.18；體脂量差 -0.36 kg（P=0.20），「未顯著」不等於已證實體脂完全不變。ECW/TBW 比值未顯著改變。\n- **討論與限制，第 5–6 頁**：作者推測水分、瘦體組織與代謝調節，並承認樣本小、未測飲食和活動。BIA 所推 RMR 的下降不能獨立證明真正的適應性產熱降低；缺少禁食時段及量測當天水合狀態的直接核對。\n- **結論，第 6 頁**：作者把觀察到的 BIA 變化歸於齋月禁食，對臨床建議的推論強於此無對照設計可支持的程度。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：這批年輕成人齋月後變輕，BIA 也顯示水分和「肌肉量」較低；但水分會影響 BIA 推算肌肉，不能說確定減掉了 1.59 kg 肌肉。\n> - **最可信的觀察**：同一批完成者的體重前後差，仍可能受未量測生活變化影響。\n> - **最需保留的解讀**：沒有未禁食對照組、飲食或活動紀錄；無法分離禁食、熱量、飲水、睡眠與其他因素。\n\n## Clinical Application\n\n- 不把本文結果當成所有齋月禁食者的固定體重或肌肉變化；可提醒測體組成時同步記錄量測時點與水合條件。\n- 若要判定真正肌肉流失，宜用不單依 BIA 水分推估的方式與肌力／功能追蹤；本文沒有做此驗證。\n- 孕婦已排除，不以本文作其禁食建議。健康年輕、單一地區的結果也不能直接套到慢性病或高齡者。\n\n## Paper Details\n\n### Methods\n\n- **PICO／設計**：同一批成人齋月前後比較，沒有平行對照或隨機分配。完成分析 n=36，沒有對 4 名失訪者做敏感性分析。\n- **樣本規劃**：假定配對效應 dz=0.5、α=0.05、power=80%，估需約 32 人，加預期流失納入 40 人（第 2 頁）。\n- **測量與分析**：InBody 570 BIA 估體組成、水分及 RMR；配對檢定。未測飲食攝取、活動量、血／尿水合指標、肌肉功能或直接熱量消耗。\n\n### Critical Appraisal\n\n| 面向 | 判斷 | 依據 |\n|---|---|---|\n| 對照與歸因 | 高風險 | 沒有未禁食對照，禁食期間多種行為同時改變。 |\n| 失訪 | 需保留 | 4/40 人未回訪，完成者分析（第 3 頁）。 |\n| 測量有效性 | 高風險 | 同一 BIA 估肌肉、水分及 RMR；水合變化可能同時改變讀數。 |\n| 統計 | 需保留 | 多指標配對檢定，未見多重比較校正；不報臨床重要差異。 |\n| 數據一致性 | 需作者釐清 | 表 1 平均 BMI 變化與平均體重變化不相稱，缺個別資料核算。 |\n\n- **RoB／GRADE**：前後觀察無對照且有測量混雜，不能用單篇研究給齋月禁食的因果效果一個虛構的整體 GRADE。\n- **統計解讀**：「體脂未顯著」不證明保存脂肪；「BIA 肌肉下降」不等於直接量到肌肉蛋白流失。\n- **安全性**：本文未研究病人風險，不能從健康志願者推臨床安全。\n\n## Key Findings\n\n1. 36 名完成者的體重及 BIA 估水分前後下降（表 1–2）。\n2. BIA 肌肉與 RMR 下降的生理機轉未由直接量測確認（方法、表 2）。\n3. 無對照與未測飲食／活動，使因果歸因受限（限制段）。\n4. 表列 BMI 與平均身高體重的初步重算不相稱，須保留原表並待個別資料核查（表 1）。\n\n## Sources\n\n- [PMC 可讀主文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13834825/)，DOI `10.7759/cureus.119097`；本輪已核對 7 頁 PDF 原文與來源 SHA。",
       "cards": [],
       "completedAt": "2026-12-08T06:34:29.108Z"
+    },
+    {
+      "id": "doi:10.7759/cureus.119097:digest",
+      "paperId": "doi:10.7759/cureus.119097",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Beyond Weight Loss: Body Composition and Hydration Changes During Ramadan Fasting Among Apparently Healthy Young Adults.",
+      "authors": "Arora E, Jain S, Bhandari B, Kalsi R, Agarwal P",
+      "journal": "期刊待核實",
+      "year": "2026",
+      "doi": "10.7759/cureus.119097",
+      "abstract": "Ramadan fasting involves prolonged daily abstinence from food and water with changes in meal timing, physical activity, and hydration. This study evaluated changes in body composition and hydration status during Ramadan fasting in apparently healthy young adults from Western Uttar Pradesh, a state in India. This prospective observational study commenced after Institutional Ethics Committee approval. Apparently healthy adults, aged 18-45 years, observing Ramadan fasting were recruited. Body weight (BW), body mass index (BMI), waist-hip ratio (WHR), skeletal muscle mass (SMM), body fat, visceral fat, and fluid compartments, including intracellular water (ICW) and extracellular water (ECW), as well as the ECW/total body water (TBW) ratio and resting metabolic rate (RMR) were assessed using bioelectrical impedance analysis before and within one week of completion of Ramadan fasting. Pre- and post-Ramadan values were compared using paired statistical tests. The mean age of the participants was 26.6±8.5 years, with 26 (72.2%) males, and the mean fasting duration was 27.8±1.1 days. The BW, BMI, SMM, and RMR decreased significantly (p<0.001), whereas body fat mass, percentage body fat, visceral fat, and WHR showed no significant changes. There was a significant fall in ICW and ECW without any change in ECW/TBW. Ramadan fasting was associated with modest but significant reductions in body weight and BMI, accompanied by loss of SMM and body water rather than reduction in fat mass. The decline in RMR suggests metabolic adaptation during fasting. These findings highlight the importance of adequate hydration, nutrition, and physical activity during Ramadan to help preserve lean mass and support healthy fasting practices.",
+      "legalFullTextUrl": "https://www.cureus.com/articles/542194-beyond-weight-loss-body-composition-and-hydration-changes-during-ramadan-fasting-among-apparently-healthy-young-adults.pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43141294/",
+      "category": "recommended",
+      "tags": [
+        "clinical nutrition technology",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism"
+      ],
+      "noteTitle": "齋月前後體組成：水分與肌量讀值要一起看",
+      "content": "---\ntags: [research/digest, body-composition, hydration]\ncitekey: \"\"\ndoi: \"10.7759/cureus.119097\"\naliases: [\"Body Composition and Hydration Changes During Ramadan Fasting\"]\nmode: \"worker-batch\"\n---\n\n# 齋月前後體組成：水分與肌量讀值要一起看\n\n> [!summary] 30 秒掌握\n> 36 名完成量測的年輕成人，在齋月前後出現體重和 BIA 推估水分、骨骼肌量下降；研究無未禁食對照組。\n> - 平均體重 65.79→63.60 kg；表列差 -2.18 kg（PDF 第 3 頁，表 1）。\n> - BIA 推估骨骼肌量 26.77→25.18 kg，細胞內／外水分也下降（第 4 頁，表 2）。\n> - BIA 肌量依水分假設推算，水分變動時不能直接說真實肌肉組織流失 1.59 kg。\n> - 未測飲食、活動、直接水合指標，亦無未禁食對照；只能說有前後觀察差異。\n> 品質 → 見同 DOI 品質評讀，另列 BMI 表值待查。\n\n## 5 分鐘層\n\n**要點**：體重、肌量和體水分在此研究中不是三套完全獨立的證據；後兩者由同一台 BIA 裝置推估，需共同解讀。\n\n## 全文地圖\n\n1. **第 1–2 頁**：問題與既有研究差異。\n2. **第 2–3 頁**：便利招募、齋月前後測量、InBody 570 與配對統計。\n3. **第 3–4 頁**：表 1 體重／BMI，表 2 BIA 體組成與水分。\n4. **第 5–6 頁**：生理機轉推測、未測飲食及活動等限制與結論。\n\n## 各主題重點\n\n**要點**：先看研究做了什麼，再看作者如何解釋。\n\n### 研究怎麼做\n\n- 印度單中心招募 40 名 18–45 歲健康齋月禁食者，4 人未回訪；分析 36 名完成者，26 人為男性，平均年齡 26.6 歲（第 2–3 頁）。\n- 前測在齋月開始前兩天，後測在齋月結束後一週內；以 InBody 570 BIA 推估體脂、肌量、水分和 RMR，沒有未禁食對照組（第 2–3 頁）。\n\n### 觀察到什麼\n\n- 體重平均差 -2.18 kg，表列 P<0.001；BMI 也被報告下降，但表中平均 BMI 變化與平均體重、身高初步重算不相稱，缺個別資料不能釐清（表 1）。\n- BIA 骨骼肌量差 -1.59 kg、ICW -0.28、ECW -0.18；體脂量差 -0.36 kg，P=0.20。「沒有顯著差異」不等於證明脂肪完全未減（表 2）。\n- BIA 裝置推估的 RMR 數值也下降；本文沒有用間接熱量測定直接測真實休息能量消耗（方法、表 2）。\n\n## 機轉白話講解\n\n**要點**：BIA 用電流通過身體的阻抗估計體水分，再由模型推算瘦體組織和肌肉；水合狀態改變時，讀值可能跟著改變。作者提出糖原、水分、蛋白攝取及活動變化等可能原因，但沒有測飲食與活動，也沒有直接量肌肉蛋白或水合生物標記（方法、討論）。\n\n## 臨床意義 / 怎麼用\n\n- 觀察齋月前後體組成時，同步記錄量測時間、飲水、進食和活動；不能只用 BIA「肌肉量」數字判斷真實流失。\n- 本文的健康年輕志願者不是慢性病、高齡或孕婦研究；不能拿來制定這些族群的禁食建議。\n- 若要確認肌肉組織或能量消耗變化，需要更獨立的量測及功能追蹤，並有對照或更嚴謹時間設計。\n\n## 重要圖表重述\n\n**要點**：表 1 列體重與 BMI；表 2 列 BIA 估體組成及水分。上文只整理主方向與數值，不重製表格；表 1 的 BMI 疑點保留原表待查。\n\n## 與既有認知的對照\n\n**要點**：短期體重下降不自動等於脂肪下降；本篇尤其顯示水分估值同時改變，但無法分離水分與真實肌肉組織的比例（第 4–6 頁）。\n\n## 概念 / 名詞整理\n\n- **BIA**：生物電阻抗，藉由身體導電特性估計水分與體組成；對水合條件敏感。\n- **ICW／ECW**：細胞內／外水分的模型估值。\n- **RMR**：休息代謝率；本文由 BIA 裝置推估，並非直接熱量測定。\n- **前後研究**：比較同一人不同時間；無對照時不易把變化只歸因一個因素。\n\n## 自我測驗\n\n> [!question]- Q1：為何 BIA 骨骼肌量下降不等於真實肌肉流失？\n> BIA 推估依賴水分假設，而本研究的水分估值也同步下降；需獨立測量或功能追蹤（方法、表 2）。\n\n> [!question]- Q2：體脂 P=0.20 表示什麼？\n> 在這個小樣本未偵測到統計差異；不能證明體脂完全不變（表 2）。\n\n> [!question]- Q3：研究能證明齋月禁食造成全部變化嗎？\n> 不能。缺未禁食對照，飲食、活動、睡眠與飲水未充分測量（方法、限制）。\n\n> [!question]- Q4：本文的 RMR 下降能證明適應性產熱嗎？\n> 不能；RMR 是 BIA 推算，沒有獨立直接熱量測定（方法、表 2）。\n\n## Sources\n\n- [PMC 可讀主文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13834825/)，DOI `10.7759/cureus.119097`；本輪已核對 7 頁原 PDF 與來源 SHA。",
+      "cards": [
+        {
+          "title": "BIA肌量與水分",
+          "question": "BIA估骨骼肌量下降可直接當作真實肌肉流失嗎？",
+          "answer": "不可；水分估值同時下降，而BIA肌量依水分假設推算，需獨立量測或功能追蹤（方法、表2）。",
+          "tags": [
+            "BIA",
+            "肌肉"
+          ]
+        },
+        {
+          "title": "未顯著不是零變化",
+          "question": "體脂量P=0.20可否說脂肪完全不變？",
+          "answer": "不可；小樣本未偵測到統計差異，不等於證明沒有變化（表2）。",
+          "tags": [
+            "統計",
+            "體脂"
+          ]
+        },
+        {
+          "title": "前後觀察的界線",
+          "question": "研究能證明齋月禁食造成全部變化嗎？",
+          "answer": "不能；沒有未禁食對照，也未測飲食與活動等共同改變因素（方法、限制）。",
+          "tags": [
+            "研究方法",
+            "禁食"
+          ]
+        },
+        {
+          "title": "RMR量測",
+          "question": "本文RMR下降是否證明真實適應性產熱？",
+          "answer": "不能；RMR由BIA裝置推估，沒有獨立直接熱量測定（方法、表2）。",
+          "tags": [
+            "代謝",
+            "測量"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-08T06:38:00.798Z"
     }
   ]
 }
