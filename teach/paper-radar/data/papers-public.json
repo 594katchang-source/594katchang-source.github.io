@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T01:42:01.175Z",
+  "generatedAt": "2026-12-09T01:45:56.200Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -125133,6 +125133,69 @@
       "content": "---\ndoi: \"10.3389/fnut.2026.1953638\"\njournal: \"Frontiers in Nutrition\"\nyear: 2026\nauthors: \"Alexander Bertuccioli; Annalisa Belli; Davide Sisti; Fabrizio Ficuccilli; Laura Tessieri; Francesca Menasci; Maria Tomasello; Giuseppe Chindemi; Marco Bruno Luigi Rocchi; Barbara Pala; Giordano Bruno Zonzini; Rony Helou; Matteo Piciucchi; Francesco Di Pierro; Nicola Zerbinati; Amjad Khan; Chiara Maria Palazzi; Chiara Pasquale\"\nstudy_type: \"open-label randomized controlled trial\"\nreview_depth: \"quick\"\nmode: \"focused-quick\"\n---\n\n# 低 FODMAP 飲食加多種消化酵素：14 天 IBS 試驗品質評讀\n\n> [!info] 品質快照\n> **設計**：義大利兩中心、開放標籤隨機對照試驗；**n**：300 隨機，292 完成。**RoB 2**：高；分派順序可被收案人員看到、無安慰劑，主要症狀皆為受試者自評。**GRADE**：Very low（14 天自評症狀，程式計算）。**登錄**：文內稱 NCT07465562 於 2026-03-12 首次張貼，早於 03-16 開始；本輪尚未獨立讀回登錄原文比對終點。**判斷**：酵素組短期自評改善較大，但期待效應及飲食遵從差異無法排除。\n\n## Summary\n\n13 頁身份相符的合法 PDF 主文已讀。兩組均獲相同低 FODMAP 飲食指引；酵素組另於午、晚餐前各服兩片 Galactol®，共 14 天（第 3 頁）。14 天時腹脹 VAS 均值從 7.55 降到 4.50，飲食單獨組從 7.70 降到 5.66；time × group P=0.006。腹痛從 3.82 到 1.78，對照組從 3.98 到 2.70；P=0.036。排便急迫的組間變化 P=0.859，未顯著（第 7 頁表 2）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：14 天內，加吃多種酵素的 IBS 受試者自評腹脹、排氣、腹部不適與腹痛改善較多，但研究沒有安慰劑，也沒有盲法。\n> - **為什麼做**：低 FODMAP 飲食有助 IBS 症狀，作者想知道加入分解乳糖、寡糖及部分麩質胜肽的酵素是否另有幫助（第 2–3 頁）。\n> - **兩組怎麼做**：成人 Rome IV IBS、18–75 歲；兩組皆收到食物避免／替代清單，酵素組另每日四片，午晚餐前各兩片，持續 14 天；沒有個別化飲食處方（第 3–4 頁）。\n> - **實際數字**：腹脹酵素組 7.55→4.50，對照 7.70→5.66；排氣 6.08→3.36 對 5.70→4.10；腹部不適 7.31→3.99 對 7.58→5.41；腹痛 3.82→1.78 對 3.98→2.70，均為 0–10 VAS。急迫感組間變化未達顯著（第 7 頁表 2）。\n> - **所以呢**：可視為短期進一步研究線索；尚不能認定酵素可取代低 FODMAP 飲食或幫助長期重新引入食物。\n\n## Clinical Application\n\n- 這只檢驗在低 FODMAP 指引上加用特定三酵素配方的短期效果；沒有酵素單用組，不能推論所有酵素產品或單一成分（第 3、10–11 頁）。\n- 本文未量食物攝取遵從、呼氣氫／甲烷或腸道發酵，不能證實症狀差異由抑制發酵造成（第 11 頁）。\n- 低 FODMAP 仍需按個別耐受逐步重新引入；本文沒有測試重新引入階段或長期營養充足性（第 3、11 頁）。\n\n## Paper Details\n\n### 全文結構與逐頁核對\n\n- **第 1–3 頁**：首頁題名、DOI、期刊、出版日；摘要與 IBS、低 FODMAP、酵素作用假說。\n- **第 3–4 頁**：兩組流程、劑量、隨機與開放標籤設計；原定 300 人、每組 150，收案人可見 Excel 分派順序；登錄與統計方法。\n- **第 4–6 頁**：8 人退出，完成 148／144；IBS 亞型及基線量表；重複測量 GLM 與交互項。\n- **第 7–8 頁**：表 2 逐症狀基線與第 14 天均值，急迫感不顯著；討論短期症狀改善。\n- **第 9–11 頁**：作者討論可能機轉，承認未設酵素單用／安慰劑組、沒有客觀發酵指標、未量化飲食遵從及追蹤短。\n- **第 12–13 頁**：結論、資料／倫理／利益衝突與參考文獻。兩位作者與製造商有專業關係。\n\n### Methods\n\n- **設計**：義大利兩中心、開放標籤隨機試驗；成人 Rome IV IBS，排除近期抗生素、器質性腸病、腸胃手術、孕哺與慢性藥／酒精使用（第 3 頁）。\n- **介入**：低 FODMAP 指引相同；加用組每片 Tolerase G® 100 mg、α-galactosidase 600 GalU、β-galactosidase 4,500 ALU，每日四片，14 天。這是研究配方的實際標示量，非一般人建議劑量（第 3 頁）。\n- **分析**：完成者重複測量 GLM；計畫樣本數用腹瀉次數差估計，最終同時檢驗多項症狀及亞組（第 4–6 頁）。\n\n### Critical Appraisal\n\n| RoB 2 面向 | 判斷 | 依據 |\n|---|---|---|\n| 隨機分派 | 🔴 | Excel 區塊隨機，但收案與分派人員能看到序列，allocation concealment 不足（第 4 頁）。 |\n| 偏離預定介入 | 🔴 | 無安慰劑或盲法；飲食遵從沒有量化，兩組期望與行為可能不同（第 3、11 頁）。 |\n| 缺失結果 | 🟡 | 8/300 退出，6 對照、2 加用；主要用完成者分析，未見 ITT 敏感度分析（第 4 頁）。 |\n| 結局量測 | 🔴 | 主要是自評 VAS，知道所屬組別可改變報告；沒有客觀發酵指標（第 3、11 頁）。 |\n| 選擇性報告 | 🟡 | 文內登錄號有報，但本輪未獨立核對登錄的主要終點；多項症狀檢定未見多重校正（第 4–7 頁）。 |\n\n- **整體 RoB**：高。改善方向一致，但無盲法下的主觀症狀結果容易受期望效應影響。\n- **GRADE**：High 起始；risk of bias very serious 降兩級、imprecision serious 降一級，程式算 **Very low**。這是對本試驗短期自評症狀的確定性，不否定低 FODMAP 飲食其他研究。\n- **臨床重要性／統計**：文中沒有為每個 VAS 結局建立可直接套用的 MCID，不能把 P<0.05 或百分比改善直接等同病人可感知的重要差異。急迫感 P=0.859 應明列為未顯著（第 7 頁）。\n- **論證檢查**：限定於本研究 14 天自評症狀的結論，linter 未標出邏輯跳躍；延伸至長期飲食重新引入或發酵機轉仍未經本試驗證實。\n- **利益衝突**：作者聲明無研究經費；Francesco Di Pierro 是 Pharmextracta 科學研究主管，Alexander Bertuccioli 為其科學顧問（第 12 頁）。\n\n## Key Findings\n\n1. 四項自評症狀的時間×組別交互作用 P=0.006–0.036，效果大小 η²p 約 0.017–0.029；急迫感未顯著（第 5–7 頁）。\n2. 完成者 292/300；第 14 天自評改善不能證明長期持續或單一酵素成分效果（第 4、10–11 頁）。\n3. 無安慰劑、分派可見、主觀量測及製造商關係，是解讀商品效果時最重要的限制（第 4、11–12 頁）。\n\n## Sources\n\n- https://doi.org/10.3389/fnut.2026.1953638；Frontiers in Nutrition 首頁題名／DOI／卷號與主文 13 頁相符。PDF SHA-256 `3ca3d03324ba2621274244a405aab4016d1aa1a773d6254622c7df76c331ee8c`；抽文字 SHA-256 `3ca93f2599637b81e40660f4c1950c43d8d13673d0c17f0177f8b7cf445c69a2`。",
       "cards": [],
       "completedAt": "2026-12-09T01:41:01.247Z"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1953638:digest",
+      "paperId": "doi:10.3389/fnut.2026.1953638",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Adjunctive Galactol®, a multi-enzyme dietary supplement, in adults with irritable bowel syndrome following a low-FODMAP diet: a multicenter randomized controlled study.",
+      "authors": "Bertuccioli A, Belli A, Sisti D, Ficuccilli F, Tessieri L, Menasci F, Tomasello M, Chindemi G, Rocchi M, Pala B, Zonzini G, Helou R, Piciucchi M, Di Pierro F, Zerbinati N, Khan A, Palazzi C, Pasquale C",
+      "journal": "Frontiers in Nutrition",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.1953638",
+      "abstract": "Irritable bowel syndrome (IBS) is a disorder of gut-brain interaction in which food-related triggers, visceral hypersensitivity, intestinal fermentation, and altered luminal responses may contribute to symptoms. Although the low-FODMAP diet is an established strategy, its restrictive nature and persistent fermentation-related symptoms in some patients justify adjunctive approaches. Digestive enzymes may reduce poorly digested substrates reaching the colon, thereby limiting fermentation, gas production, osmotic load, and luminal distension. To evaluate whether α- and β-galactosidases plus an Aspergillus niger-derived prolyl endopeptidase provide additional benefit when added to a low-FODMAP diet in adults with Rome IV IBS. In this prospective, multicenter, randomized controlled study, 300 adults with Rome IV IBS were allocated to a low-FODMAP diet alone or the same diet plus enzyme supplementation for 14 days. Gastrointestinal symptoms were assessed at baseline and day 14 using 0-10 visual analog scales for bloating, flatulence, abdominal discomfort, abdominal pain, and defecation urgency. Stool consistency, evacuation frequency, and diarrhea frequency were also evaluated. Repeated-measures GLM assessed time effects and time × group interactions. Of 300 participants, 292 completed the study. Groups were comparable at baseline for sex, age, body weight, IBS subtype, and reported food intolerances. Both groups improved significantly over time, but symptom reductions were greater with enzyme supplementation. Improvements for bloating, flatulence, abdominal discomfort, and abdominal pain were -40.38% versus -26.51%, -44.67% versus -28.10%, -45.47% versus -28.60%, and -53.53% versus -32.11%, respectively. Greater improvements were also observed for evacuation and diarrhea frequency. Time × group interactions were significant for bloating, flatulence, abdominal discomfort, abdominal pain, evacuation frequency, Bristol Stool Scale score, and diarrhea frequency. Defecation urgency improved in both groups without a significant time × group interaction. Effects were not significantly influenced by age, sex, lactose intolerance, or gluten intolerance. Patient-reported gastrointestinal wellbeing improved more in the supplemented group. Adding α- and β-galactosidases plus an Aspergillus niger-derived prolyl endopeptidase to a low-FODMAP diet provided additional clinical benefit in adults with Rome IV IBS, particularly for bloating, flatulence, abdominal discomfort, and abdominal pain. These findings support digestive enzyme therapy as a complementary, substrate-oriented strategy in IBS dietary management. The ClinicalTrials.gov registration identifier is NCT07465562. The publicly accessible URL is: https://clinicaltrials.gov/study/NCT07465562.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1953638/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43151063/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "design:randomized controlled",
+        "herbs phytochemicals supplements",
+        "human clinical population",
+        "safety and interaction"
+      ],
+      "noteTitle": "IBS 低 FODMAP 飲食加酵素：研究內容整理",
+      "content": "---\ntags: [research/digest, IBS, low-FODMAP]\ncitekey: \"\"\ndoi: \"10.3389/fnut.2026.1953638\"\naliases: [\"Adjunctive Galactol, a multi-enzyme dietary supplement, in adults with irritable bowel syndrome following a low-FODMAP diet\"]\nmode: \"worker-batch\"\n---\n\n# IBS 低 FODMAP 飲食加酵素：研究內容整理\n\n> [!summary] 30 秒掌握\n> 義大利 300 名成人 IBS 隨機分組，在相同低 FODMAP 指引下，加用三種酵素 14 天的完成者自評症狀改善較多。\n> - 292 人完成；酵素組 148、對照 144（第 4 頁）。\n> - 腹脹 VAS 7.55→4.50 對 7.70→5.66；腹痛 3.82→1.78 對 3.98→2.70（第 7 頁表 2）。\n> - 排便急迫雖兩組均改善，組間變化 P=0.859，未顯著（第 7 頁）。\n> - 開放標籤、無安慰劑；飲食遵從與客觀發酵未測，不宜當成機轉已證實。\n> 品質 → 見同 DOI 品質評讀，RoB 2 高風險。\n\n## 5 分鐘層\n\n**要點**：先確認兩組共同的低 FODMAP 飲食，再看酵素附加組的實際前後症狀、無安慰劑的限制及 14 天適用邊界。\n\n## 研究問題 / 背景\n\n**要點**：作者測試在低 FODMAP 飲食指引之外，分解乳糖、寡糖和部分麩質胜肽的酵素是否能進一步減少 IBS 症狀。\n\n- IBS 症狀可能受食物、內臟敏感度與腸道發酵等因素影響；低 FODMAP 飲食通常需要限制後再逐步重新引入，而非永久全面限制（第 2–3 頁）。\n- α-galactosidase 對寡糖、β-galactosidase 對乳糖，prolyl endopeptidase 對部分麩質胜肽的作用是生化理由；本文未直接量人體腸道發酵（第 3、11 頁）。\n\n## 方法\n\n**要點**：兩組都拿到低 FODMAP 食物指引，差別是有無加用特定酵素商品，每日兩餐前各兩片，連續 14 天。\n\n- 義大利兩中心，18–75 歲且符合 Rome IV 的 IBS 成人 300 人；區塊隨機各 150 人，8 人退出（第 3–4 頁）。\n- 每片含 Tolerase G® 100 mg、α-galactosidase 600 GalU、β-galactosidase 4,500 ALU；酵素組午晚餐前各兩片。這是試驗配方與研究劑量，不能直接推成通用建議（第 3 頁）。\n- 基線與第 14 天的腹脹、排氣、不適、腹痛、急迫感用 0–10 VAS；另評排便頻率、腹瀉與 Bristol Stool Scale。主要以 time × group 交互項比較兩組變化（第 3–4 頁）。\n\n## 主要發現\n\n**要點**：兩組多數症狀均改善，加用組四項自評症狀變化較大；急迫感沒有顯著組間差異。\n\n| 結局 | 加用組 T0→T14 | 飲食單獨組 T0→T14 | time × group |\n|---|---:|---:|---:|\n| 腹脹 VAS | 7.55→4.50 | 7.70→5.66 | P=0.006 |\n| 排氣 VAS | 6.08→3.36 | 5.70→4.10 | P=0.013 |\n| 腹部不適 VAS | 7.31→3.99 | 7.58→5.41 | P=0.013 |\n| 腹痛 VAS | 3.82→1.78 | 3.98→2.70 | P=0.036 |\n| 排便急迫 VAS | 1.30→0.49 | 1.74→0.95 | P=0.859 |\n\n以上均據第 7 頁表 2。自覺腸胃狀況改善者為加用組 124/148（83.78%）、對照 101/144（70.14%）；研究報告沒有不良事件，但 14 天不足以證實長期安全（第 6 頁）。乳糖或麩質不耐受自報狀態未顯著改變組間反應；不能據此選出特定受益亞群（第 5 頁）。\n\n## 臨床意義 / 怎麼用\n\n**要點**：這是特定配方在低 FODMAP 飲食上的短期附加研究，不是酵素取代飲食或長期再引入策略的實證。\n\n- 可用來說明值得進一步用雙盲安慰劑試驗檢驗；本文無盲法，自評症狀可能受預期影響（第 11 頁）。\n- 沒有酵素單用組，也沒有測個別酵素貢獻、長期飲食營養充足或 FODMAP 重新引入成功率（第 10–11 頁）。\n- 商品通知編號僅是義大利法規通知，作者明說不能視為臨床療效核准（第 3 頁）。\n\n## 重要圖表重述\n\n**要點**：流程圖示 300 人分配與 292 人完成；表 1 是基線族群，表 2 是症狀前後值，圖 2–3 展示分布，不能只看百分比改善。\n\n- 圖 1：對照退出 6 人、加用退出 2 人（第 5 頁）。\n- 表 2：四項症狀的組間變化有統計差異，急迫感沒有；上表保留各組實際數值（第 7 頁）。\n\n## 與既有認知的對照\n\n**要點**：本文以相同飲食指引上的加用組作比較；沒有驗證酵素可讓患者自由吃高 FODMAP 食物。\n\n- 既有同 DOI 品質評讀指出高偏差風險；本內容整理與其共用同份核驗全文。未取得其他本機 vault 筆記的可靠對照，故不宣稱知識庫已更新。\n\n## 概念 / 名詞整理\n\n**要點**：理解時間×組別交互項，才能區分「兩組都好轉」與「加用組多好轉」。\n\n- **FODMAP**：易發酵、吸收較差的短鏈碳水化合物與多元醇；低 FODMAP 飲食通常需逐步重新引入與個人化（第 2–3 頁）。\n- **time × group**：檢驗兩組從基線到 14 天的變化是否不同，而非只看各組自己前後是否變好（第 4 頁）。\n- **VAS**：0–10 自評症狀量尺；無盲法下可能受期待影響（第 3、11 頁）。\n\n## 自我測驗\n\n> [!question]- Q1：為何不能把這篇當成酵素單獨治療 IBS 的證據？\n> 兩組都遵循低 FODMAP 指引，沒有酵素單用組；只比較在相同飲食上加用的 14 天差異（第 3、10 頁）。\n\n> [!question]- Q2：腹脹比對照改善較多的實際數值是什麼？\n> 加用組 VAS 7.55→4.50，對照 7.70→5.66；time × group P=0.006（第 7 頁表 2）。\n\n> [!question]- Q3：排便急迫兩組均改善，為何不能稱酵素有額外效果？\n> 組間時間變化 P=0.859，沒有顯著差異（第 7 頁表 2）。\n\n> [!question]- Q4：這篇能證實酵素減少腸道發酵嗎？\n> 不能；沒有量化飲食、呼氣氫／甲烷或其他直接發酵指標，只有症狀自評（第 11 頁）。\n\n## Reference\n\n- Bertuccioli et al. 2026, *Frontiers in Nutrition* 13:1953638，https://doi.org/10.3389/fnut.2026.1953638。核驗 PDF 13 頁，SHA-256 `3ca3d03324ba2621274244a405aab4016d1aa1a773d6254622c7df76c331ee8c`。",
+      "cards": [
+        {
+          "title": "酵素試驗的比較",
+          "question": "為何不能把本試驗當成酵素單獨治療 IBS 的證據？",
+          "answer": "兩組都接受低 FODMAP 飲食指引，沒有酵素單用組；只測試該配方 14 天的附加效果（第 3、10 頁）。",
+          "tags": [
+            "IBS",
+            "低FODMAP"
+          ]
+        },
+        {
+          "title": "腹脹的組間變化",
+          "question": "腹脹 VAS 的兩組實際前後數值與組間檢定是什麼？",
+          "answer": "酵素組 7.55→4.50，飲食單獨組 7.70→5.66；time × group P=0.006（第 7 頁表 2）。",
+          "tags": [
+            "IBS",
+            "腹脹"
+          ]
+        },
+        {
+          "title": "急迫感的判讀",
+          "question": "兩組排便急迫感都下降，能說酵素有額外改善嗎？",
+          "answer": "不能。組間時間變化 P=0.859，未顯著（第 7 頁表 2）。",
+          "tags": [
+            "IBS",
+            "統計"
+          ]
+        },
+        {
+          "title": "機轉證據邊界",
+          "question": "研究能直接證實酵素減少腸道發酵嗎？",
+          "answer": "不能；未量化飲食遵從，也未測呼氣氫／甲烷等發酵指標，主要為自評症狀（第 11 頁）。",
+          "tags": [
+            "IBS",
+            "研究方法"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-09T01:45:00.431Z"
     }
   ]
 }
