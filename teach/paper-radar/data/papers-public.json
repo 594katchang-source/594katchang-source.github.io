@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T06:39:11.107Z",
+  "generatedAt": "2026-12-09T01:14:35.095Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -125081,6 +125081,32 @@
         }
       ],
       "completedAt": "2026-12-08T06:38:00.798Z"
+    },
+    {
+      "id": "doi:10.2147/dmso.s622358:review",
+      "paperId": "doi:10.2147/dmso.s622358",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Dietary and Lifestyle Insulinemic Potential, FTO Genetic Risk, and Incident General Obesity: A Prospective Cohort Study.",
+      "authors": "Mirmiran P, Daneshpour M, Mokhtari E, Farhadnejad H, Parastouei K, Raei M, Ghorbani M, Nejatian M, Azizi F",
+      "journal": "Nutrition open-access records (PubMed / PMC route)",
+      "year": "2026",
+      "doi": "10.2147/DMSO.S622358",
+      "abstract": "Obesity is a multifactorial condition caused by interactions between unhealthy diet, lifestyle and genetics. We investigated the possible interaction of the insulinemic potential of diet and lifestyle, determined by the dietary index for hyperinsulinemia (DIH) and insulin resistance (DIR), lifestyle index for hyperinsulinemia (LIH), and insulin resistance (LIR), with the genetic risk score in the incidence of obesity in Iranian adults. This prospective cohort study included 4207 Iranian adults from the Tehran Lipid and Glucose Study. Dietary intake was assessed using a validated food frequency questionnaire. Incident general obesity was defined as a body mass index of ≥30 kg/m2 during follow-up. Associations were estimated using Cox proportional hazards regression models, and hazard ratios (HRs) with 95% confidence intervals (CIs) were calculated after adjustment for potential confounders. During a median follow-up of 10 years, 748 incident cases of general obesity were identified. Compared with the reference group, participants with high DIH and low FTO-GRS had a higher risk of general obesity (HR 1.29; 95% CI 1.02-1.61). Participants with low DIR and high FTO-GRS had a lower risk (HR 0.73; 95% CI 0.59-0.90). High LIH was associated with a higher risk among participants with low FTO-GRS (HR 2.14; 95% CI 1.68-2.73) and high FTO-GRS (HR 2.33; 95% CI 1.85-2.94). Similarly, high LIR was associated with a higher risk among participants with low FTO-GRS (HR 2.19; 95% CI 1.71-2.80) and high FTO-GRS (HR 2.35; 95% CI 1.87-2.97). In both high and low FTO-GRS individuals, higher LIH and LIR scores were associated with an increased risk of general obesity. However, in individuals with higher FTO-GRS, the risk of developing general obesity was greater. Also, greater adherence to a diet with a higher DIH score was related to a higher risk of general obesity in individuals with a low FTO-GRS.",
+      "legalFullTextUrl": "https://www.dovepress.com/article/download/123023",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43144125/",
+      "category": "recommended",
+      "tags": [
+        "design:prospective cohort",
+        "human clinical population",
+        "obesity and metabolism",
+        "safety and interaction",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "飲食、生活型態胰島素指數與 FTO：肥胖世代研究品質評讀",
+      "content": "---\ndoi: \"10.2147/DMSO.S622358\"\njournal: \"Diabetes, Metabolic Syndrome and Obesity\"\nyear: 2026\nauthors: \"Parvin Mirmiran; Maryam S Daneshpour; Ebrahim Mokhtari; Hossein Farhadnejad; Karim Parastouei; Mehdi Raei; Mehdi Ghorbani; Mohammad Nejatian; Fereidoun Azizi\"\nstudy_type: \"prospective cohort\"\nreview_depth: \"quick\"\nmode: \"focused-quick\"\n---\n\n# 飲食、生活型態胰島素指數與 FTO：肥胖世代研究品質評讀\n\n> [!info] 品質快照\n> **設計**：德黑蘭前瞻性世代；**n**：4,207 名基線未達肥胖的成人，10 年追蹤中有 748 例新發肥胖。**偏差風險**：高，尤其 LIH／LIR 已納入基線 BMI，結局又以 BMI 定義。**GRADE**：Very low（單篇觀察性研究的肥胖關聯；程式計算）。**登錄**：全文未報告，非隨機試驗。**判斷**：飲食指數與後續肥胖有關聯，但不能據此證實 FTO 專屬飲食處方或胰島素機轉。\n\n## Summary\n\n已讀身份匹配的 16 頁合法 PDF 主文，DOI 與題名在首頁，方法、結果、討論與結論完整。DIH 與 DIR 最高對最低三分位的調整後 HR 分別為 **1.39（95% CI 1.15–1.69）**與 **1.26（1.04–1.53）**；LIH／LIR 分別為 **3.57（2.90–4.39）**與 **3.62（2.94–4.45）**（第 9 頁表 3）。但後兩指數含基線 BMI，不能把大 HR 解釋為純飲食或活動的效果。四項指數與 FTO 風險分數的交互作用 P 值為 0.778、0.500、0.719、0.723，均未顯著（第 10 頁表 4）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：較高的飲食及生活型態「促胰島素」指數，和日後新發肥胖較常同時出現；沒有證據顯示 FTO 基因分數會明顯改變這個關聯。\n> - **為什麼做**：作者想知道飲食／活動與 FTO 遺傳風險是否相互作用，並用德黑蘭成人世代檢驗（第 2 頁）。\n> - **怎麼比較**：4,207 名基線未肥胖成人，按飲食指數 DIH／DIR、含 BMI 與活動的 LIH／LIR 分組，約 10 年觀察是否首次 BMI 超過 30；也分高低 FTO 分數（第 3–7 頁）。\n> - **看到了什麼**：飲食指數最高組的 HR 約 1.26–1.39；生活指數最高組約 3.57–3.62。這是相對風險估計，不是每個人的絕對機率。FTO 交互作用皆未顯著；低 DIR／高 FTO 子組 HR 0.73 只是探索性結果（第 9–10 頁）。\n> - **所以呢**：可把飲食型態作為研究線索，不能把這篇當作基因分型後的個人化飲食處方。生活指數已有 BMI，與 BMI 結局結構相連；飲食與活動只在基線測一次（第 14 頁）。\n\n## Clinical Application\n\n- 適用於成人肥胖風險研究解讀，不能據此指定單一食物或 FTO 基因型飲食處方。\n- DIH／DIR 以當地食物、FFQ 與伊朗資料推導；食物分數不可直接轉成台灣菜單禁忌（第 4 頁）。\n- LIH／LIR 的高相關不能解釋為改變飲食與活動可使風險下降相同幅度；基線 BMI 是組成成分（第 4、14 頁）。\n- 研究排除基線肥胖者與孕哺者；不推論這些族群或其他國家人口（第 3 頁）。\n\n## Paper Details\n\n### 全文結構與逐頁核對\n\n- **第 1–2 頁，首頁與背景**：首頁可核 DOI、期刊、2026 年；背景提出飲食／生活指數與 FTO 交互作用假說。\n- **第 3–4 頁，樣本與暴露**：兩波 TLGS 飲食資料合併，排除基線肥胖與其他不適合者；最後 4,207 人有六個 SNP。FFQ、活動問卷及四種指數的組成寫明。\n- **第 5–7 頁，基線、基因與統計**：高低 FTO 組 2,387／1,820 人；Cox 模型調整年齡、性別、熱量、吸菸等，飲食指數另調活動；以 Wald 檢定交互作用。\n- **第 8–9 頁，基線及主結果**：748 例新發肥胖；表 3 報四指數與肥胖 HR，FTO 分數本身最高組 HR 0.83（0.66–1.05），未顯著。\n- **第 10–12 頁，聯合分組與 BMI 變化**：表 4 的四個交互作用皆未顯著；表 5 的 BMI 變化屬次要分析，不能代替主要交互作用結論。\n- **第 13–14 頁，討論、限制與結論**：作者承認低 DIR／高 FTO 反向結果可能是多重比較；也承認 BMI 納入生活指數造成數學耦合、基線單次暴露及選樣限制。\n- **第 15–16 頁，聲明與參考文獻**：作者聲明無特定資助與利益衝突；資料未公開，可向通訊作者合理請求。參考文獻不在 quick 模式逐篇核查。\n\n### Methods\n\n- **族群與結局**：TLGS 成人，基線非肥胖且有飲食、人體測量與六個 FTO SNP 資料；結局是追蹤首次 BMI >30 kg/m²。文中排除敘述有 BMI ≥30 與 >30 兩種寫法，邊界應向作者釐清（第 3、6 頁）。\n- **暴露與模型**：FFQ 估一年前飲食，MAQ 估活動；DIH／DIR 僅飲食，LIH／LIR 另含 BMI 與活動；Cox 模型與交互項，BMI 變化另用線性迴歸（第 4、6–7 頁）。\n- **追蹤／缺失**：5275 人基線、298 人失訪後 4977 人有追蹤，其中 770 人沒有完整六 SNP，最終 4207 人；未見針對基因資料缺失的加權敏感度分析（第 3 頁）。\n\n### Critical Appraisal\n\n| 觀察性研究面向 | 判斷 | 原文依據 |\n|---|---|---|\n| 混雜 | 🔴 | LIH／LIR 包含基線 BMI，而 BMI 已強烈預測 BMI 定義的結局；模型未把此成分拆開驗證（第 4、7、14 頁）。 |\n| 選樣 | 🟡 | 770 名有追蹤者缺完整 SNP 後未納入遺傳分析，可能造成選擇偏差（第 3 頁）。 |\n| 暴露分類 | 🟡 | 飲食及活動靠回憶問卷且只在基線測一次；長期變動未知（第 4、14 頁）。 |\n| 結局量測 | 🟢 | 工作人員量測身高體重，再計算 BMI（第 6 頁）。 |\n| 統計報告 | 🟡 | 多個分組／子組比較未校正；作者也承認反向 DIR 子組可能為偶然結果（第 10、13–14 頁）。 |\n\n- **整體偏差風險**：高，特別是 LIH／LIR 的基線 BMI 與 BMI 結局存在數學耦合；依因果評讀原則，「預測因子」不等於可介入的原因。\n- **GRADE**：主要肥胖結局由觀察性證據 Low 起始，risk of bias 降一級，程式結果 **Very low**。單一世代無法證實跨研究一致性；未以大 HR 升級，因已有重大偏差風險。計算輸入與結果見本輪 evidence。\n- **臨床重要差異**：本文報 HR，未提供可直接對照個人絕對風險或已確立的 BMI 變化 MCID；不能用 P 值當臨床效益。\n- **交互作用／spin**：正式交互項全不顯著，不能憑兩組 HR 大小稱高 FTO 者效果更大。作者結論有承認這點，但「promoting healthy, low-insulinemic patterns」若被理解為本研究證明介入可預防肥胖，會超出觀察資料；論證程式標記 association-to-causation 缺口。\n- **資助與 COI**：作者稱無特定資助、無利益衝突（第 15 頁）；未另做外部驗證。\n\n## Key Findings\n\n1. 飲食指數 DIH／DIR 與新發肥胖有較小的正相關，最高對最低三分位 HR 1.39／1.26（第 9 頁表 3）。\n2. LIH／LIR 的較大 HR 3.57／3.62 不能拆解為飲食效果，因含基線 BMI（第 4、9、14 頁）。\n3. FTO 分數主效應與四項交互作用均未達顯著；低 DIR／高 FTO 的 HR 0.73 應視為探索性（第 9–10、13 頁）。\n\n## Sources\n\n- DOI: https://doi.org/10.2147/DMSO.S622358；Dove Medical Press 16 頁原文，首頁題名／DOI／期刊相符。使用本輪已驗證合法 PDF 快取，全文 SHA-256 `bac38aac5c1c0465d0af6afc61bec8c13b721fdfc7cbed758003d8cee16c1c64`，抽文字 SHA-256 `6ab09de4a93c2d84329c9f80020fcde16bf52c4af9bc6d4395343c71a72c74e1`。",
+      "cards": [],
+      "completedAt": "2026-12-09T01:12:11.499Z"
     }
   ]
 }
