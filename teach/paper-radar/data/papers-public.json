@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T16:44:45.114Z",
+  "generatedAt": "2026-12-11T16:50:20.077Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -125787,6 +125787,32 @@
         }
       ],
       "completedAt": "2026-12-11T16:42:51.758Z"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1984011:review",
+      "paperId": "doi:10.3389/fnut.2026.1984011",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Relative validity of a food group-based dietary screener for cardiometabolic risk-related nutrients in Korean adults.",
+      "authors": "Kim J, Park H, Park J, Lee D, Seong K, Ha S, Seo K, Kim W",
+      "journal": "Frontiers in Nutrition",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.1984011",
+      "abstract": "Dietary guidelines express chronic disease risk as numerical intake thresholds, yet existing tools are poorly suited to checking individual adherence. Comprehensive food frequency questionnaires are burdensome, 24-h dietary recalls (24HRs) require repeated administration, and single-nutrient screeners miss multi-nutrient imbalance. To evaluate, against 24HRs, the relative validity of NutriView (NV), a 103-item food group-based screener that simultaneously assesses seven cardiometabolic risk-related nutrients, with agreement in classifying intake against guideline thresholds as the primary outcome. In this cross-sectional study, 185 Korean adults aged 19-75 years (77 controls, 108 with self-reported cardiometabolic disease) completed NV once and two nonconsecutive 24HRs on a weekday and a weekend day, in randomized order. Habitual intake was estimated as a 5:2 weekday-to-weekend weighted average; analyses covered the seven target nutrients, energy, and three macronutrients. Intakes were energy-adjusted (residual method). Agreement was assessed by Spearman correlation, Bland-Altman analysis, and quartile cross-classification. Classification against the 2025 Dietary Reference Intakes for Koreans was assessed by positive and negative percent agreement (PPA, NPA), Cohen's κ, and prevalence-adjusted bias-adjusted κ (PABAK). NV items covered 74.1% of distinct reported foods and captured 77.5-96.4% of reported nutrient intake, largely through group-level matching; for sodium, only 20.2% of intake matched an individual item, yet coverage reached 83.2%. Energy-adjusted correlations were 0.171-0.422, and 73.5% of participants fell in the same or an adjacent quartile (chance expectation 62.5%). PPA was highest for calcium (94.2%) and dietary fiber (87.6%), though with correspondingly low NPA (28.6 and 40.0%), indicating overclassification. Cohen's κ was low throughout (0.044-0.231), largely reflecting skewed risk prevalence; PABAK was higher for calcium (0.784) and dietary fiber (0.676). Agreement for sodium did not exceed chance (κ 0.044; PABAK 0.038), with underdetection predominating. Detection could not be evaluated for trans fat or added sugar, each with fewer than 15 screen-positive participants. In this study, NV captured most reported intake and classified intakes of calcium, dietary fiber, saturated fat, and cholesterol consistently with its screening purpose. Performance varied by nutrient, indicating that NV is suited to initial screening - identifying individuals needing fuller dietary assessment - rather than to quantitative estimation of intake.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1984011/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43134515/",
+      "category": "recommended",
+      "tags": [
+        "clinical nutrition technology",
+        "design:guideline",
+        "guideline and consensus",
+        "human clinical population",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "韓國多營養素飲食篩檢問卷 NutriView：品質評讀",
+      "content": "---\ndoi: \"10.3389/fnut.2026.1984011\"\njournal: \"Frontiers in Nutrition\"\nyear: 2026\nauthors: \"Jung-Min Kim; Haeun Park; Jaewan Park; Donghoon Lee; Kyuhoon Seong; Seoung-Uk Ha; Kyeongjin Seo; Woo Jeong Kim\"\nstudy_type: \"cross-sectional dietary instrument validation\"\nreview_depth: \"quick\"\nmode: \"focused-quick\"\n---\n\n# 韓國多營養素飲食篩檢問卷 NutriView：品質評讀\n\n> [!info] 品質快照\n> **設計**：單中心便利樣本的橫斷面相對效度研究；**n**：185 名韓國成人；**偏差風險**：中高，因比較標準只有兩次自填 24 小時回憶，兩種工具均有自陳誤差。**GRADE**：此篇評估篩檢工具與不完美參照法的相對一致性，未計算治療效果 GRADE；單篇資料不能確定臨床診斷效度。**登錄**：全文未見預先登錄或事前樣本數估計。**判斷**：鈣、纖維等可作初步篩檢線索；鈉的陽性一致率僅 50.8%，不能用於排除高鈉攝取；添加糖與反式脂肪陽性樣本太少，效能未確立。\n\n## Summary\n\n已讀身份匹配 17 頁合法 PDF 主文。NutriView（NV）有 103 項食物群，與兩次非連續自填 24 小時飲食回憶比較。原文的「涵蓋攝取量」和「辨識個人超過門檻」是不同問題：NV 雖涵蓋 77.5–96.4% 的七種目標營養素攝取量，鈉的門檻分類觀察一致率僅 51.9%、κ 0.044、PABAK 0.038（第 1、7–8、13–15 頁）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：這份韓國食物群問卷可協助找出部分營養素需要進一步評估的人，卻不能拿來精算攝取量或可靠地找出高鈉者。\n> - **為什麼做**：完整 FFQ 與多次飲食回憶耗時，作者想設計能同時檢查七種心代謝風險相關營養素的簡短線上工具（第 2 頁）。\n> - **怎麼比**：185 名 19–75 歲韓國成人，NV 一次，平日及週末的 24 小時回憶各一次；先隨機決定填答順序，再比較食物涵蓋、攝取量相關、分位排序與是否跨越韓國 2025 年參考門檻（第 2–7 頁）。\n> - **看到了什麼**：鈣與纖維的陽性一致率 94.2%／87.6%，但陰性一致率只有 28.6%／40.0%；鈉陽性一致率 50.8%，64 名參照法陽性者被 NV 漏掉；添加糖參照法陽性 12 人、反式脂肪 1 人，不能判定辨識能力（第 13 頁表 4）。\n> - **所以呢**：篩檢陽性仍需完整飲食評估；NV 陰性不能用於排除高鈉。研究只證實與兩次自填回憶的相對一致程度，未與客觀生物標記比較（第 15 頁）。\n\n## Clinical Application\n\n- 適用於韓國食物型態下的初步問卷研究；台灣食品、份量、營養資料庫和門檻不同，不能直接移植分數或閾值（第 2–6 頁）。\n- 鈣與纖維陽性偏多，應用作「需要進一步評估」訊號，不是個人缺乏診斷；RNI／AI 本來就不是個別缺乏截點（第 6–7、13 頁）。\n- 鈉漏檢較多，不能因 NV 陰性就放心；作者建議修訂並再驗證鈉題項（第 13、15 頁）。\n- 未量測實際填答時間、重測信度，也沒有客觀攝取生物標記；「低負擔」與長期自我監測能力尚未驗證（第 15 頁）。\n\n## Paper Details\n\n### 全文結構與逐頁核對\n\n- 第 1–2 頁：首頁題名、DOI、Frontiers in Nutrition 引用與摘要；背景說明多營養素篩檢需求。\n- 第 3–5 頁：便利樣本、順序隨機、103 項食物群、營養資料庫與兩次 24 小時回憶作參照。\n- 第 6–7 頁：韓國 2025 年各營養素門檻、PPA/NPA、κ/PABAK、Bland–Altman、5,000 次 bootstrap。\n- 第 8–11 頁：參與者、食物涵蓋、相關與一致性；圖 2–5、表 2–3。\n- 第 12–13 頁：門檻分類、各疾病組差異與表 4 的逐營養素 2×2 結果。\n- 第 14–15 頁：誤差機制、鈉題項限制、樣本與參照法限制、結論。\n- 第 16–17 頁：資助、利益聲明、資料與參考文獻。\n\n### Methods\n\n- 200 人招募，3 人撤回、12 人資料不足，另 3 人只有一次 24 小時回憶仍納入；最終 185 人（77 健康對照、108 自述心代謝疾病）（第 3–4 頁圖 1）。\n- NV 過去 2–3 個月攝取頻率，103 項分七大食物類；對照為平日與週末各一次的自填 24 小時回憶，以 5:2 加權。組內所選食物採平均而非加總，可能壓縮高攝取者的變異（第 3–5 頁）。\n- 主要用途是依韓國 2025 年飲食參考值分類。PPA、NPA 優先，另報 κ／PABAK；連續攝取量用 Spearman、ICC、Bland–Altman，分位排序另算交叉分類（第 5–7 頁）。\n\n### Critical Appraisal\n\n| QUADAS-2 對應面向 | 判斷 | 全文依據 |\n|---|---|---|\n| 受試者選擇 | 🟡 | 線上平台自願參加，樣本較年輕、能用智慧裝置；沒有事前樣本數估計，外推到高齡或重症者受限（第 3、15 頁）。 |\n| 指標檢驗 | 🟡 | NV 食物群頻率與代表營養值可壓縮變異；各人只測一次，重測信度未知（第 3–5、15 頁）。 |\n| 參照標準 | 🔴 | 僅兩次非連續自填回憶，不能精確估計平常攝取；兩法皆自陳、誤差可能相關；未用尿鈉等客觀指標（第 5、13、15 頁）。 |\n| 流程／時間 | 🟡 | 一週內完成且順序隨機；3 人僅一次回憶仍納入，作者稱敏感度分析不改主結果（第 3、5、15 頁）。 |\n\n- **主要數值**：鈣 PPA 94.2%（95% CI 89.6–96.8）、NPA 28.6%（11.7–54.6）；纖維 87.6%（81.9–91.8）、40.0%（19.8–64.3）；鈉 50.8%（42.3–59.2）、54.5%（41.5–67.0）。這是與參照法的一致率，不是對真實攝取的敏感度／特異度（第 13 頁表 4）。\n- **重要失敗模式**：鈉的 24HR-only 64 人、NV-only 25 人；原文說鈉多靠群組而非精確食物匹配，且兩法都漏掉烹調／餐桌加鹽（第 13、15 頁）。\n- **精度與多重性**：反式脂肪參照法陽性 1 人、添加糖 12 人，PPA 無可用精度；填答順序次分析 22 項比較未校正多重性（第 7、11–12 頁）。\n- **GRADE／MCID**：本篇沒有治療介入或病人重要臨床結局，MCID 不適用。診斷準確度也缺客觀 gold standard，故不把單篇相對效度硬算作治療效果 GRADE；臨床決策確定性受上述參照法與外推限制。\n- **Funding／COI**：韓國 IITP 政府計畫資助；作者聲明無可構成衝突的商業或財務關係。作者亦參與工具研發，設計者驗證偏差需留意（第 16 頁）。\n\n## Key Findings\n\n1. 問卷涵蓋 820 種回憶食物中的 74.1%；七種目標營養素攝取涵蓋 77.5–96.4%，但多依群組匹配（第 7 頁、圖 2）。\n2. 能量校正後各項 Spearman 相關 0.171–0.422；73.5% 分在相同或相鄰四分位，機率預期 62.5%（第 7–8 頁、圖 3／5）。\n3. 鈉 24HR 比 NV 平均高 714.23 mg/日，95% 一致限界約 −2,419 至 +3,848 mg/日，個人定量不可互換（第 8、10 頁表 3）。\n4. 鈣、纖維、飽和脂肪和膽固醇可提供初篩訊號，但各有偏多或偏少判定；反式脂肪與添加糖的陽性樣本太少（第 13 頁表 4）。\n\n## Sources\n\n- DOI: https://doi.org/10.3389/fnut.2026.1984011；Frontiers in Nutrition 2026, 13:1984011。17 頁首頁題名／DOI／期刊引用一致；合法全文 SHA-256 `be6980274cb6bd6f182d8077b6c5ef23f0dc6fe2d9504014c74427cdd3004660`，抽文 SHA-256 `8a5ed7efab33928befe33b0e2b99fc83edacf0fe7d48a5ca0e2b27690007d6c4`。",
+      "cards": [],
+      "completedAt": "2026-12-11T16:48:55.778Z"
     }
   ]
 }
