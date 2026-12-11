@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T10:40:30.750Z",
+  "generatedAt": "2026-12-11T10:44:07.001Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -125401,6 +125401,70 @@
       "content": "---\ndoi: \"10.1001/jamanetworkopen.2026.47517\"\njournal: \"JAMA Network Open\"\nyear: 2026\nauthors: \"Catalina Bonet et al.\"\nstudy_type: \"post hoc analysis of randomized clinical trial\"\nreview_depth: \"quick\"\nmode: \"focused-quick\"\n---\n\n# 乳癌存活者生活型態介入與身體組成：品質評讀\n\n> [!info] 品質快照\n> **設計**：PREDICOP 多中心開放標籤隨機試驗的一年事後分析。**樣本**：699 隨機分派，644 納入至少有一次基線後資料的分析（介入 321、對照 323）。**結論**：合併飲食與運動方案與較佳一年體重控制和較低體脂相關；不能由這些替代指標推論乳癌復發或存活改善。**關鍵限制**：一年體重資料缺失 24.8%，其中 70.6% 來自對照組；原試驗主要復發結局非本分析結果，且部分分析為事後探索（Methods；Results/Patients Characteristics；Discussion/Strengths and Limitations）。\n\n## Summary\n\n全文為 [PMC 完整 HTML](https://pmc.ncbi.nlm.nih.gov/articles/PMC13849393/)，首頁題名與 DOI 精確吻合。西班牙七家醫院招募治療後非轉移性乳癌女性，將一年地中海型飲食衛教與監督中等強度運動，對比一般醫療建議。12 個月以基線 BMI 分層定義體重控制：BMI ≥25 者減重至少 5%；BMI <25 者維持正常 BMI。模型調整後兩組成功機率為 61.5% 與 41.8%，風險差 19.7 個百分點（95% CI 12.8–26.7）（Methods/Intervention、Statistical Analysis；Results/Anthropometry Outcomes）。這是混合式方案相對一般照護的結果，無法拆出飲食或運動單獨貢獻。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **研究要問什麼**：治療後乳癌女性，參加一年飲食加運動團體方案，比一般衛教更容易維持健康體重或達到減重目標嗎？（Introduction；Methods）\n> - **怎麼做**：699 人隨機分派；本分析用 644 人。前六個月每週飲食衛教一次、監督運動兩次，後六個月每月面對面活動並鼓勵每週居家中等強度運動 150 分鐘（Methods/Intervention）。\n> - **看到了什麼**：體重控制調整後機率差 19.7 個百分點；平均體重變化組間差 −2.3 kg，體脂率組間差 −1.8 個百分點（Results/Anthropometry Outcomes、Table 3）。\n> - **不能說什麼**：本篇沒有證明復發率、乳癌死亡或長期生活品質改善；一年後能否維持也未知（Introduction；Discussion/Strengths and Limitations）。\n\n## Clinical Application\n\n- 若規劃癌症存活者健康管理，可考慮把飲食品質與可行的運動支援一起討論，並依基線 BMI 分清「預防增重」和「減重」目標；本篇支持的是有組織、密集接觸的一年方案，不能直接等同一次性衛教（Methods/Intervention；Results/Stratified and Subgroup Analyses）。\n- BMI ≥25 的介入組約依其估計需求減少 500 kcal/日，BMI 18.5–24.9 則重飲食品質；這是試驗方案描述，不能當所有癌症存活者的通用熱量處方（Methods/Intervention）。\n- 需留意治療後疲勞、共病及參與能力；研究排除 BMI >40、<18.5 和部分不穩定疾病，外推到這些人群要另外評估（Methods/Study Population）。\n\n## Paper Details\n\n### 全文結構與逐節核對\n\n- **Key Points／Abstract**：主要為一年體重控制與身體組成，非復發結果；報告 699 隨機、644 分析。\n- **Introduction**：治療後增重與體脂變化的研究背景，原 PREDICOP 目的為後續復發評估，本篇是事後分析。\n- **Methods/Study Design、Study Population**：七院招募、18–75 歲、I–IIIA 期為主要納入描述、治療完成後入組；1:1 隨機；COVID-19 曾中斷。\n- **Methods/Intervention、Data Collection**：兩階段團體飲食與運動；基線、6、12 個月量體重、腰圍及生物電阻抗體脂。\n- **Methods/Statistical Analysis**：主要探索結局的 BMI 分層複合定義；中心隨機效應與基線 BMI 調整；縱向 mixed-effects；無多重比較調整。\n- **Results/Patients Characteristics、Anthropometry Outcomes**：699 隨機、644 分析；主要風險差及體重、腰圍、體脂結果；12 個月體重缺失 160/644。\n- **Results/Stratified and Subgroup、Sensitivity、Adverse Events**：按 BMI 的不同目標、探索性腫瘤亞組、缺失敏感度與不良事件。\n- **Discussion/Strengths and Limitations、Conclusions**：承認提早停止招募、追蹤短、開放標籤、不平衡缺失與平均出席不足。\n\n### Methods\n\n- 招募期 2014-07-15 至 2021-03-15，非轉移性乳癌治療完成後入組；699 隨機，321 介入與 323 對照有基線後分析資料，平均 53.1 歲、基線 BMI 26.9（Methods/Study Population；Results/Patients Characteristics）。\n- 前半年每週一小時團體課，含飲食衛教及兩次運動；下半年改每月活動，鼓勵每週居家中等強度運動 150 分鐘；對照組也有健康飲食與活動建議及預定追蹤（Methods/Intervention）。\n- 主要探索結局為一年體重控制二元指標；mixed-effects logistic regression 計算調整後風險差，其他體格指標用縱向 mixed-effects model。意向治療的 full analysis set 定義為隨機且有任何基線後資料者，未達完整原始隨機集合；未做多重比較調整（Methods/Statistical Analysis）。\n\n### Critical Appraisal\n\n| 面向 | 評估 | 依據 |\n|---|---|---|\n| 隨機分派 | 有利但需界定 | 原試驗 1:1、按中心分派，基線相近；本篇為事後分析，主要探索結局並非原始復發主要結局（Methods/Study Design、Statistical Analysis）。 |\n| 缺失資料 | 重大疑慮 | 12 個月體重缺失 160/644（24.8%），其中 113 人屬對照組；MAR 假設可能不充分，作者有 tipping-point、排除疫情及其他敏感度分析，但不能完全排除偏差（Results/Patients Characteristics、Sensitivity；Discussion）。 |\n| 盲法與共介入 | 有疑慮 | 開放標籤、介入接觸密度大，對照亦獲建議；自我管理及追蹤留存可能受分派影響（Methods/Intervention；Discussion）。 |\n| 結果與統計 | 指標清楚、推論限縮 | 體重控制是 BMI 分層複合指標，另有多項次要及亞組分析且無多重比較調整；不宜把腫瘤亞組的非顯著交互作用當療效完全相同（Methods/Statistical Analysis；Results/Subgroup）。 |\n| 外推 | 有限制 | 七院、有組織一年團體介入；早停招募、平均出席未達預定 75%、完整遵循 390/644（60.6%）；不同資源或疾病嚴重度下效果待驗（Discussion/Strengths and Limitations）。 |\n\n- **GRADE 判讀**：針對一年 BMI 分層體重控制，以隨機試驗起始 High，偏差風險及間接性各降一級，`grade_judge.py` 得 Low；事後結局、非對稱缺失、開放標籤與密集方案外推性是主要理由。這是本次評讀的結局別判讀，不是論文作者提供的正式 GRADE。\n- **因果邊界**：原隨機分派支持這個整體介入與一年測量指標的比較；不能將其改寫為飲食單獨效果，更不能跨越到癌症復發或死亡結局。`argdown_lint.py` 對「體重結果推論復發／存活」標出 surrogate_to_hard_endpoint 推論缺口；作者本篇沒有聲稱已證明該硬結局。\n\n## Key Findings\n\n- 體重控制原始觀察為介入 164/270（60.7%）、對照 95/208（45.7%）；模型調整後 61.5% 與 41.8%，風險差 19.7 個百分點（95% CI 12.8–26.7）（Results/Anthropometry Outcomes、Figure 2）。\n- BMI <25：維持正常 BMI 調整後機率 95.2% 與 80.2%，風險差 15.0 個百分點（95% CI 6.1–24.0）；BMI ≥25：減重 ≥5% 機率 38.8% 與 16.1%，風險差 22.7 個百分點（95% CI 12.6–32.8）（Results/Anthropometry Outcomes）。\n- 一年平均體重變化組間差 −2.3 kg（95% CI −3.6 至 −1.1），體脂率差 −1.8 個百分點（95% CI −2.6 至 −1.0）；腰圍少 2.0 cm（95% CI 0.7–3.3）（Results/Anthropometry Outcomes、Table 3）。\n- 不良事件 9/321（2.8%）對 4/323（1.2%），無嚴重不良事件；事件與中止數量有限，不代表可對所有癌症存活者宣稱安全（Results/Adverse Events）。\n\n## Source\n\n- [DOI](https://doi.org/10.1001/jamanetworkopen.2026.47517)；[PMC 主文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13849393/)。本輪身份匹配完整 HTML SHA-256 `78fb865cfa8344c8a8b7aada42564303151eeb1a91c68a1c8d199370c6697878`，原文僅本機保存。",
       "cards": [],
       "completedAt": "2026-12-11T04:21:54.372Z"
+    },
+    {
+      "id": "doi:10.1001/jamanetworkopen.2026.47517:digest",
+      "paperId": "doi:10.1001/jamanetworkopen.2026.47517",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Changes in Body Composition in Breast Cancer Survivors After a Lifestyle Intervention: A Post Hoc Analysis of the PREDICOP Randomized Clinical Trial.",
+      "authors": "Catalina Bonet, Núria Nadal-Zaragoza, Carlota Castro-Espin, Sonia Pernas, Beatriz Cirauqui, Christian Mariño, Sonia del Barco, Cristina Planella, Montserrat Muñoz, Meritxell Mollà, Esther Zamora, Núria Duran, Tamara Martos, Laura Esquius, Marta Crous-Bou, Antonio Agudo",
+      "journal": "JAMA Network Open",
+      "year": "2026",
+      "doi": "10.1001/jamanetworkopen.2026.47517",
+      "abstract": "Postdiagnosis body fatness could be an important determinant of breast cancer prognosis, and weight gain is common among survivors and linked with adverse health outcomes. Evidence from well-designed clinical trials remains insufficient to support definite recommendations on diet, physical activity, and weight management after breast cancer. To evaluate the association of a 12-month diet and physical activity intervention with weight control and anthropometric and body composition outcomes in women with breast cancer. This is a post hoc analysis conducted from November 1, 2024, to December 1, 2025, of a multicenter, parallel-group, open-label randomized clinical trial conducted at 7 hospitals in Catalonia, Spain, among patients with nonmetastatic breast cancer who completed standard treatment. Usual care vs a 1-year lifestyle program combining a calorie-restricted diet with maintained nutritional quality and supervised moderate-intensity exercise. The primary outcome for this analysis was weight control at 1 year, defined as achieving at least a 5% weight loss for women with a baseline body mass index (BMI) of 25 or more or maintaining within the healthy range for women with a baseline BMI less than 25. Secondary outcomes included changes in body weight and fat mass percentage. The primary analysis was conducted following the intention-to-treat principle. A total of 644 women (321 intervention and 323 control) were analyzed. At baseline, mean (SD) age was 53.1 (9.1) years, 318 of 636 (50.0%) were postmenopausal, and mean (SD) BMI was 26.9 (4.9). Weight control was more likely to be achieved in the intervention group than in the control group (adjusted marginal probability, 61.5% [95% CI, 56.6%-66.2%] vs 41.8% [95% CI, 36.9%-46.9%]), with an adjusted risk difference of 19.7 percentage points (95% CI, 12.8-26.7 percentage points). Among women with a BMI less than 25, mean weight change was 0.0% (95% CI, -1.0% to 1.0%) in the intervention group, while the control group gained 2.4% (95% CI, 1.4%-3.4%). Among women with a BMI of 25 or higher, the intervention was associated with a 3.6% (95% CI, 2.3%-4.8%) greater reduction in weight from baseline and a 1.6% (95% CI, 0.6%-2.6%) reduction in fat mass. In this post hoc analysis of a randomized clinical trial, a combined diet and physical activity intervention was associated with significant weight control, weight loss, and reduction in fat mass. By targeting both weight maintenance in women with healthy BMI and weight loss in those with overweight or obesity, this approach will extend applicability to a wider population of breast cancer survivors. ClinicalTrials.gov Identifier: NCT02035631.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13849393/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43153225/",
+      "category": "recommended",
+      "tags": [
+        "clinical nutrition technology",
+        "evidence literacy",
+        "health promotion and lifestyle",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism"
+      ],
+      "noteTitle": "乳癌存活者飲食與運動方案：全文整理",
+      "content": "---\ntags: [research/digest, breast-cancer-survivorship, weight-management]\ncitekey: \"\"\ndoi: \"10.1001/jamanetworkopen.2026.47517\"\naliases: [\"Changes in Body Composition in Breast Cancer Survivors After a Lifestyle Intervention: A Post Hoc Analysis of the PREDICOP Randomized Clinical Trial\"]\nmode: \"worker-batch\"\n---\n\n# 乳癌存活者飲食與運動方案：全文整理\n\n> [!summary] 30 秒掌握\n> 西班牙 PREDICOP 隨機試驗的事後分析發現，一年團體飲食加運動方案的體重控制調整後機率為 61.5%，一般照護為 41.8%，差 19.7 個百分點（95% CI 12.8–26.7）。本篇沒有報告復發或存活效益（Methods/Statistical Analysis；Results/Anthropometry Outcomes）。\n> - 699 人隨機，644 人有基線後資料納入分析；12 個月體重資料缺失 160/644（24.8%），其中 113 人在對照組（Results/Patients Characteristics）。\n> - BMI <25 的目標是維持正常範圍；BMI ≥25 的目標是至少減重 5%。兩種目標不可混為同一減重指標（Methods/Statistical Analysis）。\n> - 平均體重變化組間差 −2.3 kg，體脂率差 −1.8 個百分點；只能代表一年測量結果，長期維持與癌症預後待查（Results/Anthropometry Outcomes；Discussion）。\n\n## 5 分鐘層\n\n**要點**：理解「整體方案有效改善一年體重控制」的適用範圍，並記住不等於飲食單獨效果或癌症硬結局。\n\n## 研究問題 / 背景\n\n**要點**：原 PREDICOP 試驗長期目標是評估復發；這篇事後分析專看治療後女性的一年體重與身體組成（Introduction；Methods/Study Design）。乳癌治療後增重常見，但體重改變是否帶來預後改善不能由本篇回答。\n\n## 方法\n\n**要點**：七家醫院開放標籤、1:1 隨機，介入包含飲食與運動兩部分。\n\n- 招募 18–75 歲、完成標準治療的非轉移性乳癌女性；699 人隨機，分析集為有任何基線後資料的 644 人（Methods/Study Population、Statistical Analysis；Results/Patients Characteristics）。\n- 前六個月每週團體飲食衛教一次、監督運動兩次；後六個月每月面對面活動，並鼓勵每週 150 分鐘中等強度居家運動。BMI ≥25 者依需求約減 500 kcal/日，BMI 正常者重飲食品質。對照組仍有一般飲食與活動建議（Methods/Intervention）。\n- 一年體重控制按基線 BMI 分層定義；模型含中心與基線 BMI。其他體格指標用縱向 mixed-effects。亞組為探索，無多重比較調整（Methods/Statistical Analysis）。\n\n## 主要發現\n\n**要點**：一年體重與體脂結果有差異，缺失資料與介入密度是判讀重點。\n\n| 指標 | 介入與對照結果 | 解讀位置 |\n|---|---|---|\n| 體重控制 | 原始 164/270（60.7%）對 95/208（45.7%）；調整後 61.5% 對 41.8%，風險差 19.7 個百分點（95% CI 12.8–26.7） | Results/Anthropometry Outcomes；Figure 2。 |\n| BMI <25，維持正常 BMI | 調整後 95.2% 對 80.2%；差 15.0 個百分點（95% CI 6.1–24.0） | 同節。 |\n| BMI ≥25，減重至少 5% | 調整後 38.8% 對 16.1%；差 22.7 個百分點（95% CI 12.6–32.8） | 同節。 |\n| 體重／體脂 | 一年組間差 −2.3 kg（95% CI −3.6 至 −1.1）；體脂率差 −1.8 個百分點（95% CI −2.6 至 −1.0） | Results/Anthropometry Outcomes；Table 3。 |\n| 缺失與遵循 | 12 個月體重缺失 160/644；完整遵循 390/644（60.6%） | Results/Patients Characteristics；Discussion/Limitations。 |\n\n## 臨床意義 / 怎麼用\n\n**要點**：這是密集、有人員支援的方案，可供癌症存活者照護規劃參考，但不能改寫成通用飲食處方。\n\n- 對 BMI 正常者避免增重與對 BMI 較高者減重是不同目標；評估時可分別追蹤，而非只看全體平均公斤數（Methods/Statistical Analysis；Results/Stratified and Subgroup Analyses）。\n- 試驗方案的約 500 kcal/日調整只用於 BMI ≥25 的參與者，並由營養師依能量需求和進度調整；不是給所有乳癌存活者照抄的數字（Methods/Intervention）。\n- 介入有大量團體與監督接觸，不能假設低資源門診一次性衛教會有相同效果；對共病或排除條件人群要另行判斷（Methods/Study Population、Intervention；Discussion）。\n\n## 重要圖表重述\n\n- **Figure 1**：1621 人接觸、699 隨機、644 進分析；需辨認隨機母數和本次分析母數不同（Results/Patients Characteristics）。\n- **Figure 2**：BMI 分層的體重控制率，以及 BMI ≥25 者的一年體重變化分布（Results/Anthropometry Outcomes）。\n- **Table 2／3**：BMI 層別的體重、BMI、體脂率，以及排除疫情影響、全隨機集合和遵循集合等敏感度分析；遵循集合屬隨機後選擇，不能取代主要分析（Results/Stratified and Subgroup、Sensitivity；Discussion）。\n\n## 與既有認知的對照\n\n**要點**：同 DOI 的品質評讀詳列缺失資料及因果邊界；本輪未取得可核對的既有筆記搜尋結果，不宣稱已完成知識庫比對。\n\n## 概念 / 名詞整理\n\n- **事後分析**：問題與分析在原試驗之後聚焦，仍可使用原隨機分派比較，但此篇結局並非原始復發主要結局（Methods/Study Design、Statistical Analysis）。\n- **風險差**：調整後成功機率相減，19.7 個百分點是絕對差，不是相對提高 19.7%（Results/Anthropometry Outcomes）。\n- **替代指標**：體重和體脂是身體測量；不能直接代表復發率、死亡率或長期生活品質（Introduction；Discussion/Limitations）。\n\n## 限制與待查\n\n- 12 個月體重缺失 24.8%，而且對照組占多數；作者做了數種敏感度分析，仍無法排除所有非隨機缺失（Results/Sensitivity Analyses；Discussion/Strengths and Limitations）。\n- 招募因預算提早終止，追蹤只有一年，平均出席低於預期 75%；開放標籤及接觸密度差異可能影響結果（Discussion/Strengths and Limitations）。\n- 腫瘤亞組分析效力不足，並無復發或存活結果可據以評估此方案對癌症預後的效益（Results/Subgroup；Discussion）。\n\n## 自我測驗\n\n> [!question]- Q1：為何 19.7 個百分點不能說成復發風險下降？\n> 該數字是一年 BMI 分層體重控制的調整後絕對差；本篇沒有復發結果（Methods/Statistical Analysis；Results/Anthropometry Outcomes）。\n\n> [!question]- Q2：BMI 正常與 BMI ≥25 的成功條件相同嗎？\n> 不同。前者維持正常 BMI，後者須至少減重 5%；合併指標應按層別解讀（Methods/Statistical Analysis）。\n\n> [!question]- Q3：為什麼缺失資料值得特別注意？\n> 一年體重缺失 160/644，其中 113 人在對照組；組別不平衡可能影響估計，即使敏感度分析方向一致也無法全消除（Results/Patients Characteristics、Sensitivity；Discussion）。\n\n## Reference\n\n- [Bonet et al., JAMA Network Open (2026), DOI 10.1001/jamanetworkopen.2026.47517](https://doi.org/10.1001/jamanetworkopen.2026.47517)；[PMC 主文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13849393/)。本輪身份相符的完整 HTML SHA-256 `78fb865cfa8344c8a8b7aada42564303151eeb1a91c68a1c8d199370c6697878`，原文僅本機保存。",
+      "cards": [
+        {
+          "title": "體重控制與癌症預後",
+          "question": "19.7 個百分點的差異是乳癌復發風險嗎？",
+          "answer": "不是。這是 12 個月 BMI 分層體重控制的調整後風險差；本篇沒有報告復發或存活效果（Methods/Statistical Analysis；Results/Anthropometry Outcomes）。",
+          "tags": [
+            "乳癌存活者",
+            "結果判讀"
+          ]
+        },
+        {
+          "title": "BMI 分層目標",
+          "question": "正常 BMI 與 BMI 至少 25 的成功條件有何不同？",
+          "answer": "BMI <25 須維持正常 BMI；BMI ≥25 須在一年減重至少 5%，不能混成單一減重要求（Methods/Statistical Analysis）。",
+          "tags": [
+            "體重管理",
+            "研究設計"
+          ]
+        },
+        {
+          "title": "缺失資料的方向",
+          "question": "為何 12 個月結果有缺失偏差疑慮？",
+          "answer": "體重資料缺失 160/644，其中 113 人在對照組；即使敏感度分析一致，也不能排除非隨機缺失（Results/Patients Characteristics、Sensitivity；Discussion）。",
+          "tags": [
+            "研究判讀",
+            "缺失資料"
+          ]
+        },
+        {
+          "title": "介入不能拆解",
+          "question": "能否由此推論飲食衛教單獨造成體脂改善？",
+          "answer": "不能。試驗同時提供飲食、監督運動和密集團體支援，未設計可拆解各成分效果的比較（Methods/Intervention）。",
+          "tags": [
+            "乳癌存活者",
+            "飲食運動"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-11T10:42:47.441Z"
     }
   ]
 }
