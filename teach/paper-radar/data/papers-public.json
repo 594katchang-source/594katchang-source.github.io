@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T11:11:47.341Z",
+  "generatedAt": "2026-12-11T11:15:52.030Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -125489,6 +125489,67 @@
       "content": "---\ndoi: \"10.4103/jispcd.jispcd_13_26\"\njournal: \"Journal of International Society of Preventive & Community Dentistry\"\nyear: 2026\nauthors: \"Rohith Kumar Reddy Pothireddy; Lakshmi Puzhankara; Venkitachalam Ramanarayanan\"\nstudy_type: \"cross-sectional study\"\nreview_depth: \"quick\"\nmode: \"focused-quick\"\n---\n\n# 不同飲食類型與牙周健康：品質評讀\n\n> [!info] 品質快照\n> **設計**：單一印度牙周門診的橫斷面比較；素食與彈性素食各 120 人，無飲食隨機分派。**主要結果**：素食組平均牙周探測深度 4.37 對 5.41 mm、臨床附連喪失 3.77 對 5.82 mm，兩者 P<0.001；口腔衛生指數與出血比例亦較低（Results/Table 2）。**GRADE**：對飲食型態與牙周指標的推論 Very low（本次評讀計算）。**結論**：觀察到關聯，不能推論改吃素會改善牙周病，或鈣與鐵攝取已證實有保護效應。\n\n## Summary\n\n已讀身份吻合的完整 [PMC 主文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13847491/)。研究從 Manipal 牙周門診收 240 名成年人，採飲食問卷與牙周檢查。素食組的牙周探測深度、附連喪失、OHI-S 與出血部位百分比較低；彈性素食組蛋白及鐵攝取較高，素食組能量、鈣、磷等較高（Methods；Results/Tables 2–3）。多變量序位邏輯迴歸仍見飲食類型與 PSRI 相關，但研究沒有時間先後、飲食介入或足夠控制長期口腔衛生、就醫及社經差異（Results/Table 5；Discussion/Limitations）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **為什麼做**：作者想看素食與偶爾吃動物性食物的彈性素食者，牙周健康是否不同，並探索營養素攝取與牙周指標的關係（Introduction）。\n> - **怎麼做**：兩組各 120 名牙周門診病人，同一時間收集飲食與牙周測量；沒有追蹤改變飲食後的牙周變化（Methods）。\n> - **看到什麼**：素食組平均 PPD 4.37、CAL 3.77 mm；彈性素食組為 5.41、5.82 mm。牙齒齲蝕／缺牙／補牙指標未見顯著組間差異（Results/Table 2）。\n> - **所以呢**：可提示飲食型態與牙周健康值得進一步研究，但不能依本文要求病人改成素食、開鈣鐵補充品或取代牙周治療（Discussion/Limitations；Conclusion）。\n\n## Clinical Application\n\n- 臨床可同時詢問飲食、清潔習慣與牙周照護需求；本研究最強的關聯之一是 OHI-S 與牙周嚴重度，飲食種類並非唯一因素（Results/Table 5）。\n- 素食組鈣較高、鐵較低，而迴歸中鈣與鐵攝取係數為負；這些是同時測得的相關，不是補充這些營養素能治療牙周病的試驗（Results/Tables 3、5）。\n- 樣本來自牙周門診，不代表一般社區成人；本研究排除孕期、使用補充品及部分正接受抗生素治療者，外推時留意（Methods/Inclusion and Exclusion Criteria）。\n\n## Paper Details\n\n### 全文結構與逐節核對\n\n- **Abstract**：研究目的、240 人兩組、飲食與牙周測量、主要差異及作者結論。\n- **Introduction**：牙菌斑是主要病因；提出營養、發炎、纖維與微量營養素假說，最後定義彈性素食與研究問題。\n- **Materials and Methods**：2023-07 至 2024-12 單中心橫斷面；倫理與 CTRI 登錄；樣本估算、納排、FFQ／短期飲食資料、單一檢查者及指標。\n- **Results/Demographic and Clinical Characteristics**：平均 41.57 歲、男性 58.3%；兩組各 120；僅提供整體基線描述，兩組完整基線混雜對照不足。\n- **Results/Primary Clinical Outcomes**：PPD、CAL、OHI-S、出血與 DMFT 類指標；Table 2。\n- **Results/Nutritional Outcomes、Periodontal Disease Status、Regression Analysis**：攝取差異、CAL/PSRI 分類、序位模型；Tables 3–5。\n- **Discussion/Limitations、Conclusion**：作者提出機轉假說，同時承認殘餘混雜、短期飲食回憶及未測發炎標記；結論推及飲食諮詢。\n- **Supplementary Information／References**：STROBE 清單與參考資料；不是本輪新的介入結果。\n\n### Methods\n\n- 牙周門診收案，年齡 >18 歲、至少 20 顆自然牙、原飲食型態維持至少一年；素食與彈性素食各 120。排除孕期、使用營養補充品及部分接受抗生素／抗微生物治療者（Methods/Sample Size、Inclusion and Exclusion）。\n- 印度族群 FFQ 估計飲食，另稱收 2–3 連續日含平日與週末；計算能量與營養素。單一受訓檢查者測 PPD、CAL、SBI、PSRI、OHI-S 與 DMFT（Methods/Recruitment and Data Collection、Clinical Examination）。FFQ 與短期記錄的結合方法未充分交代。\n- 原文用卡方及未配對 t 檢定比較組別，P<0.05；PSRI 為序位邏輯迴歸結果。未見多重比較校正，也沒有飲食型態與口腔衛生習慣的時間序列（Results 首段、Table 5）。\n\n### Critical Appraisal\n\n| 面向 | 判定 | 原文依據 |\n|---|---|---|\n| 選樣與可外推性 | 🟡 | 只在一處牙周門診收案，非一般人口；每組固定 120，人群選擇與既有牙周症狀可能影響飲食及就醫（Methods/Recruitment）。 |\n| 混雜與時間順序 | 🔴 | 橫斷面無法排除牙周問題先改變飲食；作者承認清潔習慣、牙科就診頻率、教育及社經未充分控制（Discussion/Limitations）。 |\n| 暴露量測 | 🟡 | 飲食分類維持一年但攝取量以 FFQ／短期資料估計；是否穩定反映長期攝取未知（Methods/Recruitment；Discussion/Limitations）。 |\n| 結果量測 | 🟡 | 單一受訓檢查者具一致性潛力，但報告沒有充分交代盲於飲食類別；OHI-S 與牙周結果同時測得（Methods/Clinical Examination）。 |\n| 模型與報告 | 🟡 | Table 5 調整年齡、OHI-S、能量及數種營養素和習慣類別；未見教育、社經、牙科回診頻率充分調整。多項結果與營養素測試未校正（Results/Tables 2–5）。 |\n\n- **STROBE 報告核對**：題名標為橫斷面、場域、時間、納排、問卷、牙周測量、樣本估算、統計與主要結果均可定位；混雜控制與缺失資料處理描述不足。這是報告完整性，不是因果證據。\n- **Table 4 分母陷阱**：作者文字稱彈性素食「64.1%」有牙周炎，表 4 腳註卻明示為欄百分比；原始計數是彈性素食 93/120、素食 52/120，組內分別為 77.5% 和 43.3%。64.1% 與 35.9% 是 145 名牙周炎者的兩組構成，不能當組內患病率。CAL 類別亦同（Results/Table 4）。\n- **GRADE**：對「飲食型態與牙周指標的關聯」由觀察研究 Low 起始，偏差風險與間接性各降一級，`grade_judge.py` 得 Very low；這不是作者的正式確定性評級。\n- **推論檢查**：`argdown_lint.py` 對「素食造成較佳牙周健康、鈣鐵具有保護效應」標出 association_to_causation 缺口。可說與 PSRI、PPD、CAL 相關；不可說單憑本研究證明預防或治療效果。\n\n## Key Findings\n\n- PPD 彈性素食 5.41±1.78、素食 4.37±1.74 mm；CAL 5.82±2.49 對 3.77±2.70 mm；OHI-S 3.24±0.91 對 2.70±0.92，均 P<0.001（Results/Table 2）。\n- 出血部位 44.61±13.04% 對 39.18±16.07%，P=0.004；齲蝕、缺牙、補牙平均數比較未達顯著（Results/Table 2）。\n- 素食組能量 3067.05 對 2554.88 kcal、鈣 1090.02 對 697.84 mg、磷 1719.77 對 1344.14 mg 較高；彈性素食組蛋白 143.43 對 111.21 g、鐵 40.22 對 31.29 mg 較高，均為問卷估計，非介入劑量（Results/Table 3）。\n- 序位模型中彈性素食係數 0.883（95% CI 0.284–1.482，P=0.004），年齡與 OHI-S 正向，鈣和鐵攝取負向；模型關聯不能排除殘餘混雜（Results/Table 5）。\n\n## Source\n\n- [DOI](https://doi.org/10.4103/jispcd.jispcd_13_26)。完整 PMC HTML 首頁為 *J Int Soc Prev Community Dent* 2026;16(5):536–543，題名與 DOI 相符；HTML SHA-256 `ef06421a47d473dc56ddbb9d1a175186ad32637a57495e32aed85be79fffaf21`。原文僅本機保存。",
       "cards": [],
       "completedAt": "2026-12-11T11:10:09.496Z"
+    },
+    {
+      "id": "doi:10.4103/jispcd.jispcd_13_26:digest",
+      "paperId": "doi:10.4103/jispcd.jispcd_13_26",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Comparative Evaluation of the Effect of the Type of Diet on Periodontal Health: A Cross-Sectional Study.",
+      "authors": "Rohith Kumar Reddy Pothireddy, Lakshmi Puzhankara, Venkitachalam Ramanarayanan",
+      "journal": "Journal of International Society of Preventive & Community Dentistry",
+      "year": "2026",
+      "doi": "10.4103/jispcd.jispcd_13_26",
+      "abstract": "Diet is a crucial determinant of immune function and can influence periodontal health both directly and indirectly, and it is essential to understand the influence of specific components of diet on the periodontium to modulate the dietary pattern. The purpose of this study was to evaluate the influence of eating habits-i.e., vegetarianism and flexitarianism-on periodontal health. The primary objective was to compare the probing pocket depth (PPD), clinical attachment loss (CAL), bleeding indices, and oral hygiene status between the two groups. The secondary objectives included measuring the impacts of macronutrient and micronutrient intake on periodontal parameters. A cross-sectional study involving 240 patients attending the Department of Periodontology, MCODS, Manipal, between July 2023 and December 2024. The participants were grouped into vegetarian (n = 120) and flexitarian (n = 120) groups. A validated Food Frequency Questionnaire was used to estimate the dietary intake, and nutrients were calculated in accordance with ICMR/National Institute of Nutrition standards. PPD, CAL, Modified Sulcular Bleeding Index, Periodontal Screening And Recording Index, Oral Hygiene Index-Simplified (OHI-S), and decayed missing filled teeth were measured. The data were analyzed by chi-square and unpaired t-tests, with ordinal logistic regression assessing the predictors of periodontitis. Vegetarians demonstrated significantly lower PPD, CAL, OHI-S, and percentage of bleeding sites compared to flexitarians (P < 0.001). Calcium and phosphorus intake were significantly higher in vegetarians, while protein intake was higher in flexitarians. Regression analysis revealed age, OHI-S, diet type, energy from dietary contents, calcium, and iron intake as significant predictors of periodontitis. Vegetarian diets were associated with more favorable periodontal outcomes. Dietary counseling, emphasizing a balanced diet including plant-based foods and adequate mineral intake, may be associated with periodontal health and support comprehensive periodontal therapy.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13847491/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43157876/",
+      "category": "recommended",
+      "tags": [
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "素食、彈性素食與牙周健康：全文整理",
+      "content": "---\ntags: [research/digest, diet-patterns, periodontal-health]\ncitekey: \"\"\ndoi: \"10.4103/jispcd.jispcd_13_26\"\naliases: [\"Comparative Evaluation of the Effect of the Type of Diet on Periodontal Health: A Cross-Sectional Study\"]\nmode: \"worker-batch\"\n---\n\n# 素食、彈性素食與牙周健康：全文整理\n\n> [!summary] 30 秒掌握\n> 印度單一牙周門診的橫斷面研究，比較素食與彈性素食各 120 人；素食組的牙周探測深度、臨床附連喪失、口腔衛生指數及出血部位比例較低（Results/Table 2）。這是同一時間點的關聯，不能證明改吃素能治療牙周病。\n> - 探測深度為 4.37 對 5.41 mm、附連喪失 3.77 對 5.82 mm（素食對彈性素食；均 P<0.001）（Results/Table 2）。\n> - 素食組估計鈣 1090.02 對 697.84 mg，彈性素食組估計鐵 40.22 對 31.29 mg；都是飲食資料，非補充治療劑量（Results/Table 3）。\n> - 原文表 4 的 64.1%／35.9% 為牙周炎者在兩組的構成；組內依原始計數分別為 93/120（77.5%）與 52/120（43.3%）（Results/Table 4）。\n> - 牙周清潔、看牙頻率、社經因素與反向因果仍可能解釋部分差異；同 DOI 品質評讀對廣義推論評為 Very low（Discussion/Limitations）。\n\n## 5 分鐘層\n\n**要點**：讀懂兩組差異，再分辨「關聯」「組內比例」與「飲食造成牙周改善」這三種不同主張。\n\n## 研究問題 / 背景\n\n**要點**：牙菌斑與宿主發炎反應是牙周病核心；作者推測飲食型態與營養素可能影響牙周指標，但先前直接比較素食和彈性素食者的資料有限（Introduction）。彈性素食在本文指以植物性食物為主、至少每月吃一次動物性食物，並非完全不吃肉（Introduction）。\n\n## 方法\n\n**要點**：240 位牙周門診病人一次性提供飲食資料和接受牙周檢查，沒有飲食介入或追蹤。\n\n- 2023-07 至 2024-12 在 Manipal 收案，年齡 >18 歲、至少 20 顆自然牙、原飲食型態至少一年；素食和彈性素食各 120 人（Methods/Sample Size、Inclusion and Exclusion）。\n- 以印度族群 FFQ 與短期資料估算食物、能量和營養素；單一受訓檢查者量 PPD、CAL、出血、PSRI、OHI-S 和 DMFT（Methods/Recruitment and Data Collection、Clinical Examination）。\n- 用 t 檢定、卡方比較；PSRI 序位邏輯迴歸納入年齡、OHI-S、能量、數種營養素、飲食類型及習慣類別（Results 首段、Table 5）。沒有隨機分派、時間先後或多重比較校正。\n\n## 主要發現\n\n**要點**：素食組多項牙周指標較好；營養攝取與口腔衛生也同時不同。\n\n| 項目 | 彈性素食 | 素食 | 來源與讀法 |\n|---|---:|---:|---|\n| 牙周探測深度 PPD | 5.41±1.78 mm | 4.37±1.74 mm | P<0.001；Results/Table 2。 |\n| 臨床附連喪失 CAL | 5.82±2.49 mm | 3.77±2.70 mm | P<0.001；Results/Table 2。 |\n| 口腔衛生 OHI-S | 3.24±0.91 | 2.70±0.92 | P<0.001；口腔清潔差異也需考量；Results/Table 2。 |\n| 出血部位比例 | 44.61±13.04% | 39.18±16.07% | P=0.004；Results/Table 2。 |\n| 鈣攝取估計 | 697.84 mg | 1090.02 mg | 問卷估計，並非因果效果；Results/Table 3。 |\n| 鐵攝取估計 | 40.22 mg | 31.29 mg | 與鈣的組間方向不同；Results/Table 3。 |\n\n齲蝕、缺牙、補牙平均數的兩組比較未達統計顯著。序位模型中，彈性素食與較高 PSRI 分類相關，係數 0.883（95% CI 0.284–1.482，P=0.004）；年齡和 OHI-S 係數為正，鈣與鐵為負，但殘餘混雜仍可能存在（Results/Tables 2、5）。\n\n## 臨床意義 / 怎麼用\n\n**要點**：飲食討論可以融入牙周照護，但本文不提供改吃素或補鈣鐵的治療證據。\n\n- 先把口腔清潔、牙科追蹤及飲食狀態一起評估；本文同時觀察到 OHI-S 的組間差異，不能把牙周差異全歸給飲食名稱（Results/Tables 2、5；Discussion/Limitations）。\n- 不能照抄表 3 的平均攝取作處方。FFQ 與 2–3 日資料是群體估計，未測血中營養狀態，也沒有測試補充品效果（Methods/Recruitment；Results/Table 3）。\n- 樣本只來自牙周門診；孕期、補充品使用者及部分抗菌治療者被排除，對其他人群需另外判斷（Methods/Inclusion and Exclusion）。\n\n## 重要圖表重述\n\n- **Table 1**：整體 240 人平均 41.57 歲、男性 58.3%；沒有充分提供兩飲食組所有潛在混雜因子的基線對照（Results/Demographic and Clinical Characteristics）。\n- **Table 2**：PPD、CAL、OHI-S、出血比例有差異；DT、MT、FT 無顯著差異（Results/Primary Clinical Outcomes）。\n- **Table 3**：素食組能量、碳水、脂肪、鈣、磷估計較高；彈性素食組蛋白、鐵較高（Results/Nutritional Outcomes）。\n- **Table 4**：列原始人數 93 與 52；欄百分比 64.1%／35.9% 是牙周炎者兩組構成，不是各組患病率（Results/Periodontal Disease Status）。\n- **Table 5**：調整模型顯示相關方向；不等於營養素或飲食改變的因果效果（Results/Regression Analysis）。\n\n## 與既有認知的對照\n\n**要點**：同 DOI 品質評讀詳列 Table 4 分母及橫斷面因果限制。本輪無可核對的個人知識庫搜尋結果，不宣稱已更新既有筆記。\n\n## 概念 / 名詞整理\n\n- **PPD**：牙周探針測得的牙周袋深度；**CAL**：臨床附連喪失，反映支持組織損失，與單純出血不是同一指標（Methods/Clinical Examination）。\n- **OHI-S**：簡化口腔衛生指數；可能與飲食選擇及牙周狀態都相關，是解讀組間差異的重要變項（Results/Tables 2、5）。\n- **欄百分比與組內百分比**：表 4 的 64.1% 是 93/145，不是 93/120；若要回答「彈性素食組有多少人牙周炎」，應使用組內分母 120（Results/Table 4）。\n\n## 限制與待查\n\n- 同時測量飲食與牙周狀態，可能有反向因果；作者承認長期吸菸、清潔習慣、看牙頻率、教育與社經等未充分控制（Discussion/Limitations）。\n- FFQ 與短期回憶可能不代表長期攝取；未測發炎或氧化壓力標記，機轉只是推測（Methods/Recruitment；Discussion/Limitations）。\n- 單中心門診選樣、飲食分組非隨機、多個營養素與牙周指標比較，限制外推和因果推論（Methods；Results/Tables 2–5）。\n\n## 自我測驗\n\n> [!question]- Q1：本研究能證明改吃素會治療牙周病嗎？\n> 不能。它在同一時間測量飲食與牙周，無介入或時間先後，口腔清潔與社經等混雜仍可能存在（Methods；Discussion/Limitations）。\n\n> [!question]- Q2：表 4 的 64.1% 是彈性素食組牙周炎患病率嗎？\n> 不是。93/145 是牙周炎者中的彈性素食構成；組內為 93/120=77.5%，素食組為 52/120=43.3%（Results/Table 4）。\n\n> [!question]- Q3：鈣與鐵迴歸係數為負，能否直接建議補充品？\n> 不能。攝取為問卷估計，研究排除補充品使用者，也沒有補充介入試驗（Methods/Inclusion and Exclusion、Recruitment；Results/Table 5）。\n\n## Reference\n\n- [Pothireddy et al., *J Int Soc Prev Community Dent* 2026;16(5):536–543](https://doi.org/10.4103/jispcd.jispcd_13_26)；[PMC 完整主文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13847491/)。本輪身份相符 HTML SHA-256 `ef06421a47d473dc56ddbb9d1a175186ad32637a57495e32aed85be79fffaf21`；原文僅本機保存。",
+      "cards": [
+        {
+          "title": "橫斷面不能推因果",
+          "question": "素食組 PPD 與 CAL 較低，能否證明改吃素可治療牙周病？",
+          "answer": "不能。飲食與牙周同時測量，無介入或時間先後，清潔與社經等混雜尚未充分控制（Methods；Discussion/Limitations）。",
+          "tags": [
+            "牙周健康",
+            "飲食型態"
+          ]
+        },
+        {
+          "title": "表四分母",
+          "question": "表 4 的 64.1% 是彈性素食組牙周炎患病率嗎？",
+          "answer": "不是。它是 93/145 名牙周炎者的組別構成；彈性素食組內為 93/120=77.5%，素食組為 52/120=43.3%（Results/Table 4）。",
+          "tags": [
+            "研究判讀",
+            "分母"
+          ]
+        },
+        {
+          "title": "營養素模型界線",
+          "question": "鈣與鐵係數為負，可以開補充品嗎？",
+          "answer": "不能。攝取由問卷估計，補充品使用者被排除，沒有補充介入或治療結果（Methods/Inclusion and Exclusion、Recruitment；Results/Table 5）。",
+          "tags": [
+            "牙周健康",
+            "營養素"
+          ]
+        },
+        {
+          "title": "口腔衛生混雜",
+          "question": "為何兩飲食組的牙周差異不能全部歸因於飲食？",
+          "answer": "素食組 OHI-S 同時較低，且清潔習慣、看牙頻率與社經因素未充分控制（Results/Tables 2、5；Discussion/Limitations）。",
+          "tags": [
+            "牙周健康",
+            "混雜"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-11T11:14:17.182Z"
     }
   ]
 }
