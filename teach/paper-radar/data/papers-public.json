@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T11:54:16.627Z",
+  "generatedAt": "2026-12-11T15:41:10.612Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -125661,6 +125661,69 @@
       "content": "---\ndoi: \"10.3389/fnut.2026.1996597\"\njournal: \"Frontiers in Nutrition\"\nyear: 2026\nauthors: \"Binbin Hu; Jiayao Pan; Jun Ma; Lunfei Liu\"\nstudy_type: \"focused narrative review with structured search\"\nreview_depth: \"quick\"\nmode: \"focused-quick\"\n---\n\n# 乾癬、飲食品質與食品加工：品質評讀\n\n> [!info] 品質快照\n> **設計**：結構化搜尋支持的聚焦敘述回顧，20 項核心人體研究，未做統合分析、未逐篇做正式偏差風險評級（Methods 2；Table 1，PDF 頁 2–7）。**主要證據**：MEDIPSO 只有 38 人隨機、37 人完成，16 週營養師引導地中海飲食加在穩定局部治療上，PASI75 為 47.4% 對 0%；超加工食品與乾癬的關聯來自觀察研究，不能視為減少加工食品的治療效果（Sections 3、6，PDF 頁 6–9）。**結論**：飲食調整可作既有治療的輔助方向，不能取代藥物；目前沒有證據確認哪種飲食型態對皮膚結果有長期、可泛化的優勢（Sections 8–9，PDF 頁 10–11）。\n\n## Summary\n\n本篇是聚焦敘述回顧，對地中海、DASH、植物性飲食與超加工食品四領域做結構化搜尋，不是四種飲食的頭對頭比較，也沒有合併效果量。449 筆檢索、296 筆去重、40 篇全文評估，20 項核心研究；另外 15 篇只作背景支持、5 篇全文排除（Methods 2.4/Figure 1，PDF 頁 3）。主體多為橫斷面、病例對照與世代研究；唯一被重點呈現的飲食隨機試驗 MEDIPSO 規模小，且介入包含營養師支持（Sections 3–6，PDF 頁 3–9）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **為什麼做**：乾癬常合併肥胖與心代謝風險，作者想區分整體飲食品質與食品加工，而不只看單一營養素（Introduction，PDF 頁 2）。\n> - **怎麼做**：搜尋 PubMed、Embase、Web of Science 到 2026-08-09，納入 20 項核心人體研究做敘述比較；飲食分數、結局和效果量不同，沒有統合分析（Methods 2，PDF 頁 2–3）。\n> - **看到什麼**：地中海飲食有小型隨機試驗的輔助治療訊號；DASH、健康植物性飲食及超加工食品多是關聯資料，部分在 BMI 或多重比較處理後減弱（Sections 3–6，PDF 頁 3–9）。\n> - **所以呢**：改善飲食品質與心代謝健康可納入整體照護，但不能承諾皮膚病灶會因戒除某類食品而改善，更不能停用標準治療（Sections 8–9，PDF 頁 10–11）。\n\n## Clinical Application\n\n- 對有過重、肥胖或心代謝共病的乾癬患者，可評估整體飲食、體重與代謝指標，與皮膚科治療並行；本文不提供單一飲食的確定治療處方（Section 8.1，PDF 頁 10）。\n- 植物性飲食指數區分健康與不健康植物食品；研究不能證明所有人都應嚴格素食（Section 5，PDF 頁 8）。\n- NOVA 超加工分類和營養品質相關但不相同；冷凍、殺菌、發酵或罐裝不自動等於超加工，不能把單一加工詞當禁忌（Section 6，PDF 頁 8–9）。\n\n## Paper Details\n\n### 全文結構與逐節核對\n\n- **Abstract、Introduction**：四個飲食領域與乾癬及心代謝共同問題，區分整體品質和加工（PDF 頁 1–2）。\n- **Methods 2**：三資料庫、納排、449→296→40→20 的流程；15 篇背景文獻另列；沒有統合分析（PDF 頁 2–3）。\n- **Section 3／Table 1**：地中海飲食觀察研究與 MEDIPSO 小型隨機試驗；研究設計及數據逐列對照（PDF 頁 3–7）。\n- **Sections 4–5**：DASH、飲食品質及植物性指數；APPLE、UK Biobank、護理師世代的結果與 BMI 調整界線（PDF 頁 7–8）。\n- **Section 6**：法國、UK Biobank、SUN 的 NOVA 研究及替代模型；均非實際減少超加工食品的試驗（PDF 頁 8–9）。\n- **Section 7**：脂肪量、IL-23/IL-17、腸皮軸的機轉；動物與生物標記不等於臨床療效（PDF 頁 9–10）。\n- **Sections 8–9**：輔助照護、偏差及外推限制、未來試驗與總結（PDF 頁 10–11）。\n- **聲明、參考文獻**：作者未報告資助或商業利益；文獻列表不當作新增臨床結果（PDF 頁 12–14）。\n\n### Methods\n\n- 納入成人乾癬現況或新發風險，飲食型態／品質／加工暴露，RCT、世代、病例對照及橫斷面皆可；單一營養素補充、單純乾癬性關節炎、機轉研究不計核心（Methods 2.1–2.3，PDF 頁 2–3）。\n- 20 核心研究的結果依人口、分數、結局與調整策略敘述，不合併不同飲食分數和 PASI、DLQI、發病等不等價指標（Methods 2.4，PDF 頁 3）。\n- 未呈現完整逐篇 RoB 評級或證據確定性評級；Table 1 明確註明無 formal risk-of-bias rating（Table 1 註，PDF 頁 7）。\n\n### Critical Appraisal\n\n| 面向 | 判定 | 原文依據 |\n|---|---|---|\n| 搜尋與範圍 | 🟡 | 三資料庫與截止日、搜尋式在補充方法，核心與機轉研究分開；屬敘述回顧（Methods 2，PDF 頁 2–3）。 |\n| 研究選擇與評級 | 🔴 | 雖有 20 核心研究清單，未逐篇正式偏差風險評級，也未做 GRADE；不能給統合確定性（Table 1 註，PDF 頁 7）。 |\n| 介入證據 | 🟡 | MEDIPSO 隨機分派但僅 38 人、16 週、開放標籤、單中心，飲食與營養師支持無法拆分（Section 3，PDF 頁 7）。 |\n| 觀察研究 | 🔴 | 多數橫斷面／病例對照，飲食自報、反向因果和體重、治療、社經等混雜仍在（Sections 4–6、8.2，PDF 頁 7–11）。 |\n| 結論措辭 | 🟡 | 作者保留「輔助」與「關聯」，但臨床建議仍須依個人心代謝與營養風險判斷（Sections 8–9，PDF 頁 10–11）。 |\n\n- **GRADE**：本篇沒有作者正式 GRADE 或可合併主效果。對「降低 UPF 可治療乾癬」這一因果主張，觀察證據不足；不虛構數值總評（Methods 2.4；Section 8.2，PDF 頁 3、11）。\n- **推論缺口**：UK Biobank 的「替換 20%」HR 0.82 是觀察資料的模型推算，不是實際替換試驗；APPLE 的橫斷面 BMI 中介分析也不建立時間先後（Sections 5–6，PDF 頁 8–9）。\n\n## Key Findings\n\n- MEDIPSO：38 人隨機、37 人完成，16 週地中海飲食加營養師支持與穩定局部治療，PASI75 47.4% 對 0%；只支持此條件下初步輔助效果（Section 3，PDF 頁 7）。\n- 法國 NutriNet-Santé 橫斷面最高對最低 UPF 三分位，活動性乾癬 OR 1.36（95% CI 1.14–1.63）；UK Biobank 前瞻最高對最低四分位新發 HR 1.28（1.07–1.52）；SUN 前瞻最高對最低三分位 HR 1.63（1.08–2.45）（Section 6，PDF 頁 8–9）。\n- UK Biobank 的 20% 飲食重量替換模型 HR 0.82（0.72–0.94）不是介入效果；SUN 未加工／低加工食物攝取較高 HR 0.60（0.40–0.92）仍有混雜可能（Section 6，PDF 頁 9）。\n- UK Biobank 植物性指數最高對最低四分位新發 HR 0.806，但多重比較校正後穩健性有限；美國護理師世代 EDIP 與新發乾癬無關，不能只選陽性研究（Sections 4–5，PDF 頁 8）。\n\n## Source\n\n- [Hu et al., *Frontiers in Nutrition* 2026;13:1996597](https://doi.org/10.3389/fnut.2026.1996597)。首頁題名／DOI／引用吻合；出版社 PDF SHA-256 `3848a6582174061e6e97db99711bb8f03c224f6b8d2c903ba9528c54180ad555`。原文僅本機保存。",
       "cards": [],
       "completedAt": "2026-12-11T11:53:02.698Z"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1996597:digest",
+      "paperId": "doi:10.3389/fnut.2026.1996597",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Diet quality and food processing in psoriasis: Mediterranean, DASH, plant-based patterns, and ultra-processed foods.",
+      "authors": "Hu B, Pan J, Ma J, Liu L",
+      "journal": "Frontiers in Nutrition",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.1996597",
+      "abstract": "Psoriasis is a chronic immune-mediated inflammatory disease frequently accompanied by obesity and cardiometabolic comorbidity. Dietary research has increasingly moved from isolated nutrients toward whole-diet quality and food processing, which may better reflect habitual exposure. This focused narrative review, supported by a structured literature search, evaluated four interrelated domains: the Mediterranean diet, Dietary Approaches to Stop Hypertension (DASH), broader diet quality and plant-based indices, and ultra-processed foods (UPFs). PubMed, Embase.com, and the Web of Science Core Collection were searched through August 9, 2026. Twenty core studies were included in the qualitative synthesis. The Mediterranean diet had the most developed evidence base. Cross-sectional and case-control studies generally associated greater adherence with lower psoriasis severity, and the MEDIPSO randomized clinical trial provided preliminary evidence of benefit when a dietitian-guided Mediterranean diet was added to stable therapy. DASH and healthy plant-based indices showed potentially favorable associations with severity or incidence, although findings varied across scores and were partly attenuated after adjustment for body mass index. Higher UPF intake was associated with active psoriasis in a cross-sectional cohort and with incident psoriasis in two prospective cohorts; however, these studies do not establish causality. Potential pathways include adiposity and metabolic dysfunction, systemic inflammation, modulation of the interleukin-23/interleukin-17 axis, and gut-skin interactions involving microbial metabolites and barrier function. Overall, improving diet quality and reducing UPF intake may support psoriasis and cardiometabolic management, particularly in patients with overweight, obesity, or metabolic risk. Dietary modification should remain adjunctive to standard treatment. Standardized prospective studies and long-term randomized trials are needed to determine causal effects, optimal dietary targets, and the patients most likely to benefit.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1996597/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43151512/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "dietitian clinical nutrition",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism"
+      ],
+      "noteTitle": "乾癬與飲食品質、食品加工：全文整理",
+      "content": "---\ntags: [research/digest, psoriasis, diet-quality]\ncitekey: \"\"\ndoi: \"10.3389/fnut.2026.1996597\"\naliases: [\"Diet quality and food processing in psoriasis: Mediterranean, DASH, plant-based patterns, and ultra-processed foods\"]\nmode: \"worker-batch\"\n---\n\n# 乾癬與飲食品質、食品加工：全文整理\n\n> [!summary] 30 秒掌握\n> 這是納入 20 項核心人體研究的聚焦敘述回顧，不是統合分析。地中海飲食有一項 38 人、16 週的小型隨機試驗支持「加在穩定局部治療上的初步輔助效果」；DASH、健康植物性飲食及超加工食品主要是觀察關聯。沒有試驗證明單獨減少超加工食品能治療乾癬，飲食也不能取代標準治療（Methods 2；Sections 3、6、8–9，PDF 頁 2–11）。\n\n## 5 分鐘層\n\n**要點**：先分清「飲食介入試驗」「飲食分數關聯」「替換模型」三種證據（Sections 3–6，PDF 頁 3–9）。\n\n## 研究問題 / 背景\n\n**要點**：乾癬與肥胖、心代謝共病常同時存在。作者想把整體飲食品質與加工程度放在同一架構檢視，但兩者不能畫等號（Introduction，PDF 頁 2）。\n\n## 方法\n\n**要點**：PubMed、Embase、Web of Science 搜至 2026-08-09；449 筆→296 去重→40 全文→20 核心研究，另 15 篇背景支持、5 篇全文排除（Methods 2.2–2.4/Figure 1，PDF 頁 2–3）。\n\n- 成人乾癬病人或可追蹤新發乾癬的成人；涵蓋地中海、DASH、植物性及超加工食品四域。單一補充品和純機轉研究不算核心（Methods 2.1–2.3，PDF 頁 2–3）。\n- 因分數、暴露與結局不同，作者做敘述整理，沒有合併效果量或正式逐篇 RoB 評級（Methods 2.4；Table 1 註，PDF 頁 3、7）。\n\n## 主要發現\n\n**要點**：地中海飲食的試驗訊號最直接，其他多屬觀察（Sections 3–6，PDF 頁 3–9）。\n\n| 證據 | 原文數字 | 讀法 |\n|---|---|---|\n| MEDIPSO 介入 | 38 人隨機、37 人完成；16 週 PASI75 47.4% 對 0% | 飲食加營養師支持且兩組仍接受穩定局部治療；小型短期輔助試驗（Section 3，PDF 頁 7）。 |\n| 法國活動性乾癬 | UPF 最高對最低三分位 OR 1.36（95% CI 1.14–1.63） | 橫斷面，不能推因果（Section 6，PDF 頁 8）。 |\n| UK Biobank 新發乾癬 | UPF 最高對最低四分位 HR 1.28（1.07–1.52） | 前瞻世代，仍可能有測量誤差和混雜（Section 6，PDF 頁 8）。 |\n| 西班牙 SUN 新發乾癬 | UPF 最高對最低三分位 HR 1.63（1.08–2.45） | 受教育程度較高的特定人群；仍為觀察（Section 6，PDF 頁 7–9）。 |\n| UK Biobank 替換模型 | 把 20% 飲食重量從 UPF 換為未加工／低加工，HR 0.82（0.72–0.94） | 模型對照，不是實際隨機替換（Section 6，PDF 頁 9）。 |\n\nAPPLE 的 DASH 與健康植物性指數和自評嚴重度有關，但 BMI 調整及橫斷面「中介」不能定因果；美國護理師世代的發炎飲食指數與新發乾癬沒有關聯，需保留陰性結果（Sections 4–5，PDF 頁 7–8）。\n\n## 臨床意義 / 怎麼用\n\n**要點**：飲食照護與皮膚科治療併行，先考量體重、代謝共病與飲食可持續性（Section 8.1，PDF 頁 10）。\n\n- 若患者有過重或心代謝風險，可討論更高品質的整體飲食與必要的體重照護；不能以本文保證改善 PASI 或停用藥物（Sections 8–9，PDF 頁 10–11）。\n- 植物性不等於健康：精製甜食也可來自植物；本文不支持普遍要求嚴格素食（Section 5，PDF 頁 8）。\n- 加工不等於超加工：冷凍、殺菌、發酵、罐裝不自動屬於 NOVA 超加工；應看實際食物及整體飲食（Section 6，PDF 頁 8–9）。\n\n## 重要圖表重述\n\n- **Figure 1**：三資料庫共 449 筆檢索、296 筆去重、40 篇全文、20 項核心研究，另 15 篇背景文獻、5 篇排除（Methods 2.4，PDF 頁 3）。\n- **Table 1**：逐研究列設計、人群、飲食測量、皮膚結局與限制；MEDIPSO 和多個世代不是可直接合併的同一種試驗（PDF 頁 4–7）。\n\n## 與既有認知的對照\n\n**要點**：作者引用國家乾癬基金會回顧，過重或肥胖者的低熱量減重證據相對較強；但那是背景文獻，不是本回顧新增試驗（Section 8.1，PDF 頁 10）。本輪未核對個人知識庫，未宣稱同步既有筆記。\n\n## 概念 / 名詞整理\n\n- **PASI75**：乾癬面積與嚴重度指數較基線至少下降 75%；與 DLQI 生活品質不同（Table 1 註，PDF 頁 7）。\n- **NOVA**：依加工目的與工業配方分組，不能直接等同營養素含量（Section 6，PDF 頁 8）。\n- **OR／HR**：觀察研究的比較指標；HR 0.82 替換模型不代表實際介入後每人風險都下降 18%（Section 6，PDF 頁 9）。\n\n## 限制與待查\n\n- 大多觀察研究、飲食與疾病常自報，可能反向因果；體重、活動、吸菸、治療與社經未能完全控制（Section 8.2，PDF 頁 11）。\n- MEDIPSO 單中心、短期、少人、含營養師支持；DASH、植物性與減少 UPF 缺直接乾癬介入試驗（Sections 3、8.2，PDF 頁 7、11）。\n- 搜尋敘述化，未正式逐篇 RoB 或 GRADE；亞洲與較少資源的人群外推不明（Methods 2.4；Section 8.2，PDF 頁 3、11）。\n\n## 自我測驗\n\n> [!question]- Q1：UK Biobank 的 20% UPF 替換 HR 0.82 是實際飲食試驗嗎？\n> 不是，是觀察資料的統計替換模型（Section 6，PDF 頁 9）。\n\n> [!question]- Q2：MEDIPSO 能證明地中海飲食可取代乾癬局部治療嗎？\n> 不能，飲食與營養師支持加在穩定局部治療上，38 人、16 週，無單獨飲食組（Section 3，PDF 頁 7）。\n\n> [!question]- Q3：冷凍或罐裝食品都算超加工嗎？\n> 不算，NOVA 判斷加工目的與配方，不能只看這些保存步驟（Section 6，PDF 頁 8）。\n\n## Reference\n\n- [Hu et al., *Frontiers in Nutrition* 2026;13:1996597](https://doi.org/10.3389/fnut.2026.1996597)。身份相符 PDF SHA-256 `3848a6582174061e6e97db99711bb8f03c224f6b8d2c903ba9528c54180ad555`；原文僅本機保存。",
+      "cards": [
+        {
+          "title": "敘述回顧的界線",
+          "question": "這篇 20 項研究的回顧有合併出單一飲食效果量嗎？",
+          "answer": "沒有。飲食分數、暴露與結局不同，作者做質性整理，未統合分析或正式逐篇偏差風險評級（Methods 2.4；Table 1 註，PDF 頁 3、7）。",
+          "tags": [
+            "乾癬",
+            "研究方法"
+          ]
+        },
+        {
+          "title": "MEDIPSO 輔助治療",
+          "question": "MEDIPSO 的 PASI75 47.4% 對 0% 可以主張飲食替代藥物嗎？",
+          "answer": "不能。38 人的小型 16 週試驗把營養師引導的飲食加到穩定局部治療上，不能分離營養師支持，也未測長期單獨療效（Section 3，PDF 頁 7）。",
+          "tags": [
+            "地中海飲食",
+            "乾癬"
+          ]
+        },
+        {
+          "title": "替換模型不是試驗",
+          "question": "把 20% UPF 換成低加工食物的 HR 0.82 是臨床試驗結果嗎？",
+          "answer": "不是。那是 UK Biobank 觀察資料的統計替換模型，不能當作實際介入因果效果（Section 6，PDF 頁 9）。",
+          "tags": [
+            "超加工食品",
+            "因果推論"
+          ]
+        },
+        {
+          "title": "植物性與加工判讀",
+          "question": "植物性食品一定健康、罐裝一定超加工嗎？",
+          "answer": "都不能一概而論。健康植物性指數區分全穀豆類與精製甜食；冷凍、發酵或罐裝也不自動是 NOVA 超加工（Sections 5–6，PDF 頁 8）。",
+          "tags": [
+            "植物性飲食",
+            "NOVA"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-11T11:56:04.184Z"
     }
   ]
 }
