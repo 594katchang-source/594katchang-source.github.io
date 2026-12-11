@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T01:45:56.200Z",
+  "generatedAt": "2026-12-11T03:19:26.868Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -125196,6 +125196,32 @@
         }
       ],
       "completedAt": "2026-12-09T01:45:00.431Z"
+    },
+    {
+      "id": "doi:10.3389/fmicb.2026.2000648:review",
+      "paperId": "doi:10.3389/fmicb.2026.2000648",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "A multi-omic microbiome signature for irritable bowel syndrome: discovery and cross-disease evaluation in inflammatory bowel disease.",
+      "authors": "Mallardi D, Guido D, Aloisio M, Maqoud F, Ura B, Orlando A, Malerba E, Russo F",
+      "journal": "Frontiers in Microbiology",
+      "year": "2026",
+      "doi": "10.3389/fmicb.2026.2000648",
+      "abstract": "Irritable bowel syndrome (IBS) is a heterogeneous disorder of gut-brain interaction associated with alterations in intestinal microbial composition, function, and metabolism. However, inconsistent findings from individual omic analyses have limited the identification of reproducible biomarkers. Multi-omic integration may overcome these limitations by revealing coordinated microbial and metabolic alterations associated with IBS. Publicly available 16S rRNA taxonomic, metatranscriptomic, and fecal metabolomic profiles from 121 IBS patients and 100 healthy controls were integrated using MintTea to identify disease-associated multi-omic modules. The highest-performing module was subsequently reduced using Least Absolute Shrinkage and Selection Operator (LASSO) regression. The resulting signature was evaluated in an independent inflammatory bowel disease (IBD) cohort to explore cross-disease transferability and potential disease specificity. Five disease-associated modules were identified. The highest-performing module comprised 28 features spanning all three omic layers and achieved an apparent, in-sample AUROC of 0.886 (95% CI: 0.836-0.934). This module was characterized by fiber-fermenting bacterial taxa, carbohydrate-related metabolites, and diet-associated compounds. A seven-feature signature was subsequently derived using LASSO regression, achieving an apparent AUROC of 0.853 (95% CI: 0.798-0.908). Repeated stratified five-fold cross-validation of the complete MintTea-LASSO workflow yielded a mean AUROC of 0.835 ± 0.011, supporting internal discriminatory performance. The resulting IBS score remained associated with disease status after adjustment for age, body mass index, and dietary pattern. Limited discriminatory ability was observed in the independent IBD cohort (AUROC = 0.60; 95% CI: 0.438-0.763), suggesting limited cross-disease transferability. A biologically coherent multi-omic microbiome signature associated with IBS was identified, reflecting coordinated alterations in microbial composition, functional activity, and metabolism. Although promising in-sample discrimination was observed, independent validation is required to establish predictive performance and disease specificity. These findings support multi-omic integration as a valuable approach for identifying biologically interpretable IBS-associated signatures and candidate biomarkers.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.2000648/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43162949/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "precision nutrition",
+        "safety and interaction"
+      ],
+      "noteTitle": "IBS 多體學微生物特徵：全文品質評讀",
+      "content": "---\ndoi: \"10.3389/fmicb.2026.2000648\"\njournal: \"Frontiers in Microbiology\"\nyear: 2026\nauthors: \"Domenica Mallardi; Davide Guido; Michelangelo Aloisio; Fatima Maqoud; Blendi Ura; Antonella Orlando; Eleonora Malerba; Francesco Russo\"\nstudy_type: \"secondary cross-sectional diagnostic signature development\"\nreview_depth: \"quick\"\nmode: \"focused-quick\"\n---\n\n# IBS 多體學微生物特徵：全文品質評讀\n\n> [!info] 品質快照\n> **設計**：既有資料的橫斷面再分析與診斷特徵開發；IBS 121 人、健康對照 100 人，另用 IBD 34 人與健康對照 18 人探索跨疾病轉移。**PROBAST**：高風險，主要在選樣、預測因子量測與模型分析。**GRADE**：Very low（用於臨床診斷／照護的推論，程式計算；不是對 AUROC 的統計顯著性評級）。**註冊**：主文未報告本再分析預先註冊。**判斷**：內部驗證有區辨訊號，但沒有獨立 IBS 驗證，也沒有飲食照護成效，現階段不能當臨床檢驗或飲食處方依據。\n\n## Summary\n\n已讀 DOI 與首頁期刊引用相符的 15 頁合法 PDF 主文。MintTea 從 16S、微生物轉錄與糞便代謝資料建立 28 特徵模組，表觀 AUROC 0.886；LASSO 縮成七特徵後，表觀 AUROC 0.853，完整流程重複五折交叉驗證平均 AUROC 0.835 ± 0.011。這些數字來自同一 IBS 資料集。外部 IBD 資料集 AUROC 0.60，不能充作獨立 IBS 驗證（第 1、4–5、7–10 頁）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：研究者用糞便微生物、基因表達與代謝物找出可區分 IBS 與健康對照的七項分子特徵；目前仍是研究線索。\n> - **為什麼做**：單看某種菌或代謝物常得到不一致結果，作者希望把不同資料層合起來找較可解釋的訊號（第 2–3 頁）。\n> - **分組與做法**：用 121 名 IBS 與 100 名健康對照的既有資料找特徵；另外拿 34 名 IBD 與 18 名健康對照測跨疾病轉移。IBD 組不是獨立 IBS 診斷驗證組（第 3、5、10 頁）。\n> - **實際數字**：七特徵模型表觀 AUROC 0.853；完整流程交叉驗證平均 0.835 ± 0.011。IBS 分數中位數 0.48 對健康組 −0.75；IBD 外部分析 AUROC 0.60（95% CI 0.438–0.763，第 8–10 頁）。\n> - **所以呢**：飲食型態與分數有關，但這不證明改飲食可改變分數或症狀；飲食分類沒有量化攝取，尚不能用於個別化營養建議（第 9、11–12 頁）。\n\n## Clinical Application\n\n- 不建議依此七特徵分數診斷 IBS、安排微生物檢測或改變飲食處方；作者也要求獨立 IBS 族群驗證與檢測標準化（第 12 頁）。\n- 營養師可注意的是飲食混雜：限制性飲食在 IBS 組為 47/121（38.8%），健康組 10/100（10%）；飲食類別未量化攝取，糞便代謝物也可能反映食物或甜味劑攝取（第 6、9–11 頁）。\n- 這篇沒有飲食介入、症狀改善或營養結局；纖維代謝與菌群的機轉敘述只能作研究假說（第 10–12 頁）。\n\n## Paper Details\n\n### 全文結構與逐頁核對\n\n- **第 1–2 頁**：精確題名、DOI、Front. Microbiol. 17:2000648；摘要與研究問題。首頁標示 2026-12-10 corrected，但本輪未核更正項目。\n- **第 3–4 頁**：既有 IBS 資料、樣本匹配、三層資料前處理；MintTea 模組與表觀 ROC 方法。\n- **第 5–6 頁**：LASSO、完整流程重複交叉驗證、飲食型態混雜分析、IBD 資料轉移；表 1 基線差異。\n- **第 7–8 頁**：28 特徵模組、七特徵模型、表觀與交叉驗證 AUROC、表 2 特徵係數。\n- **第 9–10 頁**：飲食型態與 IBS 分數、調整後關聯，以及 IBD 外部組結果。\n- **第 11–12 頁**：作者的生物解釋、殘餘飲食混雜、沒有獨立 IBS 驗證及臨床實施限制。\n- **第 13–15 頁**：資料與作者聲明、參考文獻；沒有額外主要結果。\n\n### Methods\n\n- 既有公開資料再分析，IBS 依原研究 Rome III 標準；只保留三層 omics 與 metadata 都齊全的 221 人。原始 16S、轉錄與代謝資料分別經過濾、正規化、標準化，再用 MintTea 的監督式模組找 IBS 相關訊號（第 3–4 頁）。\n- 在最佳表觀模組上做 LASSO；完整 MintTea–LASSO 管線於外層五折交叉驗證重複五次，選特徵與擬合都在訓練折內重做。1,000 次 bootstrap 評估特徵穩定性（第 5 頁）。\n- 飲食型態按既有 metadata 分為 standard、restrictive、other；以卡方檢定、Kruskal–Wallis 及納入年齡、BMI、飲食型態的 logistic regression 檢查混雜。這不是定量飲食攝取評估（第 5–6、9 頁）。\n\n### Critical Appraisal\n\n| PROBAST 面向 | 判定 | 理由 |\n|---|---|---|\n| 參與者 | 🟡 | 只取三層資料齊全者；IBS 與健康組年齡、BMI、飲食分布不同，可能限制代表性（第 3、6 頁表 1）。 |\n| 預測因子 | 🔴 | 高維特徵由同一資料集發現；IBD 轉移需跨平台代理菌與代謝物比對，量測可重現性待驗（第 4–6、12 頁）。 |\n| 結局 | 🟡 | IBS 身份來自原研究 Rome III；沒有獨立 IBS 診斷族群檢驗，亦未量照護結局（第 3、12 頁）。 |\n| 分析 | 🔴 | 完整管線交叉驗證是優點，但最佳模組與最終特徵仍由同一 discovery 資料衍生；無獨立 IBS 驗證、無校準或決策效益評估（第 4–5、12 頁）。 |\n\n- **整體**：對實際診斷用途屬高風險／高適用性疑慮。交叉驗證 AUROC 是內部區辨表現，不能視為外部臨床效能；IBD 比較不能證實 IBS 特異性（第 5、10、12 頁）。\n- **統計與推論**：作者將同資料表觀 AUROC 0.853 與外層交叉驗證 0.835 分開報告。固定已選模組的標籤置換不等於重跑整個特徵發現流程。未報診斷臨床效益或 MCID（此研究無症狀介入終點）；主文未報預先註冊（第 4–5、7、12 頁）。\n- **GRADE**：以單一觀察性再分析起始 Low，風險偏差、臨床間接性及精確度各降一級，程式輸出 Very low。單篇研究無法評估跨研究不一致，未憑空加降級；完整輸入存於本輪 evidence。\n- **Argdown**：把「可立即用於臨床診斷／營養照護」作為待檢查的過度推論時，內部 AUROC 屬 surrogate，程式標出 surrogate→patient-important outcome 缺口。作者本身在第 12 頁已明確說仍需驗證，沒有把這個過度推論歸咎於作者。\n- **資助／利益衝突**：第 12–13 頁有聲明；本次未獨立查核外部利益關係，不額外推斷。\n\n## Key Findings\n\n- 28 特徵模組包括 14 菌群、3 轉錄特徵、11 代謝物；表觀 AUROC 0.886（95% CI 0.836–0.934），屬同樣本內效能（第 6–7 頁）。\n- 七特徵分數含 salicylate、xylose、acesulfame、2-keto-3-deoxy-gluconate 與 Agathobacter、Colidextribacter、Monoglobus；表觀 AUROC 0.853（95% CI 0.798–0.908），完整管線重複交叉驗證平均 0.835 ± 0.011（第 7–8 頁）。\n- 飲食組別的 IBS 分數分布不同（Kruskal–Wallis χ²=11.37，p=0.003）。調整年齡、BMI、飲食後，IBS 分數與病例身份的 OR 13.64（95% CI 6.35–32.96）；這是病例身份的橫斷面關聯，不是飲食改變的效果（第 9–10 頁）。\n- IBD 外部組 34/18 人，AUROC 0.60（95% CI 0.438–0.763），p=0.253；跨平台差異與小樣本使陰性結果不能證明 IBS 特異性（第 10、12 頁）。\n\n## Source\n\n- [DOI](https://doi.org/10.3389/fmicb.2026.2000648)\n- [PubMed](https://pubmed.ncbi.nlm.nih.gov/43162949/)\n- 本輪核驗的合法 PDF：Frontiers in Microbiology，15 頁；原始 PDF SHA-256 `f56d70845973f2dcda65ae34acd1f4739ae28af797255f6f69619159527e63cc`，擷取文字 SHA-256 `b4b20f57847394c49755ee2ef20deacd3ee7c6044603eec0f7ca93d52568d3e5`。PDF 與全文僅本機保存。",
+      "cards": [],
+      "completedAt": "2026-12-11T03:17:20.963Z"
     }
   ]
 }
