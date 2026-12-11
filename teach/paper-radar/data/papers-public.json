@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T03:46:09.998Z",
+  "generatedAt": "2026-12-11T03:50:51.569Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -125311,6 +125311,69 @@
       "content": "---\ndoi: \"10.1186/s12877-026-08279-9\"\njournal: \"BMC Geriatrics\"\nyear: 2026\nauthors: \"María Merino; Gonzalo Luis Alonso; Nuria Goñi\"\nstudy_type: \"systematic review with narrative synthesis of randomized trials\"\nreview_depth: \"quick\"\nmode: \"focused-quick\"\n---\n\n# 基層照護高齡肌少症營養與運動介入：品質評讀\n\n> [!info] 品質快照\n> **設計**：系統性回顧，納入六項隨機試驗，敘述性統整。**樣本量**：作者稱實驗組 444、對照 226（合計 670），但表 2 六研究 `Sample (N)` 逐項相加為 912，口徑不一致，未自行修正。**AMSTAR-2**：關鍵缺陷，特別是無正式預先註冊、限定近五年及結論未依結果別量化。**GRADE**：Very low（運動加營養對肌力／功能的整體推論，程式計算）。**結論**：部分試驗有改善，另一些主要功能測量沒有組間差異；不能說複合介入已一致證實可預防或逆轉基層照護肌少症。\n\n## Summary\n\n已讀首頁 DOI／`BMC Geriatrics (2026) 26:1591` 相符的 11 頁合法 PDF。作者搜尋 PubMed、ClinicalTrials.gov、Embase、Cochrane Library，納入六項以 ≥65 歲、飲食／營養及運動介入為主的隨機試驗，因介入與結果差異大，未做統合分析（第 2–5 頁）。Grönstedt 的 30 秒起立測驗及步速沒有組間差異；Reinders 有一項 400 公尺步行的 per-protocol 改善；其他試驗的肌力、SPPB、身體組成結果不一（第 5–7 頁）。這是異質性的研究集合，不能把不同補充品、運動方式與結局合成單一療效數值。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：基層照護高齡者做運動並改善營養有可研究的潛力，但這六篇試驗沒有一致證明每一種組合都能改善肌力、步行與肌少症。\n> - **為什麼做**：肌少症影響功能與跌倒風險；作者想知道診所與居家可做的營養及運動措施有何研究證據（第 2 頁）。\n> - **主體**：六研究包含蛋白補充、補充時間、ALA/SFC、MFGM 加蛋白、抗阻訓練及多面向營養／運動／認知方案；比較組與追蹤 12–48 週並不相同（第 6 頁表 2）。\n> - **實際結果**：Grönstedt 30 秒起立測驗平均 6 次且組間無顯著差異；Reinders 的 per-protocol 蛋白補充組 400 公尺步行時間相對對照改善 12.4 秒（CI −21.8 至 −2.9），但表 2 又概括為無顯著功能改變，需回原試驗釐清（第 6 頁）。\n> - **所以呢**：可以把營養攝取與運動能力一起評估，但不能按本回顧替每位高齡者指定同一種補充品或療程；需要更一致且貼近基層照護的試驗（第 9–10 頁）。\n\n## Clinical Application\n\n- 對基層照護，重點是先量現有肌力、步行功能、營養狀態與活動能力，再討論是否能安全參與運動與改善攝取；這是研究可用性解讀，不是本回顧證明的個別化處方（第 2–4、8–10 頁）。\n- 本回顧的營養措施多為不同補充品，沒有可跨試驗套用的蛋白克數、頻率或食物處方；勿把某一試驗的配方泛化到所有高齡者（第 6 頁表 2、第 9 頁）。\n- 作者承認基線飲食、活動、共病、遵從及真實基層可行性資料不足，尤其對衰弱、多重共病與社會弱勢者的外推受限（第 8–10 頁）。\n\n## Paper Details\n\n### 全文結構與逐頁核對\n\n- **第 1–2 頁**：首頁精確引用、摘要與基層照護研究缺口；方案遵循 PRISMA-P 但未註冊。\n- **第 3–4 頁**：檢索、PICOS、雙人篩選／萃取、RoB 2 與不做統合分析的理由。\n- **第 5–6 頁**：六研究和總樣本描述、表 1 納排標準、表 2 各試驗介入與結果；試驗人數口徑不一致。\n- **第 6–7 頁**：逐篇結果與表 3 RoB 2；有無組間差異需按每項結果分開讀。\n- **第 8–10 頁**：作者統整效果差異、遵從、基層實施與研究缺口；第 10 頁結論仍要求更強證據。\n- **第 11 頁**：縮寫、補充材料、聲明與參考資訊，沒有新主要結果。\n\n### Methods\n\n- 搜尋 PubMed、ClinicalTrials.gov、Embase、Cochrane Library；主文顯示 PubMed 於 2024-07 搜尋且限近五年，完整各庫檢索式據稱在 Supplementary File S1，本輪未取得該附件，無法核其可重現性（第 2–3 頁）。\n- PICOS 包括 ≥65 歲、在基層招募或設計上可於基層實施者；飲食／營養、運動或複合介入，對照 usual care、最小介入或無介入，結果含握力、步速、SPPB、肌量等（第 3–5 頁表 1）。\n- 雙人篩選與萃取；20 篇進全文審查、排除 14 篇、納入 6 篇。作者用 RoB 2 並作敘述性統整，沒有 pooled effect，也不能由此計算單一總療效（第 3–5 頁）。\n\n### Critical Appraisal\n\n| AMSTAR-2 關鍵面向 | 判定 | 全文依據 |\n|---|---|---|\n| 預先方案 | 🔴 | 作者明說未登錄 PROSPERO 或其他 registry；聲稱預先定義步驟，但無可獨立核對的日期版本（第 2 頁）。 |\n| 檢索充分性 | 🟡 | 四個來源涵蓋主要資料庫，但只取近五年；完整檢索式在未取得的補充檔，灰色文獻與參考文獻追查未在主文充分交代（第 2–3 頁）。 |\n| 排除研究清單 | 🟡 | 有 20→6 的數字與排除理由類別，個別全文排除清單聲稱在補充檔，本輪未核（第 3–4 頁）。 |\n| 納入研究偏差風險 | 🟡 | 表 3 有五個 RoB 2 領域與總判定，三篇 low、三篇 some concerns；部分概述文字與表 3 不完全一致，需原研究確認（第 5–7 頁）。 |\n| 統整方法與偏差影響 | 🟡 | 不統合分析理由合理，但沒有按各結局提供一致效應量／CI，也沒有正式分級確定性；敘述性結論易受選擇性強調影響（第 4、6–10 頁）。 |\n\n- **PRISMA 2020 報告缺口核對**：題名、摘要、研究問題、PICOS、搜尋來源、篩選流程、雙人萃取、風險偏差工具、研究結果、限制、資助聲明均在主文可找到；未註冊方案是明確缺口，完整搜尋字串與全文排除細目僅聲稱在未讀的補充檔，主文沒有各結局確定性評級。這是主文報告完整度檢查，與 AMSTAR-2 方法品質分開（第 1–5、10–11 頁）。\n- **人數與結果矛盾**：摘要與第 5 頁稱實驗 444／對照 226，合計 670；表 2 `Sample (N)` 列 120、264、100、101、246、81，合計 912。可能是組別或分析集口徑不同，但主文未清楚對帳，不可自行替換（第 1、5–6 頁）。第 6 頁 Reinders 段落稱一項 per-protocol 400 公尺步行改善，表 2 卻概括無顯著功能變化，原試驗未逐篇核對。\n- **GRADE**：以納入隨機試驗起始 High，風險偏差、效果不一致、基層適用間接性、缺可合併精確效應各降一級，程式結果 Very low。此評級針對廣義「運動加營養改善肌力／功能」推論；不同介入與結果不能共用一個療效量。\n- **推論檢查**：若把部分正向試驗說成「一貫預防或逆轉肌少症」，argdown 標出單篇訊號不足以支持一致性；第 6–7 頁亦有零結果。作者第 10 頁有承認證據不足，故不把這個過度推論當其唯一立場。\n\n## Key Findings\n\n- **Grönstedt**：30 秒坐站測驗 E+P 與對照末期平均皆 6 次，B=0.509、P=0.325；步速與 ADL 也無顯著組間差異。高遵從者 FFM/FFMI 有改善（第 6 頁）。\n- **Reinders**：一項 per-protocol 蛋白補充組 400 公尺步行相對對照改善 12.4 秒（CI −21.8 至 −2.9）；另一補充時間組段落報 20 秒但 CI 寫作 4–31，方向及估計口徑需查原試驗（第 6 頁）。\n- **Tamura、Jyväkorpi**：前者有握力／小腿圍差異，但 12 週肌肉量指標不一致；後者五次坐站無差異、SPPB 變化 p=0.020，表 2 則概括補充品對運動無額外功能益處（第 6–7 頁）。\n- **Lu、Mori**：複合介入或抗阻訓練加蛋白的部分肌力、肌量結果較佳，但有組內前後比較與不同結果口徑，不能直接合併為跨試驗結論（第 7 頁）。\n\n## Source\n\n- [DOI](https://doi.org/10.1186/s12877-026-08279-9)。本輪合法 PDF 共 11 頁，首頁 `BMC Geriatrics (2026) 26:1591`；PDF SHA-256 `8cf7a4a1533f8e9c67bb84c3153b05cd26fd47164394d886f093b5f8524242a3`，擷取文字 SHA-256 `872ded2781cb97bd8542a54247168dd674a032893f6dc13f8afbfedc69512707`。原文與 PDF 僅本機保存。",
       "cards": [],
       "completedAt": "2026-12-11T03:44:44.517Z"
+    },
+    {
+      "id": "doi:10.1186/s12877-026-08279-9:digest",
+      "paperId": "doi:10.1186/s12877-026-08279-9",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Approach to sarcopenia in older adults: a systematic review of dietary and exercise interventions in the primary care setting.",
+      "authors": "Merino M, Alonso G, Goñi N",
+      "journal": "BMC Geriatrics",
+      "year": "2026",
+      "doi": "10.1186/s12877-026-08279-9",
+      "abstract": "Population aging presents challenges for society and healthcare, notably in preventing sarcopenia, a condition that impairs older adults' quality of life and functionality. This article reviews the current literature on dietary and exercise interventions to evaluate their effectiveness in managing sarcopenia and explore their integration in primary care. A systematic review was conducted under PRISMA guidelines by searching PubMed, ClinicalTrials.gov, Embase, and the Cochrane Library via MeSH terms and the PICOS criteria. The analysis focused on randomized studies involving adults over 65 years of age that assessed nutritional and exercise interventions delivered in primary care settings. Six studies, encompassing 444 participants in experimental groups and 226 in control groups, met the inclusion criteria. Combined interventions, physical exercise paired with nutritional supplementation, demonstrated notable improvements in muscle strength, physical function, and body composition. However, the results varied depending on the study design and adherence rates. Multidimensional approaches within primary care show promising potential for slowing sarcopenia progression and enhancing quality of life among older adults. Despite encouraging findings, limited research in this area signals the need for further studies emphasizing personalized, sustainable strategies to optimize clinical implementation.",
+      "legalFullTextUrl": "https://doi.org/10.1186/s12877-026-08279-9",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43155547/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "clinical nutrition technology",
+        "design:systematic review",
+        "human clinical population",
+        "nutrition and dietary pattern"
+      ],
+      "noteTitle": "基層照護高齡肌少症：營養與運動研究整理",
+      "content": "---\ntags: [research/digest, sarcopenia, older-adults]\ncitekey: \"\"\ndoi: \"10.1186/s12877-026-08279-9\"\naliases: [\"Approach to sarcopenia in older adults: a systematic review of dietary and exercise interventions in the primary care setting\"]\nmode: \"worker-batch\"\n---\n\n# 基層照護高齡肌少症：營養與運動研究整理\n\n> [!summary] 30 秒掌握\n> 這篇系統性回顧納入六項隨機試驗，比較高齡者不同營養、運動或複合方案。部分試驗的肌力或功能指標改善，另有試驗沒有顯著組間差異；作者未做統合分析（第 3–7 頁）。\n> - 摘要稱實驗組 444 人、對照 226 人，合計 670；表 2 六研究的 Sample(N) 相加卻是 912。口徑未能從主文對帳（第 1、5–6 頁）。\n> - Grönstedt 試驗的 30 秒坐站測驗及步速未見顯著組間差異；Reinders 一項 per-protocol 分析的 400 公尺步行時間改善 12.4 秒，不能代表所有試驗（第 6 頁）。\n> - 資料不足以開出統一蛋白劑量、補充品或運動處方。品質評讀對廣義複合介入推論給 Very low 確定性（第 6、8–10 頁；見同 DOI 品質評讀）。\n\n## 5 分鐘層\n\n**要點**：先辨認試驗、介入、比較組及結局各不相同，再看哪些結局真的有組間差異。\n\n## 研究問題 / 背景\n\n**要點**：作者探討可在基層照護採用的飲食與運動介入，能否改善高齡者肌少症相關肌力、功能與身體組成（第 2–3 頁）。這不是單一補充品的療效試驗。\n\n## 方法\n\n**要點**：搜尋四個來源，納入六項隨機試驗，以敘述方式整理。\n\n- 搜尋 PubMed、ClinicalTrials.gov、Embase 與 Cochrane Library；以 ≥65 歲、基層相關場景、營養或運動介入及肌少症相關結果為條件。主文描述 PubMed 檢索限近五年（第 2–4 頁）。\n- 20 篇接受全文審查，排除 14 篇，納入 6 篇；雙人篩選與萃取，RoB 2 評估偏差風險（第 3–5 頁）。\n- 試驗介入、對照及結果異質，未做統合分析；主文沒有可共同套用的 pooled effect（第 4–7 頁）。完整檢索字串與逐篇排除資料據稱在補充檔，本輪未取得。\n\n## 主要發現\n\n**要點**：部分正向訊號與零結果並存，不能概括成一致有效。\n\n| 研究或指標 | 主文所報結果 | 如何理解 |\n|---|---|---|\n| Grönstedt，30 秒坐站 | 兩組末期平均皆 6 次，B=0.509、P=0.325 | 未證明主要功能指標有組間差異；第 6 頁。 |\n| Reinders，400 公尺步行 | 一項 per-protocol 比較改善 12.4 秒，CI −21.8 至 −2.9 | 特定分析有訊號；表 2 的功能總述不一致，需查原試驗；第 6 頁。 |\n| Tamura，握力／小腿圍 | 部分指標有差異，但肌肉量結果不一致 | 不宜換算為整體肌少症改善；第 6–7 頁。 |\n| Jyväkorpi，SPPB／坐站 | SPPB 變化 p=0.020，五次坐站無差異 | 表 2 又概括無額外功能益處，結局口徑需分開；第 6–7 頁。 |\n| Lu、Mori | 複合方案或抗阻訓練加蛋白有部分有利肌力／肌量結果 | 介入及分析方法不同，不能合成單一治療效果；第 7 頁。 |\n\n## 臨床意義 / 怎麼用\n\n**要點**：評估營養與功能可作為照護討論起點，但本文無法決定個人處方。\n\n- 基層照護可同時關注營養狀態、肌力、步行、活動能力與運動可行性；這是研究解讀，不是本回顧直接驗證的診療流程（第 2–4、8–10 頁）。\n- 不能把某試驗的蛋白或配方推廣到所有高齡者；主文沒有跨試驗通用的攝取克數或介入頻率（第 6 頁表 2）。\n- 作者指出遵從性、共病、真實基層可行性與長期維持資料不足；較衰弱或多重共病族群的外推仍受限（第 8–10 頁）。\n\n## 重要圖表重述\n\n**要點**：圖表呈現試驗流程與差異，不應用於重製單一總效果。\n\n- **篩選流程／第 4–5 頁**：全文審查 20 篇、納入 6 篇。\n- **表 2／第 6 頁**：六試驗的樣本、介入及結果；Sample(N) 合計 912 與摘要 670 不一致，需原始研究或作者釐清。\n- **表 3／第 7 頁**：RoB 2 總判定三項 low、三項 some concerns。\n\n## 與既有認知的對照\n\n**要點**：同 DOI 品質評讀提供方法及推論限制。本輪無可核對的既有筆記搜尋結果，故不宣稱已與個人知識庫完成整合。\n\n## 概念 / 名詞整理\n\n- **敘述性統整**：逐篇描述研究結果，沒有共同合併效應量；不能把不同結果加總成一個百分比（第 4–7 頁）。\n- **Per-protocol**：只分析符合既定介入條件者，可能與原隨機分派全體的結果不同；Reinders 的 12.4 秒應保留此限定（第 6 頁）。\n- **SPPB**：短體能表現測驗，與坐站、步行或肌量不是相同結局（第 6–7 頁）。\n\n## 限制與待查\n\n**要點**：試驗異質與主文不一致都會降低結論可用性。\n\n- 作者沒有預先登錄方案；完整搜尋與排除清單據稱在未取得的補充資料；主文未做各結局的正式證據確定性評級（第 2–4、10–11 頁）。\n- 摘要與表 2 人數口徑衝突；Reinders 及 Jyväkorpi 的文字與表格概括也有差異，這些細節不能靠推測補齊（第 1、5–7 頁）。\n- 六項試驗的營養、運動、對照、追蹤及指標不一致，對廣義「運動加營養改善所有功能」的確定性很低（第 6–10 頁）。\n\n## 自我測驗\n\n> [!question]- Q1：為何不能把六項試驗合成單一療效？\n> 介入、比較組與結局異質，作者沒有做統合分析；不能自行製造 pooled effect（第 4–7 頁）。\n\n> [!question]- Q2：摘要樣本數和表 2 的差異應如何處理？\n> 兩者分別記錄 670 與 912，標示待查，不自行決定何者正確（第 1、5–6 頁）。\n\n> [!question]- Q3：12.4 秒改善能否代表所有高齡者？\n> 不能，那是 Reinders 的特定 per-protocol 結果；其他試驗的功能結果不一致（第 6–7 頁）。\n\n## Reference\n\n- [原論文 DOI](https://doi.org/10.1186/s12877-026-08279-9)。本輪已核對 11 頁合法 PDF 首頁 `BMC Geriatrics (2026) 26:1591` 與 DOI；PDF SHA-256 `8cf7a4a1533f8e9c67bb84c3153b05cd26fd47164394d886f093b5f8524242a3`。原文僅本機保存。",
+      "cards": [
+        {
+          "title": "試驗總數與樣本口徑",
+          "question": "摘要的總樣本量與表 2 相同嗎？",
+          "answer": "不相同。摘要稱實驗 444 加對照 226 共 670，表 2 六項 Sample(N) 相加為 912；主文未完成口徑對帳（第 1、5–6 頁）。",
+          "tags": [
+            "肌少症",
+            "研究判讀"
+          ]
+        },
+        {
+          "title": "特定分析與整體結論",
+          "question": "Reinders 的 400 公尺步行改善 12.4 秒，可否代表所有複合介入有效？",
+          "answer": "不能。這是一項 per-protocol 比較，其他試驗與結局並不一致，且表 2 的概括文字需要回原試驗釐清（第 6–7 頁）。",
+          "tags": [
+            "肌少症",
+            "運動營養"
+          ]
+        },
+        {
+          "title": "零結果辨識",
+          "question": "Grönstedt 的 30 秒坐站測驗有顯著組間差異嗎？",
+          "answer": "沒有。兩組末期平均皆為 6 次，B=0.509、P=0.325；步速與 ADL 也未見顯著組間差異（第 6 頁）。",
+          "tags": [
+            "肌少症",
+            "功能結果"
+          ]
+        },
+        {
+          "title": "營養處方邊界",
+          "question": "本回顧能否提供所有高齡者共用的蛋白克數？",
+          "answer": "不能。六試驗的營養措施與運動方案不同，沒有共同統合效應或跨試驗通用的蛋白攝取處方（第 4、6、9 頁）。",
+          "tags": [
+            "肌少症",
+            "營養處方"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-11T03:49:09.944Z"
     }
   ]
 }
