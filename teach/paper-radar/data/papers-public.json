@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T08:43:28.468Z",
+  "generatedAt": "2026-12-12T08:47:21.733Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -125993,6 +125993,69 @@
       "content": "---\ndoi: \"10.1016/j.jesf.2026.200552\"\ncitekey: \"Li2026TREConcurrentTraining\"\njournal: \"Journal of Exercise Science & Fitness\"\nyear: 2026\nstudy_type: \"four-arm randomized controlled trial\"\nreview_depth: \"quick\"\ntags: [research/review, obesity, time-restricted-eating, exercise]\n---\n\n> [!info] 品質快照\n> **設計**：四組平行隨機試驗｜**n**：68（每組 17，66 人完成）｜**RoB**：有疑慮（飲食與訓練無法盲、飲食及 TRE 遵從多靠自報、短期且樣本小）｜**GRADE**：Low（針對 8 週脂肪量組間結果的單篇探索性計算）｜**登錄**：ChiCTR2500111757，本文未提供充分資料完成登錄內容逐項比對。\n> **一句話判斷**：8 週內並行阻力與有氧運動組的脂肪量及腰臀比下降優於對照；加上 TRE 未顯示相較同一運動方案的額外效果，不能解讀為等效或永遠無效。\n\n# Key Points\n\n## Summary\n\n> ✅ 已閱讀身份匹配、具 Introduction、Methods、Results、Discussion 及圖表的完整 PMC HTML 主文。\n\n- 68 名 18–25 歲肥胖且活動量低的大學生，以 1:1:1:1 分到維持習慣、8 小時 TRE、並行阻力加有氧運動 CT、TRE+CT；追蹤 8 週（Methods 2.1–2.2）。\n- CT 與 TRE+CT 的脂肪量及腰臀比下降大於對照；TRE 單獨組雖有組內下降，但與對照的組間差未顯著（Results 3.2）。\n- TRE+CT 與 CT 的脂肪量及腰臀比差未顯著；無法聲稱 TRE 在運動上有附加效益，也不能從未顯著推論兩者等效（Results 3.2；Discussion 4）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：在 8 週內，運動是最清楚與脂肪量、腰臀比改善相關的方案；這項試驗未測出額外加上限時進食的好處。\n> - **為什麼做**：想分清 TRE、並行訓練及兩者合併對肥胖年輕成人體組成與飲食的作用（Introduction 1）。\n> - **四組**：CON 維持習慣；TRE 在 08:00–20:00 之間自選每日 8 小時進食窗，不規定熱量；CT 每週三次監督訓練，每次約 30 分鐘阻力循環與 30 分鐘步行或跑步；TRE+CT 合併兩者（Methods 2.2）。\n> - **實際結果**：68 人全納 ITT，66 人完成。脂肪量與腰臀比的組別×時間交互作用顯著；CT 與 TRE+CT 均優於 CON，TRE 未優於 CON，TRE+CT 也未優於 CT。本文主文以圖 2 呈現組間差，精確數值及 95% CI 主要在圖 2／補充表 S4–S6；本筆記不從圖像猜數字（Results 3.1–3.2）。\n> - **所以呢**：不能以此推銷「TRE 加運動必然更好」；8 週、小樣本、進食紀錄自報及介入間實際能量攝取變化仍限制推論（Discussion 4）。\n\n## Clinical Application\n\n- 對肥胖且低活動量的年輕成人，可將可持續的監督運動與營養評估列為討論重點。這項試驗的 CT 有明確頻率與時長，但未比較不同運動劑量（Methods 2.2）。\n- TRE 為彈性的 8 小時進食窗，非定時早進食、非能量匹配；單獨 TRE 與 CON 無顯著脂肪量組間差，不能延伸到其他 TRE 形式或較長療程（Methods 2.2；Discussion 4）。\n- 臺灣一般成人、年長者或糖尿病患者與本試驗的大學生族群不同，外推有限（Methods 2.1）。\n\n# Paper Details\n\n## Methods\n\n- 68 人各組 17；電腦生成固定四人區塊隨機序列，結局評估者盲；TRE 組 2 人退組，主分析仍納入全 68 人（Methods 2.1；Results 3.1）。\n- CT／TRE+CT 每週三次監督訓練：暖身、阻力循環、有氧、緩和；以心率及訓練負荷追蹤。TRE／TRE+CT 的熱量進食限 8 小時內，自選時段，未給熱量與營養素目標（Methods 2.2）。\n- 主要設計依脂肪量 group×time 交互作用估樣本；線性混合模型以所有可用資料分析，假設缺失隨機；組間事後比較 Tukey、組內 Holm；另用基線與性別調整的 ANCOVA 敏感度分析（Methods 2.4）。\n\n## Critical Appraisal\n\n| RoB 2 領域 | 判定 | 依據 |\n|---|---|---|\n| 隨機化流程 | 有疑慮 | 電腦區塊隨機；分派隱藏細節在主文未清楚交代（Methods 2.1） |\n| 偏離指定介入 | 有疑慮 | 參與者無法盲，TRE 飲食與對照生活變化依自報；運動有監督（Methods 2.2） |\n| 缺失結果 | 低至有疑慮 | TRE 2 人缺末測；ITT 混合模型依 missing-at-random 假設（Methods 2.1、2.4） |\n| 結果測量 | 有疑慮 | 體組成測量與飲食日誌品質不同；結局評估者有盲（Methods 2.1–2.3） |\n| 選擇性報告 | 有疑慮 | 試驗登錄號有報，未完成登錄與最終計畫逐項比對；次要結果多（Methods 2.4） |\n\n- **統計及推論**：運動兩組優於對照與「加 TRE 對 CT 未見額外差」均是本試驗組間結論。沒有等效／非劣性界值，未顯著不能證明無附加效果。主文圖 2 的精確組間估計需以原圖或補充表核對，不採文字推算（Results 3.2）。\n- **能量機制**：TRE 相關組在後段自報能量攝取下降；無法分離進食時間效應與能量赤字（Results 3.3；Discussion 4）。\n- **精確度與適用性**：每組 17、僅 8 週且族群年輕；對脂肪量以外結局未單獨估樣本數。肌肉厚度、心理與睡眠無顯著組別×時間交互作用，不代表證實無差（Methods 2.4；Results 3.2–3.4）。\n- **GRADE**：按已閱讀的單篇試驗，從 High 因偏差風險與小樣本精確度各降一級至 Low；這不是完整系統性證據體系的 GRADE 評等。\n\n## Key Findings\n\n- 68 人 ITT，66 完成；運動出席率 CT 91.9%、TRE+CT 93.6%；TRE 完成者有紀錄的日子均符合 8 小時窗，但只限可評估紀錄日（Results 3.1）。\n- TRE 組平均進食窗從第 1–2 週 6.27 小時縮至第 7–8 週 5.06 小時；TRE+CT 由 5.69 至 5.29 小時，後者進一步縮短未顯著（Results 3.3）。\n- 無脂肪量以外的無脂肪量、左右股四頭肌厚度交互作用；情緒與睡眠亦未見組別×時間交互作用（Results 3.2、3.4）。\n\n# Resource\n\n## Source\n\n- [DOI](https://doi.org/10.1016/j.jesf.2026.200552)；[PMC 完整主文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13845884/)。HTML 身份匹配 DOI、題名且含完整主文，SHA-256 `894db5471eec33a29d1c05ea7ae99bc0ca8f9d0cb0f8735f4220062b93dca300`。",
       "cards": [],
       "completedAt": "2026-12-12T08:42:00.384Z"
+    },
+    {
+      "id": "doi:10.1016/j.jesf.2026.200552:digest",
+      "paperId": "doi:10.1016/j.jesf.2026.200552",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Effects of time-restricted eating and concurrent training on body composition and dietary intake in young adults with obesity: A four-arm randomized controlled trial.",
+      "authors": "Nan Li, Min Wu, Yalong Yao, Zilin Huang, Taining An, Yanchun Li, Xiangang Yang",
+      "journal": "Journal of Exercise Science and Fitness",
+      "year": "2026",
+      "doi": "10.1016/j.jesf.2026.200552",
+      "abstract": "Evidence regarding the independent and combined effects of time-restricted eating (TRE) and concurrent resistance and aerobic training (CT) in inactive young adults with obesity remains limited. In this assessor-blinded, four-arm randomised trial, 68 students aged 18-25 years with obesity were assigned to control, self-selected 8-h TRE, thrice-weekly supervised CT, or TRE + CT for 8 weeks. Fat mass was the primary outcome. Intention-to-treat mixed-effects analyses included available outcome data from all 68 randomised participants. Compared with control, CT and TRE + CT produced greater reductions in fat mass and waist-to-hip ratio, whereas TRE did not. TRE + CT reduced fat mass more than TRE, whereas CT did not differ significantly from either TRE or TRE + CT. At weeks 7-8, eating windows averaged about 5 h in TRE and TRE + CT versus about 11 h in control and CT. From weeks 1-2 to 7-8, self-reported energy intake decreased by 14.3% in TRE and 13.8% in TRE + CT, without significant reductions in control or CT. Protein intake fell by 34.3% in TRE and 15.2% in TRE + CT; fat intake fell by 16.3% in TRE + CT. Only TRE + CT showed greater energy-intake reductions than control at weeks 5-6 (P = 0.011). Over 8 weeks, CT and TRE + CT reduced fat mass and waist-to-hip ratio more than control. Adding TRE to CT did not show a significant additional improvement in either outcome; longer-term effects remain uncertain. TRE altered dietary timing without a statistically significant adiposity advantage over control. Chinese Clinical Trial Registry, ChiCTR2500111757.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13845884/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43157181/",
+      "category": "recommended",
+      "tags": [
+        "clinical nutrition technology",
+        "design:randomized controlled",
+        "human clinical population",
+        "obesity and metabolism",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "限時進食與並行訓練四組試驗：全文內容整理",
+      "content": "---\ndoi: \"10.1016/j.jesf.2026.200552\"\ncitekey: \"Li2026TREConcurrentTraining\"\njournal: \"Journal of Exercise Science & Fitness\"\nyear: 2026\ntags: [research/digest, obesity, time-restricted-eating, exercise]\n---\n\n> [!summary] 30 秒讀懂\n> 8 週四組隨機試驗中，**並行阻力與有氧訓練**在脂肪量與腰臀比的組間改善最清楚；加入 8 小時彈性限時進食未測出比相同訓練更好的效果。\n> - 68 名 18–25 歲、肥胖且活動量低的大學生，四組各 17 人，66 人完成；ITT 納入全 68 人（Methods 2.1；Results 3.1）。\n> - TRE 單獨組的脂肪量及腰臀比雖組內下降，和維持習慣組比較未顯著（Results 3.2）。\n> - TRE 組平均進食窗 6.27→5.06 小時，但飲食攝取靠自報，不能分開時間與能量赤字（Results 3.3；Discussion 4）。\n> - 無脂肪量、股四頭肌厚度、情緒與睡眠的組別×時間效果未測出；不能推成長期安全或等效（Results 3.2–3.4）。\n> 品質 → 見同篇品質評讀。\n\n## 5 分鐘重點\n\n**要點**：閱讀四組試驗要優先看組間差，而非各組自身前後變化。\n\n- CON 維持習慣；TRE 自選 08:00–20:00 內的 8 小時進食窗；CT 每週三次阻力循環加步行或跑步；TRE+CT 兼用（Methods 2.2）。\n- 脂肪量 FM 與腰臀比 WHR 有顯著組別×時間交互作用；CT 和 TRE+CT 均比 CON 下降更多；TRE 不比 CON 好；TRE+CT 不比 CT 好（Results 3.2）。\n- 無脂肪量 FFM 與股四頭肌厚度沒有組別特異變化；研究只有 8 週，不能據此保證長期肌肉安全（Results 3.2；Discussion 4）。\n- TRE 相關組後段自報能量與蛋白質攝取下降；進食時間效應無法從能量變化中分離（Results 3.3；Discussion 4）。\n\n## 研究問題 / 背景\n\n**要點**：作者想分開看 TRE、運動及合併處置是否對年輕肥胖成人的脂肪量有不同效果。\n\n- 先前試驗的運動形式、TRE 時段與療程差異大，合併效益不能直接套用；本篇檢驗彈性 8 小時窗加阻力與有氧並行訓練（Introduction 1）。\n\n## 方法\n\n**要點**：四組各 17 人，介入強度及測量方式不同，飲食紀錄全為自報。\n\n- 收案 18–25 歲大學生，BMI ≥28 kg/m²、平常活動少；電腦區塊隨機、結局評估者盲。TRE 組 2 人退組，混合模型 ITT 仍納入全部 68 人（Methods 2.1、2.4）。\n- CT 每週三次監督，10 分鐘暖身、30 分鐘阻力循環、30 分鐘步行／跑步、10–15 分鐘緩和；依 RPE 與心率遞增。TRE 自選 08:00–20:00 內 8 小時窗，不設定熱量或營養素目標（Methods 2.2）。\n- FM、FFM 以 DXA 測，股四頭肌厚度以超音波測；每日飲食紀錄在 8 週期間彙成四個雙週期，沒有介入前的飲食基準（Methods 2.2–2.4）。\n\n## 主要發現\n\n**要點**：運動組的 FM 與 WHR 組間改善可見；TRE 加到 CT 沒測出額外下降。\n\n| 結局 | 四組比較 | 依據 |\n|---|---|---|\n| FM | CT、TRE+CT 比 CON 減少更多；TRE 與 CON 無顯著差；TRE+CT 與 CT 無顯著差 | Results 3.2；圖 2、補充表 S4–S6 |\n| WHR | CT、TRE+CT 比 CON 減少更多；TRE+CT 與 CT 無顯著差 | Results 3.2；圖 2 |\n| FFM／股四頭肌厚度 | 無顯著組別×時間交互作用 | Results 3.2 |\n| 飲食窗 | TRE 6.27→5.06 小時；TRE+CT 5.69→5.29 小時，後者額外縮短未顯著 | Results 3.3 |\n| 情緒與睡眠 | DASS-21 分量表、PSQI 均無顯著組別×時間交互作用 | Results 3.4；表 2 |\n\n主文用圖 2 與補充表報 FM／WHR 的精確組間估計，本整理只陳述已核對的方向與顯著性，不從圖形猜未抽出的數值。運動出席率 CT 91.9%、TRE+CT 93.6%；TRE 完成者的可評估記錄日均符合窗限制，但未經客觀時間戳驗證（Methods 2.2；Results 3.1）。\n\n## 臨床意義 / 怎麼用\n\n**要點**：在此族群和時長下，先看能否持續完成運動與足夠營養，別承諾額外 TRE 效果。\n\n- 若同時實施 TRE 與運動，注意能量及蛋白質攝取；短期 FFM 無組間差並不表示長期無風險（Discussion 4）。\n- TRE 單獨組沒有相較對照的 FM 優勢；不要把組內下降寫成療效。TRE+CT 對 CT 無顯著差也不是等效試驗（Results 3.2；Discussion 4）。\n\n## 重要圖表重述\n\n**要點**：圖 1 交代退組，圖 2 顯示主要體組成組間對照，圖 3 呈飲食時間變化，表 2 為情緒與睡眠。\n\n- 圖 1：68 人隨機，TRE 組 2 人未完成，66 人接受末測（Results 3.1）。\n- 圖 2：FM、WHR 的組間差與 95% CI；CT 與 TRE+CT 相對 CON 的優勢最清楚（Results 3.2）。\n- 圖 3：四個雙週期的進食窗、能量與宏量營養素自報趨勢（Results 3.3）。\n- 表 2：心理與睡眠沒有顯著組間時間交互作用（Results 3.4）。\n\n## 與既有認知的對照\n\n**要點**：同 DOI 品質評讀強調短期無額外效果不能推成等效；未另行查詢 vault 其他筆記，故不聲稱完成外部知識差異對照。\n\n## 概念 / 名詞整理\n\n**要點**：能量赤字與進食時間是不同問題，本研究無法拆開兩者。\n\n- **TRE**：限制每天有熱量攝取的時段；本研究允許開始時間每天變動，並非固定早進食（Methods 2.2）。\n- **CT**：同一訓練含阻力與有氧；有監督與負荷記錄（Methods 2.2）。\n- **ITT**：依原隨機組別分析全 68 人；兩人缺末測在混合模型的 missing-at-random 假設下處理（Methods 2.4）。\n\n## 自我測驗\n\n> [!question]- Q1：TRE 組自己的脂肪量下降，為何不能說優於一般生活？\n> 與 CON 的組間差未顯著；組內下降不能代替隨機對照（Results 3.2）。\n\n> [!question]- Q2：TRE+CT 與 CT 沒有顯著差，代表兩者等效嗎？\n> 不代表。每組僅 17 人、只追 8 週，沒有預設等效界值（Methods 2.1、2.4；Discussion 4）。\n\n> [!question]- Q3：為何不能說減脂來自進食時間本身？\n> TRE 組後段自報能量攝取也下降，沒有能量匹配設計或介入前飲食基準（Methods 2.2；Results 3.3）。\n\n> [!question]- Q4：FFM 沒有組間變化，臨床追蹤還要注意什麼？\n> 仍要看蛋白質攝取、肌力與較長期的肌肉狀態；本研究只追 8 週且未評估肌力（Discussion 4）。\n\n## Reference\n\nLi 等，*Journal of Exercise Science & Fitness* 2026，https://doi.org/10.1016/j.jesf.2026.200552；身份及主文完整性已核對的 [PMC HTML](https://pmc.ncbi.nlm.nih.gov/articles/PMC13845884/)，SHA-256 `894db5471eec33a29d1c05ea7ae99bc0ca8f9d0cb0f8735f4220062b93dca300`。",
+      "cards": [
+        {
+          "title": "組內與組間",
+          "question": "TRE 組脂肪量自身下降，為何不能說比一般生活好？",
+          "answer": "TRE 與 CON 的組間脂肪量差未顯著；組內變化不能替代隨機對照（Results 3.2）。",
+          "tags": [
+            "TRE",
+            "試驗解讀"
+          ]
+        },
+        {
+          "title": "無差不等於等效",
+          "question": "TRE+CT 與 CT 未顯著不同，是否證明兩方案等效？",
+          "answer": "否。每組 17 人、8 週，沒有預設等效界值，不能排除較小或較晚的額外效益（Methods 2.1、2.4；Discussion 4）。",
+          "tags": [
+            "TRE",
+            "統計"
+          ]
+        },
+        {
+          "title": "時間與熱量",
+          "question": "本研究能分開進食時間與能量赤字的減脂效應嗎？",
+          "answer": "不能；TRE 組後段自報能量攝取也下降，未做能量匹配，且沒有介入前飲食基準（Methods 2.2；Results 3.3）。",
+          "tags": [
+            "飲食評估",
+            "TRE"
+          ]
+        },
+        {
+          "title": "肌肉安全",
+          "question": "短期 FFM 無組間變化時，還要追蹤什麼？",
+          "answer": "仍應關注蛋白質攝取、肌力與較長期的肌肉狀態；研究只追 8 週且未量肌力（Discussion 4）。",
+          "tags": [
+            "蛋白質",
+            "運動"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-12T08:45:53.020Z"
     }
   ]
 }
