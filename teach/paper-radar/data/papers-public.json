@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T09:04:27.743Z",
+  "generatedAt": "2026-12-12T09:08:38.872Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -126171,6 +126171,71 @@
       "content": "---\ndoi: \"10.1002/jgh3.70512\"\ncitekey: \"Chapman2026DietaryLiver\"\njournal: \"JGH Open\"\nyear: 2026\nstudy_type: \"narrative review and guideline comparison\"\nreview_depth: \"quick\"\ntags: [research/review, chronic-liver-disease, clinical-nutrition]\n---\n\n> [!info] 品質快照\n> **設計**：敘述性綜論／四份指引比較｜**n**：不適用｜**RoB**：文獻選取透明度不足，不能當系統性回顧｜**GRADE**：不適用於整篇敘述性綜論；原指引與個別統合分析各有不同證據分級。\n> **一句話判斷**：適合快速建立肝病營養照護地圖；要處方時應回到病程、營養狀態和原指引，尤其不能把不同指引的數字視為通用規則。\n\n# Key Points\n\n## Summary\n\n> ✅ 已閱讀身份匹配的完整 HTML 主文：負擔、評估、病理生理、四指引表格、新證據及未解問題。\n\n- 肝硬化的腹水、水腫與肥胖可能掩蓋肌肉流失；作者整理 SGA、RFH‐GA、HGS、影像與功能評估的用途與限制（全文第 2 節、表 1）。\n- EASL、ESPEN、AASLD、ACG 對早期篩檢、縮短空腹、晚間點心、避免因肝性腦病變而限制蛋白質、口服不足時升階營養支持的方向相近；數值目標、鈉限制與 BCAA 不完全一致（第 4 節、表 2–4）。\n- 作者引用 2026 年 18 項 RCT、3128 人的統合分析及 2024 年 55 人鼻胃管試驗；本文本身未重新系統性搜尋或合併，故不可把這些次級數據當本文獨立估計（第 5 節）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：慢性肝病的營養問題常被體重和水分遮住，應同時看吃進多少、肌肉與功能，並避免長時間空腹。\n> - **為什麼做**：肝病照護近年多了肌少、肥胖與藥物減重問題，四份指引有共同點也有差異（第 1、4 節）。\n> - **主體**：先解釋慢性肝病的營養風險與加速飢餓，再比較工具與四份指引，接著整理口服營養、夜間鼻胃管、MASLD 與 GLP-1 相關新研究，最後列未解問題（第 1–7 節）。\n> - **所以呢**：在臨床可用來定位該查哪份指引及需追蹤哪些指標；本文沒有系統性檢索方法，也沒有直接驗證每個處方對所有肝病階段都有效。\n\n## Clinical Application\n\n- 腹水、周邊水腫或肥胖時，單看 BMI 容易誤判；可依臨床可用資源結合飲食評估、體檢、HGS／功能與適當體組成檢查（第 2、4 節、表 1）。\n- 肝硬化時縮短夜間禁食與避免常規限制蛋白質，與原 [AASLD 2021 guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC9134787/) 及 [EASL 2019 guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC6657019/) 的公開原文一致；具體處方依病況與原指引調整（第 4 節）。\n- 作者表 4 明示不同指引與體重計算方式有差異；腹水、肥胖、重症與 MASLD 不套單一 kcal/kg 或蛋白質數值（第 4、6 節）。\n\n# Paper Details\n\n## Methods\n\n- 敘述性文章，對比 EASL 2019、ESPEN 2019、AASLD 2021、ACG 2025，並挑選較新研究討論。全文未列可重現的搜尋策略、納排準則、雙人篩選或單一研究偏差風險表（第 4–5 節）。\n- 四指引評等框架不同：EASL／ACG 用 GRADE，ESPEN 用 SIGN 加共識，AASLD 為未正式逐條評級的實務指引；不能把字母或「共識強」直接當同等證據品質（第 4 節表 2）。\n\n## Critical Appraisal\n\n| 敘述性綜論判讀領域 | 判定 | 依據 |\n|---|---|---|\n| 文獻蒐集完整性 | 不明 | 未列系統性搜尋與納入流程（第 4–5 節） |\n| 引用來源層級 | 混合 | 指引、統合分析、單一 RCT 與觀察性研究並列，應分開解讀（第 4–5 節） |\n| 數值可追溯性 | 部分可追 | 表 2–4 列來源；AASLD／EASL 晚間點心與蛋白方向已對公開原文抽核，其他逐條指引與新統合分析未獨立全面驗證 |\n| 外推與時效 | 有限制 | 不同肝病階段及流體狀態差異大；本文為 2026 觀點，不代替當下病人個別化判斷（第 4、6 節） |\n| 利益關係 | 作者聲明無 | 文末列無資助、無利益衝突；不能由聲明推定所有來源均無偏差 |\n\n- **推論警示**：第 5 節引用的統合分析稱多項臨床事件風險下降，但摘要式轉述沒有在本文給每項 pooled RR／CI；須回原統合分析核對，不能由百分比直接製作處方強度。\n- **新療法**：GLP-1 在 MASLD 的肌肉變化多來自早期研究與有限人數，作者也指出失代償肝硬化資料不足；本文不能確認藥物長期肌肉安全（第 5–6 節）。\n\n## Key Findings\n\n- 指引共同方向：早篩、避免長空腹、晚間點心、肝性腦病變不常規限蛋白、口服不足時升階支持（第 4 節表 3）。\n- 指引差異：EASL／AASLD 對非肥胖肝硬化提約 ≥35 kcal/kg/日；ESPEN 常用 30–35，ACG 不設單一通用目標。腹水時「乾體重」估計方式與蛋白質分母也不同（第 4 節表 4）。\n- 鈉限制與 BCAA 的適用情況、證據品質和優先順序並不一致（第 4 節）。\n- 未解問題包含肌少症實務診斷、腹水時體重分母、蛋白質來源與分布、藥物減重時肌肉保護及營養支持升階時機（第 6 節）。\n\n# Resource\n\n## Source\n\n- [DOI](https://doi.org/10.1002/jgh3.70512)；身份匹配、完整主文 HTML SHA-256 `6f34b500e6180b7f539ff65a27602f670556b46f8783a22867b5cae598675b56`。\n- 對照原指引：[AASLD 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC9134787/)、[EASL 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6657019/)（本輪僅抽核上述共識，非全文指引逐條審查）。",
       "cards": [],
       "completedAt": "2026-12-12T09:03:01.805Z"
+    },
+    {
+      "id": "doi:10.1002/jgh3.70512:digest",
+      "paperId": "doi:10.1002/jgh3.70512",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Dietary Advice and Therapy in Chronic Liver Disease.",
+      "authors": "Brooke Chapman, Hirannya Karunadasa, Natasha Janko",
+      "journal": "JGH Open: An Open Access Journal of Gastroenterology and Hepatology",
+      "year": "2026",
+      "doi": "10.1002/jgh3.70512",
+      "abstract": "Malnutrition and sarcopenia are among the most consequential complications of chronic liver disease, yet they remain under-recognized in clinical practice. Highly prevalent in patients with decompensated cirrhosis, they independently worsen survival, increase rates of hospitalization and infection, and impair transplant outcomes. The rising burden of metabolic dysfunction-associated liver disease (MASLD) has added further complexity, requiring clinicians to address undernutrition and overnutrition simultaneously. Obesity and sarcopenia frequently coexist, while elevated body mass index or volume overload can mask clinically significant nutritional and muscle depletion. Nutrition is a modifiable determinant of outcomes across the spectrum of liver disease, yet substantial variation persists in the assessment and management of nutrition-related complications. This narrative review provides a practical, evidence-based framework for nutritional assessment and management of patients with chronic liver disease, encompassing malnutrition, sarcopenia, and MASLD. A comparative synthesis of major international clinical practice guidelines, including those from the European Association for the Study of the Liver (EASL), European Society for Clinical Nutrition and Metabolism (ESPEN), American Association for the Study of Liver Disease (AASLD), and American College of Gastroenterology (ACG), is presented to highlight areas of consensus, divergence, and remaining evidence gaps. The review also examines unresolved clinical questions relevant to contemporary practice, including strategies for nutritional screening, assessment of body composition and sarcopenia, effective interventions for malnutrition and muscle loss, and dietary management of MASLD in the era of glucagon-like peptide-1 receptor agonists. By synthesizing contemporary evidence and guideline recommendations, this review aims to improve clinician knowledge and confidence in delivering nutritional care and identify priorities for future research in nutritional hepatology.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13843297/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43151989/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "clinical nutrition technology",
+        "design:guideline",
+        "guideline and consensus",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism"
+      ],
+      "noteTitle": "慢性肝病飲食建議與治療綜論：全文內容整理",
+      "content": "---\ndoi: \"10.1002/jgh3.70512\"\ncitekey: \"Chapman2026DietaryLiver\"\njournal: \"JGH Open\"\nyear: 2026\ntags: [research/digest, chronic-liver-disease, clinical-nutrition]\n---\n\n> [!summary] 30 秒讀懂\n> 慢性肝病營養照護要同時看攝取、肌肉與功能；腹水或肥胖會掩蓋營養不良，肝硬化的長時間空腹和不必要蛋白限制值得避免。\n> - 四份國際指引共同強調早期營養評估、頻繁進食／晚間點心、肝性腦病變不常規限蛋白、口服不足時升階支持（第 4 節表 2–3）。\n> - 熱量／蛋白數值、腹水乾體重、鈉限制和 BCAA 的建議並不完全一致（第 4 節表 4）。\n> - 新證據包括 2026 年統合分析與 2024 年夜間鼻胃管試驗，但本文只是敘述性整理，原始效果需回來源核對（第 5 節）。\n> - 肌少合併肥胖、GLP-1 減重時肌肉品質及失代償肝病資料仍是缺口（第 5–6 節）。\n> 品質 → 見同篇品質評讀。\n\n## 5 分鐘重點\n\n**要點**：先辨認肝病階段與水分狀態，再查適用的原指引及個人化需求。\n\n- 失代償肝病的營養不良與肌少症常見；體重可能被腹水、水腫或脂肪遮蔽。SGA／RFH‐GA 看營養風險，HGS、影像與功能測試補足肌肉評估（第 2 節、表 1）。\n- 肝硬化肝醣儲備下降，晚間點心與早餐可縮短長夜空腹；EASL、ESPEN、AASLD、ACG 皆支持避免長時間空腹（第 3–4 節）。\n- 常見蛋白目標約 1.2–1.5 g/kg/日，但依理想體重、乾體重、肥胖與病程調整；肝性腦病變不以常規限制蛋白質處理（第 4 節表 4）。\n- 口服食物不足時先調整飲食／ONS，必要時腸道營養；鈉限制若造成吃不夠，需一起衡量腹水控制與營養風險（第 4 節）。\n- 對 GLP-1 相關減重，體重下降不能直接視為「肌肉壞了」或「肌肉安全」；要同時看肌肉量、品質與功能（第 5–6 節）。\n\n## 全文地圖\n\n**要點**：全文按「風險→機制→指引→新研究→未解問題」排列。\n\n- 第 1–2 節：慢性肝病負擔、營養不良／肌少與評估工具。\n- 第 3 節：攝取下降、加速飢餓、發炎、氨與活動量等機制。\n- 第 4 節：EASL、ESPEN、AASLD、ACG 四指引的共同點及數值差異。\n- 第 5 節：營養支持、夜間鼻胃管、MASLD 與 GLP-1 的近年證據。\n- 第 6–7 節：篩檢、處方、減重期間肌肉與升階營養支持的未知及總結。\n\n## 各主題重點\n\n**要點**：不同病況共享基本營養原則，但處方參數不能複製貼上。\n\n### 1. 評估與病理生理\n\n- 腹水／水腫讓體重、DXA／BIA 的無脂肪量估算變難；肥胖也可能掩蓋肌肉流失。SGA、RFH‐GA、HGS、CT、DXA、超音波各有用途與成本／限制（第 2 節表 1）。\n- 食慾不振與症狀使攝取下降，肝醣儲存少、REE 高、蛋白分解加快，吸收不良、氨及發炎又加劇肌肉流失（第 3 節圖 1）。\n\n### 2. 四份指引共識與差異\n\n- **共識**：早篩、減少長時間空腹、晚間點心、避免因 HE 常規限蛋白、口服不足時逐級支持與補足已知缺乏（第 4 節表 3）。\n- **能量與蛋白**：EASL／AASLD 對非肥胖肝硬化約 ≥35 kcal/kg/日；ESPEN 常用 30–35 kcal/kg/日；ACG 不設單一通用目標。蛋白常見 1.2–1.5 g/kg/日，但體重分母依指引與病況不同（第 4 節表 4）。\n- **腹水**：乾體重可參考放腹水後或水腫前體重；EASL／AASLD 也列以腹水嚴重度扣重的估算法，不能把現量體重直接用於每位患者（第 4 節表 4）。\n- **鈉與 BCAA**：EASL 的鈉限制較明確，其他指引更強調鹹度限制導致食物難入口／攝取不足時要權衡。BCAA 在晚期肝硬化與 HE 的指引定位不同（第 4 節）。\n\n### 3. 新證據與未解問題\n\n- 作者引用 2026 年 18 RCT／3128 人的 ONS 等營養介入統合分析，稱肝性腦病變、失代償、住院及短期死亡風險有下降；功能結果 HGS MD +2.41 kg（95% CI +0.58 至 +4.24），LFI MD −0.35（95% CI −0.7 至 −0.0005），但功能結果異質性高、原分析評為 very low certainty（第 5 節）。這些數值是**來源研究的二次轉述**，本文未重新合併。\n- 2024 年 55 人等待移植試驗的夜間鼻胃管餵食，作者轉述 HGS 組間差中位數 +3.6 kg（95% CI +1.7 至 +5.2）；小型單中心，不可直接推到所有肝硬化患者（第 5 節）。\n- MASLD 減重需要兼顧肌肉；GLP-1 相關早期研究樣本和病程範圍有限，失代償肝硬化的安全與效果資料尤其不足（第 5–6 節）。\n\n## 機轉白話講解\n\n**要點**：肝硬化夜間長空腹更容易提早使用體內蛋白作燃料。\n\n- 肝醣存量下降時，睡一晚未進食就更快進入脂肪與蛋白質動員；因此作者與原指引討論晚間點心／早餐，目標是縮短空腹並維持總攝取，不是鼓勵無差別多吃（第 3–4 節）。\n- 肌少症也受到發炎、氨及活動不足影響；補營養有必要但無法單靠一個配方處理全部機制（第 3 節）。\n\n## 臨床意義 / 怎麼用\n\n**要點**：在特定病況中把營養風險、總攝取和功能追蹤放在單一體重數字之前。\n\n- 補充品與管灌是否需要、何時升階，要看實際吃進量及病人狀況；本文的綜論不能替代原指引及個別評估（第 4–6 節）。\n- 肝性腦病變不常規限蛋白、縮短長空腹的方向亦可由公開原 [AASLD 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC9134787/) 與 [EASL 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6657019/) 核對。\n\n## 重要圖表重述\n\n**要點**：表 1 比工具，表 2 比評級方法，表 3 比共識，表 4 比數值與體重分母。\n\n- 表 1：CT／MRI 較精準但成本高；BIA／DXA 可能把水算進無脂肪量；HGS 便宜可反覆追蹤（第 2 節）。\n- 表 2：EASL／ACG GRADE、ESPEN SIGN、AASLD 專家實務聲明，分級不能直接互換（第 4 節）。\n- 表 3：早篩、少空腹、不常規限蛋白、必要時升階支持與補缺乏（第 4 節）。\n- 表 4：不同指引的能量、蛋白、實際／理想／乾體重分母，尤其腹水、肥胖須個別化（第 4 節）。\n\n## 與既有認知的對照\n\n**要點**：同 DOI 品質評讀已指出本篇為敘述性整理，不將新統合分析的轉述當成獨立證據；未另查 vault 其他筆記。\n\n## 概念 / 名詞整理\n\n**要點**：水分與脂肪可掩蓋肌肉耗損，量測方法要與病況配對。\n\n- **SGA／RFH‐GA**：營養狀態評估工具；RFH‐GA 使用乾體重等資訊（第 2 節）。\n- **HGS／LFI**：握力及肝病衰弱指標，可補足單看肌肉量的不足（第 2、4 節）。\n- **ONS／LES**：口服營養補充／晚間點心，分別對應攝取缺口與長空腹（第 4–5 節）。\n\n## 自我測驗\n\n> [!question]- Q1：肝硬化患者體重沒下降，為何仍要查肌肉與攝取？\n> 腹水、水腫或肥胖可能掩蓋肌肉及脂肪流失；需合併營養、握力和功能評估（第 2 節表 1）。\n\n> [!question]- Q2：為什麼肝性腦病變不常規用限蛋白處理？\n> 四指引均重視滿足蛋白需求，限蛋白可能加劇分解；HE 仍需醫療處理與個別化營養（第 4 節表 3）。\n\n> [!question]- Q3：能把 35 kcal/kg/日直接用在腹水及肥胖患者嗎？\n> 不能。指引對肥胖、乾體重及體重分母有不同作法，應按營養狀態與原指引評估（第 4 節表 4）。\n\n> [!question]- Q4：作者引用統合分析的住院風險下降數字，可以當成本篇獨立計算結果嗎？\n> 不能。本文是敘述性綜論，沒有重新系統搜尋及合併；需回原統合分析看 pooled effect、CI 與偏差風險（第 5 節）。\n\n## Reference\n\nChapman 等，*JGH Open* 2026，https://doi.org/10.1002/jgh3.70512。已閱讀 DOI 身份匹配、含第 1–7 節及表 1–4 的完整 HTML，SHA-256 `6f34b500e6180b7f539ff65a27602f670556b46f8783a22867b5cae598675b56`。",
+      "cards": [
+        {
+          "title": "隱藏的營養不良",
+          "question": "腹水或肥胖患者體重穩定，為何仍可能肌肉流失？",
+          "answer": "腹水與水腫增加測得體重，脂肪也可掩蓋肌肉減少；需合併飲食、HGS 和功能評估（第 2 節表 1）。",
+          "tags": [
+            "肝硬化",
+            "營養評估"
+          ]
+        },
+        {
+          "title": "HE 與蛋白質",
+          "question": "肝性腦病變是否應常規限蛋白？",
+          "answer": "四份指引均不支持常規限蛋白，應維持需求並同步治療 HE（第 4 節表 3）。",
+          "tags": [
+            "肝性腦病變",
+            "蛋白質"
+          ]
+        },
+        {
+          "title": "乾體重",
+          "question": "為何不能將 35 kcal/kg 直接乘腹水患者現有體重？",
+          "answer": "腹水使體重虛高；EASL／AASLD 建議參考放腹水後或估計乾體重，且肥胖目標另需調整（第 4 節表 4）。",
+          "tags": [
+            "腹水",
+            "熱量需求"
+          ]
+        },
+        {
+          "title": "轉述證據",
+          "question": "綜論引用統合分析的風險下降百分比，能當本文獨立證據嗎？",
+          "answer": "不能；本文沒有重新系統性搜尋或合併，需回原統合分析核對 pooled effect、CI 與證據確定性（第 5 節）。",
+          "tags": [
+            "證據判讀",
+            "統合分析"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-12T09:07:01.564Z"
     }
   ]
 }
