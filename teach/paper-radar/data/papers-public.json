@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T09:18:37.275Z",
+  "generatedAt": "2026-12-12T10:16:18.887Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -126325,6 +126325,32 @@
         }
       ],
       "completedAt": "2026-12-12T09:16:00.151Z"
+    },
+    {
+      "id": "doi:10.3389/fmed.2026.1949394:review",
+      "paperId": "doi:10.3389/fmed.2026.1949394",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Inflammation and nutritional metabolism in critically ill patients: from biological markers to immune-nutrition repair.",
+      "authors": "Luo B, He Z, He X, Mo W, Wang X, Xu W, Luo Y, Liang J",
+      "journal": "Frontiers in Medicine",
+      "year": "2026",
+      "doi": "10.3389/fmed.2026.1949394",
+      "abstract": "Critically ill patients frequently develop complex and heterogeneous pathophysiological states characterized by concurrent activation of pro-inflammatory and anti-inflammatory pathways, which may manifest as sepsis, acute respiratory distress syndrome, and multiple organ dysfunction. The persistence and dynamic evolution of this dysregulated inflammatory response, rather than a simple progression from systemic inflammation to sepsis, constitute a core mechanism underlying poor clinical outcomes, as reflected by elevated levels of inflammatory markers such as procalcitonin. This review summarizes the clinical research progress on inflammation-related biomarkers in critically ill patients, including cytokines such as interleukin-6, interleukin-1β, interleukin-8, tumor necrosis factor-α, growth differentiation factor 15, and chemokines, as well as metabolic markers such as C-reactive protein, high-density lipoprotein cholesterol, and lymphocyte count. On this basis, this review elaborates on the metabolic reprogramming characteristics of the three major nutrients, carbohydrates, fats, and proteins, in critically ill patients, analyzes driving factors such as hormonal surges and cytokine storms, as well as influencing factors including nutritional intervention strategies, gut microbiota, and glycemic control. And this review summarizes the clinical applications of immunonutritional functional components and elucidates their repair mechanisms from four dimensions, gut microbiota modulation, direct regulation of immune cell function, provision of synthetic substrates, and enhancement of oxidative defense. The proposed repair framework is a conceptual synthesis, and biomarker-guided immunonutrition remains insufficiently validated for routine clinical application. However, large-scale, high-quality clinical trials are still needed to validate the safety and efficacy of emerging strategies such as intermittent feeding, ketogenic diets, and ketone body supplementation.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1949394/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43141002/",
+      "category": "recommended",
+      "tags": [
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "precision nutrition",
+        "protein and micronutrients",
+        "safety and interaction"
+      ],
+      "noteTitle": "重症發炎與營養代謝：免疫營養綜述品質評讀",
+      "content": "---\ndoi: \"10.3389/fmed.2026.1949394\"\ncitekey: \"Luo2026InflammationNutritionICU\"\njournal: \"Frontiers in Medicine\"\nyear: 2026\nstudy_type: \"narrative review\"\nreview_depth: \"quick\"\ntags: [research/review, critical-care, immunonutrition, inflammation]\n---\n\n> [!info] 品質快照\n> **設計**：敘述性綜述，無單一研究樣本數｜**選文偏差**：高疑慮｜**GRADE**：不適用於此篇整體敘述；各介入須回到個別試驗／證據體系｜**一句話判斷**：機轉整理有用，但不能用來選擇 ICU 病人的高劑量免疫營養品或生物標記導向治療。\n\n# Key Points\n\n## Summary\n\n> ✅ 已閱讀 DOI、題名匹配的官方 CC BY PDF 全文 22 頁；第 1–18 頁為主文與表 1–3，第 18–22 頁含參考文獻。\n\n- 作者沿「發炎生物標記 → 醣脂蛋白代謝重編程 → 免疫營養」整理證據；提出腸道菌相、免疫細胞、合成基質與抗氧化四個機轉面向。這是**概念框架**，不是經臨床驗證的治療流程（第 2、7–17 頁）。\n- CRP、IL-6、PCT、NLR、HDL-C 與多種代謝標記多屬**預後／監測訊號**，尚未經隨機試驗驗證可預測某種營養介入的療效；白蛋白與 prealbumin 受發炎、體液與器官功能干擾，不能單獨診斷營養不良（第 2–6、18 頁表 1）。\n- 高劑量 glutamine、omega-3 與 probiotics 的大型試驗未證實普遍死亡效益；glutamine 在多器官衰竭等族群可能有害，probiotics 有菌血症等安全疑慮。小型試驗的細胞激素、肌厚或感染訊號不能推成整體臨床效益（第 11–14、17 頁表 3）。\n- 既有營養不良可能改變病程與介入反應，但作者明言**尚無前瞻性試驗證實交互作用**；不可據此假設營養不良病人一定受益於更積極的蛋白或免疫營養（第 16–18 頁）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：重症發炎會改變能量與蛋白代謝；許多血液數值能提示病情，還不能據以挑選有效的特殊營養配方。\n> - **為什麼做**：作者想把發炎、營養代謝、免疫營養的研究放在同一個架構，並討論入院前營養不良是否影響後續反應（第 2 頁）。\n> - **發炎標記**：細胞激素、CRP、HDL-C、淋巴球與 PCT 可反映不同病程，動態與多指標判讀比單一數值合理；仍非治療反應的已驗證選擇器（第 2–4 頁）。\n> - **代謝與器官**：肌肉分解、胰島素阻抗、脂肪與胺基酸代謝及肝腎功能互相影響；很多例證來自小型觀察研究或小鼠，不能直接推出人類最佳劑量（第 4–10 頁）。\n> - **營養策略**：區分早期避免過量供應與穩定後逐步調整；時間範圍血糖與存活的關聯不是治療目標，強化控糖的隨機試驗有低血糖與死亡風險（第 8–12、17–18 頁）。\n> - **特殊成分**：glutamine、BCAA、omega-3、probiotics 等有不同機轉與零散試驗結果，不能當成同一類「有效免疫營養」；表 3 特別區分替代指標與死亡／感染等病人結果（第 11–15 頁）。\n> - **所以呢**：臨床仍應按病況、器官功能與既有指引評估營養需求；這篇主要提供研究假說，不能取代特定介入的系統性證據（第 16–18 頁）。\n\n## Clinical Application\n\n- 對重症病人，先區分營養不良診斷與營養風險篩檢；不要把低白蛋白、prealbumin 或發炎指數直接解讀成缺乏蛋白或需要特殊配方（第 4–7、16、18 頁）。\n- 矯正已確認的缺乏與藥理劑量免疫調節是不同問題；本篇未給出經驗證的 biomarker 門檻或補充品劑量／時機，不能據此開立（第 11、17–18 頁）。\n- 對台灣 ICU 的可轉用性受病人病因、腎功能、餵食途徑及原研究族群限制；小兒高蛋白試驗、鼠類 ketogenic／taurine 機轉不得直接套用成人（第 7–10、12–17 頁）。\n\n# Paper Details\n\n## Methods\n\n- 作者稱為 narrative review；檢索 PubMed、Web of Science、CNKI，期間 2015 年 1 月至 2026 年 6 月 30 日，英／中文，並追查參考文獻；較早的基礎文獻及一篇小兒 RCT 為例外。未提供系統性篩選流程、納排數、個別研究偏差評等或統合估計（第 2 頁）。\n- 文章結構：第 2 節發炎標記；第 3 節營養相關標記；第 4 節三大營養素代謝與壓力／餵食；第 5 節免疫營養與四類機轉；第 6 節入院前營養不良；第 7 節總結與限制（第 2–18 頁）。\n\n## Critical Appraisal\n\n| 敘述性綜述評估面向 | 判定 | 原文依據 |\n|---|---|---|\n| 問題與架構 | 可用於教學 | 跨發炎、代謝與營養三軸，且在多處明示機轉與臨床證據層級（第 2、11、13、17 頁） |\n| 搜尋與選文 | 高疑慮 | 有資料庫、語言與期間，但沒有可重現的完整策略、篩選流程或研究數量；作者承認敘述性選擇偏差（第 2、17 頁） |\n| 證據直接性 | 高疑慮 | 混用成人 ICU、兒童、小鼠、細胞與模擬；例如高蛋白小兒試驗只有氮平衡替代指標，鼠類 ketogenic 結果不能外推成人（第 7–10、16–17 頁） |\n| 結果層級 | 高疑慮 | 多數生物標記為觀察性預後研究；小型補充試驗看肌厚、細胞激素等，未確立病人重要結果（第 4–6、12–14 頁表 1、3） |\n| 安全與反證 | 有交代 | REDOXS、OMEGA、PROSPECT、EFFORT Protein 與 NICE-SUGAR 的中性或有害發現有提醒，但不是本篇的系統性統合（第 11、14、17–18 頁） |\n\n- **推論落差**：第 5 頁由 86 人單一試驗的 albumin/prealbumin 與細胞激素變化，延伸到「營養改善與發炎改善協同、減少感染」；該段不足以確認機轉或廣泛臨床效果。第 8 頁由康復小鼠蛋白厭食機轉推到重症復原時高蛋白可能反效果，也應限於假說。\n- **統計／GRADE**：本篇無共同主要結果、統合效應量或 MCID，可做設計與推論評讀，不能替整篇敘述計算單一 GRADE。個別劑量與結果須回到原試驗核對。\n- **資助／利益**：作者聲明沒有財務支持或商業／財務利益衝突（第 18 頁）。\n\n## Key Findings\n\n- 表 1 將肌肉、能量、神經與器官標記分開，並註明沒有任何列出標記經隨機試驗驗證為營養治療預測工具（第 6 頁）。\n- 表 2 把高蛋白、PN／菌相、血糖及分期餵食列為不同研究階段；ketogenic 試驗仍在進行，模擬研究不能當臨床處置（第 11–12 頁）。\n- 表 3 把補充成分的研究族群、證據類型與結果層級分開；最穩妥結論是目前沒有可一概套用的免疫營養配方（第 13–14、17 頁）。\n\n# Resource\n\n## Source\n\n- [DOI](https://doi.org/10.3389/fmed.2026.1949394)；*Frontiers in Medicine* 2026;13:1949394（官方 PDF 首頁）。\n- 官方 CC BY PDF SHA-256 `259241bf0b3a218da5c337a6b21bc6f920419c42636618a9b4359abea1fb84da`；全文文字 SHA-256 `90ddd20c4eddfc9233d0bdaa87af3ec73646f2ffb8581468802da37e17322797`。",
+      "cards": [],
+      "completedAt": "2026-12-12T10:14:51.573Z"
     }
   ]
 }
