@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T08:58:20.383Z",
+  "generatedAt": "2026-12-12T09:04:27.743Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -126143,6 +126143,34 @@
         }
       ],
       "completedAt": "2026-12-12T08:56:48.937Z"
+    },
+    {
+      "id": "doi:10.1002/jgh3.70512:review",
+      "paperId": "doi:10.1002/jgh3.70512",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Dietary Advice and Therapy in Chronic Liver Disease.",
+      "authors": "Brooke Chapman, Hirannya Karunadasa, Natasha Janko",
+      "journal": "JGH Open: An Open Access Journal of Gastroenterology and Hepatology",
+      "year": "2026",
+      "doi": "10.1002/jgh3.70512",
+      "abstract": "Malnutrition and sarcopenia are among the most consequential complications of chronic liver disease, yet they remain under-recognized in clinical practice. Highly prevalent in patients with decompensated cirrhosis, they independently worsen survival, increase rates of hospitalization and infection, and impair transplant outcomes. The rising burden of metabolic dysfunction-associated liver disease (MASLD) has added further complexity, requiring clinicians to address undernutrition and overnutrition simultaneously. Obesity and sarcopenia frequently coexist, while elevated body mass index or volume overload can mask clinically significant nutritional and muscle depletion. Nutrition is a modifiable determinant of outcomes across the spectrum of liver disease, yet substantial variation persists in the assessment and management of nutrition-related complications. This narrative review provides a practical, evidence-based framework for nutritional assessment and management of patients with chronic liver disease, encompassing malnutrition, sarcopenia, and MASLD. A comparative synthesis of major international clinical practice guidelines, including those from the European Association for the Study of the Liver (EASL), European Society for Clinical Nutrition and Metabolism (ESPEN), American Association for the Study of Liver Disease (AASLD), and American College of Gastroenterology (ACG), is presented to highlight areas of consensus, divergence, and remaining evidence gaps. The review also examines unresolved clinical questions relevant to contemporary practice, including strategies for nutritional screening, assessment of body composition and sarcopenia, effective interventions for malnutrition and muscle loss, and dietary management of MASLD in the era of glucagon-like peptide-1 receptor agonists. By synthesizing contemporary evidence and guideline recommendations, this review aims to improve clinician knowledge and confidence in delivering nutritional care and identify priorities for future research in nutritional hepatology.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13843297/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43151989/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "clinical nutrition technology",
+        "design:guideline",
+        "guideline and consensus",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism"
+      ],
+      "noteTitle": "慢性肝病飲食建議與治療綜論：品質評讀",
+      "content": "---\ndoi: \"10.1002/jgh3.70512\"\ncitekey: \"Chapman2026DietaryLiver\"\njournal: \"JGH Open\"\nyear: 2026\nstudy_type: \"narrative review and guideline comparison\"\nreview_depth: \"quick\"\ntags: [research/review, chronic-liver-disease, clinical-nutrition]\n---\n\n> [!info] 品質快照\n> **設計**：敘述性綜論／四份指引比較｜**n**：不適用｜**RoB**：文獻選取透明度不足，不能當系統性回顧｜**GRADE**：不適用於整篇敘述性綜論；原指引與個別統合分析各有不同證據分級。\n> **一句話判斷**：適合快速建立肝病營養照護地圖；要處方時應回到病程、營養狀態和原指引，尤其不能把不同指引的數字視為通用規則。\n\n# Key Points\n\n## Summary\n\n> ✅ 已閱讀身份匹配的完整 HTML 主文：負擔、評估、病理生理、四指引表格、新證據及未解問題。\n\n- 肝硬化的腹水、水腫與肥胖可能掩蓋肌肉流失；作者整理 SGA、RFH‐GA、HGS、影像與功能評估的用途與限制（全文第 2 節、表 1）。\n- EASL、ESPEN、AASLD、ACG 對早期篩檢、縮短空腹、晚間點心、避免因肝性腦病變而限制蛋白質、口服不足時升階營養支持的方向相近；數值目標、鈉限制與 BCAA 不完全一致（第 4 節、表 2–4）。\n- 作者引用 2026 年 18 項 RCT、3128 人的統合分析及 2024 年 55 人鼻胃管試驗；本文本身未重新系統性搜尋或合併，故不可把這些次級數據當本文獨立估計（第 5 節）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：慢性肝病的營養問題常被體重和水分遮住，應同時看吃進多少、肌肉與功能，並避免長時間空腹。\n> - **為什麼做**：肝病照護近年多了肌少、肥胖與藥物減重問題，四份指引有共同點也有差異（第 1、4 節）。\n> - **主體**：先解釋慢性肝病的營養風險與加速飢餓，再比較工具與四份指引，接著整理口服營養、夜間鼻胃管、MASLD 與 GLP-1 相關新研究，最後列未解問題（第 1–7 節）。\n> - **所以呢**：在臨床可用來定位該查哪份指引及需追蹤哪些指標；本文沒有系統性檢索方法，也沒有直接驗證每個處方對所有肝病階段都有效。\n\n## Clinical Application\n\n- 腹水、周邊水腫或肥胖時，單看 BMI 容易誤判；可依臨床可用資源結合飲食評估、體檢、HGS／功能與適當體組成檢查（第 2、4 節、表 1）。\n- 肝硬化時縮短夜間禁食與避免常規限制蛋白質，與原 [AASLD 2021 guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC9134787/) 及 [EASL 2019 guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC6657019/) 的公開原文一致；具體處方依病況與原指引調整（第 4 節）。\n- 作者表 4 明示不同指引與體重計算方式有差異；腹水、肥胖、重症與 MASLD 不套單一 kcal/kg 或蛋白質數值（第 4、6 節）。\n\n# Paper Details\n\n## Methods\n\n- 敘述性文章，對比 EASL 2019、ESPEN 2019、AASLD 2021、ACG 2025，並挑選較新研究討論。全文未列可重現的搜尋策略、納排準則、雙人篩選或單一研究偏差風險表（第 4–5 節）。\n- 四指引評等框架不同：EASL／ACG 用 GRADE，ESPEN 用 SIGN 加共識，AASLD 為未正式逐條評級的實務指引；不能把字母或「共識強」直接當同等證據品質（第 4 節表 2）。\n\n## Critical Appraisal\n\n| 敘述性綜論判讀領域 | 判定 | 依據 |\n|---|---|---|\n| 文獻蒐集完整性 | 不明 | 未列系統性搜尋與納入流程（第 4–5 節） |\n| 引用來源層級 | 混合 | 指引、統合分析、單一 RCT 與觀察性研究並列，應分開解讀（第 4–5 節） |\n| 數值可追溯性 | 部分可追 | 表 2–4 列來源；AASLD／EASL 晚間點心與蛋白方向已對公開原文抽核，其他逐條指引與新統合分析未獨立全面驗證 |\n| 外推與時效 | 有限制 | 不同肝病階段及流體狀態差異大；本文為 2026 觀點，不代替當下病人個別化判斷（第 4、6 節） |\n| 利益關係 | 作者聲明無 | 文末列無資助、無利益衝突；不能由聲明推定所有來源均無偏差 |\n\n- **推論警示**：第 5 節引用的統合分析稱多項臨床事件風險下降，但摘要式轉述沒有在本文給每項 pooled RR／CI；須回原統合分析核對，不能由百分比直接製作處方強度。\n- **新療法**：GLP-1 在 MASLD 的肌肉變化多來自早期研究與有限人數，作者也指出失代償肝硬化資料不足；本文不能確認藥物長期肌肉安全（第 5–6 節）。\n\n## Key Findings\n\n- 指引共同方向：早篩、避免長空腹、晚間點心、肝性腦病變不常規限蛋白、口服不足時升階支持（第 4 節表 3）。\n- 指引差異：EASL／AASLD 對非肥胖肝硬化提約 ≥35 kcal/kg/日；ESPEN 常用 30–35，ACG 不設單一通用目標。腹水時「乾體重」估計方式與蛋白質分母也不同（第 4 節表 4）。\n- 鈉限制與 BCAA 的適用情況、證據品質和優先順序並不一致（第 4 節）。\n- 未解問題包含肌少症實務診斷、腹水時體重分母、蛋白質來源與分布、藥物減重時肌肉保護及營養支持升階時機（第 6 節）。\n\n# Resource\n\n## Source\n\n- [DOI](https://doi.org/10.1002/jgh3.70512)；身份匹配、完整主文 HTML SHA-256 `6f34b500e6180b7f539ff65a27602f670556b46f8783a22867b5cae598675b56`。\n- 對照原指引：[AASLD 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC9134787/)、[EASL 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6657019/)（本輪僅抽核上述共識，非全文指引逐條審查）。",
+      "cards": [],
+      "completedAt": "2026-12-12T09:03:01.805Z"
     }
   ]
 }
