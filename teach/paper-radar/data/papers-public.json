@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T10:16:18.887Z",
+  "generatedAt": "2026-12-12T10:20:18.621Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -126351,6 +126351,69 @@
       "content": "---\ndoi: \"10.3389/fmed.2026.1949394\"\ncitekey: \"Luo2026InflammationNutritionICU\"\njournal: \"Frontiers in Medicine\"\nyear: 2026\nstudy_type: \"narrative review\"\nreview_depth: \"quick\"\ntags: [research/review, critical-care, immunonutrition, inflammation]\n---\n\n> [!info] 品質快照\n> **設計**：敘述性綜述，無單一研究樣本數｜**選文偏差**：高疑慮｜**GRADE**：不適用於此篇整體敘述；各介入須回到個別試驗／證據體系｜**一句話判斷**：機轉整理有用，但不能用來選擇 ICU 病人的高劑量免疫營養品或生物標記導向治療。\n\n# Key Points\n\n## Summary\n\n> ✅ 已閱讀 DOI、題名匹配的官方 CC BY PDF 全文 22 頁；第 1–18 頁為主文與表 1–3，第 18–22 頁含參考文獻。\n\n- 作者沿「發炎生物標記 → 醣脂蛋白代謝重編程 → 免疫營養」整理證據；提出腸道菌相、免疫細胞、合成基質與抗氧化四個機轉面向。這是**概念框架**，不是經臨床驗證的治療流程（第 2、7–17 頁）。\n- CRP、IL-6、PCT、NLR、HDL-C 與多種代謝標記多屬**預後／監測訊號**，尚未經隨機試驗驗證可預測某種營養介入的療效；白蛋白與 prealbumin 受發炎、體液與器官功能干擾，不能單獨診斷營養不良（第 2–6、18 頁表 1）。\n- 高劑量 glutamine、omega-3 與 probiotics 的大型試驗未證實普遍死亡效益；glutamine 在多器官衰竭等族群可能有害，probiotics 有菌血症等安全疑慮。小型試驗的細胞激素、肌厚或感染訊號不能推成整體臨床效益（第 11–14、17 頁表 3）。\n- 既有營養不良可能改變病程與介入反應，但作者明言**尚無前瞻性試驗證實交互作用**；不可據此假設營養不良病人一定受益於更積極的蛋白或免疫營養（第 16–18 頁）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：重症發炎會改變能量與蛋白代謝；許多血液數值能提示病情，還不能據以挑選有效的特殊營養配方。\n> - **為什麼做**：作者想把發炎、營養代謝、免疫營養的研究放在同一個架構，並討論入院前營養不良是否影響後續反應（第 2 頁）。\n> - **發炎標記**：細胞激素、CRP、HDL-C、淋巴球與 PCT 可反映不同病程，動態與多指標判讀比單一數值合理；仍非治療反應的已驗證選擇器（第 2–4 頁）。\n> - **代謝與器官**：肌肉分解、胰島素阻抗、脂肪與胺基酸代謝及肝腎功能互相影響；很多例證來自小型觀察研究或小鼠，不能直接推出人類最佳劑量（第 4–10 頁）。\n> - **營養策略**：區分早期避免過量供應與穩定後逐步調整；時間範圍血糖與存活的關聯不是治療目標，強化控糖的隨機試驗有低血糖與死亡風險（第 8–12、17–18 頁）。\n> - **特殊成分**：glutamine、BCAA、omega-3、probiotics 等有不同機轉與零散試驗結果，不能當成同一類「有效免疫營養」；表 3 特別區分替代指標與死亡／感染等病人結果（第 11–15 頁）。\n> - **所以呢**：臨床仍應按病況、器官功能與既有指引評估營養需求；這篇主要提供研究假說，不能取代特定介入的系統性證據（第 16–18 頁）。\n\n## Clinical Application\n\n- 對重症病人，先區分營養不良診斷與營養風險篩檢；不要把低白蛋白、prealbumin 或發炎指數直接解讀成缺乏蛋白或需要特殊配方（第 4–7、16、18 頁）。\n- 矯正已確認的缺乏與藥理劑量免疫調節是不同問題；本篇未給出經驗證的 biomarker 門檻或補充品劑量／時機，不能據此開立（第 11、17–18 頁）。\n- 對台灣 ICU 的可轉用性受病人病因、腎功能、餵食途徑及原研究族群限制；小兒高蛋白試驗、鼠類 ketogenic／taurine 機轉不得直接套用成人（第 7–10、12–17 頁）。\n\n# Paper Details\n\n## Methods\n\n- 作者稱為 narrative review；檢索 PubMed、Web of Science、CNKI，期間 2015 年 1 月至 2026 年 6 月 30 日，英／中文，並追查參考文獻；較早的基礎文獻及一篇小兒 RCT 為例外。未提供系統性篩選流程、納排數、個別研究偏差評等或統合估計（第 2 頁）。\n- 文章結構：第 2 節發炎標記；第 3 節營養相關標記；第 4 節三大營養素代謝與壓力／餵食；第 5 節免疫營養與四類機轉；第 6 節入院前營養不良；第 7 節總結與限制（第 2–18 頁）。\n\n## Critical Appraisal\n\n| 敘述性綜述評估面向 | 判定 | 原文依據 |\n|---|---|---|\n| 問題與架構 | 可用於教學 | 跨發炎、代謝與營養三軸，且在多處明示機轉與臨床證據層級（第 2、11、13、17 頁） |\n| 搜尋與選文 | 高疑慮 | 有資料庫、語言與期間，但沒有可重現的完整策略、篩選流程或研究數量；作者承認敘述性選擇偏差（第 2、17 頁） |\n| 證據直接性 | 高疑慮 | 混用成人 ICU、兒童、小鼠、細胞與模擬；例如高蛋白小兒試驗只有氮平衡替代指標，鼠類 ketogenic 結果不能外推成人（第 7–10、16–17 頁） |\n| 結果層級 | 高疑慮 | 多數生物標記為觀察性預後研究；小型補充試驗看肌厚、細胞激素等，未確立病人重要結果（第 4–6、12–14 頁表 1、3） |\n| 安全與反證 | 有交代 | REDOXS、OMEGA、PROSPECT、EFFORT Protein 與 NICE-SUGAR 的中性或有害發現有提醒，但不是本篇的系統性統合（第 11、14、17–18 頁） |\n\n- **推論落差**：第 5 頁由 86 人單一試驗的 albumin/prealbumin 與細胞激素變化，延伸到「營養改善與發炎改善協同、減少感染」；該段不足以確認機轉或廣泛臨床效果。第 8 頁由康復小鼠蛋白厭食機轉推到重症復原時高蛋白可能反效果，也應限於假說。\n- **統計／GRADE**：本篇無共同主要結果、統合效應量或 MCID，可做設計與推論評讀，不能替整篇敘述計算單一 GRADE。個別劑量與結果須回到原試驗核對。\n- **資助／利益**：作者聲明沒有財務支持或商業／財務利益衝突（第 18 頁）。\n\n## Key Findings\n\n- 表 1 將肌肉、能量、神經與器官標記分開，並註明沒有任何列出標記經隨機試驗驗證為營養治療預測工具（第 6 頁）。\n- 表 2 把高蛋白、PN／菌相、血糖及分期餵食列為不同研究階段；ketogenic 試驗仍在進行，模擬研究不能當臨床處置（第 11–12 頁）。\n- 表 3 把補充成分的研究族群、證據類型與結果層級分開；最穩妥結論是目前沒有可一概套用的免疫營養配方（第 13–14、17 頁）。\n\n# Resource\n\n## Source\n\n- [DOI](https://doi.org/10.3389/fmed.2026.1949394)；*Frontiers in Medicine* 2026;13:1949394（官方 PDF 首頁）。\n- 官方 CC BY PDF SHA-256 `259241bf0b3a218da5c337a6b21bc6f920419c42636618a9b4359abea1fb84da`；全文文字 SHA-256 `90ddd20c4eddfc9233d0bdaa87af3ec73646f2ffb8581468802da37e17322797`。",
       "cards": [],
       "completedAt": "2026-12-12T10:14:51.573Z"
+    },
+    {
+      "id": "doi:10.3389/fmed.2026.1949394:digest",
+      "paperId": "doi:10.3389/fmed.2026.1949394",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Inflammation and nutritional metabolism in critically ill patients: from biological markers to immune-nutrition repair.",
+      "authors": "Luo B, He Z, He X, Mo W, Wang X, Xu W, Luo Y, Liang J",
+      "journal": "Frontiers in Medicine",
+      "year": "2026",
+      "doi": "10.3389/fmed.2026.1949394",
+      "abstract": "Critically ill patients frequently develop complex and heterogeneous pathophysiological states characterized by concurrent activation of pro-inflammatory and anti-inflammatory pathways, which may manifest as sepsis, acute respiratory distress syndrome, and multiple organ dysfunction. The persistence and dynamic evolution of this dysregulated inflammatory response, rather than a simple progression from systemic inflammation to sepsis, constitute a core mechanism underlying poor clinical outcomes, as reflected by elevated levels of inflammatory markers such as procalcitonin. This review summarizes the clinical research progress on inflammation-related biomarkers in critically ill patients, including cytokines such as interleukin-6, interleukin-1β, interleukin-8, tumor necrosis factor-α, growth differentiation factor 15, and chemokines, as well as metabolic markers such as C-reactive protein, high-density lipoprotein cholesterol, and lymphocyte count. On this basis, this review elaborates on the metabolic reprogramming characteristics of the three major nutrients, carbohydrates, fats, and proteins, in critically ill patients, analyzes driving factors such as hormonal surges and cytokine storms, as well as influencing factors including nutritional intervention strategies, gut microbiota, and glycemic control. And this review summarizes the clinical applications of immunonutritional functional components and elucidates their repair mechanisms from four dimensions, gut microbiota modulation, direct regulation of immune cell function, provision of synthetic substrates, and enhancement of oxidative defense. The proposed repair framework is a conceptual synthesis, and biomarker-guided immunonutrition remains insufficiently validated for routine clinical application. However, large-scale, high-quality clinical trials are still needed to validate the safety and efficacy of emerging strategies such as intermittent feeding, ketogenic diets, and ketone body supplementation.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1949394/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43141002/",
+      "category": "recommended",
+      "tags": [
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "precision nutrition",
+        "protein and micronutrients",
+        "safety and interaction"
+      ],
+      "noteTitle": "重症發炎、代謝與免疫營養：全文整理",
+      "content": "---\ndoi: \"10.3389/fmed.2026.1949394\"\ncitekey: \"Luo2026InflammationNutritionICU\"\njournal: \"Frontiers in Medicine\"\nyear: 2026\ntags: [research/digest, critical-care, immunonutrition]\n---\n\n> [!summary] 30 秒讀懂\n> 重症的發炎、血糖、脂肪與蛋白代謝會互相影響；各種生物標記可幫忙觀察病情，但目前沒有可靠標記可指定誰應接受某一種免疫營養補充。\n> - 文章整理發炎標記、營養相關標記、三大營養素代謝，以及 glutamine、BCAA、omega-3、probiotics 等成分（第 2–5 節）。\n> - 作者的四維「修復框架」是機轉假說，沒有在大型隨機試驗中驗證（第 5.2、7 節）。\n> - 早期供應過量與強化控糖可能有害；血糖觀察研究的範圍不能直接變成治療目標（第 4.3、7 節）。\n> 品質 → 見同篇品質評讀。\n\n## 5 分鐘重點\n\n**要點**：先辨認研究究竟量到病人結果、替代指標或只是機轉。\n\n- 第 2 節：IL-6、CRP、PCT、HDL-C、淋巴球及複合指數反映重症動態，但都是預後／監測用途；還沒被驗證能預測營養治療的反應（第 2–4 頁）。\n- 第 3 節：肌肉與器官功能需要多模態判讀；albumin、prealbumin 受發炎、體液、肝腎功能影響，單獨判讀會誤把急性病情當營養缺乏（第 4–7 頁表 1）。\n- 第 4 節：壓力荷爾蒙與細胞激素推動高分解、胰島素阻抗及脂肪／胺基酸代謝改變；文中鼠類與小型代謝研究提供機轉線索，不確立成人 ICU 處方（第 7–11 頁）。\n- 第 5 節：glutamine、BCAA、omega-3、probiotics、微量營養素各有不同劑量、途徑與安全性；大型試驗未證實整類補充可降低死亡（第 11–15 頁表 3）。\n- 第 6–7 節：入院前營養不良可能影響反應，但交互作用未在前瞻性臨床試驗確立；作者把這列為未來分層研究的問題（第 16–18 頁）。\n\n## 全文地圖\n\n**要點**：七節由觀察標記走到營養策略，再回頭檢查證據缺口。\n\n1. 引言：敘述性檢索範圍、翻譯研究問題及選文限制（第 2 頁）。\n2. 發炎標記：細胞激素、CRP、HDL-C、PCT 等（第 2–4 頁）。\n3. 營養相關標記：肌肉、能量、神經、器官功能（第 4–7 頁表 1）。\n4. 代謝重編程：醣、脂、蛋白，荷爾蒙、菌相與分期餵食（第 7–12 頁表 2）。\n5. 免疫營養：各成分與菌相、免疫細胞、合成基質、抗氧化四機轉（第 11–16 頁表 3）。\n6. 入院前營養不良：可能的效應修飾與未證實之處（第 16–17 頁）。\n7. 總結：不可把預後標記或機轉當治療選擇器（第 17–18 頁）。\n\n## 各主題重點\n\n**要點**：把「看見風險」與「知道怎麼治療」分開。\n\n### 1. 標記與肌肉\n\n- 發炎與免疫抑制可以同時出現，單次 IL-6 或 PCT 無法代表完整病程；多指標的模型仍需外部驗證（第 2–4 頁）。\n- Urea/creatinine ratio 受腎功能、出血、輸液、蛋白攝取與 RRT 影響，沒有經驗證可直接指定蛋白劑量的門檻；肌厚、功能和實際攝取要一起看（第 4、6 頁表 1）。\n\n### 2. 餵食與血糖\n\n- 文章區分早期逐步開始腸道營養與早期衝到完整熱量；穩定與復原期目標不能照搬到血流動力不穩的急性期（第 10–12 頁）。\n- 一些世代研究的血糖 time-in-range 與存活相關，但 NICE-SUGAR 類隨機證據提醒強化控糖與嚴重低血糖風險；本文沒有給出已驗證的個人化血糖目標（第 8、10、17–18 頁）。\n- 小兒高蛋白試驗改善的是氮平衡而非已證實的 ICU 病人重要結果；不外推成人（第 10 頁）。\n\n### 3. 補充成分與安全\n\n- Glutamine 的細胞／動物保護機轉不能抵消大型試驗的中性或有害結果；多器官衰竭與腎功能不佳尤需謹慎（第 11–12、14、16–17 頁）。\n- BCAA 小型 40 人試驗有肌厚與 IL-6 訊號，仍不足以推成所有重症病人的功能或死亡效益；omega-3 與 probiotics 結果依配方、途徑、菌株與族群而變（第 12–14 頁）。\n- Taurine、維生素、微量元素與菌相代謝物的多數例證仍是動物／細胞或替代指標；已確認缺乏的補足與藥理劑量補充須分開（第 13–16 頁）。\n\n## 機轉白話講解\n\n**要點**：發炎會加速肌肉拆解並影響糖、脂、蛋白利用；代謝物也可能反過來影響免疫訊號（第 7–10 頁圖 1）。腸道菌相、免疫細胞、營養基質與抗氧化互相牽連，但第 5 節圖 2 的箭頭混合臨床與動物證據，不能直接照圖處方。\n\n## 臨床意義 / 怎麼用\n\n**要點**：本篇可當 ICU 營養問題的地圖，不能單獨作成劑量或配方指引。\n\n- 面對低白蛋白、prealbumin 或高發炎數值，先整合病程、攝取、肝腎功能與肌肉／功能；不要直接判為營養缺乏（第 4–7 頁）。\n- 檢查特定免疫營養品的安全與效果時，回原試驗核對病人、配方、劑量、途徑和死亡／感染／功能結果（第 11–14、17 頁）。\n\n## 重要圖表重述\n\n**要點**：表 1 是標記與限制；表 2 是營養策略的證據階段；表 3 是成分、族群、結果層級與安全訊號（第 6、12、14 頁）。\n\n## 與既有認知的對照\n\n**要點**：同 DOI 品質評讀已指出這是敘述性整理；本文與大型試驗一致提醒特殊成分不能一律視為有益。未另核對其他 vault 筆記。\n\n## 概念 / 名詞整理\n\n- **預後標記**：與結果有關，未必能挑選會受益於某種治療的人（第 2、6、18 頁）。\n- **替代指標**：例如細胞激素、氮平衡或肌厚；其改善不自動代表死亡、感染或生活功能改善（第 10、12–14 頁）。\n- **效應修飾**：基線營養不良可能使治療效果不同；本文尚無前瞻性證據證實（第 16–18 頁）。\n\n## 自我測驗\n\n> [!question]- Q1：CRP 或 IL-6 升高，可以據此開立 glutamine 嗎？\n> 不行。它們多屬預後／監測標記，未驗證能預測 glutamine 療效（第 2、11、18 頁）。\n\n> [!question]- Q2：低 prealbumin 為何不能單獨代表缺蛋白？\n> 發炎、體液與肝腎功能都會改變濃度；需合併實際攝取、肌肉與功能（第 4–7 頁）。\n\n> [!question]- Q3：40 人 BCAA 試驗的肌厚結果能代表死亡風險下降嗎？\n> 不能。肌厚與 IL-6 是不同層級結果，尚無此一推論的證據（第 12、14 頁）。\n\n> [!question]- Q4：入院前營養不良一定讓病人更受益於免疫營養嗎？\n> 未證實。作者列出合理機轉，但前瞻性試驗尚未驗證交互作用（第 16–18 頁）。\n\n## Reference\n\nLuo 等，*Frontiers in Medicine* 2026;13:1949394，[DOI](https://doi.org/10.3389/fmed.2026.1949394)。已閱讀官方 CC BY PDF 22 頁，來源 SHA-256 `259241bf0b3a218da5c337a6b21bc6f920419c42636618a9b4359abea1fb84da`。",
+      "cards": [
+        {
+          "title": "預後不等於治療選擇",
+          "question": "IL-6 或 CRP 升高能決定免疫營養配方嗎？",
+          "answer": "不能。這些主要是預後／監測標記，尚未驗證可預測特定營養介入療效（第 2、18 頁）。",
+          "tags": [
+            "重症營養",
+            "生物標記"
+          ]
+        },
+        {
+          "title": "低 prealbumin 的解讀",
+          "question": "低 prealbumin 為何不能單獨診斷蛋白質不足？",
+          "answer": "發炎、體液與肝腎功能會干擾；需合併攝取、肌肉和功能評估（第 4–7 頁）。",
+          "tags": [
+            "重症營養",
+            "營養評估"
+          ]
+        },
+        {
+          "title": "替代指標界線",
+          "question": "BCAA 試驗保住肌厚，能推出死亡率降低嗎？",
+          "answer": "不能。小型試驗的肌厚與 IL-6 不能替代死亡或功能結果（第 12、14 頁）。",
+          "tags": [
+            "BCAA",
+            "證據判讀"
+          ]
+        },
+        {
+          "title": "營養不良交互作用",
+          "question": "入院前營養不良是否已證實會改變免疫營養療效？",
+          "answer": "尚未。這是作者提出的效應修飾假說，前瞻性試驗未確認（第 16–18 頁）。",
+          "tags": [
+            "重症營養",
+            "效應修飾"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-12T10:18:56.084Z"
     }
   ]
 }
