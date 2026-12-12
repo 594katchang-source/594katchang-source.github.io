@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T10:20:18.621Z",
+  "generatedAt": "2026-12-12T11:01:03.894Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -126414,6 +126414,34 @@
         }
       ],
       "completedAt": "2026-12-12T10:18:56.084Z"
+    },
+    {
+      "id": "doi:10.1111/dom.71494:review",
+      "paperId": "doi:10.1111/dom.71494",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Digital Food Purchase Signatures and Their Response to GLP-1-Based Treatment in People With Obesity.",
+      "authors": "Freya Orban, Laura Fernandez Cerro, Melanie Stoll, Maurice Rupp, David Herzig, Lia Bally",
+      "journal": "Diabetes, Obesity & Metabolism",
+      "year": "2026",
+      "doi": "10.1111/dom.71494",
+      "abstract": "To characterise digital food purchase signatures in adults with obesity (OB) versus normal-weight (NW) controls and explore changes from pre-treatment to early (5-month) and later (10-month) phases of glucagon-like peptide-1 receptor agonist (GLP-1RA) therapy, including high and low weight-loss responders. We obtained household-level loyalty-card food purchase data at two major Swiss grocery retailers for 56 OB adults and 92 NW controls, covering 12-24 months. Purchases were matched to a nutritional database and analysed by purchase patterns using nutrient profiles, food group distributions, and composite diet quality scores, comparing OB and NW cross-sectionally and, within the OB group, longitudinally following GLP-1RA initiation. Compared to NW (BMI 22.0 ± 1.7 kg/m2), OB participants (BMI 37.8 ± 5.2 kg/m2) purchased a higher proportion of energy from protein (mainly animal-based), higher energy-adjusted salt content, but smaller energy shares of fruit, vegetables, nuts, whole foods and scored lower on the Dietary Phytochemical Index, Simplified Healthy Food Diversity Index and alternate Mediterranean Diet Score (all p < 0.05). GLP-1RA initiation was followed by early increases in protein-derived energy, fibre content, energy from fruit, vegetables and unprocessed foods (all p < 0.05). However, by 10 months, purchasing patterns no longer differed meaningfully from pre-treatment levels in the full cohort. High/low weight-loss responders did not differ in food purchase patterns, except for a greater increase in salt content among low responders at 5 months. Distinct digital food purchase signatures were observed in OB versus NW adults. Within OB, no clear longitudinal shift was evident after 10 months of GLP-1RA treatment, although the sample size and household-level data limited individual-level precision and interpretability.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13832807/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42957440/",
+      "category": "recommended",
+      "tags": [
+        "design:longitudinal",
+        "herbs phytochemicals supplements",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "protein and micronutrients",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "GLP-1 治療期間家庭購物與飲食品質：研究品質評讀",
+      "content": "---\ndoi: \"10.1111/dom.71494\"\ncitekey: \"Orban2027FoodPurchaseGLP1\"\njournal: \"Diabetes, Obesity and Metabolism\"\nyear: 2027\nstudy_type: \"observational cross-sectional and longitudinal study\"\nreview_depth: \"quick\"\ntags: [research/review, obesity, glp-1, food-purchases, diet-quality]\n---\n\n> [!info] 品質快照\n> **設計**：瑞士觀察研究；橫斷比較 56 名肥胖與 92 名正常體重成人，治療前後分析為 52 個家庭｜**主要風險**：家庭購物不等於個人攝取，且無未治療的同期對照｜**GRADE**：不適合為多項探索性購物指標給單一等級｜**一句話**：GLP-1RA 開始後前 5 個月的部分購物指標改善，但 5–10 個月未維持整體飲食品質改變；不可推論藥物改善或未改善個人飲食。\n\n# Key Points\n\n## Summary\n\n- 已閱讀 DOI 與題名匹配的 PMC 開放全文，包含摘要、方法、結果、討論、作者限制與補充資料清單。原文引用為 *Diabetes, Obesity and Metabolism* 2027;29(1):742–753；線上接受日期為 2026-10-18（首頁、引用列）。\n- 研究先納入 157 人的購物資料，再依資料條件分析 148 人：肥胖組 56 人、正常體重組 92 人。治療縱向分析圖 4、5 為 52 個家庭；高與低減重反應者分析分別為 25 與 26 人（§2.1、§3.1、圖 4–5）。\n- 肥胖組治療前的購物紀錄顯示較少蔬果、豆類、堅果、未加工食品與纖維，較多鹽，以及較低的 aMED、DPI、HFDI 分數；兩組年齡與性別明顯不同，模型調整仍無法排除未測量的社經差異（§3.1、§3.3、§4）。\n- GLP-1RA 開始後 0–<5 個月，蛋白質能量比、蔬果及未加工食品占比與每千大卡纖維上升；到了 5–10 個月，多數改變不再明顯。每週購買能量在兩個治療時段均下降，但不是個人攝食量（§3.4、圖 4–5）。\n- 高低減重反應者的購物品質大致相似；僅低反應組在早期鹽含量增幅較高（p=0.019），機器學習分類近乎隨機。這是探索訊號，不宜作為預測減重成效的指標（§3.5）。\n\n## 白話導讀\n\n- 研究使用 Coop 與 Migros 會員卡收據，觀察「買回家的食物」如何隨 GLP-1RA 治療變化；未量測每個人實際吃下的食物（§2.1–2.2、§4）。\n- 治療初期購物組合出現一些較有利的變化，但十個月時整體購物品質分數沒有明確持續改善。這不能證明藥物沒有改善個人的飲食，也不能證明藥物造成初期變化；治療同時有營養諮詢（§3.1、§3.4、§4）。\n- 單人家庭 11 人的描述性結果有較持續的改善跡象，但樣本很小、未做推論檢定，不可代表全體（§2.3、§3.4、§4）。\n\n## Clinical Application\n\n- GLP-1RA 使用者的營養追蹤仍需直接詢問或評估個人攝取、蛋白質與纖維來源、飲食耐受及體重變化；家庭購物紀錄可作輔助線索，不能代替個人飲食評估（§4）。\n- 本文未測試特定營養諮詢策略，也未提供可用於治療選擇的購物指標門檻；瑞士專科中心的照護與給付條件限制對台灣常規照護的外推（§2.1、§4）。\n\n# Paper Details\n\n## 結構與逐節閱讀\n\n1. §1 說明飲食自述偏差、會員卡購物資料的用途，以及橫斷、治療時序、減重反應三個問題。\n2. §2.1 定義兩組、收據納入條件、治療前與 0–<5、5–10 個月時窗；§2.2 將商品連到營養資料庫，建立食物群、營養素與三個飲食品質分數；§2.3 用調整年齡／性別／家庭人數的 PIM、配對 Wilcoxon、相關與探索分類器。\n3. §3.1–3.3 呈現納入數、體重及治療、購物量、肥胖與正常體重組差異；§3.4 呈現初期與後期變化；§3.5 比較減重反應者。\n4. §4 討論先前研究、家庭購物資料可用性與五類限制；結論要求更大的縱向個人資料研究。其後為資助、利益衝突、資料可用性與補充表圖。\n\n## Methods\n\n- 觀察性研究，肥胖組來自兩個接受常規 GLP-1RA 照護的瑞士專科中心 cohort；正常體重組來自先前 Receipt2Nutrition cohort。參與者需稱兩零售商涵蓋自身購物 >50%，且本人負責會員卡購物 >50%；資料不足家庭排除（§2.1）。\n- 橫斷比較取指標日前 12 個月；縱向比較 −5 至 0、0 至 <5、5–10 個月。高低減重者以第 10 個月減重中位數分組，並以減重連續值做補充分析（§2.1–2.3）。\n- 主要分析不是預先指定的單一臨床結局；比較多個食物群及複合分數。作者列出 PIM、配對 Wilcoxon、Spearman 與五折交叉驗證分類器，未在主文提出多重比較調整（§2.3）。\n\n## Critical Appraisal\n\n| 面向 | 判斷 | 依據 |\n|---|---|---|\n| 身份與樣本 | 可核對 | 157 人原始捐贈，148 人進入橫斷分析；縱向圖為 52 家庭，高低反應者 25/26（§2.1、§3.1、圖 4–5） |\n| 量測 | 主要限制 | 會員卡記錄家庭購買，不含其他商店、外食、囤貨、浪費、家庭分食與個人實際攝取（§4） |\n| 混雜 | 高疑慮 | 年齡與性別不同；無社經、地理資料；肥胖組同時接受營養諮詢，前後變化無未治療對照（§3.1、§4） |\n| 精確度 | 有限 | 縱向與反應者分組小，單人家庭僅 11 人；多項探索比較需謹慎解讀單一 p 值（§2.3、§3.4–3.5、§4） |\n| 推論 | 僅描述關聯 | 購買能量下降不等於實際攝食下降；購物變化無法歸因於藥物或證明長期飲食品質不變（§3.4、§4） |\n\n- **效應量與臨床重要性**：本文對多個購物分數與商品比例報告圖表及 p 值，沒有對個人攝取或病人重要營養結局提供 MCID；不以顯著性等同臨床效益（§3.3–3.5）。\n- **資助／利益**：列瑞士基金會、慈善基金與 Novo Nordisk 資助；通訊作者揭露 Novo Nordisk 等研究支持與演講／諮詢費，其他作者聲明無利益衝突（Funding、Conflicts of Interest）。\n\n## Key Findings\n\n- 治療前肥胖組 BMI 37.8±5.2、正常體重組 22.0±1.7 kg/m²；肥胖組年齡 47.6±11.4、正常體重組 32.9±10.1 歲（§3.1）。\n- 第 4 與 10 個月平均減重分別 10.2%±3.8% 與 15.9%±7.8%；此為接受治療 cohort 的描述值，不能當成無對照的藥物因果效應（§3.1）。\n- 購買能量在早、晚期皆低於治療前（兩者 p<0.001）；早期纖維／每千大卡提高（p=0.002），多數品質變化晚期未持續（§3.4）。\n\n# Resource\n\n## Source\n\n- [PMC 開放全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13832807/)；[DOI](https://doi.org/10.1111/dom.71494)。本文以原文節號與圖表定位；原始 HTML SHA-256 `afbc58f584058c4c1a87e9074c07e454e497d3dd9978853d9a3a1f35e8a2a343`。",
+      "cards": [],
+      "completedAt": "2026-12-12T10:58:22.981Z"
     }
   ]
 }
