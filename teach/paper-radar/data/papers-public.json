@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T17:42:42.297Z",
+  "generatedAt": "2026-12-12T17:50:08.776Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -126712,6 +126712,72 @@
       "content": "---\ntags:\n  - source/journal\ndoi: \"10.3390/nu18233887\"\njournal: \"Nutrients\"\nyear: 2026\nauthors: \"Jean-Louis Guéant\"\nstudy_type: \"Commentary／敘述性機轉與臨床評論\"\nreview_depth: \"quick\"\n---\n\n> [!info] 品質快照\n> **設計**：編輯者評論；無本篇新受試者或統合分析｜**n**：不適用｜**RoB 2／ROBINS-I**：不適用；敘述性選材有選擇與引用偏差風險。\n> **GRADE**：不適用於把這篇評論當作單一效果估計；文中引用的各試驗須分別評估｜**Registration**：不適用。\n> **一句話判讀**：作者清楚區分降體重、肝脂與肝切片結果，也承認飲食與 incretin 藥物的交互作用尚未證實；本文能整理研究問題，不能用來證明生酮飲食或纖維增加 MASH 組織學療效。\n\n# Key Points\n\n## Summary\n\n> ✅ 已閱讀 15 頁完整 CC BY PDF，含摘要、正文 13 節、表 1、圖說、聲明及 20 筆參考文獻。首頁題名與 DOI 精確匹配；PDF SHA-256 `37485fe72e237cfbfca33ebcfe9d70df2e7ff42d638cc5511b665bb00a858798`，抽文 SHA-256 `cb0748384f4e0259d739ff187754d996b1a590f9e93f4d091b2024725c009244`。核對首頁 p.1、中段 pp.8–9、末頁 pp.13–15 的題名、論證與參考文獻；圖 1–2 為概念圖，未據圖推算數值。\n\n- 本文是**評論**，沒有自己的介入、分組、樣本或效果估計。它把 SCFA、β-hydroxybutyrate（BHB）、incretin 治療與肌肉保存放在同一個可檢驗的 MASH 研究框架，但明言跨模型的機轉連線不是人體治療加成的證據（pp.1–5、8、13）。\n- 文中引述 SYNERGY-NASH 與 ESSENCE 的肝切片結果支持藥物治療；tirzepatide 合併生酮與低熱量飲食的 60 人短期比較只有 CAP、LSM 等非切片指標，不能證明纖維化逆轉或藥物與飲食協同（pp.8–10）。以下數字是**被引用研究的結果**，不是本篇新試驗結果。\n- 作者的實務立場是保留可發酵纖維、充足且個別化的蛋白質及阻力運動，並檢視降糖藥、脫水與肌肉功能；這是合理的營養照護框架，仍未證明能額外改善 MASH 肝切片終點（pp.11–13）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：這篇編輯評論問的是：使用 semaglutide／tirzepatide 時，哪種飲食可能兼顧肝臟、肌肉與安全；現有證據還不能指定生酮或高纖飲食可額外改善 MASH 肝切片。\n> - **為什麼做**：細胞、動物、小型人體研究顯示 SCFA 與 BHB 有不同代謝訊號，而 incretin 試驗已有肝切片療效；作者想把這些層級放在同一張研究地圖，避免把機轉相似誤認為臨床協同。\n> - **主體**：先分清纖維發酵產物與肝臟生酮的 BHB，再比較藥物試驗的組織學終點和飲食研究的肝脂／肝硬度替代指標，最後討論肌肉流失、蛋白質、用藥及未來試驗設計。本文沒有自己的 PICO 或統計分析。\n> - **所以呢**：MASH 的飲食附加療效仍須前瞻比較。臨床上先維持可執行的飲食品質、營養充足與肌力監測；合併 SGLT2 抑制劑、胰島素或促泌劑時，極低碳水策略需要特別審慎的藥物與安全評估。\n\n## Clinical Application\n\n- **適用對象**：成人肥胖／第二型糖尿病合併 MASLD／MASH，尤其接受 incretin 治療者；這是評論提出的照護考量，非本篇直接測得的療效。\n- **可用的判斷**：追蹤總能量與蛋白質是否足夠、纖維來源與耐受性、體重與肌力／功能，並檢查營養不足、脫水及胃腸症狀（pp.11–13）。不由 DXA lean mass 單獨推定肌肉功能，亦不由 CAP／LSM 代替切片證明 MASH 消退（pp.9–12）。\n- **安全邊界**：限制碳水時須由臨床團隊檢視胰島素、促泌劑與 SGLT2 抑制劑；作者引用 ADA 對有酮酸中毒風險的 SGLT 抑制治療者之生酮飲食警示，並非對所有降碳水飲食的普遍禁令（p.7）。\n- **不應宣稱**：生酮飲食與 incretin 藥物已有已證實的協同作用；SCFA 或 BHB 可逆轉人體 MASH 纖維化；小鼠 ketone ester 的肌肉保護可直接套用人體（pp.8–13）。\n\n# Paper Details\n\n## 全文結構與逐節逐段重點\n\n頁碼以期刊 PDF 為準；以下依正文次序列出各段的核心意思，供回查，不把敘述性評論誤寫成原創試驗。\n\n- **摘要（p.1）**：整合生酮、高纖、SCFA、BHB、肌肉與 incretin 文獻；強調飲食加成的 MASH 切片證據不足。\n- **§1 ¶1–2（pp.1–2）**：說明肥胖與糖尿病如何牽涉肝、脂肪、肌肉、腸道與腦；圖 1 的跨器官箭頭是不同證據層級的概念。\n- **§1 ¶3–4（p.2）**：列出生酮可能的短期代謝效應與纖維、微量營養素、瘦體重及用藥風險；高纖飲食是較可持續的候選，但沒有 MASH 切片附加效益的證明。\n- **§1 ¶5–7（p.3）**：incretin 治療帶來新的飲食搭配問題；飲食盛行率調查不可拿來推定高纖介入的相對接受度。\n- **§2 ¶1–3（pp.3–4）**：作者整理細胞、動物、微生物橫斷面與小型飲食研究；逐項提醒不能把它們當成人體 MASH 的因果或組織學療效。\n- **§2 ¶4（p.4）**：以兩項肝切片藥物試驗和短期飲食比較，界定「藥物有效」與「飲食交互作用未證實」的落差。\n- **§3 ¶1–2（p.4）**：SCFA 產量、組織暴露和糞便濃度不同；FFAR2=GPR43、FFAR3=GPR41，細胞劑量不可直接外推人體。\n- **§3 ¶3–5（pp.5–6）**：肌管細胞、鼠與 MASLD 微生物組研究提供機轉線索；抗性澱粉人體試驗降低肝脂仍非切片證明，也未證實 SCFA 為中介。\n- **§4 ¶1–2（p.6）**：高纖飲食可能有多樣性與可持續性，但需列明纖維與蛋白質、能量和胃腸耐受性；不能只憑高纖標籤推療效。\n- **§5 ¶1–3（pp.6–7）**：微生物 butyrate 與肝源 BHB 不同；BHB 的 HDAC、NLRP3 與腦部訊號多屬非臨床實驗，不能等同人體纖維化改善。\n- **§5 ¶4–5（p.7）**：不同 BHB 異構物、前驅物與生酮飲食不可合併成單一治療；低碳水飲食仍可設計含纖維的版本。\n- **§6 ¶1–2（p.7）**：藥物與臨床表型決定限碳風險；對胰島素／促泌劑低血糖及 SGLT2 抑制劑相關酮酸中毒提出具體監測邊界。\n- **§7 ¶1–5（p.8）**：butyrate、BHB、sirtuin 路徑在不同組織與暴露下不能簡單相加；NAD+ 依賴的 sirtuin 與典型 HDAC 應分開驗證。\n- **§8 ¶1–3（pp.8–9）**：區分 GLP-1／GIP 藥物與肝細胞直接作用假說；列出 SYNERGY-NASH、ESSENCE 的切片結果，同時指出飲食模式與中介機制未由這些藥物試驗確定。\n- **§9 ¶1–4（pp.9–10）**：表 1 混列不同人體設計並明示限制；60 人 12 週 tirzepatide 飲食比較的 CAP、LSM 差異屬假說線索，缺隨機化、無切片、也無無藥組；30 人飲食研究的隨機化描述另有內文不一致，需回到原研究核驗。\n- **§9 ¶5（pp.10–11）**：列出能量赤字、BHB 訊號與纖維發酵三種候選互動，但未做人體機制／交互作用試驗。\n- **§10 ¶1–4（p.11）**：瘦體重不等於功能性肌肉；小鼠 ketone ester 訊號不能代替人體蛋白質及阻力運動證據；建議把肌力與功能納入追蹤。\n- **§11 ¶1–2（pp.11–12）**：生酮與高纖策略在纖維、BHB、蛋白質與能量上有不同暴露；尚無大型因子設計切片試驗證明任一模式增加藥物療效。\n- **§12 ¶1–4（pp.12–13）**：提出可行的比較試驗、盲化讀片、切片與功能終點、實際 BHB／纖維暴露和安全監測；指出完整因子試驗有倫理與樣本量難題。\n- **§13（p.13）**：結論將藥物切片證據與飲食附加效應分開，主張可持續、蛋白質足夠、保留纖維並兼顧肌肉的方案仍須比較試驗。\n- **聲明及參考文獻（pp.13–15）**：作者報告無外部資助、無利益衝突，並揭露使用 ChatGPT 協助文獻管理、起草編輯與圖表；20 筆參考文獻跨機轉、觀察與臨床試驗，並非系統搜尋清單。\n\n## Methods\n\n- **研究設計／樣本量／統計**：本篇為單作者評論，無納入排除流程、預先註冊的系統搜尋、原始受試者、隨機分組或本篇統計模型；不可填 n=190 或 n=800 為本篇樣本（pp.1、3–4、9–10）。\n- **證據組成**：作者自行選取 20 筆參考資料，包含細胞、動物、橫斷面、飲食比較、藥物 RCT 及指引。圖 1–2 是整合假說；表 1 明列人體研究的不同終點與限制（pp.2–10、14–15）。\n\n## Critical Appraisal\n\n| 面向 | 判定 | 根據 |\n|---|---|---|\n| 文章類型 | 敘述性評論 | 首頁標為 Commentary；無原始方法與結果節的本篇研究資料（p.1）。 |\n| 選材透明度 | 有限制 | 無可重現的檢索、篩選或偏差評估程序；不能推定文獻涵蓋完整（pp.3–4、14–15）。 |\n| 證據層級區分 | 優點 | 多次把細胞／小鼠機轉、肝脂替代指標與切片組織學分開（pp.4–10）。 |\n| 推論控制 | 大致審慎 | 明言飲食與藥物協同、SCFA/BHB/sirtuin 共同機轉及額外切片療效未證實（pp.8–13）。 |\n| 臨床可轉用性 | 有界線 | 蛋白質、纖維、運動與用藥檢視是實務框架；本篇沒有直接比較其效果（pp.11–13）。 |\n\n- **RoB 工具**：RoB 2／ROBINS-I／AMSTAR-2 都不適用於這篇評論本身；不製造一個假分數。文中引用的原研究各自需要對應工具。\n- **GRADE**：本篇無單一 PICO、預設主要 outcome 或 pooled effect；`grade_judge.py` 沒有合法輸入，故不執行、不把引用試驗的證據確定性歸給本篇。此處 GRADE 記不適用，而非「高」或「低」。\n- **統計與 MCID**：本篇不進行自己的統計或 MCID 比較。文中引用的 60 人飲食比較報 CAP −12.5% vs −6.7%、LSM −22.7% vs −9.2%，但其臨床重要差異、切片結果及交互作用均未在本篇建立（pp.9–10）。\n- **Spin／推論落差**：文章結論將高纖、充足蛋白與阻力運動作為實務優先順序，應讀成照護合理性與研究方向，不可轉述成已證實的額外 MASH 切片療效。作者自己在摘要、§11、§13 明示這一邊界。\n- **利益與生成工具**：作者報告無外部經費及利益衝突，並揭露 ChatGPT 用於文獻處理、編修與圖表；引用準確性仍應由原研究核對（p.13）。\n\n## Key Findings\n\n- **藥物試驗引用**：SYNERGY-NASH 190 人、52 週，MASH 消退且纖維化未惡化為 tirzepatide 5／10／15 mg 組 44%／56%／62%，安慰劑 10%；ESSENCE 中期 800 人、72 週，semaglutide 62.9% vs 安慰劑 34.3%。這些是文中引述的不同試驗，不能彼此直接排名（pp.8–9）。\n- **飲食比較引用**：Schiavo 等 60 人、12 週的非隨機比較，CAP 與 LSM 指標較偏向低熱量生酮組，但沒有切片與無藥組，不能宣稱纖維化逆轉或交互作用（pp.9–10）。\n- **機轉引用**：SCFA 在細胞與動物系統、BHB 在免疫與腦部模型有訊號；不同化合物、劑量、組織與物種不能等量交換（pp.4–8）。\n\n# Resource\n\n## Source\n\n- [出版社全文](https://www.mdpi.com/2072-6643/18/23/3887)\n- [DOI](https://doi.org/10.3390/nu18233887)\n- 本機來源：原 Worker `active-job.json` 指向的 MDPI CC BY 15 頁 PDF 與逐頁抽文；身份、SHA 及首／中／末頁核對如上。引用研究的精確方法與數字尚未逐篇獨立重評，本篇評讀只對此評論的論證與邊界下結論。",
       "cards": [],
       "completedAt": "2026-12-12T17:40:45.718Z"
+    },
+    {
+      "id": "doi:10.3390/nu18233887:digest",
+      "paperId": "doi:10.3390/nu18233887",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Beyond Weight Loss: Diets and Incretin-Based Therapy in MASH-A Mechanistic and Clinical Commentary from the Editor.",
+      "authors": "Guéant J",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18233887",
+      "abstract": "Obesity and type 2 diabetes are major drivers of metabolic dysfunction-associated steatotic liver disease (MASLD) and metabolic dysfunction-associated steatohepatitis (MASH). Recent articles published in Nutrients highlight the complex interactions between dietary patterns, gut microbiota-derived short-chain fatty acids (SCFAs), ketone bodies, skeletal muscle metabolism, and neuroendocrine signaling. This editorial commentary integrates these findings with emerging clinical evidence on incretin-based therapies and critically examines ketogenic and fiber-rich dietary strategies in patients with obesity, diabetes, and MASLD/MASH. Although ketogenic diets may improve short-term weight loss, glycemic control, and noninvasive measures of hepatic steatosis, their long-term sustainability and safety remain uncertain, particularly in patients receiving insulin, insulin secretagogues, or sodium-glucose cotransporter-2 inhibitors. Moreover, evidence supporting additional histological benefits of ketogenic diets when combined with GLP-1 receptor agonists remains insufficient. Conversely, fiber-rich dietary patterns may favorably influence gut microbial metabolism, intestinal barrier function, insulin sensitivity, and inflammatory pathways, although direct evidence for histological MASH resolution remains limited. The histological benefits demonstrated with semaglutide and tirzepatide reinforce the importance of identifying nutritional strategies that optimize treatment outcomes without compromising muscle mass or nutritional adequacy. In the absence of robust randomized trials supporting ketogenic-incretin combinations, routine promotion of nutritional ketosis in obese patients with diabetes and MASH appears premature. A sustainable dietary approach emphasizing fermentable fiber, individualized protein adequacy, and resistance exercise provides a pragmatic foundation for metabolic health and muscle-function preservation during incretin-based treatment, not a proven strategy for histological MASH reversal. Prospective comparative trials incorporating liver histology, body composition, metabolic biomarkers, and long-term safety outcomes are needed to establish the optimal dietary strategy.",
+      "legalFullTextUrl": "https://doi.org/10.3390/nu18233887",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43174854/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "clinical nutrition technology",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "protein and micronutrients",
+        "safety and interaction",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "MASH 飲食、酮體與 incretin 治療：機轉與臨床證據整理",
+      "content": "---\ntags: [research/digest, MASH, nutrition, incretin]\ncitekey: Gueant2026BeyondWeightLoss\ndoi: 10.3390/nu18233887\naliases: [\"Beyond Weight Loss: Diets and Incretin-Based Therapy in MASH\"]\n---\n\n> [!summary] 30 秒吸收\n> 這篇編輯評論把飲食、腸道短鏈脂肪酸、酮體與 incretin 治療放進同一張 MASH 研究地圖；飲食能否增加藥物的肝切片療效仍未證實。\n> - SCFA 主要來自可發酵纖維的腸道作用；BHB 主要來自肝臟生酮，兩者不能混為單一機轉（§3、§5）。\n> - 文中引用的 SYNERGY-NASH 與 ESSENCE 有藥物的肝切片結果；飲食合併藥物的短期比較只有 CAP、LSM 等替代指標（§8–9）。\n> - 作者把纖維、足量蛋白質、阻力運動與用藥安全列為照護重點，但沒有證明其對 MASH 切片終點的額外效益（§10–13）。\n> - 限碳時需注意胰島素／促泌劑相關低血糖，以及使用 SGLT2 抑制劑者的酮酸中毒風險（§6）。\n> 品質 → 見同 DOI 的品質評讀；本文為敘述性評論，無自己的受試者與效果估計。\n\n5 分鐘層請順讀以下各節的「要點」；下方段落與數值為完整層。\n\n## 全文地圖\n\n**要點**：作者先分開說明機轉，再比較人體證據、臨床風險與未來試驗設計。\n\n- §1–2（pp.1–4）：提出 MASH 的跨器官問題，列出各種證據層級的邊界。\n- §3–4（pp.4–6）：可發酵纖維、SCFA 與高纖飲食。\n- §5–7（pp.6–8）：BHB、生酮、藥物安全及訊號路徑。\n- §8–9（pp.8–11）：incretin 試驗與飲食合併研究，表 1 比較人體研究。\n- §10–13（pp.11–13）：肌肉保存、研究缺口與可檢驗的未來試驗。\n- pp.13–15：聲明與 20 筆參考文獻。\n\n## 各主題重點\n\n**要點**：不同證據回答不同問題；肝脂或硬度改善不能直接替代肝切片的 MASH 結果。\n\n### 纖維與 SCFA（§3–4，pp.4–6）\n\n- 腸道菌發酵纖維產生 acetate、propionate、butyrate；產量、腸道與組織暴露、糞便濃度不是同一量。\n- 細胞、動物與微生物組觀察提供可能路徑。文中引用抗性澱粉人體試驗的肝脂下降，但沒有用切片證明 MASH 消退或證實 SCFA 是中介。\n- 高纖飲食仍須兼顧蛋白質、總能量與胃腸耐受性，不能只依飲食標籤推定療效。\n\n### BHB 與生酮（§5–7，pp.6–8）\n\n- β-hydroxybutyrate（BHB）是生酮時的代謝物；與微生物 butyrate 來源、暴露和作用不同。\n- HDAC、NLRP3、sirtuin 等路徑多來自細胞或動物模型。不同 BHB 異構物、前驅物與飲食不能合併成一種治療。\n- 作者提醒極低碳水飲食可能減少纖維、微量營養素或瘦體重；用藥與臨床表型決定個人風險。\n\n### Incretin 藥物與人體終點（§8–9，pp.8–11）\n\n- 文中引用 SYNERGY-NASH：190 人、52 週；MASH 消退且纖維化未惡化，tirzepatide 5／10／15 mg 組分別 44%／56%／62%，安慰劑 10%。這是被引用試驗，不是本文新資料。\n- 文中引用 ESSENCE 中期 800 人、72 週：semaglutide 62.9% 對安慰劑 34.3%。不同試驗不可直接排名。\n- 另引用 60 人、12 週的 tirzepatide 飲食比較：CAP −12.5% 對 −6.7%，LSM −22.7% 對 −9.2%。此比較沒有切片與無藥組，不能由替代指標宣稱纖維化逆轉或藥物與飲食的交互作用。\n- 表 1 同列不同設計、終點與限制。文中另有 30 人飲食研究的隨機化描述不一致，需回原研究查證。\n\n### 肌肉、臨床照護與研究設計（§10–13，pp.11–13）\n\n- DXA 瘦體重不等於肌力或功能。小鼠 ketone ester 結果不能直接轉成人體肌肉保護。\n- 作者建議追蹤能量、蛋白質、纖維耐受、肌力與功能，以及脫水、胃腸症狀和用藥安全；這是照護框架，並非本文直接測得的額外療效。\n- 未來研究須比較實際飲食暴露、BHB／纖維、切片終點、功能與不良事件，並處理飲食依從性與因子設計難題。\n\n## 機轉白話講解\n\n**要點**：把 SCFA 與 BHB 想成由不同來源送來的訊號，不能只因訊號名稱相近就推定效果相加。\n\n- 纖維進入腸道後由菌發酵，產生 SCFA；其局部與全身暴露不同。生酮時的 BHB 則主要由肝臟產生。作者比較兩條路徑，目的是形成可檢驗假說（§3、§5）。\n- 細胞培養中看到訊號，不表示人體肝臟能達相同濃度；動物脂肪肝改善也不等於人體 MASH 切片改善（§3、§7）。\n- 限熱量、減重、纖維發酵與 BHB 可能同時改變，若沒有適當對照組，就無法分辨哪項因素造成效果（§9、§12）。\n\n## 臨床意義 / 怎麼用\n\n**要點**：可用本文整理監測問題，不能拿它指定已證實有效的飲食加成處方。\n\n- 對接受 incretin 治療且有 MASH 的成人，檢視飲食品質、足量蛋白質、可耐受纖維與肌力活動；追蹤體重以外的功能與安全（§10–13）。\n- 若採嚴格限碳，與臨床團隊核對胰島素、促泌劑與 SGLT2 抑制劑用藥；不把作者引述的特定風險擴大成所有降碳水飲食的一般禁令（§6）。\n- CAP、LSM 是替代指標；療效宣稱須與切片結果、試驗設計及研究族群相符（§8–9）。\n\n## 重要圖表重述\n\n**要點**：圖 1–2 是跨器官和訊號的概念圖，表 1 是不同人體研究的比較表，均不能當成新效果估計。\n\n- 圖 1（p.2）：肥胖、糖尿病與肝臟、腸道、肌肉、脂肪及腦的關係，箭頭跨不同證據層級。\n- 圖 2（p.8）：SCFA、BHB、sirtuin 與藥物的候選機轉；作者提醒尚未有人體加成驗證。\n- 表 1（pp.9–10）：列藥物切片試驗、飲食研究、設計和終點差異；不得把非切片結果視為切片療效。\n\n## 與既有認知的對照\n\n**要點**：本輪已核對同 DOI 的品質評讀；它同樣把評論假說與原試驗結果分開。私人 vault 未於本輪連線查詢，其他筆記差異尚未核實。\n\n- 同 DOI 品質評讀 → 本文整理沿用「被引用研究的數字不算本篇新結果」、「CAP／LSM 不等於切片」兩項邊界。\n\n## 概念 / 名詞整理\n\n**要點**：分清疾病名、來源代謝物與臨床終點，才不會把機轉假說誤說成臨床療效。\n\n- **MASLD／MASH**：代謝功能障礙相關脂肪性肝病／脂肪性肝炎；本文重點是 MASH 的治療與研究終點（§1）。\n- **SCFA**：短鏈脂肪酸，包括 acetate、propionate、butyrate，與可發酵纖維及腸道菌作用相關（§3）。\n- **BHB**：β-hydroxybutyrate，與生酮相關；不是 SCFA 中的 butyrate（§5）。\n- **CAP／LSM**：肝脂與肝硬度的非侵入性指標；不能直接等同肝切片 MASH 消退或纖維化改善（§9）。\n\n## 自我測驗\n\n**要點**：用四題檢查是否能分清證據層級、終點與安全邊界。\n\n> [!question]- Q1：為何 SCFA 與 BHB 的路徑相似，仍不能宣稱高纖加生酮有協同療效？\n> 來源、暴露組織和實驗模型不同。本文只有機轉整合，缺人體的飲食與藥物交互作用比較，也缺加成的 MASH 切片結果（§3、§5、§7、§11）。\n\n> [!question]- Q2：60 人短期飲食比較的 CAP／LSM 改善，可以證明什麼、不能證明什麼？\n> 可作非侵入性指標變化的研究線索；沒有切片和無藥對照組，不能證明 MASH 組織學逆轉、纖維化改善或飲食與 tirzepatide 的交互作用（§9）。\n\n> [!question]- Q3：接受 incretin 治療者，為何不只看體重或 DXA 瘦體重？\n> 體重與瘦體重不能代表肌力或功能；作者主張同時追蹤營養充足、肌力／功能、胃腸症狀與脫水，以辨識照護代價（§10–12）。\n\n> [!question]- Q4：嚴格限碳時，哪類共用藥物需要先核對，理由是什麼？\n> 胰島素與促泌劑涉及低血糖，SGLT2 抑制劑使用者需評估酮酸中毒風險；應由臨床團隊依個人情況調整與監測（§6）。\n\n## Reference\n\n**要點**：主要來源是已驗證的完整出版社 PDF；被引用試驗的詳細方法仍須獨立回原文核對。\n\n- Guéant JL. *Beyond Weight Loss: Diets and Incretin-Based Therapy in MASH—A Mechanistic and Clinical Commentary from the Editor.* Nutrients. 2026;18(23):3887. doi:10.3390/nu18233887. [出版社全文](https://www.mdpi.com/2072-6643/18/23/3887)。本機 PDF 15 頁，SHA-256 `37485fe72e237cfbfca33ebcfe9d70df2e7ff42d638cc5511b665bb00a858798`；抽文 SHA-256 `cb0748384f4e0259d739ff187754d996b1a590f9e93f4d091b2024725c009244`。",
+      "cards": [
+        {
+          "title": "MASH 飲食與 incretin",
+          "question": "為何 SCFA 與 BHB 的路徑相似，仍不能宣稱高纖加生酮有協同療效？",
+          "answer": "來源、暴露組織與模型不同。本文缺人體飲食與藥物交互作用比較，也缺加成的 MASH 切片結果（§3、§5、§7、§11）。",
+          "tags": [
+            "MASH",
+            "mechanism"
+          ]
+        },
+        {
+          "title": "MASH 飲食與 incretin",
+          "question": "60 人短期飲食比較的 CAP／LSM 改善，可以證明什麼、不能證明什麼？",
+          "answer": "可作非侵入性指標變化線索；沒有切片和無藥對照組，不能證明組織學逆轉、纖維化改善或飲食與 tirzepatide 的交互作用（§9）。",
+          "tags": [
+            "MASH",
+            "evidence"
+          ]
+        },
+        {
+          "title": "MASH 飲食與 incretin",
+          "question": "接受 incretin 治療者，為何不只看體重或 DXA 瘦體重？",
+          "answer": "體重與瘦體重不能代表肌力或功能；也須追蹤營養充足、肌力／功能、胃腸症狀與脫水（§10–12）。",
+          "tags": [
+            "MASH",
+            "muscle"
+          ]
+        },
+        {
+          "title": "MASH 飲食與 incretin",
+          "question": "嚴格限碳時，哪類共用藥物需要先核對，理由是什麼？",
+          "answer": "胰島素與促泌劑涉及低血糖，SGLT2 抑制劑使用者需評估酮酸中毒風險；由臨床團隊按個人情況監測（§6）。",
+          "tags": [
+            "MASH",
+            "safety"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-12T17:48:31.455Z"
     }
   ]
 }
