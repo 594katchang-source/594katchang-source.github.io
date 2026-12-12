@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T18:50:36.981Z",
+  "generatedAt": "2026-12-12T18:54:35.804Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -126895,6 +126895,69 @@
       "content": "---\ntags: [source/journal, research/review, dietary-supplements, physical-activity]\ndoi: 10.3390/nu18233931\njournal: Nutrients\nyear: 2026\nauthors: Pavle Jovanov et al.\nstudy_type: 橫斷面網路問卷\nreview_depth: full\n---\n\n> [!info] 品質快照\n> **設計**：2020–2021 年疫情期間的匿名線上橫斷面便利樣本；**n** = 1668（自報未運動 516、休閒運動 1036、競技運動 116）；90% 住塞爾維亞。**偏差重點**：招募自選與滾雪球、單題自報運動、補充品空白欄位、疫情前行為回憶、年齡與性別分布不平衡；不能做因果或國家盛行率推論。**GRADE**：本文是關聯描述、非介入療效試驗，不以一個綜合分級冒充具體結果確定性。**一句話**：運動族群的蛋白／肌酸使用有較穩定關聯；「任何補充品」使用率與組間差異對空白欄位處理敏感。\n\n# Key Points\n\n## Summary\n\n> ✅ 已閱讀身份匹配的 27 頁 CC BY PDF，核對首頁題名與 DOI、方法及流程圖（pp.1、3–8）、主表及敏感度結果（pp.9–17）、討論／限制（pp.18–23）與末頁參考文獻（pp.24–27）。來源 SHA-256 `4588f8acc23269fbd5f1ad9bd59333563521afc907f613bbfdf49100143ed64c`，抽文 SHA-256 `ac4de20fd3e715f3e917efc5540aba735407c5572d2fa243a101e1bdd388842f`。補充表和分析程式未在本次逐一重算，文中數值按原表核對。\n\n- **任何補充品**：若把 204 份狀態未定的空白欄位當未使用，1333／1668＝79.9%；排除這 204 人則 1333／1464＝91.1%，全樣本把他們全當使用的上界為 92.1%。調整後三組差異沒有明確證據，但這不表示三組等價（§3.2、表 2、§4.2）。\n- **蛋白或肌酸**：未運動、休閒、競技組分別 2.3%、13.5%、32.8%；以未運動為參照，調整性別與年齡後 OR 5.11（95% CI 2.78–9.40）及 8.90（4.33–18.30）。這是使用行為關聯，不能證明運動導致使用或補充品有效（§3.2、表 2）。\n- **其他生活型態**：運動組較少吸菸、較常吃早餐、主觀情緒平衡較正向；飲食型態以 PCA 產生。運動員較低 BMI 在限 18–44 歲後不穩定，「肉與魚」型態在重新配適 PCA 後信賴區間含 0（§3.3–3.4、表 4–5）。\n- **疫情前後**：以前使用量完全由回憶報告，運動分組卻只在問卷當時測量；期間 × 分組 p = 0.024 不能推定疫情使各組行為改變（§2.4、§3.2、§4.5）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **研究問題**：自稱不運動、休閒運動或參與競技者，補充品使用與飲食生活型態有何差異？\n> - **怎麼做**：線上問卷按自報分組，分析 1668 人；以性別、年齡及平方項調整，並對多重比較與空白答案做敏感度分析。沒有隨機分派、運動劑量測量或補充品劑量（§2）。\n> - **主要發現**：一般補充品用量很高，但空白答題讓比例不確定；蛋白／肌酸使用與運動分組較明顯相關。其他行為也一起出現，不能推定運動造成更健康飲食（§3）。\n> - **怎麼用**：做問診或衛教時把一般補充品與運動專用產品分開詢問，確認使用目的、劑量與產品品質；不要把本便利樣本比例當作台灣或全體成人盛行率。\n\n## Clinical Application\n\n- 問卷提示：詢問運動目的與實際活動量、一般維生素／礦物質和蛋白／肌酸分開記錄，並確認頻率、劑量、產品品質與原飲食；本研究沒有這些劑量資料（§2.2、§4.2）。\n- 不把「較常吃早餐」或「較低 BMI」解釋成運動造成健康結果；研究是一次性的自報觀察，且運動員 BMI 結果在年齡限制分析不穩定（§3.3、§4.4–4.5）。\n- 疫情時間、塞爾維亞便利樣本和競技組僅 116 人，尤其女性競技者 31 人，限制跨地區或細分族群使用（§2.1、§3.1、§4.5）。\n\n# Paper Details\n\n## 全文結構與逐節要點\n\n- **摘要／§1（pp.1–3）**：說明健康行為聚集與運動專用補充品的問題；事前假說有寫，未預註冊。\n- **§2.1（pp.3–4）**：2020/11–2021/8 網路問卷與滾雪球招募；1776 回覆，排除後 1668 人，回應率不可算。\n- **§2.2（p.4）**：單題自報運動，競技狀態未驗證、無頻率／時間／強度；15 類補充品只問有無，無劑量／時間。\n- **§2.3（pp.4–6）**：食品頻率轉換、空白食品視為未吃；214 份補充品格空白，其中 10 人自由文字可確認使用，204 人狀態未定。\n- **§2.4（pp.6–8）**：性別、年齡、年齡平方調整，FDR 校正；稀少事件用 Firth logistic；PCA 做四種飲食型態；GEE 比較回憶的疫情前後使用；多種缺值與分組敏感度分析。\n- **§3.1／表 1（pp.8–9）**：516／1036／116 人；運動員較年輕且男性較多，45 歲以上只有 4 人。\n- **§3.2／表 2–3、圖 2–3（pp.9–13）**：一般補充品比例依 204 空白處理變 79.9–92.1%；蛋白／肌酸的組間差異較穩定。男性未運動組只有 1 人使用運動專用補充品，性別分層 OR 信賴區間很寬。\n- **§3.3／表 4（pp.13–15）**：運動組吸菸較少、早餐與餐數較多、SPANE 情緒平衡較高；酒、睡眠的粗差異調整後消失。競技者肥胖僅 2 人。\n- **§3.4／表 5、圖 4（pp.15–17）**：21 種食物飲料做 PCA，四型態解釋 48.8% 變異；重配 PCA 後運動員「肉與魚」型態不穩。\n- **§3.5（pp.17–18）**：居住地和疫情期間自報改變屬探索分析。\n- **§4.1–4.5（pp.18–23）**：將一般補充品與運動專用產品區分，解釋性別年齡調整與回憶限制，詳列自選、測量、缺值和疫情情境。\n- **§5（p.23）**：避免因果與國家盛行率推論，建議後續研究分別報告兩類產品。聲明及參考資料至 p.27。\n\n## Methods\n\n- **研究設計／族群**：匿名網路橫斷面便利樣本；18 歲以上能讀塞爾維亞語的成人，社群媒體、專業網絡與滾雪球招募；90% 居住塞爾維亞。競技者是問卷自選標籤，沒有客觀運動量（§2.1–2.2）。\n- **結局與統計**：主要是任何補充品與蛋白／肌酸使用；次要有飲食型態、吸菸、餐數、BMI 和情緒。Logistic／線性模型調性別、年齡及平方項，BH-FDR 控制表內多重檢定；PCA 用 1561 完整案例，Firth 處理稀少事件，GEE 比較回憶期間（§2.4）。\n- **缺值**：204 份補充品格空白無法區分未用與漏答，作者做 5 種處理假設；食品格 9.0% 空白被編碼未吃，重配 PCA 檢查（§2.3–2.4）。\n\n## Critical Appraisal\n\n| 面向 | 判讀 | 原文依據 |\n|---|---|---|\n| 取樣與外推 | 高限制 | 不知邀請母數、無回應率；女性、高教育、城市與運動社群可能過度代表，不能估人口盛行率（§2.1、§4.5）。 |\n| 曝露測量 | 高限制 | 運動單題自報，無時間／強度，競技身份未核對；疫情期間停止訓練者仍留在原自報組（§2.2）。 |\n| 結果測量 | 高限制，但作者有敏感度分析 | 204 人補充品狀態未定，食物頻率無份量且題目未驗證，SPANE 回溯期修改未驗證（§2.3、§4.5）。 |\n| 混雜控制 | 部分 | 事前調性別與年齡，補做教育等模型；社經、營養知識、總熱量和自選傾向未量測（§2.4、§4.5）。 |\n| 估計與穩健性 | 有優點也有限制 | FDR、Firth、空白狀態、年齡限制與 PCA 重配；競技組小、男性未運動使用者僅 1 人，部分結果敏感（§2.4、§3）。 |\n| 時序與因果 | 無法建立 | 橫斷面；疫情前用量靠回憶，運動分組只在現在測量（§2.4、§4.5）。 |\n\n- **RoB／GRADE 邊界**：本文關鍵問題是觀察性關聯及測量偏差，不適合把 RoB 2 套在此橫斷面研究。未做精確 ROBINS-I 全域分數；以上逐域評讀採原方法與敏感度結果。本研究不測補充品療效，也沒有可讓 `grade_judge.py` 對單一治療 PICO 下判斷的數據，不虛構療效確定性。\n- **一般補充品主要發現的脆弱點**：79.9% 的分母包括把 204 位未知狀態當未用；排除後是 91.1%，全當使用上界 92.1%。競技 vs 未運動 aOR 從 1.57（0.91–2.70）變 0.74（0.33–1.68）；方向變化支持「無明確差異證據」，不支持「確定沒有差異」（§3.2）。\n- **運動專用產品較穩健，但限因果**：2.3%、13.5%、32.8% 及 aOR 5.11／8.90 的關聯清楚；對男／女差異的交互作用 Firth p=0.055、MLE p=0.032，方法不同且小格數使結論不穩（§3.2、表 2–3）。\n- **飲食／BMI**：飲食型態是此問卷 PCA 的描述性分數，不能等同營養充足或「健康飲食」；運動員「肉魚」型態重配後 +0.28 SD（95% CI −0.03 至 0.60）。限制 18–44 歲後競技者 BMI 差 −0.54 kg/m²（−1.28 至 0.19），未能確認差別（§3.4、§4.3–4.4）。\n- **Spin**：作者結論有承認不能推論因果與人口盛行率，沒有把回憶比較稱為疫情效果；實務建議可用於提出問診與教育問題，不能當介入已有效的證據（§4–5）。\n- **透明度**：倫理核准、兩項公部門資助、無利益衝突；作者揭露 Claude 協助清理、程式和文字，稱人工核對；分析碼在補充檔，原始匿名資料需向作者申請，本次未獨立重算（p.24）。\n\n# Resource\n\n## Source\n\n- [出版社全文](https://www.mdpi.com/2072-6643/18/23/3931)\n- [DOI](https://doi.org/10.3390/nu18233931)\n- 本機原 Worker 取得的身份匹配 MDPI CC BY 27 頁 PDF；來源及抽文 SHA 如上。補充表 S1–S12、原始問卷與程式未在本次獨立重算，不能把程式公開等同結果已複驗。",
       "cards": [],
       "completedAt": "2026-12-12T18:49:04.174Z"
+    },
+    {
+      "id": "doi:10.3390/nu18233931:digest",
+      "paperId": "doi:10.3390/nu18233931",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Dietary Supplement Use, Dietary Patterns and Lifestyle Behaviours by Self-Reported Sports Participation in Adults: A Cross-Sectional Study.",
+      "authors": "Jovanov P, Marić A, Šarić B, Kos J, Šarić L, Đermanović B, Đorđić V",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18233931",
+      "abstract": "Background/Objectives: This study examined dietary supplement use, dietary patterns and lifestyle behaviours across categories of self-reported sports participation. Methods: An online cross-sectional survey included 1668 adults (convenience sample, predominantly from Serbia) who self-classified as inactive (n = 516), recreationally active (n = 1036) or competitive athletes (n = 116). Associations were adjusted for sex and age. Dietary patterns were derived by principal component analysis (PCA); recalled pre-pandemic and current supplement use were compared with generalised estimating equations. Results: Current use of any supplement was 79.9% when 204 respondents with an unresolved supplement status were classified as non-users and 91.1% when they were excluded; neither analysis provided clear evidence of adjusted group differences. Protein or creatine use was reported by 2.3%, 13.5% and 32.8% of inactive, recreationally active and competitive participants (adjusted odds ratios 5.11, 95% CI 2.78-9.40, and 8.90, 4.33-18.30); sex-specific estimates were imprecise. Both active groups were less likely to smoke, ate breakfast more regularly and reported a more positive balance of feelings. Dietary pattern scores differed between groups, although the athlete contrast for the \"meat and fish\" pattern was sensitive to PCA refitting. A lower body mass index among athletes was not robust to restriction to ages 18-44 years. The difference between recalled pre-pandemic and current use of any listed supplement varied across groups defined in the survey (interaction p = 0.024). Conclusions: In this cross-sectional convenience sample, general and sports-specific supplementation showed different associations with self-reported sports participation and should be reported separately.",
+      "legalFullTextUrl": "https://doi.org/10.3390/nu18233931",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43174897/",
+      "category": "recommended",
+      "tags": [
+        "herbs phytochemicals supplements",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "protein and micronutrients",
+        "safety and interaction"
+      ],
+      "noteTitle": "運動參與、補充品與飲食型態：全文重點整理",
+      "content": "---\ntags: [research/digest, dietary-supplements, physical-activity]\ncitekey: Jovanov2026SportsSupplements\ndoi: 10.3390/nu18233931\naliases: [\"Dietary Supplement Use, Dietary Patterns and Lifestyle Behaviours by Self-Reported Sports Participation in Adults\"]\n---\n\n> [!summary] 30 秒層\n> 這項 1668 人線上橫斷面問卷顯示：一般補充品使用在各自報運動組都很常見，但蛋白／肌酸使用更集中於休閒與競技運動者；關聯不等於因果。\n> - 「任何補充品」比例隨 204 份空白欄位處理，從 79.9% 到 92.1%；不是人口盛行率（§3.2）。\n> - 蛋白／肌酸使用在未運動、休閒、競技組為 2.3%、13.5%、32.8%；調整後 OR 5.11、8.90（表 2）。\n> - 運動組較少吸菸、較常吃早餐，飲食型態分數有差異；運動員 BMI 與「肉魚」型態部分分析不穩（§3.3–3.4）。\n> - 疫情前使用靠回憶，運動分組只在問卷當時測量，不能說疫情造成組間變化（§2.4、§4.5）。\n> 品質 → 見同 DOI 品質評讀；自選樣本、自報與缺值限制外推。\n\n5 分鐘層：先讀每節的「要點」；其下為完整內容與頁碼。\n\n## 研究問題 / 背景\n\n**要點**：作者想在同一樣本內分開比較一般補充品與運動專用產品，並看飲食及生活行為是否同時聚集。\n\n- 背景文獻常只看運動員，或把不同補充品合併；此研究將未運動、休閒運動與自報競技者放在同一問卷（§1，pp.1–3）。\n- 資料採集於 COVID-19 疫情期間，維生素 C／D、鋅與運動參與都可能受期間影響，作者另詢問回憶中的疫情前使用（§1–2）。\n\n## 方法\n\n**要點**：一次線上問卷分析 1668 人，用模型調性別和年齡；分組、食品與補充品都來自自報。\n\n- 2020/11–2021/8 以社群、運動社團與滾雪球招募；1776 回覆，排除後 1668 人，90% 住塞爾維亞；邀請母數不明、不能算回應率（§2.1、圖 1）。\n- 未運動 516、休閒 1036、競技 116；運動只問一題，沒有頻率、強度或時間，競技身份未驗證（§2.2、表 1）。\n- 主要結果為任何補充品與蛋白／肌酸使用；使用只記有無，未記劑量、期間或目的。飲食型態由 21 種食品頻率的 PCA 算出（§2.2–2.4）。\n- Logistic／線性模型調性別、年齡、年齡平方，表內多項比較做 FDR；稀少格數用 Firth，回憶前後用 GEE。作者有多種缺值及分組敏感度分析（§2.4）。\n\n## 主要發現\n\n**要點**：一般補充品估計受到 204 份狀態未定的空白答卷影響；蛋白／肌酸的組間差異更清楚。\n\n| 結果 | 原文數字 | 解讀與位置 |\n|---|---|---|\n| 任何補充品 | 204 位狀態未定當未用：1333／1668＝79.9%；排除：1333／1464＝91.1%；全當使用上界：1537／1668＝92.1% | 只限便利樣本，空白可能是未用或漏答（§3.2，p.9）。 |\n| 一般補充品組間差異 | 競技 vs 未運動 aOR 1.57（0.91–2.70）；排除空白後 0.74（0.33–1.68） | 沒有明確差異證據，也不能宣稱等價（§3.2）。 |\n| 蛋白或肌酸 | 未運動 2.3%、休閒 13.5%、競技 32.8%；aOR 5.11（2.78–9.40）、8.90（4.33–18.30） | 自報使用與分組相關；不測產品效果（表 2，p.10）。 |\n| 吸菸 | 34.1%、23.0%、11.2%；休閒與競技 aOR 0.60、0.29 | 關聯，不能推定運動使人戒菸（表 4，p.14）。 |\n| 飲食型態 | 四個 PCA 成分解釋 48.8% 變異；運動員「肉魚」重配 PCA 後 +0.28 SD（−0.03 至 0.60） | 型態名稱是描述；該競技對比不穩（§3.4，pp.15–17）。 |\n| BMI | 限 18–44 歲後競技者差 −0.54 kg/m²（−1.28 至 0.19） | 不能穩健支持運動員較低 BMI，更不能代表體脂（§3.3、§4.4）。 |\n\n- 回憶疫情前與當下的任何列名補充品使用差異依目前分組而異，period × group p=0.024；這不是同一人疫情前運動組別的資料，也不是疫情因果效果（§3.2，p.13）。\n- 其他維生素／礦物質多個粗差異在調性別、年齡或 FDR 後不再明確；咖啡與睡眠的粗差異亦在調整後減弱（§3.2–3.3）。\n\n## 臨床意義 / 怎麼用\n\n**要點**：問診分別詢問一般補充品與蛋白／肌酸，並查實際使用方式；本研究不提供補充品處方或效果估計。\n\n- 休閒運動者也有使用蛋白／肌酸；衛教不宜只針對競技選手，但須確認目標、飲食、劑量與產品品質（§4.2、§5）。\n- 高比例維生素使用是在疫情期間的自選樣本，不能當台灣成人需要補充的比例（§2.1、§4.5）。\n- 活動、飲食、吸菸與主觀情緒可能一起出現，適合提出整合照護研究問題，不能由這篇判斷改變運動就會改變上述結果（§4–5）。\n\n## 重要圖表重述\n\n**要點**：表 2 的兩種補充品結果須分開讀；圖表中的調整後差異並非介入效果。\n\n- 圖 1（p.5）：1776 回覆的排除與 1668 分組，以及 214 空白補充品格中的 10 位自由文字確認者和 204 位未知者。\n- 表 1（p.9）：三組性別／年齡差很多；競技組 73.3% 男性，中位年齡 26 歲，未運動組 78.3% 女性、中位 39 歲。\n- 表 2–3、圖 2–3（pp.10–14）：一般補充品與蛋白／肌酸不同；男性未運動組只 1 人使用運動專用產品，分層 OR 很不精確。\n- 表 4（pp.14–15）：吸菸、早餐、BMI、主觀感受的原值與調整結果；酒與睡眠粗差異調整後不明確。\n- 表 5、圖 4（pp.16–17）：21 食品項分成四型態；PCA 分數是本問卷資料內的描述，未驗證為攝取充足指標。\n\n## 與既有認知的對照\n\n**要點**：同 DOI 品質評讀指出 204 份空白、競技組小樣本與疫情回憶是主要限制；私人 vault 的其他筆記本輪未連線比對。\n\n- 同 DOI 品質評讀 → 本整理保留「沒有明確差異證據不等於等價」及「關聯不等於因果」兩個結論邊界。\n\n## 概念 / 名詞整理\n\n**要點**：資料的分母與模型名詞決定結果能說到哪裡。\n\n- **便利樣本**：社群與轉傳找到願意答題的人，不能當全體成人的代表樣本（§2.1）。\n- **aOR**：調整部分變項後的勝算比；在這篇不能解讀為運動造成使用的風險比（§2.4、表 2）。\n- **PCA**：以問卷中食品頻率的共變化產生型態分數，分數名稱不是營養品質驗證（§2.4、§3.4）。\n- **FDR／Firth／GEE**：分別處理多重檢定、稀少事件與同一人的回憶前後答題（§2.4）。\n\n## 自我測驗\n\n**要點**：四題練習辨識分母、關聯與敏感度分析。\n\n> [!question]- Q1：為什麼不能直接說「91.1% 的成人使用補充品」？\n> 91.1% 是排除 204 位狀態未定者後的 1333／1464，且樣本由網路便利招募、主要住塞爾維亞；不能代表成人母群（§2.1、§3.2）。\n\n> [!question]- Q2：2.3%、13.5%、32.8% 說明什麼，不能說明什麼？\n> 是三組自報蛋白／肌酸使用比例，與運動參與有關；一次橫斷面問卷不能證明運動使人使用，也未測補充品效果（表 2、§4.5）。\n\n> [!question]- Q3：為何運動員 BMI 較低不能當成穩定的體脂優勢？\n> 18–44 歲限制分析後競技組 BMI 差的 95% CI 含 0；身高體重自報且 BMI 不分脂肪與肌肉（§3.3、§4.4）。\n\n> [!question]- Q4：period × group p=0.024 為何不能證明疫情使各運動組補充品使用變化不同？\n> 疫情前使用是事後回憶，運動分組只在問卷當時取得；交互作用只能描述現在分組下的回憶與當下回答差異（§2.4、§3.2）。\n\n## Reference\n\n**要點**：本整理根據身份匹配的完整原 PDF；補充檔與分析碼未於本輪獨立重算。\n\n- Jovanov P, et al. *Dietary Supplement Use, Dietary Patterns and Lifestyle Behaviours by Self-Reported Sports Participation in Adults: A Cross-Sectional Study.* Nutrients. 2026;18(23):3931. doi:10.3390/nu18233931. [出版社全文](https://www.mdpi.com/2072-6643/18/23/3931)。本機 27 頁 PDF SHA-256 `4588f8acc23269fbd5f1ad9bd59333563521afc907f613bbfdf49100143ed64c`；抽文 SHA-256 `ac4de20fd3e715f3e917efc5540aba735407c5572d2fa243a101e1bdd388842f`。",
+      "cards": [
+        {
+          "title": "運動與補充品問卷",
+          "question": "為什麼不能直接說 91.1% 的成人使用補充品？",
+          "answer": "91.1% 是排除 204 位狀態未定者後的 1333／1464，且網路便利樣本不能代表成人母群（§2.1、§3.2）。",
+          "tags": [
+            "supplements",
+            "sampling"
+          ]
+        },
+        {
+          "title": "運動與補充品問卷",
+          "question": "三組蛋白或肌酸使用比例 2.3%、13.5%、32.8% 說明什麼，不能說明什麼？",
+          "answer": "說明自報使用與運動分組有關；橫斷面問卷不能證明運動造成使用，也未測補充品效果（表 2、§4.5）。",
+          "tags": [
+            "creatine",
+            "causality"
+          ]
+        },
+        {
+          "title": "運動與補充品問卷",
+          "question": "為何運動員 BMI 較低不能當成穩定的體脂優勢？",
+          "answer": "18–44 歲限制分析後競技組 BMI 差的信賴區間含 0；身高體重自報且 BMI 不分脂肪與肌肉（§3.3、§4.4）。",
+          "tags": [
+            "BMI",
+            "bias"
+          ]
+        },
+        {
+          "title": "運動與補充品問卷",
+          "question": "period × group p=0.024 為何不能證明疫情造成組間變化？",
+          "answer": "疫情前使用靠回憶，運動組別只在問卷當時測量；交互作用只描述現分組下的兩個回答期間（§2.4、§3.2）。",
+          "tags": [
+            "recall-bias",
+            "COVID-19"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-12T18:53:23.729Z"
     }
   ]
 }
