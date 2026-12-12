@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T17:50:08.776Z",
+  "generatedAt": "2026-12-12T18:33:21.048Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -126778,6 +126778,33 @@
         }
       ],
       "completedAt": "2026-12-12T17:48:31.455Z"
+    },
+    {
+      "id": "doi:10.3390/nu18233955:review",
+      "paperId": "doi:10.3390/nu18233955",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Dietary Factors, Micronutrients, and Botanical Interventions in Hyperthyroidism: Mechanisms, Clinical Evidence, and Safety Considerations.",
+      "authors": "Ahmed A, Maaz M, Qureshi E, Elkatry H, Ibrahim M, Abdulmonem W",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18233955",
+      "abstract": "Background/Objectives: Hyperthyroidism comprises etiologically distinct disorders in which nutritional exposures and botanical products modify thyroid physiology, clinical manifestations, and treatment safety. This review critically integrates evidence on foods, micronutrients, and medicinal plants across Graves' disease, autonomous nodular hyperthyroidism, iodine-induced disease, and destructive thyrotoxicosis, considering mechanisms, preparations, doses, clinical outcomes, and interactions with standard therapies. Methods: Relevant literature published between 2002 and 2026 was identified through Google Scholar, PubMed, ScienceDirect, and Web of Science to evaluate evidence relevant to hyperthyroidism management. Results: The evidence identifies iodine balance as a central determinant: excess exposure precipitates thyrotoxicosis and interferes with radioactive iodine therapy, whereas indiscriminate restriction lacks justification. Selenium may benefit selected patients with mild Graves' orbitopathy, but larger trials do not support routine supplementation to improve hyperthyroidism remission. Evidence for vitamin D, L-carnitine, antioxidants, and Chinese herbal formulations remains heterogeneous and preliminary, frequently limited to biochemical surrogates. Botanical authentication, variable extract composition, undeclared thyroid hormones, hepatotoxicity, and potential drug interactions present additional concerns. Conclusions: Current evidence does not establish dietary and botanical products as substitutes for antithyroid drugs or definitive therapy. Future phenotype-stratified randomized trials are required to prioritize standardized preparations, clinically meaningful endpoints, long-term safety, and durable remission across diverse clinical care settings.",
+      "legalFullTextUrl": "https://doi.org/10.3390/nu18233955",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43174921/",
+      "category": "recommended",
+      "tags": [
+        "herbs phytochemicals supplements",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "protein and micronutrients",
+        "safety and interaction",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "甲狀腺機能亢進的飲食、營養素與草藥：全文品質評讀",
+      "content": "---\ntags: [source/journal, research/review, hyperthyroidism, nutrition]\ndoi: 10.3390/nu18233955\njournal: Nutrients\nyear: 2026\nauthors: Abdelrahman R. Ahmed et al.\nstudy_type: 敘述性綜論\nreview_depth: full\n---\n\n> [!info] 品質快照\n> **設計**：敘述性綜論，非新人體試驗；作者稱搜尋 2002–2026 年文獻、按甲亢病型評估，並以 RoB 2／GRADE 作判斷（§2）。**本篇 n**：不適用；文中各試驗的樣本數不能當本篇樣本數。**證據確定性**：無法由主 PDF 獨立核對逐項 GRADE／RoB 2 表；補充資料 Table S1–S2 未隨本次來源取得。**整體判讀**：可作營養與植物產品安全問題的地圖；臨床建議應回到原試驗與正式指引核對。\n\n# Key Points\n\n## Summary\n\n> ✅ 已核對身份匹配、合法可讀的 54 頁出版社 PDF：首頁題名／DOI／期刊與 CC BY（p.1），中段植物製劑及表 3（pp.24–28），末段結論、聲明與參考文獻結尾（pp.40–54）。來源 SHA-256 `86e6bdca69cc2523884b540a4988255077aef30d40a0a134b8ed4e24f3670eec`；全文抽文 SHA-256 `1a88a8d63952272a0a6d75e1b987efcf5375cbd96c04a0a14ec26c4c7af57fef`。正文逐節閱讀；圖 1 的流程數字未由文字抽取驗證，不據此聲稱完整 PRISMA 計數。\n\n- **最可用的區分**：過量碘、一般足量碘與放射碘治療前的短期限碘是不同情境；常規避免十字花科、黃豆或無乳糜瀉者的麩質，文中都缺 Graves 病程獲益證據（§3、表 1）。\n- **硒的適用邊界**：輕度活動性 Graves 眼病與一般 Graves 甲亢緩解不能混為一談。作者引述較大型 GRASS 試驗，非緩解率 54.6% 對 53.3%，不支持以硒常規提高緩解率（§4.2、表 2）。\n- **其他補充品**：DAGMAR 試驗的維生素 D3 2800 IU／日，持續緩解率差異未達明確證實（42% 對 32%，RR 1.30，95% CI 0.95–1.78）；L-carnitine 加硒、抗氧化配方與草藥的短期生化訊號，尚未建立個別成分、持久緩解或安全效益（§4.3、§4.6–4.7、§5、表 2–3）。以上均為**引用研究**，非本篇新效果估計。\n- **需要防止傷害**：碘含量不明的海藻與補充品、可能刺激甲狀腺的 ashwagandha、未標示甲狀腺激素的產品，以及 biotin 對免疫分析的干擾，都可能改變診斷或治療安全（§5.8、§8–9）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：這篇綜論整理「哪些營養或草藥情境值得注意」，但沒有證明它們能取代抗甲狀腺藥物或提高長期緩解。\n> - **為什麼做**：Graves、自主性結節、碘誘發與破壞性甲狀腺炎機轉不同；同一飲食或補充品在不同病型可能有不同作用（§1–2）。\n> - **怎麼做**：作者搜尋多個資料庫、敘述性整理機轉、人體試驗、風險與交互作用，宣稱使用 GRADE／RoB 2；不是新試驗或新統合分析（§2）。\n> - **讀完要記得**：先確認病型與碘／硒狀態，再看終點是症狀、FT3／FT4、TRAb、眼病或停藥後緩解；補充品清單與檢驗平台也要核對（§3–9）。\n\n## Clinical Application\n\n- 問診紀錄海藻、碘、ashwagandha、複方草藥與「thyroid support」產品；不把未證實的草藥視為藥物替代（§5、§8–9）。\n- 若甲狀腺檢驗結果與症狀不符，查 biotin 及檢驗平台干擾；停用與重新採檢時間應依劑量與平台由臨床／檢驗團隊決定，不能套用一個固定天數（§4.8、§8.6）。\n- 有 Graves 眼病者的硒證據不能外推到沒有眼病者的甲亢緩解；骨質疏鬆風險下補足鈣與 D 也不同於治療甲亢本身（§4.2、§4.5）。\n- 放射碘前處理依正式治療團隊及地區指引；本文引用的低碘飲食試驗有甲狀腺癌族群，不能直接當 Graves 緩解證據（§3.2、§8.4）。\n\n# Paper Details\n\n## 全文結構與逐節要點\n\n- **摘要及 §1（pp.1–3）**：列四類甲亢病型，提出營養、草藥與常規治療的證據和安全問題。\n- **§2（pp.3–6）**：Google Scholar、PubMed、ScienceDirect、Web of Science，2002–2026；納入人體與實驗研究，按病型、研究設計與終點敘述整合。作者宣稱 RoB 2／GRADE，未做新量化統合。\n- **§3.1–3.2（pp.6–7）**：碘是必要底物，過量可能誘發甲亢；低碘飲食主要是放射碘前的短期準備，不支持長期常規限碘。\n- **§3.3–3.4（pp.7–9）**：十字花科與黃豆的實驗機轉依劑量、製備與碘狀態而異；通常飲食攝取與高濃縮萃取物不可混同。\n- **§3.5–3.8（pp.9–13、表 1）**：麩質排除對非乳糜瀉 Graves 無臨床證明；高咖啡因可能加重交感症狀；吸菸與眼病相關；腸道菌研究以觀察及動物為主。\n- **§4.1–4.5（pp.13–16）**：再分碘、硒、維生素 D、其他微量元素及骨骼照護；營養缺乏矯正、眼病支持與甲亢緩解是不同終點。\n- **§4.6–4.8（pp.16–19、表 2）**：L-carnitine 加硒與抗氧化配方仍屬探索；biotin 可使 TSH 假低、FT3／FT4 假高，依平台與劑量變化。\n- **§5.1–5.9（pp.20–29、表 3）**：bugleweed、lemon balm、Prunella、複方中藥與 ashwagandha 的傳統、前臨床與人體證據分開；多數缺長期緩解與標準化資料。\n- **§6（pp.29–33）**：NIS／TPO／去碘酶、免疫、腸道、心肌與骨骼機轉；強調體外／動物可行性不等於臨床證實。\n- **§7（pp.33–35）**：TSH／FT3／FT4 與 TRAb 是中間指標；還須看症狀、生活品質、藥物需求、復發及併發症。\n- **§8（pp.35–38）**：抗甲狀腺藥物、β 阻斷劑、放射碘、手術與檢驗的潛在交互作用；不少草藥藥物交互作用仍只屬推測。\n- **§9（pp.38–40）**：肝毒性、碘或激素混入、成分與批次不一，以及不同族群的風險；「天然」不足以推定安全。\n- **§10–11（pp.40–42）**：需要按病型分層、標準化製劑、長期追蹤與病人重要終點。作者的樣本數示例為假設性試驗，非本篇試驗結果。\n- **聲明、縮寫與參考文獻（pp.42–54）**：揭露兩項大學研究資助、無利益衝突，使用 ChatGPT 協助英文編修與 Canva 製圖；補充表 S1–S2 在主 PDF 外，末頁為參考文獻與出版社免責聲明。\n\n## Methods\n\n- **設計**：敘述性綜論。作者列出資料庫、年份、搜尋詞和納入類型，並稱採按病型分層、RoB 2 與 GRADE（§2）。沒有新受試者、隨機分派或本篇效果估計；`n` 不適用。\n- **可重現性限制**：主 PDF 的 §2 未給每個資料庫的完整逐字搜尋式、每筆研究的篩選理由或逐結果的評分表。Figure 1 是圖像流程，抽文未得到各格數值；補充表 S1／S2 未隨原 PDF 取得，因此本次不能獨立覆核作者每項 RoB 2／GRADE 判斷。\n- **統計**：研究異質性使作者沒有做新統合分析；文中 RR、OR、CI、p 和樣本數是引用原研究的結果，並未逐篇重新計算（§2、§4、§6–7）。\n\n## Critical Appraisal\n\n| 面向 | 判讀 | 來源及限制 |\n|---|---|---|\n| 問題設定 | 有價值 | 開頭明確分 Graves、自主性結節、碘誘發與破壞性病型，避免把不同機轉混在一起（§1–2）。 |\n| 搜尋與選取 | 部分透明 | 有資料庫、年份和詞彙；缺可直接重跑的完整搜尋式與可抽文核對的篩選數字（§2、圖 1）。 |\n| 偏差／確定性 | 作者稱已執行，獨立覆核不足 | RoB 2／GRADE 細節在補充表 S1／S2，主 PDF 沒有逐項判斷；不可借作者標籤當本次已驗證評級（§2、p.42）。 |\n| 證據整合 | 較審慎 | 多處指出體外／動物、短期生化指標與持久緩解的差別（§5–7、§10）。 |\n| 臨床外推 | 需限縮 | 豆類試驗部分來自低甲狀腺功能；低碘準備部分來自甲狀腺癌；草藥研究常缺明確病型（§3、§5）。 |\n| 安全 | 有具體警訊 | 列未標示激素、碘過量、ashwagandha、biotin 與製劑品質，但交互作用多缺人體直接驗證（§8–9）。 |\n\n- **GRADE／RoB 工具**：這是對綜論本身的品質評讀，不能把 RoB 2 直接當本篇偏差分數；作者在補充表提供的逐試驗評判未在本次主 PDF 中核對。沒有可重跑的單一 PICO／效果資料供本次 `grade_judge.py` 下新分級，故不虛構確定性。\n- **關鍵數字如何讀**：GRASS 430 人、非緩解 54.6% vs 53.3%；DAGMAR 278 人、維生素 D3 對持續緩解的 RR 1.30（95% CI 0.95–1.78）；Pingkang 186 人隨機、150 人進療效分析、追蹤 12 週。這些互不相同的研究與終點，不能加成成一項綜論效果（§4、§5、§6、§7）。\n- **Spin 邊界**：結論的「特定眼病可考慮硒」要保留病型、活動度與基線狀態；短期 FT3／FT4 或 TRAb 變化不能寫成減少復發、免停藥或取代標準治療（§4、§7、§10–11）。\n- **資助與工具**：作者聲明兩項研究資助、無利益衝突，並揭露生成工具用於編修／圖片；這些是透明度資訊，不單獨決定證據可信度（p.42）。\n\n# Resource\n\n## Source\n\n- [出版社全文](https://www.mdpi.com/2072-6643/18/23/3955)\n- [DOI](https://doi.org/10.3390/nu18233955)\n- 本機來源：原 Worker active-job.json 所指向的身份匹配 MDPI PDF，54 頁、全文可讀；來源與抽文 SHA 如上。補充表、被引用原試驗的詳細方法及效果尚未逐篇獨立驗證。",
+      "cards": [],
+      "completedAt": "2026-12-12T18:31:53.942Z"
     }
   ]
 }
