@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T15:36:45.792Z",
+  "generatedAt": "2026-12-12T15:40:42.471Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -126619,6 +126619,70 @@
       "content": "---\ndoi: \"10.3389/fnut.2026.1905181\"\njournal: \"Frontiers in Nutrition\"\nyear: 2026\nstudy_type: \"cross-sectional physician survey\"\nreview_depth: \"quick\"\ntags: [research/review, hospital-nutrition, nutrition-screening, implementation]\n---\n\n> [!info] 品質快照\n> **設計**：中國 13 個行政區 567 名醫師的橫斷自述問卷｜**主要界線**：沒有病歷或病人結果，不能證明實際營養照護中斷｜**CNII**：六領域概念框架，未計算個人分數、尚未驗證量表｜**一句話**：醫師重視營養照護，卻自述篩檢、評估工具、監測及訓練有落差；宜用於提出品質改善問題，不能診斷醫院或醫師有「臨床營養惰性」。\n\n# Key Points\n\n## Summary\n\n- 已讀 DOI／首頁期刊與題名匹配的 9 頁 CC BY PDF；主文第 1–8 頁，參考文獻第 9 頁。首頁明列 *Frontiers in Nutrition* 2026;13:1905181（第 1 頁）。\n- 發出 788 份問卷，567 份有效，回收率 71.95%；558 人在三級醫院、9 人在二級醫院，普通外科 272 人，占 47.97%，樣本代表性受限（第 2、4–5 頁）。\n- 96.3% 認為營養評估必要，但僅 54.1% 自述入院時篩檢全部或多數病人，44.4% 使用 NRS 2002；62.1% 不確定陽性篩檢後應用何種評估工具（第 1、5–6 頁表 3）。\n- 40.4% 僅偶爾或未監測營養處方遵從與結果；79.4% 未受標準化營養訓練，87.7% 願意參加（第 1、6 頁表 3）。\n- 作者明言沒有測量病人的實際評估、處方、攝取、轉介、延遲或臨床結果，醫師不熟悉工具不代表多專業照護路徑失效（第 7–8 頁）。\n\n## 白話導讀\n\n- 問卷顯示「知道重要」和「自述採取標準做法」之間有差距，但不能從醫師回答直接得知營養師或營養團隊是否已接手，也不能知道病人是否真的漏照護（第 1、6–8 頁）。\n- CNII 是作者提出的篩檢、評估、決策、介入、監測、訓練六步框架；雖描述每域 0–2 分、總分 0–12 分，本文沒有計算個人分數或驗證切點（第 3、6–8 頁）。\n- 實務上可查陽性篩檢後是否有明確轉介、誰負責評估與監測；不能用問卷百分比取代病歷稽核（第 7–8 頁）。\n\n# Paper Details\n\n## 逐節結構\n\n1. 第 1–2 頁摘要與第 1 節提出「辨識到行動」的問題及六領域 CNII 概念。\n2. 第 2–4 頁第 2 節說明中國 13 地區醫師問卷、30 人預試、六領域暫定計分、線上收集及描述統計。\n3. 第 4–6 頁第 3 節依樣本、問卷內部一致性、營養照護認知、六領域指標與探索性分組呈現結果；表 1–3 濃縮框架、樣本與數值。\n4. 第 6–8 頁第 4 節討論多專業分工、教育與組織流程、未測量的真實照護，以及量表未驗證等限制；第 5 節結論保留探索性語氣。\n\n## Methods\n\n- 多地區橫斷線上問卷，對象為臨床決策醫師；排除實習或輪訓等非直接決策人員。問卷經專家審查與 30 名非目標醫師預試；電子表單要求關鍵欄位填答（第 2–3 頁）。\n- 問題涵蓋營養風險、篩檢、PG-SGA／GLIM 熟悉度、介入路徑、監測與訓練。以次數百分比為主，Cronbach α=0.903、KMO=0.87、五個因素解釋 82.30% 變異；這些是問卷分析，不能替代 CNII 的病人層級驗證（第 3–4 頁）。\n- 未算個人 CNII 總分、無預設有效切點，也沒有把真實病歷與問卷連結（第 3–4、8 頁）。\n\n## Critical Appraisal\n\n| 面向 | 判斷 | 依據 |\n|---|---|---|\n| 問題與資料 | 可描述自述落差 | 567 份有效回覆；回收率 71.95%（第 1–2、4 頁） |\n| 代表性 | 高疑慮 | 98.4% 在三級醫院、近半普通外科；招募與自願回覆可能選擇偏差（第 4–5、7–8 頁） |\n| 量測 | 自述風險 | 回憶及社會期望偏差；未查病歷、轉介、營養師行動或病人結果（第 7–8 頁） |\n| CNII | 未驗證 | 只有六領域暫定框架；未算個人分數、可靠性、切點或臨床效度（第 3、6、8 頁） |\n| 因果與外推 | 不支持 | 橫斷調查無法判斷教育或流程改變效果，也不代表全中國或台灣醫院（第 7–8 頁） |\n\n- **推論落差**：62.1% 不確定陽性篩檢後工具，並不等於病人沒有後續評估；醫師可能依既定路徑轉介營養師或團隊。能源處方與術後餵食時間也須按病情判斷，答案不同不一定是照護錯誤（第 7 頁）。\n- **結果層級／GRADE**：沒有病人結局、介入效果或 MCID；不能替「營養訓練改善預後」給單一確定性評級（第 8 頁）。\n- **資助與利益**：Xingliao Talent Program 與 Beijing Huikang Charity Foundation；作者聲明無商業或財務利益衝突（第 8 頁）。\n\n## Key Findings\n\n- 546/567 認為評估必要（96.3%）；307/567 回答全部或多數入院病人接受篩檢（54.1%）；252/567 用 NRS 2002（44.4%）（第 4–5 頁）。\n- PG-SGA 很熟或一般了解 36.3%，GLIM 33.0%；352/567（62.1%）對陽性篩檢後工具不確定（第 5–6 頁）。\n- 229/567（40.4%）僅偶爾或不監測；450/567（79.4%）未受標準化訓練，497/567（87.7%）願意參加（第 6 頁表 3）。\n\n## Clinical Application\n\n- 可把篩檢陽性後評估／轉介、處方、實際攝取、耐受與追蹤列入本院流程稽核；須查病歷與多專業角色，不能用醫師問卷直接判病人漏照護（第 7–8 頁）。\n- 台灣實務需依自身醫院分工與現行規範驗證，不直接套用中國三級醫院的比例或暫定 CNII 分數（第 7–8 頁）。\n\n# Resource\n\n- [DOI](https://doi.org/10.3389/fnut.2026.1905181)；*Frontiers in Nutrition* 2026;13:1905181（PDF 首頁）。官方 CC BY PDF SHA-256 `f02a722c028559f0336c27071a9437f973e4d261b43576ff3e53f3426d750da7`；文字 SHA-256 `2c2649dfa86cb37f2f3617dd4a1423455c8f48c383e5e7f07b1f19c6e2ddb5ab`。",
       "cards": [],
       "completedAt": "2026-12-12T15:35:04.265Z"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1905181:digest",
+      "paperId": "doi:10.3389/fnut.2026.1905181",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "From recognition to action: physician-reported indicators of potential clinical nutrition inertia in hospital nutrition care.",
+      "authors": "Zhou Z, Tang J, Liu G, Zhou J",
+      "journal": "Frontiers in Nutrition",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.1905181",
+      "abstract": "Hospital malnutrition remains insufficiently translated into standardized clinical action despite broad recognition of its clinical importance. This study aimed to evaluate physicians' nutrition-related knowledge and self-reported practices in hospital care and to explore physician-level gaps that may represent potential indicators of clinical nutrition inertia across screening, assessment, intervention, monitoring, and training. A multi-regional cross-sectional survey was conducted among physicians from clinically relevant departments across 13 municipal administrative areas in China. The questionnaire assessed demographic characteristics, perceived malnutrition risk, nutrition screening, familiarity with validated assessment tools, nutrition support decision-making, monitoring of adherence and outcomes, and nutrition training. An exploratory Clinical Nutrition Inertia Index (CNII) framework was developed to describe six domains of inertia: screening, assessment, decision-making, intervention, monitoring, and training. Of 788 distributed questionnaires, 567 valid responses were included. Most respondents worked in tertiary hospitals. Physicians generally recognized the value of nutrition care: 96.3% considered nutrition assessment necessary, 84.5% believed nutrition support reduced perioperative complications, and 72.8% believed it reduced hospitalization costs. However, self-reported standardized nutrition practices showed substantial variability and gaps. Only 54.1% reported screening all or most patients on admission, and 44.4% used Nutritional Risk Screening 2002 (NRS 2002). Familiarity with Patient-Generated Subjective Global Assessment (PG-SGA) and Global Leadership Initiative on Malnutrition (GLIM) was limited, with only 36.3% and 33.0% reporting very good or general understanding, respectively. After positive nutrition screening, 62.1% were uncertain which assessment tool should be used. Moreover, 40.4% reported only occasional or no monitoring of adherence and outcomes, and 79.4% had never received standardized nutrition training, although 87.7% were willing to participate in future training. Physicians largely recognized the importance of clinical nutrition, while physician-reported gaps remained in nutrition-related knowledge, familiarity, decision-making, monitoring, and training. These gaps may represent potential professional-level indicators relevant to clinical nutrition inertia but do not establish failure of the overall multidisciplinary nutrition care pathway. The exploratory CNII may help identify areas for targeted education and quality improvement and should be validated in future patient- and institution-level studies.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1905181/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43128547/",
+      "category": "recommended",
+      "tags": [
+        "adult clinical practice gaps",
+        "clinical nutrition technology",
+        "dietitian clinical nutrition",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "住院營養照護認知到行動落差：全文整理",
+      "content": "---\ndoi: \"10.3389/fnut.2026.1905181\"\ncitekey: \"Zhou2026ClinicalNutritionInertia\"\njournal: \"Frontiers in Nutrition\"\nyear: 2026\ntags: [research/digest, hospital-nutrition, implementation]\n---\n\n> [!summary] 30 秒層\n> 567 名中國醫師的問卷顯示，營養照護的重要性受認可，但篩檢、陽性後決策、監測及訓練自述有落差；未證明病人實際漏掉照護。\n> - 96.3% 認為營養評估必要，54.1% 自述篩檢全部／多數入院病人（第 1、5 頁）。\n> - 62.1% 不確定陽性篩檢後評估工具，40.4% 偶爾或不追蹤療效（第 5–6 頁）。\n> - 79.4% 未受標準化訓練，87.7% 願意參加（第 6 頁）。\n> - CNII 是六領域暫定框架，未驗證為個人或醫院診斷量表（第 3、8 頁）。\n> 品質 → 同篇品質評讀；不能由醫師自述推論多專業照護失敗。\n\n# 5 分鐘層與完整層\n\n## 研究問題 / 背景\n\n**要點**：作者關注醫師認識營養重要性後，是否在流程中採取標準行動。\n\n- 文章把篩檢、評估、決策、介入、監測與訓練列為六個可能停滯點，提出 Clinical Nutrition Inertia Index（CNII）概念（第 2–3 頁）。\n\n## 方法\n\n**要點**：中國 13 個行政區的醫師線上橫斷問卷，分析 567/788 份有效回覆。\n\n- 問卷經專家審查及 30 人預試，記錄對工具、處方、追蹤與訓練的自述；以描述統計為主。Cronbach α=0.903、KMO=0.87 是問卷分析，未驗證 CNII 的個人分數（第 2–4 頁）。\n- 558 人來自三級醫院，普通外科 272 人；對二級醫院、其他專科與台灣的外推有限（第 4–5、7–8 頁）。\n\n## 主要發現\n\n**要點**：高認可度與自述流程落差並存，但各比例不能代表實際病人結果。\n\n| 指標 | 結果 | 原文位置 |\n|---|---:|---|\n| 認為營養評估必要 | 546/567，96.3% | 第 4 頁 |\n| 篩檢全部／多數入院病人 | 307/567，54.1% | 第 5 頁 |\n| 使用 NRS 2002 | 252/567，44.4% | 第 5 頁 |\n| 熟悉 PG-SGA／GLIM | 36.3%／33.0% | 第 5–6 頁 |\n| 陽性篩檢後工具不確定 | 352/567，62.1% | 第 5–6 頁 |\n| 偶爾／不追蹤處方與結果 | 229/567，40.4% | 第 6 頁 |\n| 未受訓／願意受訓 | 79.4%／87.7% | 第 6 頁 |\n\n## 臨床意義 / 怎麼用\n\n**要點**：若要改善營養照護，應查實際轉介與病歷流程，並確認營養師等多專業分工。\n\n- 陽性篩檢後可稽核誰評估、何時介入、攝取與耐受如何監測；醫師答不出評估工具不等於病人沒有被評估（第 7–8 頁）。\n- CNII 可作待驗證的品質改善問題清單，不能用暫定 0–12 分診斷個人或醫院（第 3、8 頁）。\n\n## 重要圖表重述\n\n**要點**：圖 1 描述六個流程停滯點；表 1 是暫定計分；表 2–3 是樣本與回答比例。\n\n- 圖 1 與表 1 沒有病人層級驗證結果。表 3 列出主要自述缺口，不能推算個人 CNII 總分（第 3–6 頁）。\n\n## 與既有認知的對照\n\n**要點**：文章區分營養風險篩檢與後續評估，並承認多專業照護可能補上醫師自述的落差。\n\n- 作者引用 ESPEN 與 More-2-Eat 等文獻作背景；本篇並未測試這些流程在受訪醫院的效果（第 2、7–8 頁）。\n- 本輪未全面檢索私人 vault，不聲稱已與既有個人筆記逐條比對。\n\n## 概念 / 名詞整理\n\n**要點**：篩檢找風險，評估確定診斷與計畫；CNII 仍是探索框架。\n\n- **NRS 2002** 用於營養風險篩檢；**PG-SGA／GLIM** 涉及後續評估或診斷，功能不同（第 2、5–7 頁）。\n- **CNII** 六領域暫定各 0–2 分，但本研究未算個人分數或有效切點（第 3、8 頁）。\n\n## 自我測驗\n\n> [!question]- Q1：62.1% 不確定後續評估工具，能說病人因此沒接受評估嗎？\n> 不能。醫師可能按既定路徑轉介營養師或團隊；本文未查實際病歷與分工（第 7–8 頁）。\n\n> [!question]- Q2：CNII 可直接用 0–12 分評定醫院照護品質嗎？\n> 不可。本文僅提出框架，沒有計算個人分數或驗證切點及病人結果關聯（第 3、8 頁）。\n\n> [!question]- Q3：若要檢驗「辨識到行動」的落差，下一步最需要什麼資料？\n> 實際篩檢後轉介、評估、處方、攝取、追蹤時序及多專業角色的病歷與病人結果（第 7–8 頁）。\n\n> [!question]- Q4：79.4% 未受訓、87.7% 願意受訓，能證明教育課程會改善預後嗎？\n> 不能。它只描述自述訓練經驗與意願，須前瞻性評估流程與病人結果（第 6–8 頁）。\n\n## Reference\n\n- Zhou Z 等。*Frontiers in Nutrition* 2026;13:1905181。[DOI](https://doi.org/10.3389/fnut.2026.1905181)。官方 CC BY PDF SHA-256 `f02a722c028559f0336c27071a9437f973e4d261b43576ff3e53f3426d750da7`；文字 SHA-256 `2c2649dfa86cb37f2f3617dd4a1423455c8f48c383e5e7f07b1f19c6e2ddb5ab`。",
+      "cards": [
+        {
+          "title": "問卷與實際照護",
+          "question": "醫師不確定陽性篩檢後的工具，能直接判定病人未接受評估嗎？",
+          "answer": "不能。可能有營養師或團隊接手；本文沒有查病歷或多專業分工（第 7–8 頁）。",
+          "tags": [
+            "住院營養",
+            "證據判讀"
+          ]
+        },
+        {
+          "title": "CNII 的狀態",
+          "question": "CNII 可直接用 0–12 分判定醫院營養照護品質嗎？",
+          "answer": "不可。它是六領域探索框架，本文未計算個人分數或驗證切點及病人結果（第 3、8 頁）。",
+          "tags": [
+            "CNII",
+            "品質改善"
+          ]
+        },
+        {
+          "title": "下一步驗證",
+          "question": "驗證辨識到行動的落差最需要哪些資料？",
+          "answer": "篩檢後實際轉介、評估、處方、攝取、追蹤時序、多專業角色和病人結果（第 7–8 頁）。",
+          "tags": [
+            "住院營養",
+            "流程稽核"
+          ]
+        },
+        {
+          "title": "訓練意願",
+          "question": "未受訓比例高且願意受訓，是否證明教育改善病人預後？",
+          "answer": "不能。這是橫斷自述，教育成效須前瞻性評估實際流程及病人結果（第 6–8 頁）。",
+          "tags": [
+            "營養教育",
+            "研究設計"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-12T15:39:13.194Z"
     }
   ]
 }
