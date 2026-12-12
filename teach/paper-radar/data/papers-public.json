@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T08:28:28.085Z",
+  "generatedAt": "2026-12-12T08:33:28.608Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -125876,6 +125876,33 @@
         }
       ],
       "completedAt": "2026-12-11T16:53:26.022Z"
+    },
+    {
+      "id": "doi:10.1186/s12905-026-04863-8:review",
+      "paperId": "doi:10.1186/s12905-026-04863-8",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Effect of medical nutrition therapy on premenstrual syndrome, mental well-being, cognitive flexibility, gastrointestinal symptoms, and biochemical parameters in women: an 8-week intervention study.",
+      "authors": "Güney H, Göbel P, Altundağ Ö, Akçay N",
+      "journal": "期刊待核實",
+      "year": "2026",
+      "doi": "10.1186/s12905-026-04863-8",
+      "abstract": "Premenstrual syndrome (PMS) is a common condition that substantially impairs physical, psychological, and social functioning among women of reproductive age. Although medical nutrition therapy has been proposed as a promising non-pharmacological approach, evidence regarding its simultaneous effects on psychological well-being, cognitive flexibility, gastrointestinal symptoms, and metabolic health remains limited. Therefore, this study evaluated changes in these multidimensional outcomes following an 8-week individualized medical nutrition therapy intervention in women with PMS. This exploratory, 8-week, single-center, single-arm pre-post intervention study was conducted between November 2023 and January 2024. Forty-four overweight or obese women aged 25-49 years with PMS received individualized medical nutrition therapy. Within-participant changes from baseline to week 8 were evaluated using paired analyses. The principal outcome was the PMSS total score; WEMWBS, CFI, GSAS, anthropometric measurements, and biochemical parameters were evaluated as exploratory outcomes. PMSS scores decreased from 116.11 ± 26.81 at baseline to 96.52 ± 21.07 at week 8 (mean change = - 19.59 points when expressed as week 8 minus baseline; 95% CI, - 22.25 to - 16.93; p < 0.001). Improvements were also observed in WEMWBS, CFI, and GSAS scores. Several metabolic and anthropometric outcomes changed between baseline and week 8; however, these secondary findings were exploratory and were not adjusted for multiple comparisons. In this uncontrolled exploratory study, individualized medical nutrition therapy was associated with within-participant changes in PMS symptoms, psychological well-being, cognitive flexibility, gastrointestinal symptoms, and metabolic outcomes. Because there was no comparison group, the observed changes cannot be attributed to the intervention alone. Adequately powered randomized controlled trials with objective adherence assessment are required to confirm these preliminary findings.",
+      "legalFullTextUrl": "https://doi.org/10.1186/s12905-026-04863-8",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43161794/",
+      "category": "recommended",
+      "tags": [
+        "design:randomized controlled",
+        "dietitian clinical nutrition",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "PMS 女性的個別營養治療：單組前後研究品質評讀",
+      "content": "---\ndoi: \"10.1186/s12905-026-04863-8\"\ncitekey: \"Guney2026PMSNutrition\"\njournal: \"BMC Women's Health\"\nyear: 2026\nstudy_type: \"single-arm before-after intervention\"\nreview_depth: \"quick\"\ntags: [research/review, clinical-nutrition, premenstrual-syndrome]\n---\n\n> [!info] 品質快照\n> **設計**：單組前後介入｜**n**：44｜**RoB**：高（無對照、未盲、依從性未量化）｜**GRADE**：Very low（單篇研究的探索性參考，非正式整體證據體系）｜**登錄**：未前瞻登錄。\n> **一句話判斷**：8 週內症狀分數下降有紀錄，但無法歸因於營養治療；不宜用來估算療效。\n\n# Key Points\n\n## Summary\n\n> ✅ 已閱讀身份匹配的 11 頁完整主文與表格。\n\n- 44 名 25–49 歲、過重或肥胖且自報 PMS 的土耳其女性，接受 8 週營養師個別化飲食治療，**沒有對照組**（第 3–4 頁）。\n- PMSS 平均由 116.11 降至 96.52，組內差 −19.59 分（95% CI −22.25 至 −16.93）；這是前後差，不是介入因果效應（第 6、8 頁表 5）。\n- 其他心理、胃腸道及代謝指標的 p 值均未做多重比較校正；不能視為確證性療效（第 5、8、10 頁）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：營養諮詢期間，這群女性的 PMS 與一些其他量表分數改善，但研究不能證明是飲食治療造成。\n> - **為什麼做**：想同時看 PMS、心理、認知、腸胃與代謝指標的短期變化（第 2–3 頁）。\n> - **主體**：44 人皆接受每週初期回診的個別飲食處方，目標每日能量赤字約 500–750 kcal；沒有一般照護組可供比較。PMSS 116.11→96.52；WEMWBS 48.93→53.00；CFI 74.27→75.95；GSAS 31.45→28.97。體重 79.01→74.71 kg（第 4、8 頁表 5）。\n> - **所以呢**：可作為設計對照試驗的線索；自然週期變動、回診關注、預期效果及共同生活改變都可能解釋前後差（第 3、10 頁）。\n\n## Clinical Application\n\n- 可在一般營養照護中討論飲食與體重管理，但**不要引用這篇宣稱可治療 PMS**。本處方同時含限能量、規律用餐、增加纖維及減少精製糖與飽和脂肪，無法分辨哪個成分有效（第 4 頁）。\n- 症狀評估宜記錄連續月經週期與其他治療；這篇僅自報 PMSS，未前瞻確認週期性症狀（第 3、10 頁）。\n- 土耳其單中心、過重或肥胖、教育程度偏高的 44 人；外推到臺灣其他女性或正常體重者有限（第 3、5、10 頁）。\n\n# Paper Details\n\n## Methods\n\n- **設計**：2023 年 11 月至 2024 年 1 月，單中心、單組 8 週前後研究；未前瞻登錄，無事前樣本數計算（第 3、5 頁）。\n- **介入**：營養師以 Mifflin–St Jeor 估需求，約 500–750 kcal/日赤字，碳水 45–50%、蛋白質 20–25%、脂肪 25–30%，初月每週回診；依從性僅問答，沒有飲食紀錄或客觀指標（第 4 頁）。\n- **結果**：主結果 PMSS；其他 WEMWBS、CFI、GSAS、人體測量及生化為探索結果。paired t 或 Wilcoxon；未調整多重檢定（第 3–5 頁）。\n\n## Critical Appraisal\n\n| 單組前後研究偏差領域 | 判定 | 依據 |\n|---|---|---|\n| 招募與代表性 | 高 | 單中心便利樣本，44 人，多數大學以上（第 3、5 頁） |\n| 比較與共同干預 | 高 | 無對照，無法排除自然變動、回歸均值或回診效果（第 3、10 頁） |\n| 介入執行與依從性 | 高 | 飲食遵從未量化，並未測量其他行為改變（第 4、10 頁） |\n| 結果測量 | 高 | PMS 自報、未依連續週期確認，亦未按月經期嚴格標準化（第 3、10 頁） |\n| 分析與選擇性報告 | 高 | 無前瞻登錄與樣本數計算，次要結果多重檢定未校正（第 3、5、10 頁） |\n\n- **統計與臨床意義**：PMSS 的 −19.59 分及 CI 是組內變化；文中未提供可核對的 MCID，無法判斷臨床重要程度。Cohen's dz 2.24 也只是配對樣本效應量，不能作為治療對照效應（第 5–6 頁）。\n- **推論落差**：體重、血脂與症狀同時改善，既無對照也未分離能量赤字、接觸時間與飲食品質的作用；不得推為生理機轉。作者結論已承認不能歸因（第 8–10 頁）。\n- **資助／利益衝突**：作者聲明無資助、無利益衝突（第 10 頁）。\n- **確定性**：對「營養治療改善 PMS 症狀」而言，無對照造成非常嚴重偏差；單篇小型短期樣本還有限制。GRADE 計算屬單篇探索性標示，不能替代系統性證據綜整。\n\n## Key Findings\n\n- PMSS −19.59 分，95% CI −22.25 至 −16.93；WEMWBS +4.07、CFI +1.68、GSAS −2.48（第 6、8 頁表 5）。\n- 體重 −4.30 kg、BMI −1.67 kg/m²；生化與體組成有多項前後差，但無多重校正，BIA 受水分變化影響（第 8–10 頁）。\n- 年齡、教育、婚姻及平日／週末規律用餐的分組比較，量表分數未見顯著差異；樣本小，不等於證明沒有差異（第 6–7 頁表 3–4）。\n\n# Resource\n\n## Source\n\n- [DOI](https://doi.org/10.1186/s12905-026-04863-8)；*BMC Women's Health* 2026;26:709，首頁精確題名及 DOI（第 1 頁）。\n- 合法 Springer 主文 PDF：11 頁，SHA-256 `a083b6a6d12031f0dc7316c0a62e8e73b38a1afc56d560f4d72e057620875a15`；文字 SHA-256 `8d91ba618f7049b987dcd49bb261d89433a6f5fed9a2b51e38047c84b73265be`。已依頁閱讀、核對首／中／末及表 5。",
+      "cards": [],
+      "completedAt": "2026-12-12T08:31:52.946Z"
     }
   ]
 }
