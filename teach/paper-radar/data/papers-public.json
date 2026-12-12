@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T09:08:38.872Z",
+  "generatedAt": "2026-12-12T09:13:29.107Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -126236,6 +126236,32 @@
         }
       ],
       "completedAt": "2026-12-12T09:07:01.564Z"
+    },
+    {
+      "id": "doi:10.1186/s12877-026-08294-w:review",
+      "paperId": "doi:10.1186/s12877-026-08294-w",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Oral frailty and long-term changes in nutritional status and dietary behaviors in community-dwelling older adults: chronic exposure and transitions in the 12-year Kashiwa cohort study.",
+      "authors": "Tanaka T, Hirano H, Shirobe M, Motokawa K, Iijima K",
+      "journal": "BMC Geriatrics",
+      "year": "2026",
+      "doi": "10.1186/s12877-026-08294-w",
+      "abstract": "Oral frailty may contribute to a decline in nutritional status and dietary behaviors among older adults. However, long-term evidence distinguishing stable inter-individual differences from within-person changes while also examining onset and recovery remains limited. We conducted a 12-year prospective cohort study on community-dwelling adults aged ≥ 65 years in Kashiwa, Japan. Oral frailty was assessed using the Oral Frailty 5-item Checklist. The outcomes included body mass index (BMI), Mini Nutritional Assessment-Short Form (MNA-SF) score, dietary diversity, food group intake frequency, and incident nutritional risk. Generalized linear mixed models with random intercepts were used to separate oral frailty into between- and within-person components. Transition models were used to examine oral frailty onset and recovery. Cox proportional hazards models were additionally used to examine the association between baseline oral frailty and incident nutritional risk, defined as an MNA-SF score ≤ 11. We included 1,679 participants, with a mean age of 72.9 ± 5.5 years; 49.5% were women. Higher person-specific mean oral frailty was associated with lower MNA-SF scores (β = -0.674, 95% CI - 0.815 to - 0.532) and lower dietary diversity (β = -0.502, 95% CI - 0.707 to - 0.298). Within-person worsening in oral frailty was associated with lower MNA-SF scores (β = -0.191, 95% CI - 0.278 to - 0.105), but not clearly with BMI. In the transition models, oral frailty onset was associated with lower BMI and MNA-SF scores, whereas recovery was associated with higher MNA-SF scores and dietary diversity. Among the participants without nutritional risk at baseline, baseline oral frailty was associated with incident nutritional risk during follow-up (hazard ratio 1.58, 95% CI 1.28 to 1.94). Oral frailty was longitudinally associated with nutritional status and dietary behaviors. These findings suggest that oral frailty reflects chronic nutritional vulnerability and dynamic within-person changes. Oral frailty onset was associated with poorer nutritional indicators, whereas recovery was associated with more favorable nutritional indicators. Baseline oral frailty was also associated with subsequent nutritional risk. However, the observational study design does not establish that improvement in oral frailty causes subsequent nutritional improvement.",
+      "legalFullTextUrl": "https://doi.org/10.1186/s12877-026-08294-w",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43150268/",
+      "category": "recommended",
+      "tags": [
+        "adult clinical practice gaps",
+        "aging frailty sarcopenia",
+        "design:prospective cohort",
+        "human clinical population",
+        "nutrition and dietary pattern"
+      ],
+      "noteTitle": "口腔衰弱與長期營養風險：品質評讀",
+      "content": "---\ndoi: \"10.1186/s12877-026-08294-w\"\ncitekey: \"Tanaka2026OralFrailtyNutrition\"\njournal: \"BMC Geriatrics\"\nyear: 2026\nstudy_type: \"prospective longitudinal cohort\"\nreview_depth: \"quick\"\ntags: [research/review, older-adults, oral-frailty, nutrition-risk]\n---\n\n> [!info] 品質快照\n> **設計**：12 年社區世代、反覆測量｜**n**：1679 基線，12 年時 299 人｜**RoB**：高疑慮（長期流失、同期量測與殘餘混雜）｜**GRADE**：Very low（單篇預測關聯的探索性計算）｜**一句話判斷**：口腔衰弱是營養風險的可觀察訊號；本文不能證明治療口腔衰弱會改善營養。\n\n# Key Points\n\n## Summary\n\n> ✅ 已閱讀 DOI／題名匹配的 12 頁完整 PDF、表 1–4 與限制。\n\n- 日本柏市 1679 名 65 歲以上長者追蹤至多 12 年；OF-5 口腔衰弱、MNA-SF、BMI、飲食多樣性及食物頻率反覆測量（第 2–4 頁）。\n- 個人內口腔衰弱變嚴重時，MNA-SF β=−0.191（95% CI −0.278 至 −0.105），BMI β=−0.047（CI 含 0）；同波次相關不能判定因果或先後（第 4、6 頁表 2）。\n- 起始無營養風險者，基線口腔衰弱與後續 MNA-SF≤11 的 HR 1.58（95% CI 1.28–1.94）；OF-5≥3 HR 2.04（1.56–2.66）（第 8 頁表 4）。\n- 12 年只剩 299／1679 受測，存活與參與選擇偏差可能明顯影響長期估計（第 3、10 頁）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：牙口功能較差的長者，營養評估和食物選擇也較脆弱；同一人牙口狀態變化時，MNA-SF 跟著變，但不能說誰造成誰。\n> - **為什麼做**：既有研究多為橫斷面，作者要分清「不同人長期不同」與「同一人隨時間變化」（第 2 頁）。\n> - **分組／暴露**：OF-5 由牙齒數、咀嚼、吞嚥、口乾與發音速度組成；≥2 分是口腔衰弱。比較個人平均暴露與個人內偏離，另看由非衰弱轉入／由衰弱恢復（第 3–4 頁）。\n> - **結果**：人與人平均口腔衰弱越多，MNA-SF β=−0.674、飲食多樣性 β=−0.502；同一人變差時 MNA-SF β=−0.191。恢復時 MNA-SF β=+0.335、飲食多樣性 β=+0.245；基線口腔衰弱者後續營養風險 HR 1.58（第 6–8 頁表 2–4）。\n> - **所以呢**：OF-5 可幫忙辨識需營養或牙科評估的人；不能以此研究推稱口腔介入的營養療效（第 9–10 頁）。\n\n## Clinical Application\n\n- 社區營養篩檢時，若咀嚼、吞嚥或口乾改變，可一起查 MNA-SF、食物質地及攝取；BMI 可能較不敏感（第 3、6、8–10 頁）。\n- OF-5 是篩檢線索，若吞嚥安全或牙科問題可疑，仍需後續專業評估；觀察性關聯不等於對所有長者施行特定處置有療效（第 9–10 頁）。\n- 日本單一地區飲食型態與臺灣可能不同；食物群結果不宜直接變成臺灣飲食處方（第 10 頁）。\n\n# Paper Details\n\n## Methods\n\n- 2012 年從社區名冊隨機邀 12,000 人，2044 同意；本文納 1679 名有基線及至少一個追蹤點者。2013、2014、2016、2018、2021、2024 追蹤；共 7048 觀察、11572 人年（第 2–4 頁）。\n- OF-5 包含 <20 顆自然牙、咀嚼／吞嚥困難、口乾及「ta」發音 <6 次／秒等；BMI、MNA-SF 0–14、10 類食物多樣性及頻率每波測量（第 3 頁）。\n- 隨機截距 GLMM 將暴露拆為人間平均與人內偏離；轉換模型看開始及恢復；Cox 模型從基線 MNA-SF≥12 者看新發 ≤11。調整人口、生活、心理及慢性病等基線變項（第 3–4 頁）。\n\n## Critical Appraisal\n\n| 觀察性世代偏差領域 | 判定 | 理由 |\n|---|---|---|\n| 參與者選擇與流失 | 高 | 12 年 1679 降至 299；較病弱者可能較易失訪／死亡，未見充分選擇偏差校正（第 3、10 頁） |\n| 暴露／結果量測 | 有疑慮 | 口腔與飲食部分自報；MNA-SF 含食物攝取，可能共享量測來源（第 3、10 頁） |\n| 混雜控制 | 有疑慮 | 調整多項基線因子，但齒科治療、急性疾病及隨時間變化因素仍可混雜（第 3–4、10 頁） |\n| 時序與因果 | 高 | 人內／轉換模型於同一波量口腔與營養，無法建立先後；基線 Cox 較有時序但仍非干預（第 4、10 頁） |\n| 統計與選擇性報告 | 有疑慮 | 多個食物群與模型，未見多重比較校正；缺協變量者各模型排除，未插補（第 4–7 頁） |\n\n- **解讀 β**：β 是模型中口腔衰弱狀態與量表分數的平均差，不是營養治療效果，也不是 BMI 的臨床重要改變。\n- **HR 限制**：基線無營養風險者的 401 個事件提供預測訊號，仍可能受未測共同原因、失訪與 MNA-SF 量測影響（第 8、10 頁）。\n- **資助／利益**：日本研究與基金會資助，作者聲明資助者未參與研究且無利益衝突（第 10 頁）。\n- **GRADE**：以觀察性研究 Low 起始，因長期流失及殘餘混雜降一級至 Very low；單篇計算不等同完整證據體系的正式評等。\n\n## Key Findings\n\n| 比較 | MNA-SF β（95% CI） | 飲食多樣性 β（95% CI） | BMI β（95% CI） |\n|---|---:|---:|---:|\n| 人間平均口腔衰弱 | −0.674（−0.815, −0.532） | −0.502（−0.707, −0.298） | −0.364（−0.717, −0.010） |\n| 同一人波次變差 | −0.191（−0.278, −0.105） | −0.022（−0.122, 0.079） | −0.047（−0.102, 0.008） |\n| 新發口腔衰弱 | −0.279（−0.400, −0.157） | −0.029（−0.193, 0.136） | −0.126（−0.240, −0.012） |\n| 從口腔衰弱恢復 | +0.335（0.170, 0.500） | +0.245（0.060, 0.430） | +0.021（−0.109, 0.152） |\n\n前兩列第 6 頁表 2，後兩列第 7 頁表 3。基線 OF-5≥2 者營養風險 HR 1.58（1.28–1.94），≥3 者 HR 2.04（1.56–2.66）（第 8 頁表 4）。\n\n# Resource\n\n## Source\n\n- [DOI](https://doi.org/10.1186/s12877-026-08294-w)；*BMC Geriatrics* 2026;26:1565（首頁）。\n- 合法 Springer PDF 12 頁，SHA-256 `e3d1ad91fdb1263998cf15f3c80b8a796383c7a99d11da0659ad9dd8eb8cd684`；文字 SHA-256 `6365854ddce73d09608aaed071e0e7d68f35920b11ef6b39ec12ed37c3dd8b10`。",
+      "cards": [],
+      "completedAt": "2026-12-12T09:11:59.029Z"
     }
   ]
 }
