@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T08:47:21.733Z",
+  "generatedAt": "2026-12-12T08:54:04.971Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -126056,6 +126056,31 @@
         }
       ],
       "completedAt": "2026-12-12T08:45:53.020Z"
+    },
+    {
+      "id": "doi:10.6133/apjcn.202612_35(6).0009:review",
+      "paperId": "doi:10.6133/apjcn.202612_35(6).0009",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Multi-nutrient supplementation improves muscle mass and handgrip strength in older adults with sarcopenia: A randomized clinical trial.",
+      "authors": "Na G, Zeng L, Yan J, Yang Q, Chen J, Shan Y",
+      "journal": "期刊待核實",
+      "year": "2026",
+      "doi": "10.6133/apjcn.202612_35(6).0009",
+      "abstract": "Sarcopenia (SAR), an age-related geriatric syndrome with a rapidly rising global prevalence, imposes considerable health and economic burdens. However, single-nutrient approaches are often limited in efficacy, highlighting the potential of multi-nutrient regimens. This study aimed to evaluate the effects of a multi-nutrient supplement on muscle mass, muscle strength, physical function, and bio-chemical markers among older adults with SAR, to inform clinical nutritional intervention practices. This 12-week randomized clinical trial included 50 older adults aged 65-85 years with SAR, who were randomized 1:1 to either a daily 60 g multi-nutrient supplement enriched with protein, L-carnitine, taurine, vitamins, and minerals plus routine diet, or routine diet alone. Primary outcomes were muscle mass, physical function, and muscle strength, and the secondary outcomes included inflammatory and biochemical markers. Dietary intake was assessed via FFQ at the beginning and the end of trial. The intervention group exhibited statistically significant median improvements in handgrip strength (5.80 kg, IQR: -1.03 to 9.48 kg), calf circumference (1.60±1.89 cm), total skeletal muscle mass (3.06%±3.63%), and upper limb skeletal muscle mass (0.28%±0.27%). In contrast, no statistically significant changes were observed in lower limb skeletal muscle mass or Short Physical Performance Battery (SPPB) scores. Furthermore, the intervention led to significant improvements in serum total protein, prealbumin, and homocysteine concentrations. The present findings indicate that targeted nutritional interventions significantly enhance skeletal muscle mass and physical function in older adults with SAR-related frailty.",
+      "legalFullTextUrl": "https://apjcn.qdu.edu.cn/35_6_969.pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43162019/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "肌少症長者複方營養補充試驗：品質評讀",
+      "content": "---\ndoi: \"10.6133/apjcn.202612_35(6).0009\"\ncitekey: \"Na2026MultiNutrientSarcopenia\"\njournal: \"Asia Pacific Journal of Clinical Nutrition\"\nyear: 2026\nstudy_type: \"open-label parallel randomized trial\"\nreview_depth: \"quick\"\ntags: [research/review, sarcopenia, older-adults, nutrition-supplement]\n---\n\n> [!info] 品質快照\n> **設計**：12 週、無安慰劑的兩組 RCT｜**n**：50 隨機、45 完成｜**RoB 2**：高疑慮（開放標籤、完成者分析與多重主要結局）｜**GRADE**：Very low（針對握力組間結果的單篇探索性計算）｜**登錄**：ChiCTR2200066529；登錄內容未逐項核對。\n> **一句話判斷**：相較維持原飲食，複方補充組在握力、腿圍及 BIA 估算部分肌肉量的前後差較佳；SPPB 無組間改善，且不能分離額外能量／蛋白質與其他成分的作用。\n\n# Key Points\n\n## Summary\n\n> ✅ 已閱讀身份匹配 11 頁完整 PDF、表 1–5、方法與限制。\n\n- 50 名中國 65–85 歲長者隨機分為每天 60 g 複方營養粉加原飲食，或僅維持原飲食；最終分析 22 與 23 人（第 1–5 頁）。\n- 握力變化中位數補充組 +5.80 kg、對照 −1.30 kg，組間變化 p=0.007；腿圍 +1.60 與 −0.33 cm，p=0.007（第 6 頁表 2）。\n- TMM、ULM 的 BIA 比例變化組間 p<0.001、p=0.002；LLM p=0.138、SPPB p=0.681，無法據此說整體功能已改善（第 6 頁表 2）。\n- 內文稱無機鹽、LDH、APOB 有組間差，但相應表格的**變化量** p 值為 0.768、0.238、0.432；不得採內文說法作結論（第 5、7 頁表 4–5）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：三個月複方補充品組的握力及一些 BIA 肌肉指標比未補充組好，但步行、起立、平衡組成的 SPPB 未顯示改善。\n> - **為什麼做**：作者認為單一營養素對肌少症幫助有限，想測複方產品（第 1–2 頁）。\n> - **兩組**：補充組每日兩次、每次 30 g，合計約蛋白質 23.2 g、能量 932 kJ，另含多種營養素；對照組沒有等能量／等蛋白安慰劑（第 2–3 頁）。\n> - **結果**：50 人隨機，45 人完成。握力變化 +5.80 與 −1.30 kg，腿圍 +1.60 與 −0.33 cm；TMM 變化 +3.06% 與 −2.33%；ULM +0.28% 與 −0.11%；SPPB +0.05 與 −0.22 分，組間 p=0.681（第 5–6 頁表 2）。\n> - **所以呢**：可當短期加補充品的初步訊號，不能推為複方成分協同或長期功能、跌倒改善；產品額外提供熱量和蛋白質，評估者與受試者盲法不清（第 2–3、9–10 頁）。\n\n## Clinical Application\n\n- 對進食不足或有肌少風險的長者，先評估總熱量、蛋白質攝取與阻力活動；不能由本研究判定一定需要這個複方產品或其特定微量營養素（第 2–3、9 頁）。\n- 本試驗未顯示 SPPB 改善；不應承諾步行、平衡、起立、跌倒或住院結局獲益（第 6 頁表 2）。\n- 族群排除較嚴重心血管、血糖異常、不能獨立生活者；研究中又把部分人稱「長期臥床」，與收案須可獨立步行的敘述不一致，外推需保留（第 2–3、9 頁）。\n\n# Paper Details\n\n## Methods\n\n- **隨機與對照**：電腦區塊隨機、編號不透明封袋；無安慰劑。50 人各 25，12 週後控制 23、補充 22 人納最終分析（第 2、5 頁）。\n- **介入**：每天 60 g，分兩次；每 30 g 含蛋白質 11.6 g、脂肪 1.9 g、碳水 10.7 g、466 kJ、維生素 D 0.7 μg 等。配方來源為浙江廠商；作者之一隸屬 Abundant Nutrition Research Institute（第 1、3 頁）。\n- **主要結局**：握力、腿圍、TMM、ULM、LLM、SPPB；肌肉量採多頻 BIA。飲食 FFQ 在基線與 12 週填寫，但問的是前 12 個月常態攝取，不適合精確量 12 週內變動（第 2–4 頁）。\n- **分析**：最終主表是完成者分析；方法提多重插補敏感度，主文未提供可核對的 50 人 ITT 效果表。多個主要與次要指標以 p<0.05 判定，未見清楚的多重檢定調整（第 4–7 頁）。\n\n## Critical Appraisal\n\n| RoB 2 領域 | 判定 | 依據 |\n|---|---|---|\n| 隨機化流程 | 低至有疑慮 | 電腦區塊與封袋有描述，但封袋執行不能獨立核對（第 2 頁） |\n| 偏離指定介入 | 高 | 無安慰劑、兩組營養與關注不同；效果無法拆為配方特殊成分或額外熱量／蛋白質（第 2–3、9 頁） |\n| 缺失結果 | 有疑慮 | 50 隨機、45 完成；主表分析完成者，ITT／插補效果未在主文充分呈現（第 4–6 頁） |\n| 結果測量 | 有疑慮 | 握力較客觀；BIA 受體液狀態影響，盲法未明（第 3、10 頁） |\n| 選擇性報告 | 高 | 多主要結局、次要生化與相關分析；內文與表格的 p 值解讀有衝突（第 5–8 頁） |\n\n- **臨床重要程度**：表 2 提供組內變化及組間 p 值，未提供各結局組間差的 95% CI 或事先指定 MCID；無法確定效果大小對日常功能的重要性。\n- **可核對的矛盾**：表 4 無機鹽變化量組間 p=0.768，內文寫 p=0.025，後者是 12 週絕對值比較；表 5 LDH 與 APOB 的變化量 p=0.238／0.432，內文稱兩者組間有差。次要結果依表格變化量解讀（第 5、7 頁）。\n- **診斷身份**：納入條件列腿圍與握力閾值，未清楚要求影像或 BIA 低肌肉量閾值；「已確診肌少症」的外推需謹慎（第 2 頁）。\n- **資助與關係**：作者聲明無利益衝突，研究有省級基金；產品來自具名廠商，作者之一在營養研究機構任職，應透明看待但不能推定不當影響（第 1、3、10 頁）。\n- **GRADE**：單篇試驗從 High 因偏差風險很嚴重降兩級、精確度不足降一級，得到 Very low；這不是完整證據體系的正式評定。\n\n## Key Findings\n\n| 結局（12 週變化） | 對照 | 補充 | 組間 p | 位置 |\n|---|---:|---:|---:|---|\n| 握力 kg，中位數（IQR） | −1.30（−3.10, 3.30） | +5.80（−1.03, 9.48） | 0.007 | 第 6 頁表 2 |\n| 腿圍 cm，平均±SD | −0.33±2.64 | +1.60±1.89 | 0.007 | 第 6 頁表 2 |\n| TMM 比例，百分點 | −2.33±4.61 | +3.06±3.63 | <0.001 | 第 6 頁表 2 |\n| ULM 比例，百分點 | −0.11±0.50 | +0.28±0.27 | 0.002 | 第 6 頁表 2 |\n| LLM 比例，百分點 | −0.17±1.40 | +0.35±0.86 | 0.138 | 第 6 頁表 2 |\n| SPPB，分 | −0.22±1.91 | +0.05±2.34 | 0.681 | 第 6 頁表 2 |\n\n- PAB 變化 −29.2 與 +8.95 mg/L，組間 p<0.001；Hcy +1.20 與 −2.17 mg/L，p=0.007；屬次要探索結果（第 6 頁表 3）。\n\n# Resource\n\n## Source\n\n- [DOI](https://doi.org/10.6133/apjcn.202612_35(6).0009)；*Asia Pac J Clin Nutr* 2026;35(6):969–979（第 1 頁）。\n- 合法公開 PDF：11 頁，SHA-256 `d3f86f180d43d8d972b41dce207e707ef6cbe23fa874e8901c98b6dd289bd822`；文字 SHA-256 `f59333191d4339b0a1c2e754a8578ba3c20337f57c46a06e1ef2db9bd9f2b0b1`。",
+      "cards": [],
+      "completedAt": "2026-12-12T08:52:33.941Z"
     }
   ]
 }
