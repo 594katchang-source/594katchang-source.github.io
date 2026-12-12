@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T08:37:34.247Z",
+  "generatedAt": "2026-12-12T08:43:28.468Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -125967,6 +125967,32 @@
         }
       ],
       "completedAt": "2026-12-12T08:36:02.871Z"
+    },
+    {
+      "id": "doi:10.1016/j.jesf.2026.200552:review",
+      "paperId": "doi:10.1016/j.jesf.2026.200552",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Effects of time-restricted eating and concurrent training on body composition and dietary intake in young adults with obesity: A four-arm randomized controlled trial.",
+      "authors": "Nan Li, Min Wu, Yalong Yao, Zilin Huang, Taining An, Yanchun Li, Xiangang Yang",
+      "journal": "Journal of Exercise Science and Fitness",
+      "year": "2026",
+      "doi": "10.1016/j.jesf.2026.200552",
+      "abstract": "Evidence regarding the independent and combined effects of time-restricted eating (TRE) and concurrent resistance and aerobic training (CT) in inactive young adults with obesity remains limited. In this assessor-blinded, four-arm randomised trial, 68 students aged 18-25 years with obesity were assigned to control, self-selected 8-h TRE, thrice-weekly supervised CT, or TRE + CT for 8 weeks. Fat mass was the primary outcome. Intention-to-treat mixed-effects analyses included available outcome data from all 68 randomised participants. Compared with control, CT and TRE + CT produced greater reductions in fat mass and waist-to-hip ratio, whereas TRE did not. TRE + CT reduced fat mass more than TRE, whereas CT did not differ significantly from either TRE or TRE + CT. At weeks 7-8, eating windows averaged about 5 h in TRE and TRE + CT versus about 11 h in control and CT. From weeks 1-2 to 7-8, self-reported energy intake decreased by 14.3% in TRE and 13.8% in TRE + CT, without significant reductions in control or CT. Protein intake fell by 34.3% in TRE and 15.2% in TRE + CT; fat intake fell by 16.3% in TRE + CT. Only TRE + CT showed greater energy-intake reductions than control at weeks 5-6 (P = 0.011). Over 8 weeks, CT and TRE + CT reduced fat mass and waist-to-hip ratio more than control. Adding TRE to CT did not show a significant additional improvement in either outcome; longer-term effects remain uncertain. TRE altered dietary timing without a statistically significant adiposity advantage over control. Chinese Clinical Trial Registry, ChiCTR2500111757.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13845884/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43157181/",
+      "category": "recommended",
+      "tags": [
+        "clinical nutrition technology",
+        "design:randomized controlled",
+        "human clinical population",
+        "obesity and metabolism",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "限時進食與並行訓練四組試驗：品質評讀",
+      "content": "---\ndoi: \"10.1016/j.jesf.2026.200552\"\ncitekey: \"Li2026TREConcurrentTraining\"\njournal: \"Journal of Exercise Science & Fitness\"\nyear: 2026\nstudy_type: \"four-arm randomized controlled trial\"\nreview_depth: \"quick\"\ntags: [research/review, obesity, time-restricted-eating, exercise]\n---\n\n> [!info] 品質快照\n> **設計**：四組平行隨機試驗｜**n**：68（每組 17，66 人完成）｜**RoB**：有疑慮（飲食與訓練無法盲、飲食及 TRE 遵從多靠自報、短期且樣本小）｜**GRADE**：Low（針對 8 週脂肪量組間結果的單篇探索性計算）｜**登錄**：ChiCTR2500111757，本文未提供充分資料完成登錄內容逐項比對。\n> **一句話判斷**：8 週內並行阻力與有氧運動組的脂肪量及腰臀比下降優於對照；加上 TRE 未顯示相較同一運動方案的額外效果，不能解讀為等效或永遠無效。\n\n# Key Points\n\n## Summary\n\n> ✅ 已閱讀身份匹配、具 Introduction、Methods、Results、Discussion 及圖表的完整 PMC HTML 主文。\n\n- 68 名 18–25 歲肥胖且活動量低的大學生，以 1:1:1:1 分到維持習慣、8 小時 TRE、並行阻力加有氧運動 CT、TRE+CT；追蹤 8 週（Methods 2.1–2.2）。\n- CT 與 TRE+CT 的脂肪量及腰臀比下降大於對照；TRE 單獨組雖有組內下降，但與對照的組間差未顯著（Results 3.2）。\n- TRE+CT 與 CT 的脂肪量及腰臀比差未顯著；無法聲稱 TRE 在運動上有附加效益，也不能從未顯著推論兩者等效（Results 3.2；Discussion 4）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：在 8 週內，運動是最清楚與脂肪量、腰臀比改善相關的方案；這項試驗未測出額外加上限時進食的好處。\n> - **為什麼做**：想分清 TRE、並行訓練及兩者合併對肥胖年輕成人體組成與飲食的作用（Introduction 1）。\n> - **四組**：CON 維持習慣；TRE 在 08:00–20:00 之間自選每日 8 小時進食窗，不規定熱量；CT 每週三次監督訓練，每次約 30 分鐘阻力循環與 30 分鐘步行或跑步；TRE+CT 合併兩者（Methods 2.2）。\n> - **實際結果**：68 人全納 ITT，66 人完成。脂肪量與腰臀比的組別×時間交互作用顯著；CT 與 TRE+CT 均優於 CON，TRE 未優於 CON，TRE+CT 也未優於 CT。本文主文以圖 2 呈現組間差，精確數值及 95% CI 主要在圖 2／補充表 S4–S6；本筆記不從圖像猜數字（Results 3.1–3.2）。\n> - **所以呢**：不能以此推銷「TRE 加運動必然更好」；8 週、小樣本、進食紀錄自報及介入間實際能量攝取變化仍限制推論（Discussion 4）。\n\n## Clinical Application\n\n- 對肥胖且低活動量的年輕成人，可將可持續的監督運動與營養評估列為討論重點。這項試驗的 CT 有明確頻率與時長，但未比較不同運動劑量（Methods 2.2）。\n- TRE 為彈性的 8 小時進食窗，非定時早進食、非能量匹配；單獨 TRE 與 CON 無顯著脂肪量組間差，不能延伸到其他 TRE 形式或較長療程（Methods 2.2；Discussion 4）。\n- 臺灣一般成人、年長者或糖尿病患者與本試驗的大學生族群不同，外推有限（Methods 2.1）。\n\n# Paper Details\n\n## Methods\n\n- 68 人各組 17；電腦生成固定四人區塊隨機序列，結局評估者盲；TRE 組 2 人退組，主分析仍納入全 68 人（Methods 2.1；Results 3.1）。\n- CT／TRE+CT 每週三次監督訓練：暖身、阻力循環、有氧、緩和；以心率及訓練負荷追蹤。TRE／TRE+CT 的熱量進食限 8 小時內，自選時段，未給熱量與營養素目標（Methods 2.2）。\n- 主要設計依脂肪量 group×time 交互作用估樣本；線性混合模型以所有可用資料分析，假設缺失隨機；組間事後比較 Tukey、組內 Holm；另用基線與性別調整的 ANCOVA 敏感度分析（Methods 2.4）。\n\n## Critical Appraisal\n\n| RoB 2 領域 | 判定 | 依據 |\n|---|---|---|\n| 隨機化流程 | 有疑慮 | 電腦區塊隨機；分派隱藏細節在主文未清楚交代（Methods 2.1） |\n| 偏離指定介入 | 有疑慮 | 參與者無法盲，TRE 飲食與對照生活變化依自報；運動有監督（Methods 2.2） |\n| 缺失結果 | 低至有疑慮 | TRE 2 人缺末測；ITT 混合模型依 missing-at-random 假設（Methods 2.1、2.4） |\n| 結果測量 | 有疑慮 | 體組成測量與飲食日誌品質不同；結局評估者有盲（Methods 2.1–2.3） |\n| 選擇性報告 | 有疑慮 | 試驗登錄號有報，未完成登錄與最終計畫逐項比對；次要結果多（Methods 2.4） |\n\n- **統計及推論**：運動兩組優於對照與「加 TRE 對 CT 未見額外差」均是本試驗組間結論。沒有等效／非劣性界值，未顯著不能證明無附加效果。主文圖 2 的精確組間估計需以原圖或補充表核對，不採文字推算（Results 3.2）。\n- **能量機制**：TRE 相關組在後段自報能量攝取下降；無法分離進食時間效應與能量赤字（Results 3.3；Discussion 4）。\n- **精確度與適用性**：每組 17、僅 8 週且族群年輕；對脂肪量以外結局未單獨估樣本數。肌肉厚度、心理與睡眠無顯著組別×時間交互作用，不代表證實無差（Methods 2.4；Results 3.2–3.4）。\n- **GRADE**：按已閱讀的單篇試驗，從 High 因偏差風險與小樣本精確度各降一級至 Low；這不是完整系統性證據體系的 GRADE 評等。\n\n## Key Findings\n\n- 68 人 ITT，66 完成；運動出席率 CT 91.9%、TRE+CT 93.6%；TRE 完成者有紀錄的日子均符合 8 小時窗，但只限可評估紀錄日（Results 3.1）。\n- TRE 組平均進食窗從第 1–2 週 6.27 小時縮至第 7–8 週 5.06 小時；TRE+CT 由 5.69 至 5.29 小時，後者進一步縮短未顯著（Results 3.3）。\n- 無脂肪量以外的無脂肪量、左右股四頭肌厚度交互作用；情緒與睡眠亦未見組別×時間交互作用（Results 3.2、3.4）。\n\n# Resource\n\n## Source\n\n- [DOI](https://doi.org/10.1016/j.jesf.2026.200552)；[PMC 完整主文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13845884/)。HTML 身份匹配 DOI、題名且含完整主文，SHA-256 `894db5471eec33a29d1c05ea7ae99bc0ca8f9d0cb0f8735f4220062b93dca300`。",
+      "cards": [],
+      "completedAt": "2026-12-12T08:42:00.384Z"
     }
   ]
 }
