@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T11:05:19.200Z",
+  "generatedAt": "2026-12-12T15:15:22.388Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -126507,6 +126507,30 @@
         }
       ],
       "completedAt": "2026-12-12T11:03:57.314Z"
+    },
+    {
+      "id": "doi:10.1016/j.puhip.2026.100876:review",
+      "paperId": "doi:10.1016/j.puhip.2026.100876",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Facilitators and barriers to participation in a cost-offset community supported agriculture program among Latine adults in Brooklyn, New York: A qualitative study.",
+      "authors": "Dalila Victoria Lanza, Sze Wan Celine Chan, Caroline Layme, Lorena Kourousias, Michelle L Hughes, R Gabriela Barajas-Gonzalez, Stella S Yi, Lan N Ðoàn",
+      "journal": "Public Health in Practice",
+      "year": "2026",
+      "doi": "10.1016/j.puhip.2026.100876",
+      "abstract": "Nutrition-related chronic diseases contribute to the disproportionate prevalence of health disparities experienced by minoritized racial and ethnic populations. Latine American people experience the second-highest prevalence of obesity compared to other ethnoracial groups and more than double the rates of household food insecurity than white households. Existing programs aimed at improving diet quality often do not reach Latine and immigrant communities. Community supported agriculture programs have the potential to increase access to and consumption of fresh produce for low-income and immigrant communities. The purpose of this study was to investigate facilitators and barriers to participation in cost-offset community supported agriculture programs and identify strategies to enhance program uptake and sustainability in the Latine community. Qualitative study using semi-structured interviews in Spanish and English. Between February 2022 and May 2023, 16 interviews were completed with Hispanic or Latine adults who lived in Brooklyn, New York to assess awareness of and interest in participating in community supported agriculture programs and food-related behaviors. Interviews were analyzed using narrative and thematic analysis. Participants expressed strong interest in community supported agriculture programs. Motivations included access to fresh, culturally relevant produce, greenspace access, social connectedness, flexible payment options, and family-focused health activities. Accepting Supplemental Nutrition Assistance Program benefits as a payment method was important for participation. Barriers included logistical challenges, language barriers, and financial constraints. These findings emphasize strategies to improve community supported agriculture uptake among urban Latine communities, with broader implications for developing culturally responsive nutrition interventions for diverse populations. Integrating education components like cooking demonstrations and physical activity classes could further engage Latine families.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13835579/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43141793/",
+      "category": "recommended",
+      "tags": [
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism"
+      ],
+      "noteTitle": "布魯克林社區蔬果方案參與障礙：質性研究評讀",
+      "content": "---\ndoi: \"10.1016/j.puhip.2026.100876\"\njournal: \"Public Health in Practice\"\nyear: 2026\nstudy_type: \"qualitative interview study\"\nreview_depth: \"quick\"\ntags: [research/review, food-access, community-supported-agriculture, health-equity]\n---\n\n> [!info] 品質快照\n> **設計**：布魯克林 16 名 Latine 女性半結構訪談；12 人未參與過 CSA、4 人有試辦經驗｜**適用性**：可用於設計在地可負擔蔬果方案，無法證明健康或飲食結果改善｜**一句話**：費用、SNAP 付款、語言、交通與文化熟悉的蔬果，是參與意願的重要主題；但小型目的取樣與社會期望偏差限制外推。\n\n# Key Points\n\n## Summary\n\n- 已閱讀 DOI／題名匹配的 PMC CC BY 完整 HTML，包含方法、結果三主題、表 1–4、討論與限制。研究是形成性質性訪談，不是 CSA 成效試驗（摘要、§2–4）。\n- 16 名 25–66 歲女性於 2022 年 2 月至 2023 年 5 月接受 45–75 分鐘訪談；12 場以西班牙語、4 場以英語進行。招募經社區夥伴與既有試辦者（§2.1–2.2、§3）。\n- 促進因素包括補助後可負擔、SNAP 與彈性付款、新鮮且熟悉的農產品、農場信任、綠地與親子社交活動；障礙包括工時與照顧、取貨交通、語言、食物保存／設備與成本（§3.1–3.3、表 2–4）。\n- 作者依回饋調整試辦內容，如加入墨西哥與拉美常見食材、把取貨時間改至下午 3–7 時並加入親子活動。這些是方案調整，非效果已驗證（§4）。\n\n## 白話導讀\n\n- CSA 是消費者定期取得農場食材的模式；傳統預付整季費用對低收入家庭可能造成門檻，故本研究問「如何讓社區居民願意參與」而非「參與後健康是否改善」（§1）。\n- 受訪者看重能用 SNAP 支付、價格可負擔、看得懂的語言、熟悉且會料理的蔬菜與可配合家庭行程的取貨。僅提供折扣仍可能解決不了交通、時間、冷藏或語言問題（§3、表 2–4）。\n- 研究對布魯克林這個社區的方案設計有用；台灣需重新詢問在地家庭，不能直接套用美國 SNAP 或把訪談意願當作實際加入率（§4）。\n\n# Paper Details\n\n## 逐節結構\n\n1. §1 說明食物取得不平等、傳統 CSA 預付款限制，以及研究目的。\n2. §2.1 目的與便利取樣、社區合作招募；§2.2 訪談語言、題綱、錄音與翻譯；§2.3 研究者反思；§2.4 逐字稿雙／三人盲編碼及主題分析。\n3. §3.1 與表 2 呈現促進因素；§3.2 與表 3 呈現障礙；§3.3 與表 4 呈現教育和親子活動需求。\n4. §4 連結既有 CSA 研究，交代實際方案調整、可轉用性及偏差限制，提出未來效果評估需求。\n\n## Methods\n\n- 成人、自我認同 Hispanic／Latine 且住布魯克林者可納入；藉社區組織與墨西哥裔農場招募，另有 4 人來自先前 CSA 試辦。研究者稱在同質樣本達主題飽和（§2.1）。\n- 以受訪者偏好語言進行線上半結構訪談，錄音逐字轉寫，雙語研究者比對翻譯；2–3 名編碼者使用歸納與預設主題共同修訂 codebook（§2.2–2.4）。\n- 沒有量測實際參與率、蔬果攝取、慢性病或成本效益，亦未估計主題盛行率（§2–4）。\n\n## Critical Appraisal\n\n| 面向 | 判定 | 原文依據 |\n|---|---|---|\n| 題目與方法 | 合適於形成性問題 | 半結構訪談可探索參與障礙與方案設計偏好（§1–2） |\n| 取樣 | 外推有限 | 16 人全部女性、單一布魯克林社區；4 人曾參與試辦（§2.1、§3、§4） |\n| 語言與分析 | 有透明措施 | 西／英語訪談、錄音轉寫與雙語比對；2–3 人編碼與迭代 codebook（§2.2–2.4） |\n| 反思與核對 | 部分 | 作者描述研究者與社區夥伴角色，但受訪者未審閱逐字稿，未做 member checking（§2.3、§4） |\n| 結果層級 | 僅意願與觀點 | 方案調整尚未在本文證明增加實際參與、蔬果攝取或健康效果（§3–4） |\n\n- **偏差**：訪談明確聚焦 CSA，且招募途徑涉及合作夥伴與既有試辦參與者，受訪者可能傾向表達支持；訪談於疫情封鎖後及高食價期間進行。作者也指出社會期望偏差（§2.1、§4）。\n- **統計／GRADE**：質性研究沒有介入效應量或 MCID；不對「CSA 改善健康」給確定性評級，也不把 16 人回應轉成比例推論（§2–4）。\n- **資助／利益**：NIH NIMHD 與 BMS Foundation 支持；作者聲明無已知競爭性利益（Funding、Declaration of competing interest）。\n\n## Key Findings\n\n- 促進：SNAP 接受、分期／彈性支付、文化熟悉的食材、與農民互動、綠地及家庭活動（§3.1、表 2）。\n- 障礙：交通距離與安全、工時／照顧、語言、費用、無足夠烹調或儲存設備（§3.2、表 3）。\n- 教育需求：食材保存與烹調示範、營養資訊、兒童與家庭活動（§3.3、表 4）。\n\n## Clinical Application\n\n- 設計社區蔬果方案時可詢問當地居民付款方式、時段、交通、語言、食材熟悉度與家庭活動偏好；本文提供訪談題材，不提供已驗證的方案效果（§3–4）。\n- 台灣社區方案不可直接照搬 SNAP 或布魯克林族群偏好；須先做在地需求調查及後續實際參與、攝取與成本評估（§4）。\n\n# Resource\n\n- [PMC 原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13835579/)；[DOI](https://doi.org/10.1016/j.puhip.2026.100876)。原始 HTML SHA-256 `4b53e4b5b1757cc682b76ddcfeb69a8befb2551d27eed561105168ce2c124126`。",
+      "cards": [],
+      "completedAt": "2026-12-12T15:12:28.676Z"
     }
   ]
 }
