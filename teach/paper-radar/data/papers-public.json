@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T05:27:48.114Z",
+  "generatedAt": "2026-12-14T13:40:32.877Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -127134,6 +127134,31 @@
         }
       ],
       "completedAt": "2026-12-14T05:26:37.630Z"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1957842:review",
+      "paperId": "doi:10.3389/fnut.2026.1957842",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Diagnosis-informed nutritional and lifestyle management of sarcopenic obesity in Asian older adults: a population-aware narrative review.",
+      "authors": "Wang W, Diao Y, Hu R",
+      "journal": "Frontiers in Nutrition",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.1957842",
+      "abstract": "Sarcopenic obesity (SO) is increasingly recognized among older adults in Asia. Its nutritional and lifestyle management remains uncertain because diagnostic definitions vary, direct intervention evidence is scarce, and weight loss may conflict with preservation of muscle and physical function. This narrative review examines diagnosis-informed nutrition, resistance exercise, intentional weight loss, correction of nutritional deficiencies, and selected adjunctive strategies in Asian older adults with SO. Structured, question-oriented searches of PubMed, Embase, and the Web of Science Core Collection were updated to 16 July 2026 and supplemented by reference chaining and searches for recent online-first publications. Evidence was interpreted according to age, geographic setting, SO definition, and relevance to the management question. Progressive resistance or function-oriented exercise, together with correction of inadequate energy and protein intake, provides the best-supported foundation of care. Intentional weight loss may be appropriate when adiposity-related metabolic or mobility burden is clinically important. Its intensity should be adjusted to preserve dietary adequacy, strength, mobility, and independence. Protein targets and supplements should not be applied uniformly. They are most appropriate when they address an intake gap, deficiency, catabolic stressor, or other clinical indication. Evidence for vitamin D, leucine or β-hydroxy-β-methylbutyrate (HMB), marine n-3 fatty acids, and creatine is mostly indirect and does not support routine use specifically for Asian SO without a defined indication. Evidence to guide muscle-preserving nutrition and exercise during pharmacological weight loss is also limited. We propose a population-aware framework that organizes clinical reasoning around the main management concern: adiposity-related metabolic risk, muscle depletion or inadequate intake, functional decline, or vulnerability during active weight loss. The framework links this initial focus to multidomain reassessment. It is a hypothesis-generating clinical reasoning aid rather than a diagnostic classification or validated treatment algorithm and requires prospective evaluation across diverse Asian settings.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1957842/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43178834/",
+      "category": "recommended",
+      "tags": [
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "protein and micronutrients",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "亞洲高齡肌少型肥胖：診斷導向營養與生活管理敘述性綜述評讀",
+      "content": "---\ntags: [source/journal, research/review, sarcopenic-obesity, older-adults, nutrition]\ndoi: 10.3389/fnut.2026.1957842\njournal: Frontiers in Nutrition\nyear: 2026\nauthors: Wenqiang Wang, Yingfei Diao, Ruomei Hu\nstudy_type: 敘述性綜述，結構化問題導向檢索\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> 本文是敘述性綜述，不是新介入試驗或系統性綜述。PubMed、Embase、Web of Science 檢索至 2026-07-16，八個問題領域去重後 3,102 筆；作者依相關性與直接性選文，未做完整雙人篩選或逐篇排除紀錄（§2，p2）。亞洲高齡肌少型肥胖的直接介入證據少，作者提出的四優先事項是未驗證的臨床推理框架，不能當治療演算法（§6–8，p11–15）。\n\n# Key Points\n\n## Summary\n\n已核對身份匹配的 16 頁 CC BY 正式 PDF：首頁題名、DOI、Front. Nutr. 13:1957842、2026 年與作者一致，正文 §§1–8、表 1–4、圖 1–2、結論及參考文獻均在全文。來源 PDF SHA-256 `cc935f9235ad9598c8ea30013603a98485dbe379a9aa66941c0aaa171c38ba9a`，文字 SHA-256 `8c34ee7442bab2141a708c73730793c38e97eda33e082fe94a0bbff92d469242`。補充表 S1–S4 與圖 S1 的原檔未獨立核讀；本文關於完整檢索式與各研究數值的聲稱不能因此當成已外部核證。\n\n- **最可採用的方向**：以漸進式阻力／功能訓練與矯正不足的總熱量、蛋白質攝取為基礎；評估握力、起立、步速與日常功能，勿只看體重（§5.1、§7–8，p6–15）。這是綜合較廣泛高齡研究與少量亞洲研究的推論，非本文測出的療效。\n- **減重須看條件**：若脂肪相關代謝或行動負擔重要，可考慮個別化減重，同時守住營養、肌力和功能；近期非自願減重、低攝取或嚴重虛弱時先處理營養與功能風險（§5.2、表 3、§6.2，p8–13）。本文沒有確立亞洲肌少型肥胖通用的熱量赤字、速度或停藥門檻。\n- **蛋白質數字是參考起點**：1.0–1.2 g/kg/day 及特定病況 1.2–1.5 g/kg/day 源於高齡營養指引，不是亞洲肌少型肥胖試驗驗證的目標；每餐 25–30 g 或 0.4 g/kg 也非長期功能效果門檻。肥胖時體重分母、慢性腎臟病和攝取耐受性都要個別判斷（§5.1.2–5.1.3、表 3，p7–9）。\n- **補充品依缺口和適應症**：維生素 D、白胺酸／HMB、海洋 n-3、肌酸的肌少型肥胖專屬效果多為間接或不一致；不可取代飲食與訓練（§5.3，p10–11）。\n\n## 白話導讀\n\n這篇回答「亞洲高齡者同時有脂肪過多與肌肉功能不足時，先處理什麼」。作者整理文獻後建議先確認診斷方式、實際進食量、肌力與行動能力，再依當下最迫切的代謝、營養、功能或減重中風險安排照護。它提供評估和追蹤的思路，沒有證明四類分法比一般妥善照護更有效（摘要、§6、§7.3、§8）。\n\n## 全文結構與逐節重點\n\n1. **摘要／§1（p1–2）**：肌少型肥胖定義不一，減脂可能與保肌、保功能衝突；提出需要依診斷和族群情境判斷。\n2. **§2 方法（p2）**：八領域、三資料庫英文人類研究檢索，去重後 3,102 筆；目的性取樣，非完整系統性流程。補充檔記述詳細檢索，但本次未核。\n3. **§3／表 1（p2–5）**：ESPEN/EASO、亞洲大洋洲及日本框架使用不同脂肪、肌量、功能定義；BMI 不足以確診，平台、標準化方式與族群閾值不可任意混用。\n4. **§4／圖 1（p5–6）**：合成代謝阻抗、脂肪與肌肉品質、發炎及負能量平衡可能影響反應；機制與生物標記不能直接證成功能改善。\n5. **§5.1／表 2–3（p6–9）**：阻力訓練證據相對較有支撐；亞洲 SO 試驗小且定義混雜。蛋白質先補足日常攝取缺口，數值參考須依腎功能、食量、體型及病況調整。\n6. **§5.2（p9–10）**：減重、GLP-1 類藥物與手術的保肌策略多由非 SO 或非亞洲研究外推；監測食慾、脫水、肌力、跌倒和功能。\n7. **§5.3（p10–11）**：維生素 D、白胺酸／HMB、n-3 與肌酸列為有特定理由才考慮的輔助，沒有亞洲 SO 常規使用證據。\n8. **§6／圖 2（p11–13）**：四個會重疊且可變動的管理優先事項，依診斷、風險、可行性選擇並多領域重評；作者明示不是經驗證的分型或治療排序。\n9. **§7／表 4（p13–15）**：直接介入研究偏重東亞、小型、女性與受監督場域；南亞、東南亞、>75 歲、多病共存等資料稀少。未找到研究只限本次英文檢索，非證明不存在。\n10. **§8、聲明及參考文獻（p15–16）**：結論重申保功能與個別化；無資助、無聲明利益衝突。參考文獻逐筆原研究未全數獨立復核。\n\n## Methods\n\n研究類型為敘述性綜述；沒有新的受試者、樣本量、隨機分派、統計合併或效果量。三資料庫英文檢索至 2026-07-16，依 DOI／標準化題名去重，3,102 筆屬文獻池而非受試者（§2）。文獻是否直接適用分別看年齡、地區、肌少型肥胖定義及管理問題；相關性選文可能產生偏差，不能視為完整或可重現的系統性檢索。\n\n## Critical Appraisal\n\n**優點**：清楚區分直接與外推證據，反覆強調診斷定義、功能結局、補充品適應症和未驗證框架的界線（§2、§3.3、§5、§6）。\n\n**限制**：無雙人獨立篩選、排除紀錄與形式化偏差風險或確定性分級；英文限制、目的性取樣與族群及介入異質性使遺漏與選擇偏差可能存在。表 3 的 directness 標示不是 GRADE 等級；不能據此給每個介入定量效果。表 4 的地區缺口僅為這次檢索的觀察（§2、表 3–4、§7.3）。\n\n**推論界線**：作者引用 151 項阻力訓練 RCT 的廣泛證據、25 項 SO RCT 的 2026 年彙整，以及少量亞洲 SO 試驗；這些是被引用研究的報告，並非本文重新合併的統計結果（§5.1.1）。四優先事項未做前瞻驗證，無法宣稱能改善病人結果（§6、§7.3）。\n\n## Clinical Application\n\n可用作臨床評估提問表：確認採用哪種 SO 定義、記錄攝取與體重變化、測肌力／功能、問跌倒及治療耐受；將訓練和食物可及性納入計畫。若考慮減重或補充品，需按當事人疾病、腎功能、營養與功能狀態判斷，不從本綜述直接開立固定蛋白質或熱量處方（§3、§5–6）。\n\n# Resource\n\n- [正式全文](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1957842/full)\n- [DOI](https://doi.org/10.3389/fnut.2026.1957842)\n- 來源為本輪已核對 16 頁 PDF，SHA-256 如上。表 S1–S4、原始試驗與框架效益皆未獨立確認。",
+      "cards": [],
+      "completedAt": "2026-12-14T13:36:40.806Z"
     }
   ]
 }
