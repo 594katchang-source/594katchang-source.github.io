@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T13:40:32.877Z",
+  "generatedAt": "2026-12-14T13:45:38.661Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -127159,6 +127159,68 @@
       "content": "---\ntags: [source/journal, research/review, sarcopenic-obesity, older-adults, nutrition]\ndoi: 10.3389/fnut.2026.1957842\njournal: Frontiers in Nutrition\nyear: 2026\nauthors: Wenqiang Wang, Yingfei Diao, Ruomei Hu\nstudy_type: 敘述性綜述，結構化問題導向檢索\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> 本文是敘述性綜述，不是新介入試驗或系統性綜述。PubMed、Embase、Web of Science 檢索至 2026-07-16，八個問題領域去重後 3,102 筆；作者依相關性與直接性選文，未做完整雙人篩選或逐篇排除紀錄（§2，p2）。亞洲高齡肌少型肥胖的直接介入證據少，作者提出的四優先事項是未驗證的臨床推理框架，不能當治療演算法（§6–8，p11–15）。\n\n# Key Points\n\n## Summary\n\n已核對身份匹配的 16 頁 CC BY 正式 PDF：首頁題名、DOI、Front. Nutr. 13:1957842、2026 年與作者一致，正文 §§1–8、表 1–4、圖 1–2、結論及參考文獻均在全文。來源 PDF SHA-256 `cc935f9235ad9598c8ea30013603a98485dbe379a9aa66941c0aaa171c38ba9a`，文字 SHA-256 `8c34ee7442bab2141a708c73730793c38e97eda33e082fe94a0bbff92d469242`。補充表 S1–S4 與圖 S1 的原檔未獨立核讀；本文關於完整檢索式與各研究數值的聲稱不能因此當成已外部核證。\n\n- **最可採用的方向**：以漸進式阻力／功能訓練與矯正不足的總熱量、蛋白質攝取為基礎；評估握力、起立、步速與日常功能，勿只看體重（§5.1、§7–8，p6–15）。這是綜合較廣泛高齡研究與少量亞洲研究的推論，非本文測出的療效。\n- **減重須看條件**：若脂肪相關代謝或行動負擔重要，可考慮個別化減重，同時守住營養、肌力和功能；近期非自願減重、低攝取或嚴重虛弱時先處理營養與功能風險（§5.2、表 3、§6.2，p8–13）。本文沒有確立亞洲肌少型肥胖通用的熱量赤字、速度或停藥門檻。\n- **蛋白質數字是參考起點**：1.0–1.2 g/kg/day 及特定病況 1.2–1.5 g/kg/day 源於高齡營養指引，不是亞洲肌少型肥胖試驗驗證的目標；每餐 25–30 g 或 0.4 g/kg 也非長期功能效果門檻。肥胖時體重分母、慢性腎臟病和攝取耐受性都要個別判斷（§5.1.2–5.1.3、表 3，p7–9）。\n- **補充品依缺口和適應症**：維生素 D、白胺酸／HMB、海洋 n-3、肌酸的肌少型肥胖專屬效果多為間接或不一致；不可取代飲食與訓練（§5.3，p10–11）。\n\n## 白話導讀\n\n這篇回答「亞洲高齡者同時有脂肪過多與肌肉功能不足時，先處理什麼」。作者整理文獻後建議先確認診斷方式、實際進食量、肌力與行動能力，再依當下最迫切的代謝、營養、功能或減重中風險安排照護。它提供評估和追蹤的思路，沒有證明四類分法比一般妥善照護更有效（摘要、§6、§7.3、§8）。\n\n## 全文結構與逐節重點\n\n1. **摘要／§1（p1–2）**：肌少型肥胖定義不一，減脂可能與保肌、保功能衝突；提出需要依診斷和族群情境判斷。\n2. **§2 方法（p2）**：八領域、三資料庫英文人類研究檢索，去重後 3,102 筆；目的性取樣，非完整系統性流程。補充檔記述詳細檢索，但本次未核。\n3. **§3／表 1（p2–5）**：ESPEN/EASO、亞洲大洋洲及日本框架使用不同脂肪、肌量、功能定義；BMI 不足以確診，平台、標準化方式與族群閾值不可任意混用。\n4. **§4／圖 1（p5–6）**：合成代謝阻抗、脂肪與肌肉品質、發炎及負能量平衡可能影響反應；機制與生物標記不能直接證成功能改善。\n5. **§5.1／表 2–3（p6–9）**：阻力訓練證據相對較有支撐；亞洲 SO 試驗小且定義混雜。蛋白質先補足日常攝取缺口，數值參考須依腎功能、食量、體型及病況調整。\n6. **§5.2（p9–10）**：減重、GLP-1 類藥物與手術的保肌策略多由非 SO 或非亞洲研究外推；監測食慾、脫水、肌力、跌倒和功能。\n7. **§5.3（p10–11）**：維生素 D、白胺酸／HMB、n-3 與肌酸列為有特定理由才考慮的輔助，沒有亞洲 SO 常規使用證據。\n8. **§6／圖 2（p11–13）**：四個會重疊且可變動的管理優先事項，依診斷、風險、可行性選擇並多領域重評；作者明示不是經驗證的分型或治療排序。\n9. **§7／表 4（p13–15）**：直接介入研究偏重東亞、小型、女性與受監督場域；南亞、東南亞、>75 歲、多病共存等資料稀少。未找到研究只限本次英文檢索，非證明不存在。\n10. **§8、聲明及參考文獻（p15–16）**：結論重申保功能與個別化；無資助、無聲明利益衝突。參考文獻逐筆原研究未全數獨立復核。\n\n## Methods\n\n研究類型為敘述性綜述；沒有新的受試者、樣本量、隨機分派、統計合併或效果量。三資料庫英文檢索至 2026-07-16，依 DOI／標準化題名去重，3,102 筆屬文獻池而非受試者（§2）。文獻是否直接適用分別看年齡、地區、肌少型肥胖定義及管理問題；相關性選文可能產生偏差，不能視為完整或可重現的系統性檢索。\n\n## Critical Appraisal\n\n**優點**：清楚區分直接與外推證據，反覆強調診斷定義、功能結局、補充品適應症和未驗證框架的界線（§2、§3.3、§5、§6）。\n\n**限制**：無雙人獨立篩選、排除紀錄與形式化偏差風險或確定性分級；英文限制、目的性取樣與族群及介入異質性使遺漏與選擇偏差可能存在。表 3 的 directness 標示不是 GRADE 等級；不能據此給每個介入定量效果。表 4 的地區缺口僅為這次檢索的觀察（§2、表 3–4、§7.3）。\n\n**推論界線**：作者引用 151 項阻力訓練 RCT 的廣泛證據、25 項 SO RCT 的 2026 年彙整，以及少量亞洲 SO 試驗；這些是被引用研究的報告，並非本文重新合併的統計結果（§5.1.1）。四優先事項未做前瞻驗證，無法宣稱能改善病人結果（§6、§7.3）。\n\n## Clinical Application\n\n可用作臨床評估提問表：確認採用哪種 SO 定義、記錄攝取與體重變化、測肌力／功能、問跌倒及治療耐受；將訓練和食物可及性納入計畫。若考慮減重或補充品，需按當事人疾病、腎功能、營養與功能狀態判斷，不從本綜述直接開立固定蛋白質或熱量處方（§3、§5–6）。\n\n# Resource\n\n- [正式全文](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1957842/full)\n- [DOI](https://doi.org/10.3389/fnut.2026.1957842)\n- 來源為本輪已核對 16 頁 PDF，SHA-256 如上。表 S1–S4、原始試驗與框架效益皆未獨立確認。",
       "cards": [],
       "completedAt": "2026-12-14T13:36:40.806Z"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1957842:digest",
+      "paperId": "doi:10.3389/fnut.2026.1957842",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Diagnosis-informed nutritional and lifestyle management of sarcopenic obesity in Asian older adults: a population-aware narrative review.",
+      "authors": "Wang W, Diao Y, Hu R",
+      "journal": "Frontiers in Nutrition",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.1957842",
+      "abstract": "Sarcopenic obesity (SO) is increasingly recognized among older adults in Asia. Its nutritional and lifestyle management remains uncertain because diagnostic definitions vary, direct intervention evidence is scarce, and weight loss may conflict with preservation of muscle and physical function. This narrative review examines diagnosis-informed nutrition, resistance exercise, intentional weight loss, correction of nutritional deficiencies, and selected adjunctive strategies in Asian older adults with SO. Structured, question-oriented searches of PubMed, Embase, and the Web of Science Core Collection were updated to 16 July 2026 and supplemented by reference chaining and searches for recent online-first publications. Evidence was interpreted according to age, geographic setting, SO definition, and relevance to the management question. Progressive resistance or function-oriented exercise, together with correction of inadequate energy and protein intake, provides the best-supported foundation of care. Intentional weight loss may be appropriate when adiposity-related metabolic or mobility burden is clinically important. Its intensity should be adjusted to preserve dietary adequacy, strength, mobility, and independence. Protein targets and supplements should not be applied uniformly. They are most appropriate when they address an intake gap, deficiency, catabolic stressor, or other clinical indication. Evidence for vitamin D, leucine or β-hydroxy-β-methylbutyrate (HMB), marine n-3 fatty acids, and creatine is mostly indirect and does not support routine use specifically for Asian SO without a defined indication. Evidence to guide muscle-preserving nutrition and exercise during pharmacological weight loss is also limited. We propose a population-aware framework that organizes clinical reasoning around the main management concern: adiposity-related metabolic risk, muscle depletion or inadequate intake, functional decline, or vulnerability during active weight loss. The framework links this initial focus to multidomain reassessment. It is a hypothesis-generating clinical reasoning aid rather than a diagnostic classification or validated treatment algorithm and requires prospective evaluation across diverse Asian settings.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1957842/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43178834/",
+      "category": "recommended",
+      "tags": [
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "protein and micronutrients",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "亞洲高齡肌少型肥胖：診斷導向營養與生活管理全文整理",
+      "content": "---\ntags: [research/digest, sarcopenic-obesity, older-adults, nutrition]\ncitekey: Wang2026AsianSO\ndoi: 10.3389/fnut.2026.1957842\naliases: [\"Diagnosis-informed nutritional and lifestyle management of sarcopenic obesity in Asian older adults: a population-aware narrative review\"]\n---\n\n> [!summary] 30 秒層\n> 亞洲高齡肌少型肥胖的診斷與治療證據仍不齊。這篇敘述性綜述主張先確認所用診斷、營養與功能風險，再以阻力／功能訓練和矯正攝取不足作為照護基礎；減重與補充品要按情況調整。作者提出的四類優先事項尚未驗證，不能當固定處方（摘要、§5–8）。\n\n5 分鐘層：各節先看要點與來源；同 DOI 品質評讀詳列方法限制。\n\n## 研究問題 / 背景\n\n**要點**：脂肪過多與肌肉功能不足並存時，減脂、營養與保功能目標可能衝突（§1，p2）。\n\n- SO 各定義使用不同脂肪、肌量與功能閾值，BMI 單獨不足以確診；應明示框架與測量方法（§3／表 1，p2–5）。\n- 亞洲內部飲食、體型參考值與照護資源不相同，不應假設單一亞洲處方（§3.2、§6，p3–4、11）。\n\n## 方法\n\n**要點**：作者整合舊文獻，沒有招募新受試者或自己測出治療效果（§2，p2）。\n\n- 八個問題領域，PubMed、Embase、Web of Science 英文人類研究檢索至 2026-07-16，去重後 3,102 筆文獻紀錄；另查參考文獻和特定研究（§2）。\n- 依年齡、地區、SO 定義、管理問題判斷直接性；目的性取樣，沒有完整雙人篩選或排除紀錄。補充檢索表未於本次獨立核讀（§2）。\n\n## 主要發現\n\n**要點**：功能訓練及填補熱量／蛋白質不足是目前最有支撐的基礎，但亞洲 SO 專屬試驗仍有限（§5.1、§7，p6–15）。\n\n| 管理項目 | 文中整理 | 主要界線 |\n|---|---|---|\n| 阻力／功能訓練 | 更重視肌力、起立、步速與活動能力，個別化負荷與跌倒風險（§5.1.1） | SO 亞洲試驗小、定義常較舊；廣泛高齡試驗為間接證據（表 2–3） |\n| 能量與蛋白質 | 先找實際攝取不足；高齡指引常用約 1.0–1.2 g/kg/day，特定病況 1.2–1.5（§5.1.2） | 非亞洲 SO 驗證目標；腎功能和肥胖時體重分母要個別化（表 3） |\n| 每餐蛋白質 | 25–30 g 或 0.4 g/kg 可作規劃線索（§5.1.3） | 未證實可作亞洲 SO 長期功能效果門檻 |\n| 減重 | 代謝或行動負擔重要時考慮，並監測營養、肌力與功能（§5.2） | 沒有通用熱量赤字、減重速度或停藥界線（表 3） |\n| 補充品 | 維生素 D、白胺酸／HMB、n-3、肌酸只在缺乏或特定適應症下考慮（§5.3） | 不是常規 SO 治療；效果多間接或不一致 |\n\n## 臨床意義 / 怎麼用\n\n**要點**：用「先看風險、再看反應」整理照護，而不把作者四類框架當已驗證演算法（§6–8）。\n\n1. 記錄脂肪、肌量／肌力、飲食、最近體重變化、共病及可行運動（§6.1）。\n2. 暫定最迫切的代謝風險、低攝取／肌肉流失、功能衰退，或主動減重中的脆弱性；這四類會重疊或變動（§6.2）。\n3. 隨訪營養、握力／行動、跌倒、症狀及治療耐受，惡化時重評而非只看體重（§5.2.4、§6.4）。\n\n## 重要圖表重述\n\n**要點**：表 3 是臨床參考點及直接性註解，不是 GRADE 或經驗證閾值（p8–9）。\n\n- 表 1 比較診斷測量領域；表 2 分開亞洲研究與外推研究；表 4 的地區缺口限英文檢索，未找到不代表不存在（§3、§5、§7）。\n- 圖 1 為概念機制，不能當因果實證；圖 2 的四優先事項未前瞻驗證（§4、§6）。\n\n## 與既有認知的對照\n\n**要點**：同 DOI 品質評讀將本文歸為敘述性整合，不把 3,102 筆紀錄說成受試者或效果估計。私人筆記本輪未連線比對。\n\n## 概念 / 名詞整理\n\n- **SO**：脂肪過多與肌肉健康受損並存，具體分類取決於明示的整合定義（§3）。\n- **直接性**：研究族群、地區、診斷及問題與目標照護的接近程度；本文不是正式證據確定性分級（§2、表 3）。\n- **肌肉品質**：脂肪浸潤等可能與力量不同步；DXA 瘦體重不能等同可收縮肌肉或功能（§3.2、§4.2）。\n\n## 自我測驗\n\n> [!question]- Q1：3,102 是研究受試者數嗎？\n> 不是，是八個領域三資料庫去重後的文獻紀錄數；本文沒有招募新受試者（§2）。\n\n> [!question]- Q2：蛋白質 1.0–1.2 g/kg/day 是亞洲 SO 試驗證實的固定目標嗎？\n> 不是，是廣泛高齡營養指引的起點，須按攝取、腎功能和體型等個別化（§5.1.2、表 3）。\n\n> [!question]- Q3：作者四優先事項能直接當成治療分型嗎？\n> 不能；它是未經前瞻驗證、會重疊變動的臨床推理框架（§6、§7.3）。\n\n> [!question]- Q4：減重時只追體重夠嗎？\n> 不夠，還須看食慾、實際攝取、水分、肌力、行動、跌倒與日常功能（§5.2.4、§6.2.4）。\n\n## Reference\n\nWang W, Diao Y, Hu R. *Diagnosis-informed nutritional and lifestyle management of sarcopenic obesity in Asian older adults: a population-aware narrative review.* Front Nutr. 2026;13:1957842. [DOI](https://doi.org/10.3389/fnut.2026.1957842)。身份匹配的 16 頁 CC BY PDF SHA-256 `cc935f9235ad9598c8ea30013603a98485dbe379a9aa66941c0aaa171c38ba9a`；補充檔與所引原研究未逐筆獨立核對。",
+      "cards": [
+        {
+          "title": "亞洲高齡肌少型肥胖敘述性綜述",
+          "question": "3,102 代表本文的受試者數嗎？",
+          "answer": "不是，是八個問題領域、三資料庫去重後的文獻紀錄數；本文無新受試者（§2）。",
+          "tags": [
+            "study-design",
+            "sarcopenic-obesity"
+          ]
+        },
+        {
+          "title": "亞洲高齡肌少型肥胖敘述性綜述",
+          "question": "1.0–1.2 g/kg/day 能作亞洲肌少型肥胖的固定蛋白質處方嗎？",
+          "answer": "不能。這是廣泛高齡營養指引的參考起點，需看攝取、腎功能、體型與耐受（§5.1.2、表 3）。",
+          "tags": [
+            "nutrition",
+            "applicability"
+          ]
+        },
+        {
+          "title": "亞洲高齡肌少型肥胖敘述性綜述",
+          "question": "四個管理優先事項是否已證實能改善病人結果？",
+          "answer": "沒有。作者明示它是未前瞻驗證的推理框架，優先事項可重疊與改變（§6、§7.3）。",
+          "tags": [
+            "evidence-quality",
+            "clinical-reasoning"
+          ]
+        },
+        {
+          "title": "亞洲高齡肌少型肥胖敘述性綜述",
+          "question": "主動減重期間為何不能只看體重？",
+          "answer": "還應追蹤實際攝取、脫水、肌力、行動、跌倒及日常功能；體重或瘦體重不能代表功能（§5.2.4、§6.2.4）。",
+          "tags": [
+            "weight-loss",
+            "function"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-14T13:43:45.335Z"
     }
   ]
 }
