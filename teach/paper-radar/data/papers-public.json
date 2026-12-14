@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T04:18:40.280Z",
+  "generatedAt": "2026-12-14T04:22:27.942Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -126983,6 +126983,68 @@
       "content": "---\ntags: [source/journal, research/review, inflammatory-bowel-disease, ketogenic-diet]\ndoi: 10.3389/fimmu.2026.1937871\njournal: Frontiers in Immunology\nyear: 2026\nauthors: Kelly R. Reveles et al.\nstudy_type: 敘述性文獻回顧\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> **設計**：敘述性回顧，非臨床試驗；作者稱搜尋 5 個資料庫與註冊平台，初得 25 篇、納入 10 篇，但未提供可重現的完整檢索式與逐篇排除表（§4，p.4）。**人體證據**：一位 14 歲患者的案例及 10 位患者的自選病例系列；沒有已發表的 IBD 隨機試驗（§4.2，p.7）。**偏差重點**：動物結果互相衝突，人體病例有選樣及共同飲食變化，不能推論酮飲食或 BHB 對 IBD 有療效。**GRADE**：沒有可合併的人體比較效應，不計算療效確定性。**一句話**：研究假說有生物學理由，但目前不足以把酮飲食或外源 BHB 當 IBD 治療。\n\n# Key Points\n\n## Summary\n\n已閱讀身份匹配、CC BY 的 Frontiers in Immunology 10 頁全文；首頁題名、DOI、期刊與 17:1937871 引用相符（p.1），方法、動物研究、人體病例、限制與結論分別在 pp.4–8，參考文獻在 pp.9–10。來源 PDF SHA-256 `fe3f6fe28c387613786da165af4299220bd9057cfdb3e1f9837a36e8715a9f0e`，抽文 SHA-256 `1b492d48bbcdb8de1b15ae2e5dfdc04a81ad5ff83aec93ec6a974e723df71784`。本評讀依原回顧所述研究判斷，未逐篇重查所有 47 筆參考文獻。\n\n- **研究問題**：生酮飲食與 β-hydroxybutyrate（BHB）補充能否影響 IBD 病程；作者同時檢視機轉、動物與人體報告（§1、§4）。\n- **主要證據**：多個小鼠／大鼠結腸炎模型顯示免疫、屏障或微生物指標改善，但不同酮體形式及飲食不等效；一項小鼠研究反而發現結腸炎惡化（§4.1、表 1、pp.4–7）。\n- **人體結果**：14 歲單例不屬本站一般成人族群。10 人病例系列自社群招募已有正面經驗者，使用偏肉食飲食，主要結果為自報 IBDQ-32，改善 72–165 分；缺客觀發炎評估與對照組，無法將變化歸因於酮症（§4.2，p.7）。\n- **安全與可行性**：作者指出嚴格限醣可能影響微量營養素、纖維攝取及血脂；不同 BHB 鹽、酯、游離酸的腸胃反應和劑量尚不清楚（§3、§5，pp.4、8）。\n\n## 全文結構與逐節重點\n\n1. **§1，p.2**：交代 IBD 的免疫、腸道屏障和微生物路徑，提出飲食作為藥物外的研究問題；這是機轉背景，不是酮飲食療效證據。\n2. **§2，pp.2–3**：整理既有飲食介入；指出纖維與地中海飲食在 IBD 的既有實務位置，提醒酮飲食不能脫離此比較背景。\n3. **§3，pp.3–4**：解釋酮症及 BHB 的推定抗發炎路徑，同時明言生酮飲食與外源 BHB 對飲食組成及微生物影響不同。\n4. **§4 方法，p.4**：2026 年 8 月搜尋 Ovid MEDLINE、PubMed、Web of Science、Cochrane Library、ClinicalTrials.gov，英語、鼠或人研究；兩人篩選、第三人裁決，25 篇候選後納 10 篇。\n5. **§4.1，pp.4–7、表 1**：動物與組織研究呈現可能有益的 STAT6、NLRP3、Treg、屏障和微生物路徑；Toivio 的 BHB 無效與 Liu 的酮飲食／BHB 惡化結果，否定一致有益的說法。\n6. **§4.2，p.7**：人體證據只有一例未成年患者與一個 10 人病例系列；兩項試驗當時仍在進行或招募，均非已發表結果。\n7. **§5，pp.7–8**：列出臨床效益、安全、營養充足、補充型態、劑量和 IBD 表型等未解問題。\n8. **§6 與聲明，p.8**：作者提出後續研究需要；團隊獲大學研究單位資助進行 BHB 試驗，聲明沒有商業財務利益衝突。\n9. **參考文獻，pp.9–10**：47 筆來源；本次只核對本文對核心反例與病例的敘述位置，未完成獨立逐篇引文正確性驗證。\n\n## Methods and Critical Appraisal\n\n| 面向 | 判讀 | 原文依據 |\n|---|---|---|\n| 搜尋與篩選 | 有多資料庫及雙人篩選的優點；但完整檢索式、每庫數量、排除原因及流程圖未見，重現性受限 | §4，p.4 |\n| 研究異質性 | 動物種類、結腸炎模型、生酮組成、酮體配方、給藥時點差異大；不可視為單一介入 | §4.1、表 1，pp.4–7 |\n| 人體選樣 | 病例系列從社群招募正面反應者，沒有比較組；單例為未成年 | §4.2，p.7 |\n| 結局量測 | 病例系列以 IBDQ-32 自報改善，沒有內視鏡或生物標記證明黏膜癒合 | §4.2，p.7 |\n| 替代解釋 | 同時減少加工食品與添加物、改變可發酵醣與微生物代謝，不能分離酮症效果 | §4.2，p.7 |\n| 不利證據 | 高劑量游離酸 BHB 小鼠研究無效；另一小鼠研究酮飲食及 BHB 使炎症惡化 | §4.1，p.7；ref.43–44 |\n\n敘述性回顧沒有預設可用 RoB 2 或 ROBINS-I 合成的一組人體介入結果。上述為搜尋選樣、直接性、測量與因果逐域評讀；未將動物機轉升級為人體療效。沒有可比較的成人試驗效應量或 MCID，`grade_judge.py` 不適用於捏造單一療效分級；IBDQ 改善幅度也不能直接當治療效果。作者在 §4.2 與 §5 承認無已發表 RCT，整體結論仍帶「promising」語氣，臨床解讀須降回假說層級。沒有本回顧的療效試驗註冊號；NCT06351124、NCT07524244 是進行中／招募中的未來研究，非本文結果。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **在問什麼**：酮飲食或補充酮體，是否可能幫助發炎性腸病？\n> - **怎麼找**：作者整理動物機轉與已發表病例，沒有做能估計成人療效的統合分析。\n> - **看到什麼**：動物實驗有好有壞；人體只見病例，沒有已發表隨機試驗。\n> - **怎麼用**：成人 IBD 營養照護可把它當研究話題，仍須評估體重、營養不足、纖維與既有治療；不要以本回顧建議患者自行停藥或採極端限醣。\n> - **還不知道**：哪類患者、何種配方與劑量、長期安全及客觀發炎改善均未證實。\n\n## Clinical Application\n\n對詢問生酮／BHB 的 IBD 患者，先確認疾病活動度、現有治療、營養不良風險、飲食耐受和補充品成分；說明病例系列不等於有效，且限醣可能壓縮纖維及營養素攝取。這是風險溝通與監測建議，不是酮飲食治療處方（§3、§4.2、§5）。\n\n# Resource\n\n## Source\n\n- [出版社全文](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1937871/full)\n- [DOI](https://doi.org/10.3389/fimmu.2026.1937871)\n- 本機身份匹配 PDF 的首頁、中心表 1／§4.2 及末頁參考文獻已抽查；SHA 如上。本文沒有給出正式臨床效益估計。",
       "cards": [],
       "completedAt": "2026-12-14T04:16:44.798Z"
+    },
+    {
+      "id": "doi:10.3389/fimmu.2026.1937871:digest",
+      "paperId": "doi:10.3389/fimmu.2026.1937871",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "A narrative review of evidence for ketogenic diets and ketone body supplementation in inflammatory bowel disease.",
+      "authors": "Reveles K, Jolly C, Burgermaster M, Feagins L",
+      "journal": "Frontiers in Immunology",
+      "year": "2026",
+      "doi": "10.3389/fimmu.2026.1937871",
+      "abstract": "Inflammatory bowel disease (IBD) is a spectrum of chronic conditions characterized by intestinal inflammation, including ulcerative colitis (UC) and Crohn's disease (CD). Despite advances in immunosuppressive and biologic therapies, many patients experience refractory disease, treatment nonresponse, or ongoing subclinical inflammation. Current therapeutic strategies primarily target immune dysregulation, yet the multifactorial pathogenesis of IBD also involves environmental exposures and gut microbiota alterations. Diet has emerged as a key factor influencing IBD onset and course. Given this, dietary interventions such as exclusive enteral nutrition, the Mediterranean diet, and, more recently, the ketogenic diet (KD) and exogenous β-hydroxybutyrate (BHB) supplementation are being explored as adjunctive or alternative therapies. The objective of this narrative review was to describe the rationale for KD and BHB in IBD and to review published preclinical and clinical studies of these dietary approaches and their impact on IBD outcomes. The review included MEDLINE-indexed articles using controlled vocabulary and keyword searches, followed by manual screening of references. Preclinical studies demonstrate that ketosis and BHB attenuate colitis through multiple mechanisms, including inhibition of the NLRP3 inflammasome, suppression of proinflammatory cytokines (TNF-α, IL-6, IL-1β), enhancement of intestinal barrier function, polarization of macrophages toward anti-inflammatory M2 phenotypes, expansion of regulatory T cells, and favorable modulation of gut microbiota composition. Early clinical evidence, limited to case reports and small series, suggests potential benefits of KD in symptom improvement and quality of life. However, robust clinical trials evaluating safety, efficacy, optimal dosing, and sustainability are lacking. Overall, KD and BHB represent promising novel strategies for IBD management, warranting further investigation as potential adjuncts to current medical therapy.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1937871/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43178500/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "safety and interaction"
+      ],
+      "noteTitle": "生酮飲食與酮體補充治療發炎性腸病：全文內容整理",
+      "content": "---\ntags: [research/digest, inflammatory-bowel-disease, ketogenic-diet]\ncitekey: Reveles2026KetogenicIBD\ndoi: 10.3389/fimmu.2026.1937871\naliases: [\"A narrative review of evidence for ketogenic diets and ketone body supplementation in inflammatory bowel disease\"]\n---\n\n> [!summary] 30 秒層\n> 酮飲食與 BHB 對 IBD 有可研究的免疫及腸道機轉，但人體療效與安全性仍未由比較試驗證實。\n> - 本文搜尋 25 篇候選、納入 10 篇，主要是動物研究（§4，p.4）。\n> - 動物研究有改善也有惡化；酮飲食、酮酯與游離酸 BHB 不能視為相同介入（§4.1、表 1）。\n> - 人體只有 1 位 14 歲患者案例與 10 位患者的社群招募病例系列；沒有已發表 IBD 隨機試驗（§4.2，p.7）。\n> - 限醣對纖維與微量營養素、不同 BHB 配方的腸胃反應、長期安全均須再查（§3、§5）。\n> 品質 → 見同 DOI 品質評讀；病例不能證明因果，動物結果也互相衝突。\n\n5 分鐘層：先讀各節「要點」；其下保留完整脈絡及原文節頁。\n\n## 全文地圖\n\n**要點**：作者先交代 IBD 與飲食，再提出酮症機轉，最後分開看動物、人體、知識缺口。\n\n- §1（p.2）說明 IBD 的免疫、屏障與微生物交互作用；§2（pp.2–3）回顧既有飲食介入與地中海飲食位置。\n- §3（pp.3–4）說明生酮飲食及外源 BHB 的理由與風險；§4（pp.4–7）敘述搜尋與 10 篇研究。\n- §5（pp.7–8）列人體試驗、營養、安全、劑量和表型缺口；§6（p.8）總結，pp.9–10 為 47 筆參考文獻。\n\n## 各主題重點\n\n**要點**：可能的好處是機轉假說；臨床可用性受矛盾動物結果與極少人體資料限制。\n\n### IBD 與飲食背景\n\n- IBD 涉及免疫失衡、腸道屏障與微生物；發炎和菌相變動可能互為因果（§1，p.2）。\n- 作者指出纖維對產短鏈脂肪酸的共生菌有作用，並以既有地中海飲食研究作為比較背景（§2，pp.2–3）。這使極低醣飲食可能壓縮纖維的問題格外重要。\n\n### 酮飲食與補充 BHB\n\n- 本文描述一般生酮飲食約 70–80% 脂肪、15–20% 蛋白、5–10% 醣；這是作者對飲食型態的描述，不是 IBD 治療劑量（§3，p.3）。\n- BHB 可涉及 NLRP3、氧化壓力與免疫訊號，但直接補充只提供一種酮體，不能重現飲食改變的所有代謝、纖維及微生物效應（§3，pp.3–4）。\n\n### 動物與機轉研究\n\n- Huang、Abdelhady 等模型報告 BHB 與巨噬細胞極化、NLRP3、屏障損傷改善相關；Cheng 在 IL-10 缺失小鼠見間歇生酮與 Treg／Foxp3 變化（§4.1，pp.4–6、表 1）。\n- Rohwer 在 DSS 小鼠見預防性酮酯有效，該試驗的生酮飲食未明顯改善；Kong 的移植實驗顯示部分效應與菌相有關（§4.1，p.6）。\n- Toivio 的游離酸 BHB 未改善結腸炎；Liu 的小鼠模型中，生酮及 BHB 反而加重炎症，涉及 *Thomasclavelia spiroformis* 和 IL-17 路徑。這些反例不容略過（§4.1，p.7、表 1）。\n\n### 人體研究與未來問題\n\n- 14 歲 Crohn 病案例使用古飲食式生酮飲食；個案不可外推成人（§4.2，p.7）。\n- 10 人病例系列包含 6 位 UC、4 位 CD；多採偏肉食飲食，自報 IBDQ-32 改善 72–165 分。但招募已感覺受益者、缺客觀炎症與對照組，不能判定酮症療效（§4.2，p.7）。\n- NCT06351124 的 BHB 試驗與 NCT07524244 的酮飲食試驗在本文撰寫時分別進行中／招募中；沒有已發表的結果（§4.2，p.7）。作者要求研究不同配方、劑量、疾病活動度、纖維及營養充足（§5，pp.7–8）。\n\n## 機轉白話講解\n\n**要點**：BHB 像同時參與能量和訊號的分子；細胞路徑變化不能自動換算成患者緩解。\n\n- 當醣供應很低時，肝臟製造酮體；BHB 可能降低某些促炎訊號，改變巨噬細胞或 Treg 活性，亦可能改變腸道屏障（§3、§4.1）。\n- 但腸道是一個由飲食纖維、菌群、黏液層和免疫細胞共同作用的系統。改變飲食和喝下 BHB 的影響不一樣；一個模型的生物標記改善，不能等同患者症狀、黏膜或復發改善（§4.1、§5）。\n\n## 臨床意義 / 怎麼用\n\n**要點**：本篇適合回答患者疑問與規劃研究，尚不能提供酮飲食或 BHB 的 IBD 治療建議。\n\n- 面對詢問時說明人體比較證據缺席；避免用病例替代治療效益估計。若患者已自行限醣，營養師應核對體重、飲食多樣性、纖維與營養不足風險，並與照護團隊協調（§3、§5）。\n- 不把小鼠投予量或本文列出的飲食比例直接轉成患者處方；不同 BHB 鹽、酯與游離酸的劑量和腸胃副作用尚未釐清（§5）。\n\n## 重要圖表重述\n\n**要點**：圖 1 是研究假說；表 1 同時記錄有利、無效與不利的動物結果。\n\n- 圖 1（p.3）把免疫、飲食和菌相畫成可能互動機制，未呈現臨床效果。\n- 表 1（pp.5–6）比較動物模型、劑量、是否確認酮症、訊號及功能結果；研究條件差異大，不能把表內劑量當人體建議。表內 Toivio 的 BHB 無效，正文另討論 Liu 的惡化研究（p.7）。\n\n## 與既有認知的對照\n\n**要點**：同 DOI 品質評讀將動物矛盾與病例偏差列為臨床推論界線；私人 vault 本輪未連線比對。\n\n- 同 DOI 品質評讀 → 本篇整理保留「生物學可行」與「人體療效未證實」兩個不同層次。其他 vault 筆記未能核對，不宣稱更新了既有文獻。\n\n## 概念 / 名詞整理\n\n**要點**：分清介入形式與觀察指標，才能正確理解本回顧。\n\n- **生酮飲食**：透過極低醣、較高脂肪改變整體飲食及酮體生成；同時改變纖維與其他營養素（§3）。\n- **外源 BHB**：直接提供酮體的補充方式，並非生酮飲食的完整替代（§3）。\n- **DSS、IL-10 缺失模型**：不同的實驗性小鼠結腸炎條件，與人類慢性 IBD 不等同（§4.1）。\n- **IBDQ-32**：患者自報疾病相關生活品質問卷；分數變化不能單獨證明黏膜發炎減輕（§4.2）。\n\n## 自我測驗\n\n**要點**：四題練習區分機轉、動物與人體證據。\n\n> [!question]- Q1：為何生酮飲食與補充 BHB 不能當相同介入？\n> 生酮飲食同時改變巨量營養素、纖維與菌相；BHB 補充只提供酮體，兩者在小鼠研究也有不同結果（§3、§4.1）。\n\n> [!question]- Q2：10 人病例系列的 IBDQ-32 改善為何不足以證明療效？\n> 從社群招募已有正面經驗者，沒有對照組或客觀發炎指標，且同時改變多種飲食成分；無法分離酮症作用（§4.2）。\n\n> [!question]- Q3：動物研究的哪兩個反例必須一起記住？\n> Toivio 的游離酸 BHB 未改善 DSS 結腸炎；Liu 的模型中生酮與 BHB 加重炎症。研究結果不是一致有益（§4.1，p.7）。\n\n> [!question]- Q4：臨床試驗登錄號能否當本文的人體療效結果？\n> 不能。本文寫作時兩項試驗仍在進行或招募，沒有已發表的比較效果；仍須等待結果（§4.2）。\n\n## Reference\n\n**要點**：內容來自身份匹配的完整 CC BY PDF，未把病例或進行中試驗當成療效試驗。\n\n- Reveles KR et al. *A narrative review of evidence for ketogenic diets and ketone body supplementation in inflammatory bowel disease.* Front Immunol. 2026;17:1937871. doi:10.3389/fimmu.2026.1937871. [出版社全文](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1937871/full)。PDF SHA-256 `fe3f6fe28c387613786da165af4299220bd9057cfdb3e1f9837a36e8715a9f0e`；抽文 SHA-256 `1b492d48bbcdb8de1b15ae2e5dfdc04a81ad5ff83aec93ec6a974e723df71784`。",
+      "cards": [
+        {
+          "title": "生酮飲食與發炎性腸病",
+          "question": "為何生酮飲食和直接補充 BHB 不能視為相同介入？",
+          "answer": "飲食同時改變巨量營養素、纖維及菌相；補充 BHB 只提供酮體，動物試驗也顯示不同結果（§3、§4.1）。",
+          "tags": [
+            "IBD",
+            "mechanism"
+          ]
+        },
+        {
+          "title": "生酮飲食與發炎性腸病",
+          "question": "10 人病例系列為何不能證明生酮飲食治療 IBD 有效？",
+          "answer": "社群招募已有正面經驗者，缺對照組及客觀炎症指標，並同時改變多種飲食成分（§4.2）。",
+          "tags": [
+            "IBD",
+            "bias"
+          ]
+        },
+        {
+          "title": "生酮飲食與發炎性腸病",
+          "question": "有哪些動物研究反例阻止我們說酮體一致有益？",
+          "answer": "Toivio 的游離酸 BHB 無效；Liu 的生酮與 BHB 模型反而加重結腸炎（§4.1，p.7）。",
+          "tags": [
+            "IBD",
+            "animal"
+          ]
+        },
+        {
+          "title": "生酮飲食與發炎性腸病",
+          "question": "兩項登錄的臨床試驗可否當作已知人體療效？",
+          "answer": "不能；本文撰寫時一項進行中、一項招募中，尚無已發表的 IBD 隨機比較結果（§4.2）。",
+          "tags": [
+            "IBD",
+            "trial"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-14T04:21:18.196Z"
     }
   ]
 }
