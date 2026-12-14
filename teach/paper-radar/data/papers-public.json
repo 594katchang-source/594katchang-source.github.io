@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T05:23:57.087Z",
+  "generatedAt": "2026-12-14T05:27:48.114Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -127071,6 +127071,69 @@
       "content": "---\ntags: [source/journal, research/review, obesity, dietary-intervention, boron]\ndoi: 10.1002/fsn3.71599\njournal: Food Science & Nutrition\nyear: 2026\nauthors: Semra Türkoğlu et al.\nstudy_type: 單中心隨機分派、4 週飲食對照試驗\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> **設計／n**：土耳其單中心肥胖成人 40 人，BOR 與 SAFF 各 20 人，兩組均有估計熱量減 500 kcal／日、營養師設計並配送餐食，追蹤 4 週（§2.1–2.3）。**主要偏差**：無預先註冊、樣本小、參與者無盲法、依從性自報；多重結局未見校正（§2、§4.5）。**結果**：體重與體脂的組間差異未達統計顯著；LDL-C 與 HbA1c 報告組間 p=0.041、0.008（表 4–5）。**GRADE**：LDL-C 這個短期代理結局依 `grade_judge.py` 為 very low。**警訊**：表 6 三項 adipokine 的組間 p 值與列出的變化均數／SD 不相稱，必須先釐清。**一句話**：本研究不足以證明高硼飲食比 SAFF 減重更好，也不足以歸因於硼本身。\n\n# Key Points\n\n## Summary\n\n已閱讀身份匹配的 PMC 完整 HTML：題名與 DOI 在文章首頁，方法 §2、表 1–2、結果 §3／表 3–7、討論 §4 與聲明／參考文獻均已核對。來源 SHA-256 `24f069d54976d670de60e14a6bc824fdcfcd37aa6d219df695f692c42c44cb80`；PMCID PMC13856988。HTML 正文已抽成原輪證據文字供逐段核對。Supplementary Tables S1/S2 和原始個人數據未取得並獨立重算。\n\n- **體重**：SAFF 下降 6.8±2.6 kg、BOR 下降 6.0±1.9 kg；組間 p=0.652。兩組各自顯著下降不能說 BOR 優於 SAFF（表 4）。\n- **體脂百分比**：表 4 的變化 SAFF 2.0±1.7、BOR 3.0±1.5 個百分點，組間 p=0.349；摘要與結論把 BOR 的數字較大寫成額外優勢，但組間證據不足。\n- **代理生化指標**：LDL-C 下降 14.6 vs 22.4 mg/dL（組間 p=0.041）；HbA1c 下降 0.3 vs 0.5 百分點（p=0.008），均僅 4 週與 20 人／組，未顯示心血管或糖尿病臨床事件（表 5）。\n- **表 6 核帳問題**：若按其標示的獨立 t 檢定，用 20 人／組、變化均數及 SD 粗算，leptin t≈0.87、adiponectin t≈0.21、ghrelin t≈0.09，與刊出的組間 p=0.018、0.021、0.045 不相稱。這是需作者／資料釐清的報表矛盾，不以三個 p 值支持臨床結論。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **問什麼**：高硼食物組成的減重餐，是否比另一種地中海式減重餐更好？\n> - **怎麼做**：40 位肥胖成人各分 20 人，兩組都吃少 500 kcal／日、由營養師設計的配送餐，4 週前後量體位與抽血（§2）。\n> - **看到什麼**：兩組都減重，沒有證據說高硼組減更多；少數血液指標的組間比較報告有差，但多重比較及表 6 內部數字問題限制可信度（表 4–6）。\n> - **怎麼用**：可作為設計較嚴謹營養試驗的線索，不作高硼飲食或硼補充處方；兩組同時改變許多食品，不能把結果歸因於硼。\n> - **不知道什麼**：長期維持、真正硼攝取量、心血管事件、不同族群效果及表 6 的數值矛盾。\n\n## 全文結構與逐節重點\n\n1. **摘要／§1**：提出高硼飲食與 SAFF 比較；文內稱硼未有成人 RDA、EAR 或 AI。這些是研究動機，不是補充建議。\n2. **§2.1**：單中心、自願求減重的 18–65 歲 BMI≥30 成人，排除慢性病、藥物、酒精與補充品；電腦區塊隨機、密封信封分派，評估者和統計者盲法。未註冊試驗（§4.5）。\n3. **§2.2–2.3／表 1–2**：BOR 目標至少 10 mg 硼／日，SAFF 估 3–5 mg／日；兩組巨量營養素、纖維及熱量赤字設定相同，但食物配方不同，餐食配送。硼含量主要用食物成分表估，沒有烹調後化學驗證。\n4. **§2.4–2.6**：空腹體位、BIA 體組成與血液指標；主結局稱 HbA1c、LDL-C、BMI、腰圍，次結局為 adipokines；主要用成對與獨立 t 檢定，沒有報告多重比較校正或信賴區間。\n5. **§3／表 3–4**：樣本平均 34.7±7.2 歲；兩組體重、腰圍等各自下降，但體重、BMI、腰圍、體脂的組間 p 均 >0.05。\n6. **§3／表 5**：LDL-C、HbA1c 與 B12 的組間變化報告 p<0.05；總膽固醇、三酸甘油脂、葡萄糖、HOMA-IR 無組間差別。B12 可能受不同食物組成影響。\n7. **§3／表 6–7**：adipokine 及相關係數被用來支持機轉，但表 6 的 p 值與摘要數字不相稱；表 7 是變化的相關分析，不能建立硼的直接效應。\n8. **§4–5**：作者承認小樣本、4 週、依從性自報、無註冊；結論仍把體脂與 adipokine 描述成 BOR 額外好處，解讀需回到組間檢定與數值核帳。\n9. **聲明與參考文獻**：Firat University 研究計畫資助，作者聲明無利益衝突；作者揭露 ChatGPT 用於語言潤飾；資料僅可向作者索取。參考文獻與補充檔列於末段，未於本次逐筆獨立驗證。\n\n## Methods\n\n- **分派與照護**：區塊大小 4 的電腦序列、密封信封，評估者與統計者盲法；參與者不能盲。兩組每天 500 kcal 赤字，巨量營養素及 25–30 g 纖維目標相同，仍有多項食物組成差異（§2.1–2.3）。\n- **暴露核驗**：BOR 餐目標 ≥10 mg 硼／日，SAFF 估 3–5 mg；沒有直接測成品或受試者硼暴露。表 1 有如 `2200`、`3530` 的呈現值，與總量 12.823 mg 的小數格式不易對照；本次不據此重建實際硼量（§2.2、表 1）。\n- **結局／統計**：4 週前後測量；未見樣本量估算、ITT 詳述、失訪流程或多重比較控制。只依原表報告，不把單組前後 p 值當兩組效果差（§2.4–2.6）。\n\n## Critical Appraisal\n\n| RoB 2 領域 | 判讀 | 依據 |\n|---|---|---|\n| 隨機序列與隱藏 | 有正面方法描述，仍缺執行稽核 | 電腦區塊序列、密封信封（§2.1） |\n| 偏離指定介入 | 有疑慮 | 無參與者盲法；依從性自報、實吃量未知；無 ITT 詳述（§2.1–2.3、§4.5） |\n| 缺失結果 | 有疑慮 | 40 人各 20 的結果有報，但未見完整流程圖、失訪及預定處理（§2.1、§3） |\n| 結局測量 | 體重與實驗室較客觀；BIA 與飲食暴露有限 | 評估者盲法；BIA 僅短期、硼攝取未化驗（§2.1–2.5） |\n| 選擇性報告 | 高疑慮 | 無預註冊，眾多結局未做多重校正；表 6 p 值與列數不相稱（§2.6、§3、§4.5） |\n\n**整體 RoB**：高疑慮，尤其是選擇性分析／報告；這不是對每個數值宣稱造假，而是正式核對前不能使用其 adipokine 組間 p 值。對 LDL-C 單項的 GRADE 依 `grade_judge.py`：高起點，RoB very serious（−2）、imprecision serious（−1）、其餘本次未降級 → **Very low ⊕◯◯◯**。只有一篇小試驗，無法估不一致性；LDL-C 是直接測得的代理結局，不是心血管事件確定性。\n\n**效果與 MCID**：體重組間差無明確證據；LDL-C 兩組變化差約 7.8 mg/dL，HbA1c 約 0.2 百分點。論文沒有提出這些結局的預定最小重要差，短期代理差不能直接宣稱臨床獲益；未提供組間變化信賴區間（表 4–5）。\n\n**統計核帳**：表 6 宣稱獨立 t 檢定。以兩組各 n=20 的表列變化均數／SD，t=差值÷√(SD₁²/20+SD₂²/20)，leptin 約 0.87、adiponectin 約 0.21、ghrelin 約 0.09，和表列顯著 p 值不相容。可能是表格、SD 或 p 值誤植，也可能實際使用不同分析；原因未證實。表 4 體脂的正文基線與表格亦不完全一致，故此項依表 4 的組間 p=0.349 判讀。\n\n**Spin／推論**：摘要與結論強調 BOR 的體脂優勢，但表 4 組間 p=0.349。`argdown_lint.py` 對「較好的肥胖管理／心代謝臨床效益」標記 surrogate_to_hard_endpoint：短期 LDL-C、HbA1c、adipokines 不能證明心血管或糖尿病臨床事件受益。即使部分代理結果成立，兩個餐型不只硼含量不同，不能稱為硼本身的因果效應。\n\n## Clinical Application\n\n目前不依本研究把「高硼飲食」列為肥胖治療優先選項。若討論餐盤設計，先看熱量赤字、食物品質、可持續性與病人條件；本研究排除慢性病且只追 4 週，不能外推糖尿病或心血管病患者。需要更大、預註冊、核驗實際硼暴露、報告信賴區間和長期結局的試驗（§2、§4.5）。\n\n# Resource\n\n## Source\n\n- [PMC 全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13856988/)\n- [DOI](https://doi.org/10.1002/fsn3.71599)\n- 本機身份匹配完整 HTML SHA-256 `24f069d54976d670de60e14a6bc824fdcfcd37aa6d219df695f692c42c44cb80`；原輪保留抽取結構文字、GRADE 與 argdown 輸入檔供核對。補充檔與原始數據未獨立重算。",
       "cards": [],
       "completedAt": "2026-12-14T05:22:34.981Z"
+    },
+    {
+      "id": "doi:10.1002/fsn3.71599:digest",
+      "paperId": "doi:10.1002/fsn3.71599",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Comparative Effects of a Boron-Rich Diet and a SAFF Diet on Obesity, Lipid Profile, and Adipokines in Obese Adults: A Prospective Controlled Trial.",
+      "authors": "Semra Türkoğlu, Feray Çağiran Yilmaz, Fazilet Erman",
+      "journal": "Food Science & Nutrition",
+      "year": "2026",
+      "doi": "10.1002/fsn3.71599",
+      "abstract": "Diet plays a pivotal role in the management of obesity, and dietary patterns rich in bioactive components may improve metabolic health. The Mediterranean-based SAFF diet and a boron-rich (BOR) diet have been proposed as promising nutritional strategies; however, evidence regarding boron-rich dietary patterns remains limited. This study aimed to compare the effects of the SAFF and BOR diets on anthropometric measurements, lipid profile, glycemic markers, and adipokine levels in obese adults. Forty obese individuals (BMI ≥ 30 kg/m2) were randomly assigned to follow either the SAFF diet or the BOR diet for 4 weeks. Anthropometric measurements, body composition assessed by bioelectrical impedance analysis, biochemical parameters, and serum adipokine levels were evaluated before and after the intervention. Both dietary interventions resulted in significant reductions in body weight, body mass index, waist circumference, and body fat mass, along with improvements in metabolic parameters. Although overall weight loss was similar between groups, the BOR diet led to a greater reduction in body fat percentage. In addition, decreases in LDL cholesterol and HbA1c levels were more pronounced in the BOR group. Serum leptin and ghrelin levels declined significantly in both groups, with greater reductions observed in participants following the BOR diet, while adiponectin levels increased more markedly in this group. Vitamin B12 levels also increased significantly in both groups, with a higher increase in the BOR diet group, likely reflecting dietary composition. In conclusion, both the SAFF and BOR diets exert beneficial effects on obesity-related anthropometric and metabolic outcomes; however, the boron-rich diet appears to provide additional advantages in lipid metabolism, glycemic control, and adipokine regulation. Larger and longer-term studies are warranted to further elucidate the clinical potential of boron-rich dietary interventions in obesity management.",
+      "legalFullTextUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13856988/",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43178540/",
+      "category": "recommended",
+      "tags": [
+        "clinical nutrition technology",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "高硼飲食與 SAFF 減重餐比較：全文內容整理",
+      "content": "---\ntags: [research/digest, obesity, dietary-intervention, boron]\ncitekey: Turkoglu2026BoronSAFF\ndoi: 10.1002/fsn3.71599\naliases: [\"Comparative Effects of a Boron-Rich Diet and a SAFF Diet on Obesity, Lipid Profile, and Adipokines in Obese Adults\"]\n---\n\n> [!summary] 30 秒層\n> 40 位肥胖成人在兩種配送的 4 週減重餐中都減重；高硼餐沒有顯示更多體重或體脂下降，少數短期血液指標差異仍須審慎核對。\n> - BOR／SAFF 各 20 人，兩組均估每天少 500 kcal，餐食由營養師設計配送（§2）。\n> - 體重下降 6.0／6.8 kg，組間 p=0.652；體脂百分比變化 3.0／2.0 點，組間 p=0.349（表 4）。\n> - LDL-C 下降 22.4／14.6 mg/dL，HbA1c 下降 0.5／0.3 百分點；表列組間 p=0.041、0.008（表 5）。\n> - 表 6 的 leptin、adiponectin、ghrelin 組間 p 值與其變化均數／SD 不相稱，不能直接據以推論激素優勢。\n> 品質 → 見同 DOI 品質評讀；短期、小樣本、無預註冊與數值矛盾限制結論。\n\n5 分鐘層：每節先看「要點」，其下是完整數字與來源。\n\n## 研究問題 / 背景\n\n**要點**：作者比較高硼食物餐型與另一種地中海式抗發炎減重餐，而非單一硼補充品。\n\n- 硼在植物性食品中較多；作者認為藉食物提高硼攝取可能改變肥胖相關代謝，但人體飲食研究少（§1）。\n- SAFF 是研究團隊設計的地中海式餐型；兩組都以減重為目標，不能用前後變化單獨估硼效果（§1、§2.2–2.3）。\n\n## 方法\n\n**要點**：40 位在單一私人營養諮詢中心求助的肥胖成人，隨機分至兩種 4 週配送餐，各 20 人。\n\n- 18–65 歲、BMI≥30，排除慢性病、用藥、飲酒和補充品；電腦區塊隨機、信封分派，評估者與統計者盲法，受試者無法盲（§2.1）。\n- 兩組按估計需求每天減 500 kcal，巨量營養素比例及纖維 25–30 g／日目標相同；BOR 食物成分表估 ≥10 mg 硼／日，SAFF 估 3–5 mg／日，但食物組合亦不同，未化驗成品硼量（§2.2–2.3）。\n- 前後測量體位、BIA 體組成、空腹血液；以成對／獨立 t 檢定和相關分析呈現，未註冊試驗或報告多重比較校正（§2.4–2.6、§4.5）。\n\n## 主要發現\n\n**要點**：兩組都改善多項前後測指標，但真正的兩組差異集中在少數短期代理數字。\n\n| 指標 | SAFF／BOR 4 週變化 | 組間 p 與解讀 |\n|---|---|---|\n| 體重 | 下降 6.8±2.6／6.0±1.9 kg | p=0.652，無組間差證據（表 4） |\n| 體脂百分比 | 下降 2.0±1.7／3.0±1.5 點 | p=0.349，數字較大不等於證實優勢（表 4） |\n| 腰圍 | 下降 5.5±2.9／6.4±3.6 cm | p=0.477（表 4） |\n| LDL-C | 下降 14.6±10.8／22.4±21.7 mg/dL | 表列 p=0.041，短期代理結局（表 5） |\n| HbA1c | 下降 0.3±0.2／0.5±0.4 百分點 | 表列 p=0.008；只追 4 週（表 5） |\n| HOMA-IR | 下降 0.5±0.9／0.7±0.4 | p=0.316，未見組間差（表 5） |\n| B12 | 增加 35.0±23.4／42.6±36.8 pg/mL | 表列 p=0.019；作者認為可能因餐食構成不同（表 5） |\n\n- 表 6 報 leptin 與 ghrelin 下降、adiponectin 上升；但依 20 人／組和表列變化均數／SD 簡單核算，三項獨立 t 檢定的顯著 p 值都不相稱。原數據或表格須釐清後再使用（§3、表 6）。\n- 表 7 的激素與 BMI／體重／體脂量相關係數是探索性相關，不能推斷硼使荷爾蒙調節改變（表 7）。\n\n## 臨床意義 / 怎麼用\n\n**要點**：研究支持兩套受控減重餐都能在 4 週內降低體重，但不足以選高硼餐作為優先治療。\n\n- 對成人減重諮詢可討論營養師設計、份量與持續性；本文沒有長期維持或病人重要結局（§2、§4.5）。\n- 本文排除慢性病，結果不能直接套用糖尿病或心血管疾病患者；也沒有量得實際吸收的硼量，不能導出硼補充品劑量（§2.1–2.3）。\n\n## 重要圖表重述\n\n**要點**：讀表 4–6 時要看最右欄組間 p，而非只看每組前後 p<0.001。\n\n- 表 1–2：兩種樣本餐的食品、熱量與估算硼量。表 1 若干硼值顯示為 `2200` 等格式，與 12.823 mg 總值不易核對，不能用來自行配餐（§2.2）。\n- 表 3：40 人平均年齡 34.7±7.2 歲、兩組各 20 人；表 4：體位與體組成前後及兩組變化；表 5：代謝與血脂；表 6：激素，但有內部數字矛盾；表 7：探索相關（§3）。\n\n## 與既有認知的對照\n\n**要點**：同 DOI 品質評讀把組間無差及表 6 核帳列為解讀限制；其他私人 vault 筆記本輪未連線比對。\n\n- 同 DOI 品質評讀 → 本整理按表 4 的組間 p=0.349 解讀體脂，不沿用摘要「額外優勢」的概括句。\n\n## 概念 / 名詞整理\n\n**要點**：分清飲食暴露估計、組內前後變化與組間效果。\n\n- **BOR／SAFF**：兩套食物組合不同的減重菜單，硼攝取只是其中一項差別（§2.2–2.3）。\n- **BIA**：以生物電阻抗估體組成，短期數字需考慮測量條件（§2.4）。\n- **HbA1c／LDL-C**：短期血液代理指標；變化不是糖尿病或心血管事件結果（表 5）。\n- **Adipokines**：脂肪組織相關訊號；本篇 leptin、adiponectin、ghrelin 的表 6 組間 p 值待核（表 6）。\n\n## 自我測驗\n\n**要點**：四題練習區分組間效果、歸因與數值核帳。\n\n> [!question]- Q1：兩組體重都顯著下降，能否說 BOR 減重較好？\n> 不能。SAFF 下降 6.8 kg、BOR 6.0 kg，組間 p=0.652；應比較兩組變化，不用各組前後 p 值（表 4）。\n\n> [!question]- Q2：為什麼不能把 LDL-C 差異歸因於硼本身？\n> 兩套菜單有不同食品組合，實際硼量未化驗；LDL-C 只是 4 週短期代理指標（§2.2–2.3、表 5）。\n\n> [!question]- Q3：摘要說 BOR 體脂減少更多，應核對哪個數字？\n> 表 4 的組間 p=0.349；BOR 數字雖大，未顯示可靠兩組差異。\n\n> [!question]- Q4：表 6 的激素結果為何不能直接採信？\n> 以各組 20 人和表列變化均數／SD 估的獨立 t 值，與宣稱顯著的三項組間 p 值不相稱；需原數據或作者更正（表 6）。\n\n## Reference\n\n**要點**：本整理依身份匹配的完整開放 PMC 文章，補充表與原始數據尚未獨立驗證。\n\n- Türkoğlu S et al. *Comparative Effects of a Boron-Rich Diet and a SAFF Diet on Obesity, Lipid Profile, and Adipokines in Obese Adults: A Prospective Controlled Trial.* Food Sci Nutr. 2026. doi:10.1002/fsn3.71599. [PMC 全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13856988/)。本機完整 HTML SHA-256 `24f069d54976d670de60e14a6bc824fdcfcd37aa6d219df695f692c42c44cb80`。",
+      "cards": [
+        {
+          "title": "高硼餐與 SAFF 減重餐",
+          "question": "兩組體重都顯著下降，為何不能說 BOR 減重較好？",
+          "answer": "SAFF 下降 6.8 kg、BOR 6.0 kg；組間 p=0.652，前後各自顯著不等於組間有差（表 4）。",
+          "tags": [
+            "obesity",
+            "statistics"
+          ]
+        },
+        {
+          "title": "高硼餐與 SAFF 減重餐",
+          "question": "LDL-C 的短期差異能否歸因於硼本身？",
+          "answer": "不能。兩套菜單的食品組合不同、實際硼攝取未化驗，且 LDL-C 是 4 週代理指標（§2、表 5）。",
+          "tags": [
+            "obesity",
+            "causality"
+          ]
+        },
+        {
+          "title": "高硼餐與 SAFF 減重餐",
+          "question": "摘要稱 BOR 體脂減少更多，須看表 4 的哪個數字？",
+          "answer": "體脂百分比的組間 p=0.349，數字差異未得到可靠組間證據（表 4）。",
+          "tags": [
+            "obesity",
+            "between-group"
+          ]
+        },
+        {
+          "title": "高硼餐與 SAFF 減重餐",
+          "question": "為何表 6 的 adipokine 組間 p 值需先釐清？",
+          "answer": "以各組 20 人和表列變化均數／SD 粗算的獨立 t 值，與三項顯著 p 值不相稱（表 6）。",
+          "tags": [
+            "obesity",
+            "data-quality"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-14T05:26:37.630Z"
     }
   ]
 }
