@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T03:16:23.001Z",
+  "generatedAt": "2026-12-15T03:20:33.778Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -127423,6 +127423,69 @@
       "content": "---\ntags: [source/journal, research/review, older-adults, exercise, nutrition]\ncitekey: Ma2026ExerciseDietOlderAdults\ndoi: 10.3390/nu18233952\njournal: Nutrients\nyear: 2026\nstudy_type: 隨機試驗系統性綜述與統合分析\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> 65 份 RCT 報告納入，34 份提供 36 個結局統合（運動 12、飲食 13、合併 11）；不是 252 個獨立試驗（§3.1）。整體 RoB：6 份低、47 份有疑慮、12 份高（§3.2）。運動對全身脂肪 g=0.47（95% CI 0.22–0.72）；本輪 `grade_judge.py` 重算 moderate。合併介入的步行耐力 g=0.80（0.21–1.39），排除高 RoB 後 g=1.00（−0.48–2.49）；本輪重算 very low，與作者方向一致（§3.3–3.8）。原 PROSPERO CRD420261425358 未獨立讀回；補充資料與 R 程式未取得。結論：不同介入對不同結局可能有益，但不能跨組直接比較或宣稱合併有協同效果。\n\n# Key Points\n\n## Summary\n\n這篇只納入 RCT，搜尋五資料庫至 2026-06-20，按運動、飲食／營養、兩者合併分開統合，不做三類直接比較（§2）。運動對體組成、下肢力量、行動和步行耐力的部分估計偏正；飲食對體重狀態、步行耐力偏正。合併介入的體重、全身脂肪與步行耐力原分析區間未跨零，但排除高 RoB 研究後三項都跨零（§3.3–3.6）。36 結局中 1 項 moderate、5 項 low、30 項 very low（§3.8）；不可只數顯著結局數決定哪種介入較好。\n\n## 白話導讀\n\n對高齡者，體重變小不必然較健康；還要看肌肉、力量與走路能力。這篇把運動、飲食與合併計畫各自和不同對照組比較，因此不能用三欄效果值判定合併一定勝過運動。尤其合併計畫看似較好的三項結果，排除品質較差的試驗後都不穩。作者也沒有證明跌倒、失能或生活品質的長期改善（§2.8、§3.5–4.4）。\n\n## 全文結構與逐節重點\n\n1. **摘要／前言（p1–3）**：以代謝與身體功能雙面向檢查三類生活介入；強調「互補機轉」不等於協同療效。\n2. **納入、搜尋與分析（p3–8）**：五資料庫、兩人篩選擷取、RoB 2、GRADE；REML 隨機效應、修正 Knapp–Hartung、Hedges' g，k≥3 才合併。\n3. **選文與介入（p8–10、圖 1）**：65 份報告、34 份入統合；運動、飲食與共享運動背景的營養加成試驗不可混成同一對比。\n4. **RoB（p10–12、圖 2–3）**：61 平行、1 集群、3 crossover；只有 6 份整體低風險，33 份未充分說明隨機方法。\n5. **運動（p12–13、圖 4）**：全身脂肪、肌量、下肢力量、行動、步行耐力等偏正；整體力量 I²=85%，不宜忽略異質性。\n6. **飲食（p13）**：體重狀態 g=0.47、步行耐力 g=0.43；肌量、糖脂代謝與多數力量結果不明確。\n7. **合併（p13–14）**：體重 g=0.78、全身脂肪 g=0.67、步行耐力 g=0.80，但區間／異質性較大，沒有跨層直接比較。\n8. **敏感度、小研究、GRADE（p15–17、圖 5–6）**：合併三項在排除高 RoB 後失去統計支持；30/36 為極低確定性。\n9. **討論／結論（p17–23）**：作者警告不能推論合併優越或協同、無長期跌倒／失能／生活品質證據。\n10. **聲明／參考文獻（p23–28）**：無外部資助或申報 COI；作者揭露使用 ChatGPT 與 Codex 輔助資料擷取處理、R 程式準備等，原始資料與程式需向通訊作者索取，這次未獨立重算。\n\n## Methods\n\n年齡原則上平均≥60 歲或樣本主要≥60 歲，可納入穩定慢病、肥胖、肌少與功能障礙。運動、飲食、兩者合併均需適格對照；合併對運動單獨、合併對飲食單獨不進主要合併層。PubMed、Web of Science、Embase、CENTRAL、CNKI 搜至 2026-06-20，中文／英文；僅具可得全文。REML 隨機效應、修正 Knapp–Hartung、Hedges' g，≥5 篇給預測區間，leave-one-out 與排除高 RoB 等敏感度；≥10 篇才 Egger。PROSPERO 號有報，原登錄未核（§2）。\n\n## Key Findings\n\n| 層與結局 | k；Hedges' g（95% CI） | 主要限制 |\n|---|---|---|\n| 運動：全身脂肪 | 10；0.47（0.22–0.72） | I²=27.8%；GRADE moderate（§3.3、3.8） |\n| 運動：整體肌力 | 13；0.67（0.13–1.21） | I²=85%，Egger p=0.013（§3.3、3.7） |\n| 運動：步行耐力 | 5；0.64（0.25–1.02） | 尚無可共用 MCID（§3.3） |\n| 飲食：體重狀態 | 15；0.47（0.15–0.79） | I²=76.5%；減重非普遍好事（§3.4） |\n| 飲食：步行耐力 | 6；0.43（0.09–0.77） | leave-one-out 影響支持度（§3.4、3.6） |\n| 合併：體重狀態 | 8；0.78（0.01–1.55） | I²=86.8%；排高 RoB 後跨零（§3.5–3.6） |\n| 合併：全身脂肪 | 7；0.67（0.05–1.29） | I²=71.6%；排高 RoB 後跨零（§3.5–3.6） |\n| 合併：步行耐力 | 5；0.80（0.21–1.39） | 排高 RoB 後 1.00（−0.48–2.49）（§3.5–3.6） |\n\n## Critical Appraisal\n\n**AMSTAR-2 關鍵點**：登錄編號與預先納入條件有報；五資料庫、雙人篩選及擷取、RoB 2、異質性和敏感度有報。僅有全文者納入、英中以外語言不納入，可能漏研究。全文排除清單、資料轉換與各結局 GRADE 詳情主要在未取得補充資料；原資料／R 程式「索取」而非公開，無法獨立重算。不能把這些未核欄位評為通過，也不給完整 AMSTAR-2 總級（§2、§3、p23）。\n\n**RoB／統計**：作者的 6/65 低、47/65 有疑慮、12/65 高 RoB 是報告層，非逐結局的獨立驗證。結局以 Hedges' g 統一方向；「體重有利」只指較低體重／BMI，不代表所有高齡者臨床受益。各層的對照條件不一、沒有直接跨層比較，不能用點估計大小證明合併優越。36 個結局及不同測量提高多重比較與偶然顯著疑慮；未見共同 MCID，不能由 g=0.5 一律推病人重要改善（§2.8、§3、§4）。\n\n**敏感度是核心**：合併層三項原本顯著的結果在排除高 RoB 後均跨零；這不證明無效，而是目前效果不穩。運動若干結果仍正向，飲食體重 g=0.49（0.15–0.83）仍正向。作者的 30/36 very low 與此一致（§3.6–3.8）。\n\n**GRADE 重算**：本輪選合併步行耐力，高 RoB 敏感度、I²=58.3% 與只有五篇／排除後寬 CI，分別降 risk of bias、inconsistency、imprecision 1 級，`grade_judge.py` 得 **Very low**。運動全身脂肪以 RoB 降 1 級，其餘可見領域不降，得 **Moderate**。這是基於主文的本輪判定；S7–S9 未取得，不冒稱複核作者逐格評分（§3.3、3.5–3.8）。\n\n**利益與可重現性**：作者稱無外部經費及 COI；同時揭露生成式 AI 參與資料擷取處理與 R 程式準備。作者稱自行審修並負責，但資料及程式未公開，本輪不能獨立確認數據或分析碼是否無誤（p23）。\n\n### PRISMA 2020 逐項報告稽核（主文可見範圍）\n\n| 項目 | 狀態 |\n|---|---|\n| 1 題名、2 摘要、3 理由、4 目標 | 已報（p1–3） |\n| 5 納入條件、6 資訊來源 | 已報（§2.2–2.3） |\n| 7 完整檢索式 | 部分：指向未取得 Methods S1 |\n| 8 選文、9 擷取、10 資料項 | 已報雙人流程與欄位（§2.4–2.5） |\n| 11 RoB、12 效果量、13 合成方法 | 已報方法（§2.6、§2.8） |\n| 14 報告偏差、15 確定性方法 | 已報方法（§2.7–2.8） |\n| 16 選文結果 | 已報圖 1（p8–9） |\n| 17 研究特徵 | 部分：詳細表 S1–S3 未取得 |\n| 18 研究 RoB | 已報主文圖 2–3；逐判定未獨立驗 |\n| 19 個別研究結果 | 部分：森林圖 S1–S36 未取得 |\n| 20 合成結果 | 已報主文圖 4 與文字（§3.3–3.5） |\n| 21 報告偏差 | 部分：Egger 主文摘要，完整表 S4–S6 未取得 |\n| 22 確定性結果 | 部分：圖 6 與分布有報，詳細 S7–S9 未取得 |\n| 23 討論 | 已報（§4） |\n| 24 註冊、方案、修訂 | 部分：編號有報，原登錄與修訂未核（§2.1） |\n| 25 支持、26 COI、27 資料與程式 | 已報聲明；資料／R 碼需洽作者（p23） |\n\nPRISMA 是報告完整性，不等於可信度評分。[官方 PRISMA 2020 清單](https://www.prisma-statement.org/prisma-2020-checklist)。\n\n## Clinical Application\n\n高齡者的計畫要按基線營養、肥胖、肌少、功能及耐受設計，追蹤體重**與**肌量、力量、移動、跌倒及生活品質；不能只追體重。這篇可支持關注運動對某些體組成與功能結局，但不能據此指定固定蛋白克數、運動劑量或宣稱「運動加飲食一定較好」。對虛弱、共病、多重障礙族群的外推需更謹慎（§2.3、§4.4）。\n\n# Resource\n\n- [DOI](https://doi.org/10.3390/nu18233952)\n- 28 頁身份匹配 PDF；首頁題名／DOI、主文方法與結果、圖 1–6、末頁聲明及參考文獻已核。PDF／文字 SHA 依本輪 execution manifest；補充檔與原程式未取得。",
       "cards": [],
       "completedAt": "2026-12-15T03:15:02.230Z"
+    },
+    {
+      "id": "doi:10.3390/nu18233952:digest",
+      "paperId": "doi:10.3390/nu18233952",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Effects of Exercise and Dietary Interventions on Metabolic Health and Physical Function in Older Adults: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+      "authors": "Ma B, Du X, Xu X, Wang H",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18233952",
+      "abstract": "Background/Objectives: Exercise and dietary interventions may support healthy ageing, but their effects differ across outcomes. This systematic review and meta-analysis evaluated exercise, dietary/nutritional, and combined interventions in older adults. Methods: Five databases were searched from inception to 20 June 2026. Randomized controlled trials were synthesized separately by intervention type. Hedges' g was pooled using restricted maximum-likelihood random-effects models with modified Knapp-Hartung inference when at least three studies were available. Risk of bias, sensitivity analyses, small-study effects, and evidence certainty were assessed. The review was registered in PROSPERO (CRD420261425358). Results: Sixty-five reports were included, and 34 contributed to 36 outcome-specific meta-analyses (exercise, 12; diet, 13; combined interventions, 11). Exercise improved body-weight status, central/regional and whole-body adiposity, muscle quantity, lower-limb and overall strength (g = 0.67, 95% CI 0.13-1.21), mobility, and walking endurance (g = 0.64, 95% CI 0.25-1.02). Dietary interventions improved body-weight status (g = 0.47, 95% CI 0.15-0.79) and walking endurance (g = 0.43, 95% CI 0.09-0.77). Combined interventions improved body-weight status (g = 0.78, 95% CI 0.01-1.55), whole-body adiposity (g = 0.67, 95% CI 0.05-1.29), and walking endurance (g = 0.80, 95% CI 0.21-1.39). However, these three findings were no longer statistically significant after excluding studies at high risk of bias. Other outcomes remained inconclusive. Evidence certainty was moderate for one outcome, low for five, and very low for 30. Thus, most findings should be interpreted cautiously given the limited certainty of the evidence. Conclusions: Benefits were outcome-specific, with generally limited certainty. Although combined interventions showed favorable effects in the primary analyses, these findings were not robust to the exclusion of studies at high risk of bias. The findings do not establish superiority or synergistic effects of combined interventions. Longer trials with direct comparisons are needed.",
+      "legalFullTextUrl": "https://doi.org/10.3390/nu18233952",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43174918/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "design:randomized controlled",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism"
+      ],
+      "noteTitle": "高齡者運動與飲食介入：全文內容整理",
+      "content": "---\ntags: [research/digest, older-adults, exercise, nutrition]\ncitekey: Ma2026ExerciseDietOlderAdults\ndoi: 10.3390/nu18233952\naliases: [Effects of Exercise and Dietary Interventions on Metabolic Health and Physical Function in Older Adults]\n---\n\n> [!summary] 30 秒層\n> 高齡者運動、飲食與合併計畫的效果隨結局而異；體重下降不等於功能變好，合併也未證實較優。\n> - 65 份 RCT 報告、34 份入 36 個結局統合；運動 12、飲食 13、合併 11（§3.1）。\n> - 運動對全身脂肪 g=0.47（95% CI 0.22–0.72）、下肢力量 g=0.61（0.28–0.94）、步行耐力 g=0.64（0.25–1.02）（§3.3）。\n> - 飲食對體重狀態 g=0.47（0.15–0.79）、步行耐力 g=0.43（0.09–0.77）；肌量與多數力量結果未明確（§3.4）。\n> - 合併介入原有三項區間未跨零，但排除高風險試驗後三項均跨零；作者沒有跨層直接比較（§3.5–3.6）。\n> - 品質 → 見同 DOI 品質評讀；36 個結局中 30 個為極低確定性（§3.8）。\n\n# 高齡者運動與飲食介入：全文內容整理\n\n## 5 分鐘層與全文地圖\n**要點**：研究分別統合三類介入對代謝、體組成與身體功能的影響，最後檢查偏差、穩健性及臨床解讀。\n\n1. 前言（p1–3）：健康老化重視獨立功能，不只疾病或單一體重數字；互補機轉不證明合併協同。\n2. 方法（p3–8）：五資料庫、RCT、≥60 歲為原則；三介入層各自對適格對照，以 REML 隨機效應統合。\n3. 試驗與偏差（p8–12、圖 1–3）：65 份報告、34 份入量化；RoB 只有 6 份低、47 份疑慮、12 份高。\n4. 主要結果（p12–14、圖 4）：運動、飲食、合併各自只對部分結局見正向估計；未做跨層優劣比較。\n5. 敏感度與證據確定性（p15–17、圖 5–6）：合併層原本三項正向結果排除高 RoB 後不穩；30/36 為極低確定性。\n6. 討論與結論（p17–23）：提醒體重減少不一定改善肌肉、合併不保證較好，缺長期跌倒、失能和生活品質證據。\n7. 聲明與參考文獻（p23–28）：作者揭露 AI 參與資料擷取／R 程式準備；資料與程式需向作者索取。\n\n## 研究問題 / 背景\n**要點**：作者要知道三類生活介入各自可能改善高齡者的哪些代謝及功能結果。\n\n運動包括阻力、有氧及多組件訓練；飲食包括熱量調整、飲食模式、蛋白質與其他營養補充。把兩種介入放在同一計畫可能互補，但必須由直接對照才能驗證是否優於單一介入（§1）。\n\n## 方法\n**要點**：三種介入層對各自對照分別分析，Hedges' g 的正值表示作者預定方向有利。\n\n檢索 PubMed、Web of Science、Embase、CENTRAL、CNKI 至 2026-06-20，限具可得全文的中文與英文 RCT。納入原則為平均≥60 歲或多數參與者≥60 歲，也容納穩定慢病、肥胖、肌少。每個結局 k≥3 才合併；REML 隨機效應、修正 Knapp–Hartung 推論，k≥5 報預測區間。RoB 2、leave-one-out、不同模型、排除高 RoB 與資料轉換檢查穩健性；≥10 篇才做 Egger（§2）。合併介入對單一介入的增量比較沒有納入主要合併層，因此三層不能互比（§2.3、2.8）。\n\n## 主要發現\n**要點**：運動的部分體組成與功能結果較穩，飲食主要在體重和步行耐力；合併介入結果在敏感度檢查後不穩。\n\n| 介入與結局 | k；g（95% CI） | 來源與注意 |\n|---|---|---|\n| 運動：全身脂肪 | 10；0.47（0.22–0.72） | §3.3；GRADE moderate |\n| 運動：肌量／瘦組織 | 13；0.43（0.18–0.68） | §3.3；I²=55% |\n| 運動：下肢力量 | 6；0.61（0.28–0.94） | §3.3 |\n| 運動：行動能力 | 11；0.28（0.07–0.50） | §3.3；I²=63.8% |\n| 運動：步行耐力 | 5；0.64（0.25–1.02） | §3.3 |\n| 飲食：體重狀態 | 15；0.47（0.15–0.79） | §3.4；I²=76.5%，降低體重未必普遍有利 |\n| 飲食：步行耐力 | 6；0.43（0.09–0.77） | §3.4；leave-one-out 可改變支持度 |\n| 合併：體重狀態 | 8；0.78（0.01–1.55） | §3.5；排高 RoB 後 0.87（−0.01–1.76） |\n| 合併：全身脂肪 | 7；0.67（0.05–1.29） | §3.5；排高 RoB 後 0.71（−0.06–1.48） |\n| 合併：步行耐力 | 5；0.80（0.21–1.39） | §3.5；排高 RoB 後 1.00（−0.48–2.49） |\n\n運動的整體肌力 g=0.67（0.13–1.21）但 I²=85%；飲食的肌量 g=−0.09（−0.38–0.21）、下肢力量 g=0.01（−0.31–0.33）均不確定。合併層的糖代謝、椅子起立、握力與心肺能力區間也很寬（§3.3–3.5）。Egger 在運動握力／整體肌力及飲食整體肌力顯示小研究效應，不能直接判為出版偏差（§3.7）。\n\n## 機轉白話講解\n**要點**：運動給肌肉刺激，營養提供修復材料；有兩者不自動保證加成。\n\n阻力訓練可刺激肌力，飲食若讓能量與蛋白質足夠，可能支持適應；但合併計畫也增加負擔，若熱量限制過多，體重下降可能伴隨瘦組織流失。本文各層的試驗和對照不同，無法從 g 值大小拆出「運動本身、飲食本身、兩者交互作用」各占多少（§1、§4.3）。\n\n## 重要圖表重述\n**要點**：圖 4 的三層點估計需與圖 5 的高 RoB 貢獻及圖 6 的 GRADE 一起看。\n\n- 圖 1：選文流向及 65／34 份報告（p9）。\n- 圖 2–3：研究設計與逐報告 RoB 分布，並非大多數低偏差（p11–12）。\n- 圖 4：36 個結局的分層統合；正值方向依結局定義，體重較低不代表任何高齡者都獲益（p14）。\n- 圖 5：高 RoB 報告對各模型權重的貢獻，20%／50% 為描述參考線，不是固定 GRADE 閾值（p16）。\n- 圖 6：僅 1 項中度、5 項低、30 項極低確定性（p17）。\n- 補充圖表 S1–S40／S1–S9：個別森林圖、敏感度、完整 GRADE 等；本輪未取得，不當已獨立核驗（p23）。\n\n## 臨床意義 / 怎麼用\n**要點**：個別計畫應追蹤肌量、力量與行動，不用「體重下降」或「合併介入」作唯一目標。\n\n可把運動對若干身體功能的正向訊號作為規劃參考；飲食介入要考量能量與蛋白質是否足以維持肌肉。對肥胖、肌少、虛弱及共病者的需要可能不同，本文沒有能直接指定運動強度、蛋白克數或證實合併優越的比較（§4.4）。\n\n## 與既有認知的對照\n**要點**：同 DOI 品質評讀強調合併計畫的正向結果不穩，與本文敏感度分析一致。\n\n已和同 DOI 品質評讀核對主要數值與限制。未對其他 vault 筆記執行搜尋，故不聲稱改變其他既有筆記。\n\n## 概念 / 名詞整理\n**要點**：辨認標準化效果值、異質性與敏感度分析的意義。\n\n- Hedges' g：不同量尺的標準化平均差；本文正值按預先定義方向有利，不是原始公斤、秒數或臨床最小重要差異（§2.8）。\n- I²：研究間觀察差異中可歸於異質性的比例；高時不宜只看合併點估計（§2.8）。\n- Leave-one-out：逐篇拿掉重算；若區間是否跨零改變，顯示結果對單篇敏感（§3.6）。\n- GRADE：對偏差、不一致、間接、不精確與出版偏差的確定性判斷；不等於「顯著／不顯著」（§2.7、§3.8）。\n\n## 自我測驗\n**要點**：用四題練習判讀身體功能、體重與合併介入的邊界。\n\n> [!question]- Q1：合併介入的體重效果 g=0.78，能說比飲食 g=0.47 更好嗎？\n> 不能。兩層是不同試驗與對照條件，作者未做跨層直接比較；也不能由點估計推協同（§2.8、§3.5、§4.3）。\n\n> [!question]- Q2：為何合併層三項原本正向結果仍需保留疑問？\n> 排除高 RoB 報告後三項區間均跨零，顯示結果不穩；這不等於已證明完全無效（§3.6）。\n\n> [!question]- Q3：高齡者飲食介入使體重下降時，還應看什麼？\n> 肌量、力量、走路能力、攝取與耐受；體重下降若伴瘦組織流失不必然是健康改善（§3.4、§4.2）。\n\n> [!question]- Q4：為何不能把運動整體肌力 g=0.67 當成穩定的固定效益？\n> I²=85%、95% CI 0.13–1.21，且 Egger 小研究效應 p=0.013；效果可能隨方案與試驗而變（§3.3、§3.7）。\n\n## Reference\nMa B 等。Nutrients 2026;18:3952。DOI: 10.3390/nu18233952。本文 28 頁身份匹配 PDF、方法／結果／圖 1–6、聲明與末頁已核對；原試驗及補充檔未逐筆獨立讀取。",
+      "cards": [
+        {
+          "title": "高齡者運動與飲食介入",
+          "question": "合併介入體重 g=0.78，能說比飲食 g=0.47 更好嗎？",
+          "answer": "不能。兩層試驗與對照不同，沒有跨層直接比較，也不能據點估計推協同（§2.8、§3.5、§4.3）。",
+          "tags": [
+            "meta-analysis",
+            "comparison"
+          ]
+        },
+        {
+          "title": "高齡者運動與飲食介入",
+          "question": "合併層三項原本正向結果為何仍不穩？",
+          "answer": "排除高 RoB 報告後三項信賴區間都跨零；這不等於證實無效，但顯示證據脆弱（§3.6）。",
+          "tags": [
+            "risk-of-bias",
+            "sensitivity"
+          ]
+        },
+        {
+          "title": "高齡者運動與飲食介入",
+          "question": "高齡者飲食介入使體重下降時，還應追蹤什麼？",
+          "answer": "肌量、力量、步行與實際攝取；體重降低若伴瘦組織流失不必然有利（§3.4、§4.2）。",
+          "tags": [
+            "older-adults",
+            "nutrition"
+          ]
+        },
+        {
+          "title": "高齡者運動與飲食介入",
+          "question": "運動整體肌力 g=0.67 為何不宜當成固定效益？",
+          "answer": "I²=85%、區間 0.13–1.21，Egger 小研究效應 p=0.013；方案與試驗間可能有差異（§3.3、§3.7）。",
+          "tags": [
+            "heterogeneity",
+            "strength"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-15T03:19:09.996Z"
     }
   ]
 }
