@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T14:15:39.875Z",
+  "generatedAt": "2026-12-15T01:41:59.420Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -127246,6 +127246,68 @@
       "content": "---\ntags: [source/journal, research/review, dysphagia, older-adults, malnutrition]\ndoi: 10.5114/pg.2026.167075\njournal: Gastroenterology Review\nyear: 2026\nauthors: Agata Ponińska et al.\nstudy_type: 敘述性綜述\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> 本文是 11 頁敘述性綜述，沒有新收案、統計合併或介入效果估計。討論高齡吞嚥障礙的營養／水分、吸入風險、篩檢、FEES／VFSS、IDDSI 與管灌決策；未交代系統性檢索、納排、偏差風險或證據分級，故文中盛行率範圍與建議不能視為本文驗證的療效（全篇 p433–443）。\n\n# Key Points\n\n## Summary\n\n已核對身份匹配的正式 PDF 首頁題名、DOI、Gastroenterology Review 2026;21(4):433–443 與 CC BY-NC-SA 4.0 聲明；首頁摘要、主文、表 I–III、圖 1–2、結論、聲明及參考文獻可讀。來源 PDF SHA-256 `e57bbeee0bc9e94218d4af4cb3a300c53bbb116acc95e3f616152ae8a09a7496`，文字 SHA-256 `6d20f11258784562ec70bd0d6c13db29a3a9f7633a373c80e8c73ae7570435a8`。所引指引和原研究未逐筆獨立核對。\n\n- 吞嚥困難可減少能量、蛋白質與液體攝取，與營養不良、脫水、肌少及吸入性肺炎相互關聯；這些是綜述引用的關聯與臨床推論，不是本文測出的因果效果（p433–437）。\n- 高風險者應評估吞嚥與營養狀態。EAT-10 是症狀篩檢，文中 ≥3 提示再評估；GUSS 為床邊篩檢，但可能漏掉無聲吸入；確診及機轉評估可按情況選 FEES 或 VFSS（p437–438，表 II）。\n- IDDSI 0–7 級有助共用質地語言；質地與增稠調整需同時追蹤實際熱量、蛋白質與水分，不應只看安全性（p438）。\n- NG／PEG 的選擇要看吞嚥問題可逆性、預後、虛弱程度與病人目標。文中整理：急性可逆狀態可暫時 NG；晚期失智不支持例行 PEG 改善存活或預防吸入的說法，但決策仍須個別化（p438–440，表 III）。\n\n## 白話導讀\n\n高齡者吃得慢、嗆咳、卡住或體重下降，應想到吞嚥障礙，也要查是否吃不夠或喝不夠。不同吞嚥部位需要不同檢查；調整食物質地要保住營養。當吞嚥十分困難時，鼻胃管或胃造口是否有幫助取決於病因能否恢復、整體病況和個人意願，而非單憑「吞嚥障礙」四個字（p434–441）。\n\n## 全文結構與逐節重點\n\n1. **摘要／前言（p433–434）**：提出高齡吞嚥障礙與營養、呼吸和功能負擔，目的是敘述性整合。\n2. **盛行與表 I（p434–435）**：依場域與方法報告社區約 11–22%、機構 40–60% 等異質範圍；不是單一合併盛行率，所引原研究未重算。\n3. **吞嚥生理與病理（p435）**：區分口咽與食道吞嚥障礙，說明口、咽、食道階段與無聲吸入；臨床表現不一定有嗆咳。\n4. **營養不良／肌少型吞嚥障礙（p435–436）**：少吃與肌肉流失可能形成循環；質地調整也可能降低實際攝取，需量測而非假定足夠。\n5. **水分與無聲吸入（p436–437）**：增稠液可能使飲水減少；反覆呼吸道感染需考慮沒有咳嗽的吸入風險。\n6. **篩檢／表 II（p437）**：EAT-10、GUSS 是風險篩檢，不提供完整吞嚥生理診斷；陽性者需進一步評估。\n7. **儀器評估（p437–438）**：FEES 能在床邊看咽喉、殘留與吸入；VFSS 看吞嚥動態和食團通過；依目的、病況與可近性選擇。\n8. **營養管理（p438）**：按 IDDSI 調質地和液體，連同營養及水分需求評估；口服不足時評估管灌。\n9. **管灌／表 III（p438–440）**：急性可逆、漸進神經疾病、晚期失智等情境需分開；管灌不消除吸入，並有管路及生活品質負擔。\n10. **跨專業／圖 1（p440）**：胃腸科、營養師、語言治療、護理、復健與高齡醫療共同照護；圖為角色概念。\n11. **結論／圖 2（p440–441）**：提出篩檢、診斷、保守治療與必要時管灌的建議流程；屬作者提案，未在本文前瞻驗證。\n12. **聲明與參考文獻（p441–443）**：作者稱無外部資助、無利益衝突；參考文獻列於末段。\n\n## Methods\n\n作者稱 narrative review，未提供資料庫、檢索日期、完整檢索式、預定納排與雙人篩選流程；無新樣本數、統計方法、合併效應或預設主要結局（摘要、前言、末段）。表 I–III 為取自文獻的整理，不能用本文的表格估計新效果。\n\n## Critical Appraisal\n\n**優點**：把營養與水分放進吞嚥管理，區分口咽／食道問題、篩檢／確診及不同病程的管灌目標；對晚期失智的管灌限制與病人意願有明示（p435–440）。\n\n**限制**：沒有可重現檢索及正式偏差風險／確定性評估；盛行率取自不同族群和方法，不能直接套用個案。EAT-10 ≥3、管灌時程和圖 2 流程是引用或作者整理，非本文驗證的閾值。文中對質地調整「降低吸入」及跨專業「改善結局」的措辭須回到原研究判斷，不把敘述性綜述當療效確證（p437–441）。\n\n**病人重要結局**：存活、肺炎、進食舒適、自主與生活品質應分開；管灌不會自動避免吸入。晚期失智的證據與價值判斷需與照護團隊及病人／家屬討論（p438–440）。\n\n## Clinical Application\n\n以此文作「應查什麼」的提醒：記錄體重與實際飲食／飲水、吞嚥症狀、呼吸感染、相關疾病與藥物；陽性篩檢後請適任團隊評估，必要時 FEES／VFSS；調質地時追蹤攝取。管灌屬高風險決策，需依可逆性、預後與病人目標個別判斷，不能只憑本綜述下處方（p437–441）。\n\n# Resource\n\n- [DOI](https://doi.org/10.5114/pg.2026.167075)\n- 本輪 11 頁身份匹配 PDF，SHA-256 如上；原始引用研究未逐筆核讀。",
       "cards": [],
       "completedAt": "2026-12-14T14:11:56.465Z"
+    },
+    {
+      "id": "doi:10.5114/pg.2026.167075:digest",
+      "paperId": "doi:10.5114/pg.2026.167075",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Dysphagia in older adults as a clinical problem in gastroenterology: nutritional consequences and interdisciplinary management.",
+      "authors": "Ponińska A, Wojszel Z, Kukliński T, Wojszel P, Kowal M, Kasiukiewicz A, Kuklińska B, Śliwowski J, Zaręba K",
+      "journal": "期刊待核實",
+      "year": "2026",
+      "doi": "10.5114/pg.2026.167075",
+      "abstract": "Dysphagia is a common but frequently underrecognized condition in older adults and represents an important clinical problem in gastroenterological practice. Age-related changes affecting the oral, pharyngeal, and esophageal phases of swallowing, often compounded by neurological and systemic diseases, may impair safe oral intake and adequate nutrition. From a gastroenterological perspective, dysphagia is closely associated with malnutrition, dehydration, sarcopenia, aspiration pneumonia, prolonged hospitalization, and increased mortality. This narrative review summarizes current evidence on the epidemiology, pathophysiology, and clinical consequences of dysphagia in older adults, with particular emphasis on its nutritional implications and relevance to gastroenterological diagnostics and management. The role of interdisciplinary care is discussed, highlighting cooperation between gastroenterologists, dietitians, speech and language therapists, and geriatric teams in the prevention and treatment of dysphagia-related complications.",
+      "legalFullTextUrl": "https://doi.org/10.5114/pg.2026.167075",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43178369/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "dietitian clinical nutrition",
+        "nutrition and dietary pattern",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "高齡吞嚥障礙：營養後果與跨專業處理全文整理",
+      "content": "---\ntags: [research/digest, dysphagia, older-adults, clinical-nutrition]\ndoi: 10.5114/pg.2026.167075\ncitekey: Poninska2026Dysphagia\naliases: [Dysphagia in older adults as a clinical problem in gastroenterology]\n---\n\n> [!summary] 30 秒層\n> 高齡吞嚥障礙的處理須同時顧及吞嚥安全、實際營養與水分攝取，以及病人的照護目標。\n> - 社區高齡者自述症狀約 11–22%，機構住民約 40–60%；族群與測法不同，不可當合併盛行率（p434–435、表 I）。\n> - 少吃、肌少與吞嚥肌無力可能互相加劇；增稠或改質地也可能使水分、蛋白質不足（p435–438）。\n> - EAT-10 ≥3 提示進一步評估；GUSS 可能漏無聲吸入；FEES／VFSS 依問題選用（p437–438、表 II）。\n> - 急性可逆病程可考慮短期鼻胃管；晚期失智不宜把 PEG 當作例行延命或防吸入措施（p438–440、表 III）。\n> - 品質 → 見同 DOI 品質評讀；本文是敘述性綜述，原研究未逐筆核驗。\n\n# 高齡吞嚥障礙：營養後果與跨專業處理\n\n## 5 分鐘層與全文地圖\n**要點**：本文依盛行、吞嚥機轉、營養與水分、無聲吸入、篩檢診斷、營養及管灌決策、跨專業照護展開；沒有新收案或統計合併。\n\n1. 摘要與前言（p433–434）：界定胃腸科與營養問題，指出肌少型吞嚥障礙的雙向循環。\n2. 流行病學、表 I（p434–435）：依場域及共病呈現差異很大的引用估計。\n3. 生理與病因（p435）：區分口咽與食道階段，說明神經、肌肉和結構病因。\n4. 營養不良及肌少型吞嚥障礙（p435–436）：進食減少與吞嚥肌流失可能彼此惡化。\n5. 水分、無聲吸入（p436–437）：增稠液攝取量與沒有咳嗽的吸入都需主動留意。\n6. 篩檢、表 II、儀器評估（p437–438）：EAT-10、GUSS 先辨風險；FEES 與 VFSS 回答不同診斷問題。\n7. 營養管理、管灌、表 III（p438–440）：IDDSI 質地、攝取量與不同病程的 NG／PEG 取捨。\n8. 跨專業、圖 1、結論與圖 2（p440–441）：提出角色分工與建議流程；不是本文驗證的介入效果。\n9. 聲明與參考文獻（p441–443）：無外部經費、作者聲明無利益衝突；本文所引原研究未逐筆核對。\n\n## 各主題重點\n\n### 盛行與病因\n**要點**：數字隨場域及診斷方式變動，不能套成單一個案風險。\n\n- 社區症狀 11–22%、機構 40–60%、住院高風險族群可達 70%；急性中風 50–78%、巴金森病 52–82%、失智 32–45%、肌少最多 60%（p434–435、表 I）。這些是作者引用的異質研究範圍。\n- 口咽問題涉及食團形成、啟動與氣道保護；食道問題可涉及蠕動、黏膜或阻塞。中樞神經病、周邊神經肌肉病、結構病變與肌肉流失可以並存（p435）。\n\n### 營養、水分及呼吸\n**要點**：安全地吃下去與吃得夠、喝得夠是三個需同時查的結果。\n\n- 害怕嗆咳、避開固體、用餐時間延長或改質地，可能使能量、蛋白質、纖維與水分不足；肌肉流失又可降低吞嚥力量（p435–436）。\n- 增稠飲品可能降低飲水量；無聲吸入可沒有咳嗽，反覆呼吸道感染應重新評估吞嚥與營養，而非只憑症狀排除（p436–437）。\n- 作者引用合併營養支持與吞嚥復健可能改善結果的研究，但本文未做系統性偏差評估或效應估計（p436、p440）。\n\n### 篩檢、確診與管理\n**要點**：篩檢陽性須連同病史、藥物、營養及可能的上消化道結構病變評估。\n\n- EAT-10 是十題自評，≥3 提示再評估，認知障礙時受限；GUSS 是床邊不同稠度篩檢，需受訓者且可能漏無聲吸入（p437、表 II）。\n- FEES 可床邊觀察咽喉、殘留及吸入；VFSS 動態觀察口、咽與食道食團通過。依臨床目的、病人狀態與可近性選擇（p437–438）。\n- IDDSI 0–7 級提供共用質地語言；調整須依評估個別化，持續量測體重、飲食、水分及肌肉狀態（p438）。\n\n### 管灌與照護目標\n**要點**：是否使用 NG／PEG 取決於病因可逆性、預後、虛弱、風險與病人意願。\n\n- 急性中風或短暫急病可考慮短期 NG 並重評；表 III 提及中風後 2–4 週再評估，這是引用建議，非本文試驗閾值（p438–439）。\n- 進展性神經疾病需反覆評估；晚期失智的 PEG 未見一致存活或預防吸入性肺炎證據，管灌也無法消除口咽分泌物吸入；舒適手餵與照護目標討論有其位置（p438–440、表 III）。\n- 末期照護可聚焦舒適、尊嚴與症狀，決策由病人及跨專業團隊共同作成（p439–440）。\n\n## 機轉白話講解\n**要點**：吞嚥像多站接力；有一站慢或力量不足，就可能同時發生進食不足與氣道不安全。\n\n口腔形成食團、舌頭送往咽部、喉部關閉保護氣道，接著食道蠕動送入胃。肌力弱或感覺遲鈍可使食團殘留，卻未必引起咳嗽；吃得少又使吞嚥肌更弱。這是作者整理的生理與臨床循環，不是本文直接量測的因果鏈（p435–437）。\n\n## 重要圖表重述\n**要點**：三表呈現不同場景；兩圖是角色與作者提議流程。\n\n- 表 I：中風、巴金森病、失智與肌少的引用盛行率；分母與方法不同（p434）。\n- 表 II：EAT-10 的自評限制及 GUSS 的無聲吸入限制（p437）。\n- 表 III：急性可逆、進展性疾病、晚期失智、重度虛弱及末期的管灌效益與負擔並列（p438–439）。\n- 圖 1：胃腸科、營養師、語言治療、護理與復健、心理等分工（p440）。\n- 圖 2：從懷疑與篩檢、FEES／VFSS 到保守管理及必要時評估管灌；為作者建議流程，未前瞻驗證（p441）。\n\n## 臨床意義 / 怎麼用\n**要點**：把吞嚥症狀、實際攝取、體重與水分、呼吸狀況一起交給合適團隊評估。\n\n記錄進食時間、嗆咳或食物卡住、體重變化、每日攝取與反覆肺部感染；篩檢陽性再釐清部位與原因。調質地後檢查是否真的吃得夠、喝得夠。管灌前討論可逆性、可能益處及病人目標（p437–441）。本文不能單獨作為處方或療效證據。\n\n## 與既有認知的對照\n**要點**：同 DOI 既有品質評讀指出本文為敘述性綜述；本整理保留此限制。\n\n既有品質評讀對 EAT-10、IDDSI 及管灌限制的定位與原文相符；未執行全 vault 概念搜尋，因此不聲稱其他既有筆記有何改變。\n\n## 概念 / 名詞整理\n**要點**：先分清篩檢、器械診斷、質地分類與營養路徑。\n\n- 無聲吸入：食物、液體或唾液進入氣道而沒有保護性咳嗽（p435、p436）。\n- 肌少型吞嚥障礙：整體肌少累及吞嚥肌的臨床情形，營養不足可能使其惡化（p436）。\n- FEES／VFSS：分別用內視鏡及動態 X 光觀察吞嚥（p437–438）。\n- NG／PEG：鼻胃管與經皮內視鏡胃造口；兩者都不保證避免吸入（p438–439）。\n\n## 自我測驗\n**要點**：以下問題檢查能否把安全、營養與照護目標連在一起。\n\n> [!question]- Q1：改成增稠液後，為何仍需記錄實際飲水量？\n> 因增稠可能使飲水減少；吞嚥安全改善不代表水分已足夠，須追蹤脫水風險（p436、p438）。\n\n> [!question]- Q2：EAT-10 陰性或沒有咳嗽，能排除無聲吸入嗎？\n> 不能。自評不顯示吞嚥生理，無聲吸入可沒有咳嗽；高風險或反覆肺部感染者需進一步評估（p435、p437）。\n\n> [!question]- Q3：為何急性中風與晚期失智不應用同一套 PEG 決策？\n> 前者可能部分恢復，可先短期 NG 並重評；後者屬進展性病程，PEG 對存活及防吸入未見一致益處，應優先討論照護目標（p438–440、表 III）。\n\n> [!question]- Q4：FEES 和 VFSS 在本文各自能回答什麼問題？\n> FEES 觀察咽喉殘留、穿透與吸入且可床邊做；VFSS 動態觀察食團在口、咽、食道的通過（p437–438）。\n\n## Reference\nPonińska A 等。Gastroenterology Review 2026;21(4):433–443。DOI: 10.5114/pg.2026.167075。本文 PDF 首頁、表 I–III、圖 1–2 及結論逐節核對；原引用研究未逐筆獨立核驗。",
+      "cards": [
+        {
+          "title": "高齡吞嚥障礙與營養",
+          "question": "改成增稠液後，為何仍需記錄實際飲水量？",
+          "answer": "增稠可能降低飲水量；安全改善不代表水分足夠，須追蹤脫水風險（p436、p438）。",
+          "tags": [
+            "dysphagia",
+            "hydration"
+          ]
+        },
+        {
+          "title": "高齡吞嚥障礙與營養",
+          "question": "沒有咳嗽能排除無聲吸入嗎？",
+          "answer": "不能。無聲吸入沒有保護性咳嗽；高風險或反覆肺部感染者需進一步評估（p435、p437）。",
+          "tags": [
+            "dysphagia",
+            "aspiration"
+          ]
+        },
+        {
+          "title": "高齡吞嚥障礙與營養",
+          "question": "急性中風與晚期失智的管灌決策為何不同？",
+          "answer": "急性中風可能恢復，可先短期鼻胃管再重評；晚期失智的胃造口未見一致存活或防吸入益處，應討論照護目標（p438–440、表 III）。",
+          "tags": [
+            "enteral-nutrition",
+            "goals-of-care"
+          ]
+        },
+        {
+          "title": "高齡吞嚥障礙與營養",
+          "question": "FEES 與 VFSS 在本文各能回答什麼問題？",
+          "answer": "FEES 可床邊看咽喉殘留與吸入；VFSS 動態看口、咽與食道的食團通過（p437–438）。",
+          "tags": [
+            "dysphagia",
+            "diagnosis"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-15T01:39:42.327Z"
     }
   ]
 }
