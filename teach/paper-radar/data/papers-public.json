@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T07:29:08.068Z",
+  "generatedAt": "2026-12-15T07:32:04.227Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -127693,6 +127693,68 @@
       "content": "---\ntags: [source/journal, research/review, nutrition-education, college]\ndoi: 10.3390/nu18234087\njournal: Nutrients\nyear: 2026\nstudy_type: 三組隨機先導試驗\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> 單一美國大學的 6 週三組隨機先導研究，61 人納入完整個案分析（動物蛋白餐盒 22、蔬果餐盒 21、對照 18）。招生與到場顯示執行可行；三組主要飲食與行為結果的組間時間交互作用均未顯著。組內改善不能證明餐盒優於對照。完整個案／依依從性排除、樣本小、多重探索比較未校正、短追蹤及產業資助均限制療效推論（§2.5、§3–5）。\n\n# Key Points\n\n## Summary\n\n研究顯示校園餐盒方案可以招募及運作，卻未證明 6 週餐盒比不提供餐盒更能改善飲食品質、烹調自信、互動營養素養或食物浪費。蔬果組飲食品質、動物蛋白組烹調自信與營養素養的組內變化屬探索訊號（§3.1–3.5）。\n\n## 白話導讀\n\n同一組學生前後進步可能來自時間、測試、參與研究或其他生活變化；要說餐盒有效，關鍵是與對照組的改變相比。本文三組比較沒有明確差異，所以適合當可行性試驗，不適合當療效證明（§3.3–4）。\n\n## 全文結構與逐節重點\n\n1. **摘要／前言（p1–3）**：大學生飲食及烹調障礙，提出每週餐盒作介入。\n2. **設計與招募（p3–4）**：三組隨機先導試驗，單校、無校園餐計畫學生；75 名目標，72 名基線，61 名分析（§2.1–2.2、圖3）。\n3. **介入（p4–6、表1、圖1–2）**：動物蛋白餐盒、蔬果餐盒、無餐盒對照；每週 4 份、6 週，兩介入的食材與教學內容不同（§2.3）。\n4. **測量與分析（p6–9）**：基線與第7週，短版健康飲食指數、烹調自信、互動營養素養、浪費及探索性生理指標；重複測量 ANOVA 與組內 t 檢定，完整個案分析（§2.4–2.5）。\n5. **參與與結果（p9–13、表2–4、圖3–5）**：61 人完成，兩餐盒組組內部分分數增加，但三組間無一致差異（§3）。\n6. **討論與結論（p13–16）**：可行性較明確；療效需較大、較久及更嚴謹評估（§4–5）。\n7. **聲明與參考（p16–19）**：Pork Checkoff 資助；作者稱資助者未介入設計、資料或發表，無申報 COI。\n\n## Methods\n\n研究於美國 University of Maine 對符合資格本科生做單校隨機先導試驗。先從合格者隨機選 75 人，再以名單順序分到三組各 25；實際基線 72、後測 61。兩介入組每週領 4 份餐盒共 6 週，動物蛋白組含食材、食譜與影片，蔬果組領相同蔬果但需自行安排其他材料；對照僅接受相同測量。主要飲食與行為指標第1及第7週量測。分析排除未達餐盒領取條件或沒有後測者，採 per-protocol complete-case，非嚴格 intention-to-treat；組內 t 檢定未多重校正（§2、圖3）。\n\n## Key Findings\n\n| 結果 | 本文數字 | 解讀 |\n|---|---|\n| 可行性 | 後測 61/72 = 85%；兩介入組每週領餐盒者約 76%（§3.1、§4） | 執行訊號；不等於療效。 |\n| 蔬果組飲食品質 | sHEI 46.1→52.0，組內 p=0.007（表3） | 未證明優於另兩組。 |\n| 動物蛋白組烹調自信 | 15.8→16.7，組內 p=0.03（表3） | 探索性、未校正。 |\n| 動物蛋白組營養素養 | 組內 p=0.02（§3.3） | 量尺及小樣本限制。 |\n| 三組比較 | 飲食與行為的條件×時間交互作用皆未顯著（§3.5） | 主要因果比較不支持餐盒效果。 |\n| 生理指標 | 表4僅描述 BMI、體脂、血壓、膽固醇等（§3.4） | 無推論檢定，不可宣稱改善。 |\n\n## Critical Appraisal\n\n**設計與偏差**：雖稱隨機，先隨機選合格者、再依順序配組的分配隱藏程度不清；無盲法。依領盒及後測完成排除，可能產生選擇偏差。三組基線檢定未顯著不能保證所有預後因子平衡（§2、§3.2）。\n\n**統計**：先導試驗沒有療效檢定力；大量組內 t 檢定未校正多重比較，偶然顯著可能性增加。真正的三組交互作用均未顯著，另做的兩餐盒組比較一項 p=0.04 屬探索，不能越過整體無差異結果。未取得補充表，無法獨立檢查全部組間效果與區間（§2.5、§3.5）。\n\n**測量／適用**：飲食、浪費與行為多依自陳，浪費僅探索題而非驗證量尺；6 週不足觀察長期維持。單校、排除某些飲食限制及須到校取餐者，外推到其他校園有限。兩餐盒組除蛋白來源外也有食材及教學差異，不能把組間差別解釋成動物蛋白本身的效果（§2.3–2.4、§4）。\n\n**資助**：Pork Checkoff 支持研究，作者聲稱未參與設計、分析或出版並申報無 COI；資助與動物蛋白方案相關，解讀時仍應保持透明。本輪未獨立核驗原始資料或補充材料（p16）。\n\n## Clinical Application\n\n可把每週發放及高後測率當成校園服務設計的初步可行性資訊。若要採用以改善飲食，應先做更大且能保留所有隨機者的組間評估，測長期飲食與客觀浪費；本文不足以推薦動物蛋白或蔬果餐盒為已證實有效的營養介入（§4–5）。\n\n## 結論\n\n方案可行；改善飲食及行為的療效尚未證實。不可把組內 p 值當作隨機對照的正面結果。\n\n## Source\n\nWatras E 等。*Feasibility and Preliminary Dietary and Behavioral Outcomes of a Six-Week Meal Kit Program Among College Students: A Randomized Controlled Pilot Study.* Nutrients. 2026;18:4087. [DOI: 10.3390/nu18234087](https://doi.org/10.3390/nu18234087)。本輪核讀身份吻合 19 頁 PDF，首 p1–4、中 p9–13、末 p15–16 抽核。",
       "cards": [],
       "completedAt": "2026-12-15T07:28:21.193Z"
+    },
+    {
+      "id": "doi:10.3390/nu18234087:digest",
+      "paperId": "doi:10.3390/nu18234087",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Feasibility and Preliminary Dietary and Behavioral Outcomes of a Six-Week Meal Kit Program Among College Students: A Randomized Controlled Pilot Study.",
+      "authors": "Watras E, Sullivan A, Kubinsky B, Mena N, Gayer K, Strout K, Yerxa K, Mackay-Morgan C, McNamara J",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18234087",
+      "abstract": "Background/Objective: This randomized controlled pilot study evaluated the feasibility of a six-week meal kit program and explored within- and between-condition changes in diet quality, cooking self-efficacy (CSE), and interactive nutrition literacy (INL), and food waste among college students. Methods: Undergraduate students (ages 18-25; n = 72 at baseline, and 61 included in final analyses) were randomly assigned to one of three study conditions: (1) animal-protein meal kit, (2) produce-only meal kit, or (3) control. Animal-protein and produce-only participants picked up four meal kits/week for six weeks. Data were collected at baseline and post-program. Outcomes included diet quality (Short Healthy Eating Index), CSE, INL, and food waste. Feasibility was assessed through recruitment and attendance. Descriptive statistics, one-way ANOVA, paired-samples t-tests, and repeated-measures ANOVA examined baseline differences and within- and between-condition changes over time. Results: Recruitment targets were achieved for all conditions, and post-program retention exceeded 80.0%. Diet quality improved significantly within the produce-only condition (p = 0.007). CSE and INL improved significantly within the animal-protein condition (p = 0.03 and p = 0.02, respectively). No significant differences were observed between the three conditions over time. Conclusions: A meal kit program demonstrated promising feasibility among college students. Preliminary within-condition improvements in diet quality, CSE, and INL were observed; however, the absence of significant between-condition differences limits the ability to attribute these improvements to the meal kit program. Larger, adequately powered studies are needed to further evaluate the program's effects on dietary and behavioral outcomes among college students.",
+      "legalFullTextUrl": "https://www.mdpi.com/2072-6643/18/23/4087/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43175060/",
+      "category": "recommended",
+      "tags": [
+        "design:randomized controlled",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "大學生六週餐盒先導試驗：全文整理",
+      "content": "---\ntags: [research/digest, nutrition-education, college]\ncitekey: Watras2026MealKitPilot\ndoi: 10.3390/nu18234087\naliases: [Feasibility and Preliminary Dietary and Behavioral Outcomes of a Six-Week Meal Kit Program Among College Students]\n---\n\n> [!summary] 30 秒層\n> 六週校園餐盒計畫可招募且多數學生回到後測；目前沒有證據顯示它比對照更能改善飲食或行為。\n> - 三組隨機先導試驗，61 人納入完整個案分析（§2–3）。\n> - 61/72（85%）完成後測，兩餐盒組約 76% 每週領盒（§3.1、§4）。\n> - 蔬果組飲食品質 46.1→52.0，組內 p=0.007；其他組內訊號亦屬探索（表3）。\n> - 三組主要飲食與行為結果沒有顯著組間時間差異（§3.5）。\n> - 品質 → 見同 DOI 品質評讀；小樣本、完整個案及多重檢定限制療效推論。\n\n# 大學生六週餐盒計畫：全文內容整理\n\n## 5 分鐘層與全文地圖\n**要點**：這篇先問方案能否順利執行，再探索飲食及行為，沒有確認療效的規模。\n\n1. 前言 p1–3：大學生的飲食及烹調障礙。\n2. 方法 p3–9：三組隨機、每週四份餐盒、六週；基線與第七週量測，完整個案分析。\n3. 參與與基線 p9–10、圖3、表2：72 人基線、61 人後測；三組分別 22、21、18 人。\n4. 飲食與行為 p10–12、表3：蔬果組飲食品質及動物蛋白組部分自評指標組內上升。\n5. 生理與組間 p12–13、表4：生理變化僅描述；三組間主要變化未見顯著差異。\n6. 討論、限制、結論 p13–16：認為方案可行，仍需更大型及較長研究。\n7. 聲明與參考 p16–19：Pork Checkoff 資助。\n\n## 研究問題 / 背景\n**要點**：研究者想知道校園取餐盒是否可行，以及初步是否改善飲食品質、烹調自信、營養素養與浪費。\n\n學生可能缺時間、材料與規劃能力；餐盒提供食材和食譜，期望減少準備負擔。這是服務及飲食行為研究，沒有臨床疾病治療族群（§1）。\n\n## 方法\n**要點**：三組隨機先導設計，但分析只保留完成後測及達取餐條件者。\n\n美國一所大學的本科生，目標招 75 人。動物蛋白組領含主要食材及食譜影片的餐盒；蔬果組領相同蔬果但自行配其他食材；對照組不領餐盒。兩介入組每週四份，持續六週。第1及第7週測短版健康飲食指數 sHEI、烹調自信、互動營養素養、浪費、自陳飲食及探索性 BMI、體脂、血壓、膽固醇。用重複測量 ANOVA 比三組變化，組內 t 檢定未多重校正。完整個案且依取餐出席排除，不是所有隨機者的分析（§2、圖3）。\n\n## 主要發現\n**要點**：可行性較清楚，組內變化不能替代三組對照。\n\n| 指標 | 數字與解讀 |\n|---|---|\n| 參與 | 61/72 完成後測，85%；兩餐盒組每週領盒者約 76%（§3.1、§4）。 |\n| 蔬果組飲食品質 | sHEI 46.1→52.0，p=0.007，組內差 5.9 分（表3）。 |\n| 動物蛋白組烹調自信 | 15.8→16.7，p=0.03，組內差 0.9 分（表3）。 |\n| 營養素養 | 動物蛋白組組內 p=0.02（§3.3）。 |\n| 三組比較 | 飲食與行為結果的條件×時間交互作用皆未顯著；不能稱餐盒優於對照（§3.5）。 |\n| 生理 | BMI、體脂、血壓等僅描述變化，無推論檢定（表4）。 |\n\n## 機轉白話講解\n**要點**：領到材料可能降低規劃與採購門檻，但是否形成持久飲食改變還沒證實。\n\n餐盒讓學生有食材、食譜和練習機會；短期自信或分數上升可能來自接觸材料，也可能來自參與研究及同期生活變化。只有組間差異才可較好分離介入作用，而本研究未找到清楚差異（§4）。\n\n## 重要圖表重述\n**要點**：圖3呈執行情況，表3呈組內數字，表4只是探索描述。\n\n- 表1（p4–5）：動物蛋白食譜營養組成，不能當所有學生實際攝食量。\n- 圖1–2（p5）：每週餐盒與食譜卡示例。\n- 圖3（p9）：招募、隨機及取餐／完成流程。\n- 表2（p10）：61 人分析樣本的基線特徵。\n- 表3、圖4–5（p10–12）：飲食品質與自評行為前後變化；主要顯著項為組內分析。\n- 表4（p12–13）：探索性生理描述，不能推論治療效益。\n\n## 臨床意義 / 怎麼用\n**要點**：可用於設計校園營養教育的招募與發放流程，不可宣稱已改善健康結局。\n\n若學校要擴充，應先確認成本、可取餐性與學生飲食限制，設計較大試驗保留所有隨機者，預先定義主要結局並追蹤較長時間。動物蛋白與蔬果組差異不能歸因單一蛋白來源，因食材和教學內容也不同（§2.3、§4–5）。\n\n## 與既有認知的對照\n**要點**：同 DOI 品質評讀指出可行性與療效須分開。\n\n已對照本輪同 DOI 品質評讀；未搜尋其他 vault 筆記，不宣稱更新既有筆記。\n\n## 概念 / 名詞整理\n**要點**：讀先導試驗時區分執行率、組內 p 值及組間效果。\n\n- 可行性：能否招募、留住及交付介入（§3.1）。\n- 組內變化：同一組前後比較，不能分離時間及其他因素（§3.3）。\n- 條件×時間交互作用：不同組變化是否不同，較接近本試驗的比較問題（§3.5）。\n- 完整個案分析：只分析有完整資料及達條件者，可能造成選擇偏差（§2.5）。\n\n## 自我測驗\n**要點**：能讀懂先導試驗的主要限制。\n\n> [!question]- Q1：蔬果組 sHEI p=0.007，能說餐盒有效嗎？\n> 不能。這是組內前後比較，三組間主要變化未顯著不同（表3、§3.5）。\n\n> [!question]- Q2：85% 後測率支持什麼結論？\n> 支持短期計畫執行可行，不證明飲食品質或健康改善（§3.1、§4）。\n\n> [!question]- Q3：為何不能說動物蛋白造成某項差異？\n> 兩餐盒組的食材、食譜與教學接觸不只蛋白來源不同（§2.3）。\n\n> [!question]- Q4：完整個案分析可能帶來什麼偏差？\n> 依取餐與後測出席篩選，留下的人可能不同於未完成者，削弱隨機比較（§2.5）。\n\n## Reference\n**要點**：本整理依身份吻合的 19 頁原始 PDF。\n\nWatras E 等。*Feasibility and Preliminary Dietary and Behavioral Outcomes of a Six-Week Meal Kit Program Among College Students: A Randomized Controlled Pilot Study.* Nutrients. 2026;18:4087. [DOI: 10.3390/nu18234087](https://doi.org/10.3390/nu18234087)。首 p1–4、中 p9–13、末 p15–16 已核讀。",
+      "cards": [
+        {
+          "title": "大學生餐盒先導試驗",
+          "question": "蔬果組組內 sHEI p=0.007，能宣稱餐盒有效嗎？",
+          "answer": "不能。這是組內前後比較，三組的主要組間變化未顯著不同（表3、§3.5）。",
+          "tags": [
+            "pilot",
+            "diet-quality"
+          ]
+        },
+        {
+          "title": "大學生餐盒先導試驗",
+          "question": "85% 後測率支持什麼？",
+          "answer": "支持六週方案短期可執行，不證明健康或飲食療效（§3.1）。",
+          "tags": [
+            "feasibility",
+            "trial"
+          ]
+        },
+        {
+          "title": "大學生餐盒先導試驗",
+          "question": "為何不能把兩餐盒組差異歸於蛋白來源？",
+          "answer": "食材、食譜與教學接觸也不同，介入成分沒有單獨分離（§2.3）。",
+          "tags": [
+            "confounding",
+            "nutrition"
+          ]
+        },
+        {
+          "title": "大學生餐盒先導試驗",
+          "question": "完整個案分析會削弱哪項優點？",
+          "answer": "依領盒及後測出席排除，可能破壞隨機分組的可比性（§2.5）。",
+          "tags": [
+            "attrition",
+            "trial"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-15T07:31:22.047Z"
     }
   ]
 }
