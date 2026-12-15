@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T07:47:03.099Z",
+  "generatedAt": "2026-12-15T08:03:54.965Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -127842,6 +127842,32 @@
         }
       ],
       "completedAt": "2026-12-15T07:46:19.661Z"
+    },
+    {
+      "id": "doi:10.3390/foods15234309:review",
+      "paperId": "doi:10.3390/foods15234309",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Gluten-Related Knowledge, Beliefs, Information Sources, and Gluten-Free Diet Adoption: An Exploratory Online Survey.",
+      "authors": "Janković M, Ostojić J, Torović L",
+      "journal": "Nutrition open-access records (PubMed / PMC route)",
+      "year": "2026",
+      "doi": "10.3390/foods15234309",
+      "abstract": "Gluten-free diets (GFDs) are increasingly adopted beyond medically diagnosed gluten-related disorders (GRDs), yet consumers' understanding of their clinical and nutritional implications remains insufficiently characterized. This study assessed gluten-related knowledge, beliefs, and information sources among adults, predominantly in Serbia. A cross-sectional, non-probability online survey was conducted from June 2025 to April 2026. Recruitment was conducted through a combination of a snowball (personal communication networks and respondent sharing) and a targeted approach (GFD-related organizations, online communities, and specialized food businesses). Most respondents were younger, well-educated women, which limits the generalizability of the results. Respondents were classified as those not following a GFD (No-GFD; n = 1467), following a GFD for a self-reported medical reason (M-GFD; n = 121) (diagnosis was not independently verified), or following one without such a reason (NM-GFD; n = 89). Self-reported medical reasons, including celiac disease (CD), wheat allergy and non-celiac gluten sensitivity (NCGS), were pooled in M-GFD. Group-specific frequencies and exploratory multiple correspondence analysis of response categories were used. Exploratory multivariable linear regression examined associations of the knowledge score with medical motivation, age, sex, and medical education background among GFD followers (n = 210). Item-level responses described disease concepts and nutritional beliefs about gluten-free foods (GFFs). M-GFD respondents selected healthcare professionals and CD associations among their information sources. NM-GFD participants relied primarily on Internet searches, reported perceptions of GFFs as inherently healthier, and commonly cited feeling better, a healthy lifestyle, and self-assessed gluten sensitivity as reasons for gluten avoidance. Nevertheless, knowledge gaps persisted even in the M-GFD group, particularly regarding potential micronutrient risks. Internet and social-media use was widespread, and the AI-related information-source option was selected by approximately one-quarter of M-GFD and one-sixth of NM-GFD participants. The multivariable linear regression model explained 11.8% of 0-8 knowledge-score variance (R2 = 0.118; adjusted R2 = 0.101; p < 0.001). Medical motivation was associated with a 0.61-point higher score after adjustment for age, sex, and medical education background (95% CI 0.27-0.95; p < 0.001). These descriptive findings and exploratory adjusted associations identify possible targets for differentiated nutrition education and critical appraisal of digital information. The effectiveness of these proposed approaches requires evaluation.",
+      "legalFullTextUrl": "https://www.mdpi.com/2304-8158/15/23/4309/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43177593/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "health promotion and lifestyle",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "無麩質飲食知識與資訊來源調查：品質評讀",
+      "content": "---\ntags: [source/journal, research/review, gluten-free, nutrition-literacy]\ndoi: 10.3390/foods15234309\njournal: Foods\nyear: 2026\nstudy_type: 探索性橫斷網路調查\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> 塞爾維亞及鄰近地區非機率網路問卷，1,677 份完整合格回覆；無無麩質飲食 1,467、自報醫療原因 121、非醫療原因 89。研究的 0–8 知識量表未經正式心理計量驗證，醫療組診斷也未獨立確認。醫療原因與較高知識分數的調整後關聯為 +0.61 分（95% CI 0.27–0.95）；模型 R²=0.118。各組其他百分比只做描述，不能推因果或代表一般人口（§2–4）。\n\n# Key Points\n\n## Summary\n\n自報醫療原因遵行無麩質飲食者較常使用醫療專業和乳糜瀉組織資訊；非醫療原因者較常依賴網路，並把無麩質食品視為較健康。但招募方式不同、診斷未核、量表未驗證，這些是非代表性樣本的描述。連醫療組仍有微量營養風險認知缺口（§3–4）。\n\n## 白話導讀\n\n「無麩質」是成分限制，不等於營養較好。真正有乳糜瀉等醫療需要者應由專業人員確認疾病與長期飲食安排；自行先停麩質可能影響後續診斷。本文提供教育題目，沒有證明哪種教育方法有效（§3–4）。\n\n## 全文結構與逐節重點\n\n1. **摘要與前言（p1–3）**：乳糜瀉、非乳糜瀉敏感、無麩質食品與資訊來源問題。\n2. **設計／招募（p3–5）**：2025-06 至 2026-04 非機率網路招募，個人分享加病友／商家定向管道；三組依自報原因分類（§2.1）。\n3. **問卷／統計（p5–7）**：研究自製翻譯問卷，20 人先導，未正式驗證；個別題百分比、探索 MCA、GFD 使用者 n=210 的知識分數回歸（§2.2–2.4）。\n4. **一般特徵與信念（p8–15、表1、圖1–5）**：樣本偏年輕、高教育女性；醫療與非醫療組對疾病及加工食品信念不同，屬描述（§3.1–3.2）。\n5. **資訊來源（p16–18、圖6）**：專業、病友、網路與 AI 選項的自報比例（§3.3）。\n6. **限制與應用（p18–21）**：選擇偏差、誤分類、未驗證量表、橫斷性；提出待測教育方向（§3.4–4）。\n7. **參考與附錄（p21–25）**：完整問卷與補充表另列；本輪未獨立取得附錄。\n\n## Methods\n\nGoogle Forms 橫斷調查於 2025-06 至 2026-04 招募塞爾維亞、波士尼亞與蒙特內哥羅成年人。社交分享及疾病社群／專門食品商家定向招募同時使用，來源標籤未保留，無法還原各管道組成。1677 份完整有效回覆、38 份排除；無麩質飲食者 210 人，分自報醫療原因 121、非醫療原因 89。醫療原因包括自報乳糜瀉、麩質敏感或小麥過敏，均未醫療驗證。問卷由既有題翻譯與 20 人先導，未前後翻譯、認知訪談或正式心理計量驗證。多數題只報各組比例，沒有個別題組間推論；探索性多重對應分析及知識 0–8 分回歸（§2）。\n\n## Key Findings\n\n| 結果 | 原文與界線 |\n|---|---|\n| 樣本 | NoGFD 1467、醫療自報 GFD 121、非醫療 GFD 89；非代表性（§2.4）。 |\n| 知識回歸 | 醫療動機調整年齡、性別、醫學教育後 +0.61/8 分（95% CI 0.27–0.95），R²=0.118、調整後 0.101；未驗證量表（摘要、§2.4）。 |\n| 疾病概念 | 自報醫療組 95.9% 認乳糜瀉為自體免疫疾病，但其他特性與營養風險仍有缺口（§3.2、圖2）。 |\n| 資訊 | 醫療組較常列醫療人員與乳糜瀉組織；非醫療組較常列網路與部分替代醫學；AI 選項約前者 1/4、後者 1/6（§3.3、圖6）。 |\n| 健康光環 | 非醫療組較常認加工無麩質食品較健康，並以「感覺較好」「健康生活」等自報理由限制麩質；不能證實真實健康效益（§3.1–3.2）。 |\n\n## Critical Appraisal\n\n**抽樣／分類**：雪球與定向招募使 GFD 群更可能接觸病友網絡、數位資訊及專門商家；網路樣本偏年輕、高教育女性。各組比例不可外推一般人口，招募來源未保留故無法檢查管道差異。醫療診斷、現在／近兩年曾遵行 GFD 及其他狀態均自報，可能誤分類（§2.1、§3.4）。\n\n**測量／統計**：研究量表沒有正式效度及信度研究；0–8 分不是通用營養素養尺度。醫療組 n=121、非醫療組 n=89，樣本差距大；多數比例沒有組間信賴區間或假設檢定。回歸只解釋 11.8% 變異，+0.61 分不證明醫療原因提高知識，且醫療教育、診斷真實性與資訊接觸等混雜仍在（§2.2–2.4、§3.4）。\n\n**因果／適用性**：橫斷自報沒有時間先後，不能說網路資訊導致非醫療 GFD、或 GFD 改變知識。沒有實測飲食品質、營養狀態或教育介入；作者提出的教育與專業追蹤是待驗證建議（§3–4）。\n\n## Clinical Application\n\n衛教可澄清無麩質標示不保證較健康，並在必要時評估纖維、鐵等營養充足性。疑似乳糜瀉者應先由醫療團隊評估，避免自行停麩質使檢測解讀困難；本文不能作為診斷依據，也不能證明特定數位教育方案有效（§4）。\n\n## 結論\n\n研究指出特定網路樣本的知識和資訊缺口；不同原因遵行 GFD 的模式值得進一步研究，但不能外推盛行率或因果效果。\n\n## Source\n\n*Gluten-Related Knowledge, Beliefs, Information Sources, and Gluten-Free Diet Adoption: An Exploratory Online Survey.* Foods. 2026;15:4309. [DOI: 10.3390/foods15234309](https://doi.org/10.3390/foods15234309)。本輪核讀身份吻合 25 頁全文，首 p1–4、中 p11–16、末 p18–21 抽核；補充問卷未獨立取得。",
+      "cards": [],
+      "completedAt": "2026-12-15T08:03:08.346Z"
     }
   ]
 }
