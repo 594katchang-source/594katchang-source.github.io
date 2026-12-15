@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T07:32:04.227Z",
+  "generatedAt": "2026-12-15T07:44:04.179Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -127755,6 +127755,31 @@
         }
       ],
       "completedAt": "2026-12-15T07:31:22.047Z"
+    },
+    {
+      "id": "doi:10.3390/nu18233895:review",
+      "paperId": "doi:10.3390/nu18233895",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Food Wanting Associated with Body Mass Index and Obesity: A Nationwide Web-Based Questionnaire Survey in Japan.",
+      "authors": "Sakamoto S, Fujii K, Fujishima Y, Obata Y, Kimura Y, Kawada K, Nagao H, Fukuda S, Tokuzawa C, Nagai N, Nishizawa H, Shimomura I",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18233895",
+      "abstract": "Background/Objectives: Individual differences in food wanting may influence eating behavior and be associated with obesity. However, how such patterns vary across the BMI range remains unclear. We aimed to characterize BMI-related patterns of food wanting in the general population. Methods: We analyzed a nationwide web-based survey of 15,495 adults in Japan (7971 men and 7524 women). The current desire to eat specific foods was assessed using the Japan Food Preference Questionnaire (JFPQ), in which participants rated 25 food images on a numerical scale from 0 (\"Not at all\") to 10 (\"Extremely\"), with scores summarized into nutrient-based categories of carbohydrate, fat, protein, and dietary fiber. Associations between JFPQ-derived food wanting scores and BMI were first examined across the full BMI range, with particular focus on BMI-related characteristics across the normal-to-higher BMI range. Moreover, wanting scores were compared between individuals with normal weight (BMI 18.5 to <25.0 kg/m2) and those with obesity (BMI ≥ 25.0 kg/m2) according to Japanese criteria, stratified by time since the last meal (<3 vs. ≥3 h). Results: A higher BMI was associated with greater wanting scores for foods in the non-sweet fat category and sugary beverages/juice and with lower wanting scores for foods in the dietary fiber category, particularly vegetables, in both genders. Among normal-weight individuals, wanting scores for non-sweet carbohydrate, non-sweet fat, and protein were lower in the <3 h group than in the ≥3 h group. These differences were not statistically significant among individuals with obesity, whose scores for these categories in the <3 h group were higher than those of normal-weight individuals. Conclusions: Obesity was associated with specific characteristics of self-reported food wanting in this large Japanese population. Prospective studies are needed to determine whether these differences are associated with future weight gain and whether JFPQ assessment can contribute to individualized nutritional counseling.",
+      "legalFullTextUrl": "https://doi.org/10.3390/nu18233895",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43174862/",
+      "category": "recommended",
+      "tags": [
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "日本食物渴求與 BMI 網路調查：品質評讀",
+      "content": "---\ntags: [source/journal, research/review, obesity, food-preference]\ndoi: 10.3390/nu18233895\njournal: Nutrients\nyear: 2026\nstudy_type: 橫斷網路問卷\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> 日本全國配額式網路橫斷問卷，2024 年 11 月招募，15,495 人納入分析。BMI 與部分當下「想吃」評分有小幅關聯，蔬菜／纖維類呈負向；不能推斷食物渴求導致肥胖，也不能以問卷代表實際攝食。網路自選、自陳身高體重、單次測量與殘餘混雜是核心限制（§2–4）。\n\n# Key Points\n\n## Summary\n\n較高 BMI 的受訪者對部分高脂食物與含糖飲料的「現在想吃」評分較高，對蔬菜與纖維類較低；標準化關聯很小。肥胖分組與餐後間隔的探索結果是不同人的單次問卷比較，不是同一人的餐後食慾變化（§3–4）。\n\n## 白話導讀\n\n照片問「現在想不想吃」和真正選購、吃下多少不同。研究可以描述偏好輪廓，不能據此說改變渴求分數就會減重，更不能把肥胖者都視為偏好甜食（§2.2、§3–4）。\n\n## 全文結構與逐節重點\n\n1. **摘要／前言（p1–3）**：區分 food wanting 和 liking，提出 BMI 與特定食物渴求問題。\n2. **設計與問卷（p3–4）**：20–69 歲配額式網路樣本，JFPQ 25 張食物圖，BMI 與距上餐時間皆自陳（§2.1–2.2）。\n3. **統計（p4–5）**：性別分層、年齡及距上餐時間調整、限制性立方樣條與線性模型，Holm 多重比較（§2.3）。\n4. **樣本與類別評分（p5–6、表1）**：15,495 人；BMI 均值 22.0，女性偏瘦者較多（§3.1–3.2）。\n5. **BMI 關聯（p6–8、圖1–3）**：部分脂肪、含糖飲料偏正，蔬菜／纖維偏負；性別和食物種類不同（§3.3）。\n6. **肥胖與餐後時間（p9–10、圖4）**：<3 小時與 ≥3 小時的分組探索，非同一人重複測量（§3.4）。\n7. **女性偏瘦補充、討論及結論（p11–14）**：小效應、測量及網路抽樣限制（§3.5–5）。\n8. **聲明與參考（p15–17）**：Lotte Foundation 等資助，部分作者具企業相關隸屬，需與資料解讀分開。\n\n## Methods\n\n2024-11-01 至 11-05 透過日本網路調查公司以年齡、性別及地區配額招 20–69 歲成人，排除特定自陳疾病及 JFPQ 全部 25 項給相同分數等低可靠回答後，15,495 人進最終分析。25 張食物圖回答「現在多想吃」，依營養類別及食物分組。BMI 由自報身高體重計算；日本定義 BMI≥25 為肥胖。回歸調年齡、距上餐時間，性別分層、樣條檢查非線性；Holm 修正多重比較，另有排除自陳疾病的敏感度分析（§2）。\n\n## Key Findings\n\n| 結果 | 依據與界線 |\n|---|---|\n| 樣本 | 15,495 人、平均 BMI 22.0（SD 3.8）；10,331 人 BMI 18.5–<25（表1）。 |\n| 脂肪／甜飲 | BMI 與部分非甜脂肪及含糖飲料 wanting 呈正向，男女和食物項目各異（§3.3、圖1–3）。 |\n| 蔬菜／纖維 | 蔬菜是男女與 BMI 最強的反向食物項目；纖維類標準化 β 男 −0.029（95% CI −0.052 至 −0.006）、女 −0.046（−0.072 至 −0.020），效應很小（§3.3）。 |\n| 餐後時間 | 正常 BMI 者在距餐 <3 小時對某些食物評分較低，肥胖者分層差異較不明顯；不同人分組不能當作個體餐後反應（§3.4、圖4）。 |\n| 實際攝食 | 本文未量測當下實際食物攝取或能量，因此無法確認評分會否轉為飲食行為（§4）。 |\n\n## Critical Appraisal\n\n**抽樣**：配額可平衡部分人口特徵，但網路參與者仍自選，不能等同日本全體代表性樣本；自陳疾病、BMI 和上餐時間有誤差。以全 25 項同分作低可靠排除合理但可能排除某些真實反應（§2、§4）。\n\n**因果與時間**：橫斷資料無時間先後；高 BMI 可影響渴求，也可能與飲食、環境或藥物共同相關。一次 JFPQ 及自報上餐間隔不能顯示同一人餐後變化或預測未來肥胖。問卷 wanting 非 liking 或實際攝食（§2.2、§3.4、§4）。\n\n**統計與臨床量級**：樣本大使很小差異也顯著；纖維類標準化 β 絕對值約 0.03–0.05，不能當強預測工具。性別、食物、BMI、時間多層分析，即使 Holm 修正，探索性分層仍需獨立重現。年齡和上餐時間有調整，但活動、睡眠、社經、食物可得性及實際攝食等殘餘混雜無法排除（§2.3、§4）。\n\n**利益／可重現**：作者列 Lotte Foundation 等資助，部分作者在企業相關部門；本輪未取得補充資料與原始個體資料，無法重做模型。資助背景不推定結果錯誤，但應透明列示（p15）。\n\n## Clinical Application\n\n可用問卷促進飲食偏好與環境討論，但不應用 BMI 推斷個人食物渴求，也不應以單次 wanting 分數診斷飲食問題或指定減重處方。需要前瞻研究測實際攝食及日後體重變化（§4–5）。\n\n## 結論\n\n研究提供日本大型網路樣本的食物渴求輪廓；關聯小且非因果，尚無證據顯示更改渴求評分會改善肥胖。\n\n## Source\n\n*Food Wanting Associated with Body Mass Index and Obesity: A Nationwide Web-Based Questionnaire Survey in Japan.* Nutrients. 2026;18:3895. [DOI: 10.3390/nu18233895](https://doi.org/10.3390/nu18233895)。本輪核讀身份吻合 17 頁 PDF；首 p1–4、中 p8–11、末 p13–15 抽核。",
+      "cards": [],
+      "completedAt": "2026-12-15T07:43:22.619Z"
     }
   ]
 }
