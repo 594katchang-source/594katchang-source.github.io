@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T03:39:48.107Z",
+  "generatedAt": "2026-12-15T07:21:54.695Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -127575,6 +127575,34 @@
         }
       ],
       "completedAt": "2026-12-15T03:38:41.585Z"
+    },
+    {
+      "id": "doi:10.3390/nu18234051:review",
+      "paperId": "doi:10.3390/nu18234051",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Far Beyond Weight Loss: GLP-1 and Dual GIP/GLP-1 Receptor Agonists, Eating Behavior, and Eating Disorder Risk-A Narrative Review.",
+      "authors": "de Mello Neto S, Nogueira R, Hortencio T",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18234051",
+      "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs), such as semaglutide and liraglutide and the dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1 receptor agonist (GIP/GLP-1RA) tirzepatide, have emerged as highly effective agents for obesity and type 2 diabetes, producing substantial weight loss and metabolic improvements. Beyond these outcomes, accumulating evidence shows that these agents influence body composition, including a reduction in lean mass and eating behavior, reducing appetite, food cravings, and maladaptive eating patterns through integrated peripheral and central mechanisms involving the gut-brain axis and mesolimbic reward pathways. However, this therapeutic potential is accompanied by a clinically relevant paradox: while these agents may ameliorate disordered eating, pharmacovigilance analyses have identified disproportionate reporting signals for restrictive and pathological eating patterns in susceptible individuals, although such signals do not establish incidence or causality. We integrate these effects within a dual-trajectory conceptual framework encompassing eating behavior, nutritional intake, and body composition, and we discuss the clinical relevance of lean mass loss and practical nutritional management, including the estimation of protein requirements in individuals with obesity. The current evidence base is constrained by short follow-up periods, absence of standardized behavioral outcome measures, underrepresentation of vulnerable populations, and the scarcity of prospective studies designed to assess eating disorders and psychiatric endpoints. Growing concerns regarding misuse, including use for aesthetic purposes and unsupervised access, extend the public health implications of these treatments. These issues reinforce the need for structured clinical approaches incorporating screening for eating disorders, nutritional monitoring, and mental health assessment, which are summarized in a stepwise, expert-based clinical algorithm. In conclusion, the benefits of GLP-1RAs and GIP/GLP-1RAs in weight management and metabolic control must be carefully balanced against potential behavioral, nutritional, and psychiatric risks through a comprehensive and individualized clinical approach, with multiprofessional support for patients at higher risk.",
+      "legalFullTextUrl": "https://www.mdpi.com/2072-6643/18/23/4051/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43175018/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "clinical nutrition technology",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "protein and micronutrients",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "GLP-1 類藥物、飲食行為與飲食障礙風險：證據評讀",
+      "content": "---\ntags: [source/journal, research/review, obesity, eating-behavior]\ndoi: 10.3390/nu18234051\njournal: Nutrients\nyear: 2026\nstudy_type: 敘述性綜述\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> 37 頁敘述性綜述，沒有新受試者或統合效應。作者搜尋 2014 年以來的臨床、機制與藥物監測資料；未預先登錄，未提供能重現的完整選文流程。食慾與體重效果比飲食障礙、肌力和長期營養風險的證據更直接。FAERS 等通報比值只表示不成比例通報，不能當發生率或因果風險。圖3為作者提出的臨床流程，尚未驗證（§2、§8–9、§12）。\n\n# Key Points\n\n## Summary\n\nGLP-1RA 和雙重 GIP/GLP-1RA 可減少食慾與體重，也可能改變飲食行為和瘦體重；個別風險需看攝食充足性、肌力、既有飲食障礙與精神健康。本文是敘述性整合，不能證明這類藥物造成飲食障礙，或證明某個監測門檻能改善結果（§3–13）。\n\n## 白話導讀\n\n藥物讓人少餓不一定是問題；若少吃到營養不足、刻意避免進食、功能下降或出現補償行為，就需要重新評估。體重中的瘦體重減少也不能直接等同肌少症，應加看力量及日常功能（§6–9）。\n\n## 全文結構與逐節重點\n\n1. **摘要、前言與方法（p1–4）**：定義 GLP-1RA、tirzepatide 與雙向飲食行為問題；敘述性搜尋，未預註冊（§1–2）。\n2. **雙路徑與機轉（p4–7、圖1）**：同一食慾抑制可能改善暴食，或在易感者形成限制性飲食；周邊胃腸和中樞獎賞訊號共同參與（§3–4）。\n3. **飲食行為（p8–10、圖2）**：渴求、暴食及控制感可能改善，但藥物及結果量尺各異，tirzepatide 的直接行為資料較少（§5）。\n4. **身體組成與功能（p10–13）**：減重含瘦體重；比例及臨床重要性仍有爭論，阻力運動可能減少損失，硬功能結局不足（§6）。\n5. **營養管理（p13–16、表1）**：低攝食量、蛋白質估算、微量營養、胃腸症狀；建議多來自間接證據及專家意見（§7）。\n6. **飲食障礙與精神安全（p16–18）**：藥物監測通報訊號與臨床試驗限制，不能計算發生率或推因果（§8）。\n7. **篩檢與監測（p18–23、表2、圖3）**：治療前後評估飲食障礙、營養及肌力；流程與警示值尚未驗證（§9）。\n8. **特殊族群、誤用、研究缺口與結論（p23–30）**：青少年、衰弱與精神共病資料不足；需要長期前瞻研究與標準化結果（§10–13）。\n9. **聲明與參考（p30–37）**：沒有新資料，作者申報無外部經費與利益衝突。\n\n## Methods\n\n本文為 narrative review，作者檢索 PubMed/MEDLINE 等來源及參考文獻，涵蓋 2014 年後 GLP-1RA 與 GIP/GLP-1RA 的食慾、飲食行為、瘦體重、營養及精神結局。兩名作者獨立篩選後協商；無預先登錄，未提供 PRISMA 流圖、完整納入數、逐研究偏倚表或統合方法。藥物監測來自已出版的 FAERS／VigiBase 分析，本篇沒有重新計算（§2）。\n\n## Key Findings\n\n| 主題 | 原文與界線 |\n|---|---|\n| 食慾與攝食 | 作者引述 tirzepatide 一項自由取食餐比安慰劑約少 525 kcal；單次餐點不能代表長期營養充足（§1、§5）。 |\n| 飲食障礙通報 | 引述 FAERS 分析：暴食 ROR 2.70（95% CI 1.75–4.16）、害怕進食 3.35（1.65–6.78）、自誘嘔吐 3.77（1.77–8.03）；通報比值不是發生率，受通報偏差、適應症及既有精神問題混雜（§1、§8）。 |\n| 瘦體重 | 減重含瘦體重，但是否造成臨床肌少需看力量和功能。試驗測量方式不同，多缺長期客觀功能終點（§6）。 |\n| 蛋白質 | 實際體重在肥胖時可能高估需求；作者討論參考體重或瘦體重估算，但沒有直接試驗驗證最適算法（§7.2）。 |\n| 篩檢及監測 | 表1–2、圖3提供臨床提示；作者稱為實務性、暫定、尚未經驗證的流程或診斷標準（§7、§9）。 |\n\n## Critical Appraisal\n\n**SANRA 角度**：問題與臨床脈絡清楚，按機轉、行為、營養與安全展開，引用試驗及真實世界資料；但無可重現的完整搜尋式、選文流圖、排除清單和逐研究品質表，可能有選文偏差。文中強度分層是作者評述，非正式逐結局 GRADE（§2、表1–2、§12）。\n\n**分母與因果**：FAERS、VigiBase 是自發通報，沒有曝藥總人數及一致追蹤；ROR 不能換算個人風險或藥物間比較。試驗多排除既有精神問題，且非以飲食障礙為預設終點；試驗未見訊號也不足證明安全。改善暴食和出現限制行為可能發生於不同族群，不能用平均值掩蓋易感者（§8）。\n\n**身體組成**：DXA 等瘦體重包括非骨骼肌成分，減重時的變化可能是適應或傷害；缺基線肌肉儲備、肌力與長期功能就不能診斷肌少。運動、熱量及蛋白質的共同影響亦難分離（§6）。\n\n**建議強度**：表1的蛋白質估算、補充及訓練，表2的監測門檻，圖3的風險分層多由專家與間接資料導出。沒有前瞻驗證其敏感度、特異度或改善臨床結局的試驗；不能當正式診斷或固定停藥規則（§7、§9）。\n\n**適用限制**：青少年、老人、衰弱者、既有飲食障礙及精神共病者代表不足。作者揭露無外部經費和利益衝突，但本輪未獨立核驗引用的原始資料及註冊紀錄（§10、§12、p30）。\n\n## Clinical Application\n\n治療前可評估既有飲食障礙、精神狀態、飲食品質及肌肉功能；治療中追蹤攝食是否足夠、胃腸症狀、力量與功能，而非只看體重。若有持續不敢吃、補償行為、明顯營養不足或心情惡化，應由原治療團隊個別評估。本文不提供經驗證的統一劑量、蛋白克數或停藥門檻（§7–9）。\n\n## 結論\n\n可作為照護時的風險辨識地圖；不能用通報訊號宣稱 GLP-1 類藥物會導致飲食障礙，也不能將作者流程視為已驗證指引。\n\n## Source\n\nde Mello Neto SAA 等。*Far Beyond Weight Loss: GLP-1 and Dual GIP/GLP-1 Receptor Agonists, Eating Behavior, and Eating Disorder Risk—A Narrative Review.* Nutrients. 2026;18:4051. [DOI: 10.3390/nu18234051](https://doi.org/10.3390/nu18234051)。本輪核讀身份匹配 37 頁 PDF；首 p1–3、中 p16–22、末 p29–30 抽驗。",
+      "cards": [],
+      "completedAt": "2026-12-15T07:20:58.522Z"
     }
   ]
 }
