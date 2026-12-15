@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T03:20:33.778Z",
+  "generatedAt": "2026-12-15T03:35:46.299Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -127486,6 +127486,32 @@
         }
       ],
       "completedAt": "2026-12-15T03:19:09.996Z"
+    },
+    {
+      "id": "doi:10.3390/nu18234097:review",
+      "paperId": "doi:10.3390/nu18234097",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Environmentally Sustainable Dietary Patterns and Type 2 Diabetes: Prevention, Remission, and Real-World Applicability.",
+      "authors": "Lisco G, Zupo R, Castellana F, Clodoveo M, De Tullio A, Triggiani V",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18234097",
+      "abstract": "Type 2 diabetes mellitus (T2D) and the environmental burden of food systems share a common driver: Westernized dietary patterns rich in refined carbohydrates, ultra-processed foods, and red and processed meat. Sustainable healthy diets may address both challenges. A common definition of such dietary patterns refers to diets that are able to promote health while exerting a low environmental impact and remaining culturally acceptable, affordable, and nutritionally adequate. In this review, we evaluate the evidence linking sustainable dietary patterns to T2D prevention, glycemic and cardiometabolic control, and diabetes remission. The patterns examined are the EAT-Lancet Planetary Health Diet, the Mediterranean and Green Mediterranean diets, plant-based diets, the Dietary Approaches to Stop Hypertension (DASH) diet, the new Nordic diet, and traditional Asian and Mexican diets. The Mediterranean diet has the strongest evidence base in T2D. Randomized trials show lower T2D incidence and, in newly diagnosed patients, a reduced need for glucose-lowering drugs and higher remission rates. The DASH diet consistently lowers blood pressure, while its glycemic effects depend on how the intervention is designed. Evidence for the EAT-Lancet diet is largely observational. Data on plant-based, Nordic, and traditional diets come mostly from small, short-term trials with heterogeneous results. Across patterns, weight loss, visceral fat reduction, and long-term adherence emerge as key determinants of benefit. No single macronutrient distribution appears superior. Environmental impact, affordability, and nutritional adequacy are rarely assessed alongside clinical endpoints. To address this gap, we propose a theoretical reformulation of the concept of sustainability by conceptualizing an equation, the sustainable dietary equation, to provide an hypothesis-generating conceptual framework to estimate the impact of a specific dietary pattern at the planetary scale, not only considering its effects on human health but also environmental footprint and economic implications. Long-term randomized trials with hard clinical endpoints and integrated environmental assessment are needed before sustainable dietary patterns can be fully incorporated into diabetes care.",
+      "legalFullTextUrl": "https://www.mdpi.com/2072-6643/18/23/4097/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43175062/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "scope:clinical-nutrition-context"
+      ],
+      "noteTitle": "永續飲食與第二型糖尿病：敘述性綜述的證據與限制",
+      "content": "---\ntags: [source/journal, research/review, diabetes, sustainable-diet]\ndoi: 10.3390/nu18234097\njournal: Nutrients\nyear: 2026\nstudy_type: 敘述性綜述與概念模型\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> 這是敘述性綜述，並非系統性綜述、統合分析或新臨床試驗。作者檢索 PubMed/MEDLINE、Scopus 與灰色資料至 2026-10-31，兩人處理文獻，參照 SANRA；未交代可重現的完整檢索式、篩選流程、納入篇數或逐研究偏倚結果。地中海飲食的糖尿病相關臨床證據相對較強；其他模式多為觀察或小型短期研究。文中「永續飲食方程式」是待驗證構想，不能用於個案決策（§2、§5–7）。\n\n# Key Points\n\n## Summary\n\n飲食品質、長期遵從與能量需求比固定巨量營養素比例重要；地中海飲食有較多隨機證據，DASH 對血壓有較穩定支持，EAT–Lancet 的糖尿病證據主要來自觀察研究。植物性、北歐與傳統飲食的試驗規模、時間和共同介入差異大，不能直接比較緩解率。環境足跡、可負擔性與營養充足性很少在同一研究中和臨床結局一起測量（摘要、§4–7）。\n\n## 白話導讀\n\n吃得較植物性不等於自動控制糖尿病，仍需看全穀、豆類、蔬果、加工程度、總能量，以及 B12 等營養素是否足夠。已有糖尿病者調整飲食與藥物時需個別追蹤血糖及低血糖風險；本文沒有證明某套永續菜單能單獨讓糖尿病緩解（§4–6）。\n\n## 全文結構與逐節重點\n\n1. **摘要與前言（p1–3）**：提出健康、環境、文化與價格並看；說明糖尿病及食物系統背景。\n2. **方法（p3–4）**：敘述性搜尋與 SANRA 寫作取向；無系統性選文計數或合併估計。\n3. **飲食品質（p4–5）**：巨量營養素比例沒有普遍最優解，食物來源、纖維與加工度重要。\n4. **預防與緩解（p5–7、表1）**：摘述 DPP、DiRECT 等既有試驗；表1比例為橫斷資料衍生模型，不是驗證過的處方。\n5. **各飲食模式（p7–18、表2）**：逐述 EAT–Lancet、地中海及綠色地中海、植物性、DASH、北歐、亞洲與墨西哥傳統飲食；表2強弱標示不是正式 GRADE。\n6. **證據與適用限制（p18–25、圖1）**：環境、價格、營養與臨床效益難同時量測；提出三領域永續飲食方程式，需要驗證及敏感度分析。\n7. **結論、聲明、參考（p26–33）**：強調較長期且同時測臨床與環境結局的試驗；無外部經費，資料可用性不適用。\n\n## Methods\n\n作者稱檢索 PubMed/MEDLINE、Scopus 與灰色資料至 2026-10-31，兩名作者參與搜尋及選文，涵蓋至少三週飲食研究和較短的中介結局研究；使用 SANRA 協助敘述品質。未提供完整布林檢索式、PRISMA 流程、預註冊或完整納入研究清單，無法驗證是否窮盡。無合併效應、樣本總數或新受試者；表2的 qualitative evidence strength 不等於逐結局 GRADE（§2、表2）。\n\n## Key Findings\n\n| 主張 | 原文依據及界線 |\n|---|---|\n| 地中海飲食 | 作者綜合既有隨機試驗，認為在糖尿病發生率、用藥需求及部分緩解結局的支持相對最強；但有些緩解試驗同時加入運動或限時進食，不能歸因於飲食單項（§4–5.2）。 |\n| EAT–Lancet | MASALA 891 人等觀察資料呈較佳關聯；不能由風險關聯推斷介入可預防糖尿病，營養充足、價格及長期可行性仍待查（§5.1）。 |\n| 植物性飲食 | 小型隨機試驗呈部分 HbA1c 改善，常與運動、熱量限制等共同介入；精製植物食品不一定有益，須注意 B12、鐵、鈣等營養（§5.3）。 |\n| DASH | 血壓改善證據較穩，血糖效果隨介入內容及比較組而變；不能直接外推為糖尿病緩解（§5.4）。 |\n| 北歐及傳統亞洲／墨西哥飲食 | 有短期代謝指標或觀察訊號，但糖尿病預防、緩解和長期適用性資料不足（§5.5–5.7）。 |\n| 永續飲食方程式 | 作者自提環境、社會經濟、臨床三領域模型；沒有實際外部驗證、預測效能或臨床閾值（§6、圖1、§7）。 |\n\n## Critical Appraisal\n\n**SANRA 角度**：研究問題及各模式的臨床背景清楚，引用原始試驗、觀察及政策來源，也明列各模式缺口。文獻選擇可重現性有限：無完整搜尋策略、流圖、排除原因及逐研究品質表。敘述性權衡可能受選文偏差影響；不能給與系統性綜述相同的完整性或效應確定性（§2、§5–7）。\n\n**因果與混雜**：MASALA 等觀察關聯有殘餘混雜；多項介入試驗同時改熱量、體重、運動或進食時間，無法分離飲食模式特異效果。緩解定義需看停藥、HbA1c 閾值及持續時間，文中引用的不同試驗與年代標準不可直接合併排名（§4–5）。\n\n**量化與環境證據**：文章引述 DPP 約 58% 預防風險下降及 DiRECT 12 個月 46% 對 4%、24 個月 36% 對 3% 緩解，均是被引用的既有試驗，不是本篇新實驗或統合估計。臨床與環境足跡很少同時評估；運輸、農法、供應鏈及地區價格會改變實際永續性。表1建議比例與圖1方程均屬假說生成（§4、§6）。\n\n**適用性**：對個案先看飲食品質、能量需求、文化與預算，評估 B12、鐵、鈣等風險，再和醫療團隊調整；不能把本文用作糖尿病停藥、單一巨量比例或全球統一永續菜單依據。沒有新的成本效果、長期硬結局或模型驗證（§5–7）。\n\n## 結論\n\n可用於整理飲食選擇及研究缺口；不宜作為某一飲食模式能單獨預防或緩解第二型糖尿病的高確定性證據。作者的永續飲食方程式尚未經臨床及環境資料驗證。\n\n## Clinical Application\n\n有第二型糖尿病或糖尿病前期者，可和營養師依個人血糖、體重、腎功能、用藥、飲食文化及預算選擇富含未精製植物食物的模式，並追蹤是否能長期執行。若增加植物性食物，需確認蛋白質、維生素 B12、鐵與鈣充足；若有降糖藥物，飲食大幅改變前後與醫療團隊檢視血糖及低血糖風險。本文不能單獨支持停藥或指定緩解處方（§4–7）。\n\n## Source\n\nLisco G 等。*Environmentally Sustainable Dietary Patterns and Type 2 Diabetes: Prevention, Remission, and Real-World Applicability.* Nutrients. 2026;18:4097. DOI: [10.3390/nu18234097](https://doi.org/10.3390/nu18234097)。本輪以身份吻合的 33 頁 PDF 全文核讀，來源 SHA-256 `0b23cb1d2b56ea20b9d7ad5186f2b11158cbba0e9f723160982fa028aa23e169`；首、中、末核對 p1、p15–18、p26–27。",
+      "cards": [],
+      "completedAt": "2026-12-15T03:34:18.153Z"
     }
   ]
 }
