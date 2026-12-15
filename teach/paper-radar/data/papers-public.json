@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T03:07:16.147Z",
+  "generatedAt": "2026-12-15T03:11:25.409Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -127334,6 +127334,69 @@
       "content": "---\ntags: [source/journal, research/review, supplements, inflammation, network-meta-analysis]\ncitekey: Hu2026SupplementsHsCRP\ndoi: 10.3390/nu18233984\njournal: Nutrients\nyear: 2026\nstudy_type: 系統性綜述與貝葉斯網絡統合分析\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> 47 篇 RCT 納入綜述，38 篇進入 NMA；主要結局是 hsCRP／CRP，並非心血管事件或疾病發生。作者的發酵人參 hsCRP 對安慰劑估計 −2.40 mg/L（95% CrI −4.72 至 −0.06），水解雞肉萃取 −1.20 mg/L（−2.04 至 −0.38）；少數試驗與寬區間限制解讀（§3.1、§3.4.1）。作者暫定發酵人參的 GRADE 為 **very low**；本輪依五領域輸入 `grade_judge.py` 亦得 **Very low**。PROSPERO 編號 CRD42024586657 見內文，但原登錄內容未讀回核對；S1–S14 補充資料未取得。結論：可作研究線索，不足以推薦某補充品預防疾病或替代既有照護。\n\n# Key Points\n\n## Summary\n\n研究問的是健康成人補充品對發炎**替代指標**的相對影響，不是對症狀、事件或死亡的效益（§1–2）。檢索至 2024 年 6 月、僅英語，47 篇 RCT，38 篇進入 NMA；24 個細成分組用 SUCRA 排名（§2.1–3.4）。發酵人參及水解雞肉萃取對 hsCRP 的網絡估計區間未跨零，柑橘多酚對標準 CRP 為 −2.47 mg/L（95% CrI −4.40 至 −0.55；§3.4）。作者承認最高名次各靠很有限的試驗，且 GRADE 部分只有低或極低（§3.5、§4）。\n\n## 白話導讀\n\n這篇把不同補充品的隨機試驗連成比較網絡。hsCRP 是血液發炎指標；數值下降不等於已證明較少心肌梗塞、失智或死亡。發酵人參和水解雞肉萃取看起來排前面，但單一配方、少量試驗和不精確估計使結論不穩。即使某品牌的特定製劑有效，也不能直接套到其他成分或一般民眾。本文不提供可採用的臨床最小重要差異（MCID）（§2.4、§3.4、§4）。\n\n## 全文結構與逐節重點\n\n1. **摘要與背景（p1–2）**：慢性低度發炎及 hsCRP 的預後關聯，提出補充品比較問題；關聯不構成治療目標的因果證據。\n2. **納入與檢索（p2–3、表 1）**：健康成人、口服補充至少 8 週、RCT；四資料庫至 2024-06，限英語，排除整體飲食、共介入與已診斷慢病。\n3. **偏差、傳遞性與分析（p3–5）**：雙人擷取、RoB 2；貝葉斯隨機效應 NMA，hsCRP 與標準 CRP 分網；node splitting、漏斗圖與 Egger、選定比較的 GRADE。\n4. **選文（p5、圖 1）**：6948 資料庫紀錄加 28 其他，去重 2251；47 篇納入，38 篇 NMA。主文把 4725 說成題名摘要「排除」，卻又有 130 篇全文篩選；流程數字敘述難以直接對平，需回圖與原始清單查證。\n5. **試驗特徵（p6–11、表 2）**：5 篇 crossover，其餘多為平行；介入 8–208 週，配方與劑量差異大，部分族群依體重、性別或年齡分層。\n6. **網絡與主要結果（p12–14、圖 3–4、表 3）**：安慰劑對魚油等比較較多；發酵人參、水解雞肉萃取 hsCRP 的對安慰劑估計區間未跨零；柑橘多酚為標準 CRP 顯著比較。詳細 league table 多在未取得的補充資料。\n7. **次要結局與可信度（p14）**：TNF-α／IL-6 只給類別排名；作者報 44 篇低 RoB、3 篇不明，未做敏感度分析。hsCRP／IL-6 漏斗圖視覺可疑，Egger p 分別 0.134／0.133；可檢驗對比的 node splitting 未見顯著不一致，詳細 CRP 網絡不能評估局部不一致。\n8. **討論與結論（p15–16）**：機轉多是外部研究的生物合理性；作者承認少量比較、BMI 未評估傳遞性、搜尋過期、SUCRA 不能證明臨床優越。\n9. **聲明與參考文獻（p17–23）**：Suntory Beverage & Food Asia 與新加坡國立大學資助，三位作者受雇於該公司；末頁為參考文獻，無新增實驗結果。\n\n## Methods\n\nPICOS：≥18 歲、一般健康成人，口服單一或組合補充至少 8 週，安慰劑或其他補充品對照，hsCRP／CRP 為主要結局，IL-6／TNF-α 為次要結局。搜尋 PubMed、Embase、Cochrane、CINAHL 至 2024-06；雙人篩選、擷取及 RoB 2 評估。以變化量的貝葉斯隨機效應網絡統合分析報 WMD 及 95% CrI；SUCRA 排名，node splitting 查可檢驗的直接與間接不一致（§2）。詳細檢索式與試驗層 RoB 圖表只列於 S1、S7，這次未取得，不能視為已獨立複核。\n\n## Key Findings\n\n| 比較／指標 | 網絡估計與 95% CrI | 解讀 |\n|---|---:|---|\n| 發酵人參粉 vs 安慰劑，hsCRP | −2.40 mg/L；−4.72 至 −0.06 | SUCRA 95.7%；極低確定性，區間貼近零（§3.4.1、3.5） |\n| 水解雞肉萃取 vs 安慰劑，hsCRP | −1.20 mg/L；−2.04 至 −0.38 | SUCRA 92.0%；有限試驗，不能套用其他配方（§3.4.1、§4） |\n| 柑橘多酚 vs 安慰劑，標準 CRP | −2.47 mg/L；−4.40 至 −0.55 | SUCRA 97.1%；作者列低確定性（§3.4.2、3.5） |\n\n有改善報告：hsCRP 7/28、CRP 11/19、IL-6 2/19、TNF-α 2/16 篇；這是研究報告數，不是統合效果（§3.2、圖 2）。沒有病人重要結局、傷害或成本的可比較估計。hsCRP 與標準 CRP 是分開的網絡，不可把兩者估計直接排在同一排行榜（§2.5）。\n\n## Critical Appraisal\n\n**AMSTAR-2 關鍵領域（本輪可核範圍）**：前瞻登錄編號有報但原登錄內容未驗；四資料庫、雙人流程與 RoB 2 有報；英語限制、搜尋截至 2024-06 且 2026-11 才出版，完整性受限；主文僅列全文排除原因總數，逐篇排除名單未見；Bayesian 方法、網絡假設與部分出版偏差檢查有報，但 BMI 缺資料、詳細 CRP 網絡不可做局部不一致檢查；試驗資助／COI 在主文未逐一整合。S1–S14 未取得，不能給完整 AMSTAR-2 總評（§2–4）。\n\n**RoB 與偏差**：作者 44/47 低 RoB、3/47 不明，試驗層判定只能由未取得的 S7 查；本輪不把作者報告當作獨立 RoB 驗證。部分主要結果由特定製劑、稀疏邊支撐；未做敏感度分析的理由是沒有高 RoB，但這不能處理稀疏網絡／分類方式／單一試驗的脆弱性（§3.5、§4）。\n\n**GRADE**：RCT 起點 high；本輪發酵人參 hsCRP 的輸入為 RoB 0、不一致 0、間接性 −1（特定製劑與替代指標）、不精確 −1（稀疏且 CrI 近零）、出版偏差 −1（視覺漏斗疑慮）＝`grade_judge.py` **Very low**，與作者 S14 敘述一致。Egger 未顯著，不將視覺不對稱說成已證實出版偏差；單一對比的嚴重度仍有限制（§3.5）。其他比較缺完整 S14、邊資料，不自行宣稱已重算。\n\n**統計與推論**：主要結局沒有預定 MCID，無法判定 −2.40 mg/L 是否達病人重要差異。排名是相對名次機率，非療效幅度或確定性；多成分、多結局與稀疏網絡增加偶然排行的可能。`argdown_lint.py` 對把 hsCRP 下降推為病人重要獲益的論證標出 `surrogate_to_hard_endpoint`；這是需避免的延伸推論，非作者直接測得的病人結局。發酵製程／雞肉水解物機轉依賴文中引用外部資料，本輪未逐篇驗證（§3.4、§4）。\n\n**利益衝突**：研究由 Suntory Beverage & Food Asia 與新加坡國立大學資助；三位作者受雇於公司，作者有揭露。這是解讀背景，不等於證實結果造假（p17）。\n\n### PRISMA 2020 逐項報告稽核（僅主文，S1–S14 未取得）\n\n| 項目 | 狀態與依據 |\n|---|---|\n| 1 題名、2 摘要、3 理由、4 目標 | 已報（p1–2） |\n| 5 納入條件、6 資訊來源 | 已報（§2.1–2.2） |\n| 7 完整檢索式 | 部分：指向未取得 S1（§2.1） |\n| 8 篩選、9 擷取、10 資料項 | 已報雙人流程與欄位（§2.2–2.3） |\n| 11 單研究 RoB、12 效果量 | 已報工具及 WMD（§2.4–2.5） |\n| 13 合成方法 | 部分：模型／軟體有報，主文未見完整先驗與收斂診斷（§2.5） |\n| 14 報告偏差、15 確定性 | 已報方法（§2.4） |\n| 16 選文 | 部分：圖 1 有報，主文 4725 的敘述與 130 全文篩選不易對平（§3.1） |\n| 17 研究特徵 | 已報表 2（p7–11） |\n| 18 單研究 RoB | 部分：總數有報，細節在未取得 S7（§3.5） |\n| 19 個別研究結果 | 部分：主文表 2 列特徵，效果資料需查補充材料（p7–11） |\n| 20 合成結果 | 已報主要估計、圖與部分 league table（§3.4） |\n| 21 報告偏差、22 證據確定性結果 | 部分：漏斗與 Egger 有報；S14 未取得（§3.5） |\n| 23 討論 | 已報限制與解讀（§4） |\n| 24 註冊／方案／修訂 | 部分：PROSPERO 編號有報，方案與修訂未讀回（§2） |\n| 25 支持、26 利益衝突 | 已報（p17） |\n| 27 資料、程式可取得性 | 部分：泛稱見文章／補充材料或洽作者，未指明可重現分析程式（p17） |\n\nPRISMA 是**報告完整性**稽核；不能把填表數量當成研究偏差風險。網絡統合的直接、間接與混合估計之確定性仍需按各比較評估。[PRISMA 2020 官方清單](https://www.prisma-statement.org/prisma-2020-checklist)；[GRADE NMA 指引](https://www.bmj.com/content/381/bmj-2022-074495)。\n\n## Clinical Application\n\n對健康成人不依此文選購某品牌、規格或高劑量補充品來「抗發炎」。若要討論 hsCRP，先分清它是風險標記、實際高值原因與是否有病人重要結局證據。本文不能外推到已有慢病、高齡虛弱或營養不良者，也不能替代飲食、活動及既有治療（表 1、§4）。\n\n# Resource\n\n- [DOI](https://doi.org/10.3390/nu18233984)\n- 身份匹配 PDF 23 頁、首頁題名／DOI／期刊與末頁參考文獻已抽核；PDF SHA-256 `1cd06a815f0f7c9d6dab4b5edafbb0950ae65ebd3fd51c6b6910949dc3eba5f0`，文字 SHA-256 `0b4ff612e1a7d574f2115d9c711e91341a3800dcc2b35aaf3052f88a6c7d444a`。",
       "cards": [],
       "completedAt": "2026-12-15T03:06:02.808Z"
+    },
+    {
+      "id": "doi:10.3390/nu18233984:digest",
+      "paperId": "doi:10.3390/nu18233984",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Effects of Dietary Supplements on High-Sensitivity C-Reactive Protein Levels in Healthy Individuals: A Systematic Review and Network Meta-Analysis.",
+      "authors": "Hu W, Li X, Yong S, Yau C, Phua L, Kim J",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18233984",
+      "abstract": "Background: Chronic low-grade inflammation is implicated in the development of cardiometabolic and other chronic diseases. High-sensitivity C-reactive protein (hsCRP) is widely used as a clinical biomarker of systemic inflammation, yet the comparative effects of dietary supplements on hsCRP and inflammation-related cytokines in healthy populations remain unclear. Objective: To systematically evaluate and compare the effects of dietary supplements on hsCRP, CRP, and pro-inflammatory cytokines including interleukin-6 (IL-6) and tumor necrosis factor-alpha (TNF-α) in healthy adults using a network meta-analysis. Methods: Randomized controlled trials (RCTs) of at least 8-week intervention duration were identified through PubMed, Embase, the Cochrane Library, and CINAHL. Eligible articles are those that assessed dietary supplements versus placebo or other supplements in healthy adults. Primary outcomes were hsCRP and CRP; secondary outcomes included IL-6 and TNF-α. Data were pooled using Bayesian random-effects network meta-analysis, with results expressed as weighted mean differences (WMDs) with 95% credible interval (CrIs) and ranked using surface under the cumulative ranking (SUCRA). Results: Forty-seven RCTs were included, of which thirty-eight contributed to the network meta-analysis. Fermented ginseng powder and hydrolyzed chicken extract significantly reduced hsCRP compared with placebo (WMD: -2.40 mg/L, 95% CrI -4.72, -0.06; WMD: -1.20 mg/L, 95% CrI -2.04 to -0.38). Both ingredients ranked highest in efficacy in lowering hsCRP among the interventions evaluated (SUCRA: 95.7% and 92.0%, respectively). For CRP, citrus polyphenols ranked highest (SUCRA: 97.1%), showing significant reductions (WMD: -2.47 mg/L, 95% CrI -4.40 to -0.55). At the category level, prebiotics, probiotics, postbiotics, and synbiotics ranked highest for TNF-α, while antioxidant combinations ranked highest for IL-6. Conclusions: Among the dietary supplements evaluated, fermented ginseng powder and hydrolyzed chicken extract may be among the most effective in lowering hsCRP in healthy adults.",
+      "legalFullTextUrl": "https://doi.org/10.3390/nu18233984",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43174950/",
+      "category": "recommended",
+      "tags": [
+        "design:randomized controlled",
+        "evidence literacy",
+        "human clinical population",
+        "precision nutrition",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "健康成人補充品與 hsCRP：網絡統合分析全文整理",
+      "content": "---\ntags: [research/digest, supplements, inflammation, network-meta-analysis]\ncitekey: Hu2026SupplementsHsCRP\ndoi: 10.3390/nu18233984\naliases: [Effects of Dietary Supplements on High-Sensitivity C-Reactive Protein Levels in Healthy Individuals]\n---\n\n> [!summary] 30 秒層\n> 這篇網絡統合分析比較健康成人的補充品對血液發炎指標之影響；指標下降尚不等於疾病預防。\n> - 47 篇 RCT 納入綜述、38 篇 NMA；搜尋只到 2024 年 6 月，限英語（§2、§3.1）。\n> - 發酵人參粉對安慰劑 hsCRP −2.40 mg/L（95% CrI −4.72 至 −0.06）；水解雞肉萃取 −1.20 mg/L（−2.04 至 −0.38）（§3.4.1）。\n> - 柑橘多酚對安慰劑標準 CRP −2.47 mg/L（−4.40 至 −0.55）；hsCRP 和標準 CRP 分網分析（§2.5、§3.4.2）。\n> - 最高名次的比較靠少數試驗；SUCRA 排名不等於臨床獲益或高度確定性（§3.5、§4）。\n> - 品質 → 見同 DOI 品質評讀；發酵人參的證據確定性為 very low。\n\n# 健康成人補充品與 hsCRP：全文內容整理\n\n## 5 分鐘層與全文地圖\n**要點**：作者依背景、預註冊與搜尋、網絡分析、四類發炎指標、偏差及傳遞性、機轉討論來組織全文。\n\n1. 背景（p2）：hsCRP 是低度發炎標記，不同補充品缺直接比較。\n2. 方法（p2–5、表 1）：健康成人、至少 8 週 RCT；四資料庫、雙人篩選；Bayesian random-effects NMA 與 SUCRA。\n3. 選文與試驗（p5–11、圖 1–2、表 2）：47 篇綜述、38 篇 NMA；配方、劑量與追蹤時間差很多。\n4. 網絡與主要結果（p12–14、圖 3–4、表 3）：發酵人參與水解雞肉萃取在 hsCRP 排名前列；標準 CRP 為柑橘多酚。\n5. 次要指標與可信度（p14）：TNF-α／IL-6 類別名次；稀疏比較、部分 GRADE 低或極低。\n6. 討論與聲明（p15–18）：提出可能機轉，承認 SUCRA 不建立臨床優越；資助及受雇關係已揭露。\n7. 參考文獻（p18–23）：支持背景與機轉的引文，未逐筆獨立驗證。\n\n## 研究問題 / 背景\n**要點**：作者要比較口服補充品對健康成人 hsCRP／CRP 的相對影響，另看 IL-6、TNF-α。\n\nhsCRP 可檢測較低的 CRP 濃度，常用作低度發炎標記；一般 CRP 多用於較高濃度，故本文分別分析。文中提到 hsCRP 與未來疾病風險相關，但本研究沒有直接評估事件或死亡（§1、§2.5）。\n\n## 方法\n**要點**：這是檢索至 2024-06 的 RCT 網絡統合分析，效果是血液指標的加權平均差。\n\n納入 ≥18 歲一般健康成人、每日口服補充至少 8 週、安慰劑或其他補充品比較；排除已診斷慢病、飲食模式、運動等共介入。PubMed、Embase、Cochrane、CINAHL 及引用追溯，限英語。雙人篩選擷取，RoB 2 評估。貝葉斯隨機效應網絡統合報 WMD 與 95% CrI，並用 SUCRA 排名；評估年齡、介入長短、性別與基線 hsCRP 的傳遞性，部分網絡做 node splitting（§2、表 1）。PROSPERO CRD42024586657 見主文，登錄原件未讀回。\n\n## 主要發現\n**要點**：兩個 hsCRP 製劑與一個標準 CRP 製劑的網絡估計未跨零，但排名及效果的確定性不同。\n\n| 補充品與指標 | WMD 對安慰劑（95% CrI） | SUCRA | 來源 |\n|---|---:|---:|---|\n| 發酵人參粉，hsCRP | −2.40 mg/L（−4.72 至 −0.06） | 95.7% | §3.4.1、圖 4 |\n| 水解雞肉萃取，hsCRP | −1.20 mg/L（−2.04 至 −0.38） | 92.0% | §3.4.1、圖 4 |\n| 柑橘多酚，標準 CRP | −2.47 mg/L（−4.40 至 −0.55） | 97.1% | §3.4.2、圖 S2 描述 |\n\n24 個細成分組中，月見草油複方 hsCRP SUCRA 79.9%，但文中未報其對安慰劑顯著估計。大類分組的 hsCRP，益生元／益生菌／後生元／合生元合類 SUCRA 78.7%；不可將合類直接套成每一產品效果。TNF-α 類別以該合類居前，IL-6 類別以抗氧化組合居前；主要文字沒有足夠逐製劑估計供臨床選用（§3.4）。\n\n圖 2 的原試驗中，報告 hsCRP 改善 7/28、CRP 11/19、IL-6 2/19、TNF-α 2/16；這是研究篇數，不是合併受益比例。作者報 44 篇低 RoB、3 篇中度／不明；Egger 對 hsCRP p=0.134、IL-6 p=0.133，並未統計顯著，但視覺漏斗圖可疑。可測比較的 node splitting 未見顯著差異，詳細 CRP 網絡則無獨立間接證據可測。發酵人參 hsCRP 的作者 GRADE very low，柑橘多酚 CRP low（§3.2、§3.5）。\n\n## 機轉與解讀\n**要點**：人參、雞肉萃取及柑橘成分的機轉是文中引用的背景，不是這個 NMA 直接證明。\n\n作者提出發酵使人參皂苷轉為 compound K，可能影響 JNK；雞肉水解物的二肽可能影響 TNF-α、NF-κB、MAPK；柑橘黃酮可能涉及 NF-κB。這些實驗與生物合理性不能把 hsCRP 變化轉成預防心血管疾病的證據（§4）。\n\n## 重要圖表重述\n**要點**：圖表分別回答選了哪些研究、比較網絡有多密、排名如何，不能單看排名圖。\n\n- 表 1：PICOS 的納入族群、補充品、比較與血液指標（p3）。\n- 圖 1：6948 資料庫紀錄加 28 額外，47 篇納入，38 篇 NMA；主文 4725 的流程語句與後續 130 篇全文篩選需再對原圖（p5）。\n- 表 2：47 篇試驗的設計、週數、配方、樣本與結局；包括特定品牌製劑，不能推論整個成分類別都相同（p7–11）。\n- 圖 2：各指標有改善報告的試驗數（p6）。\n- 圖 3：hsCRP 細成分網絡；部分邊較密、部分最高排名製劑只靠少量試驗（p12）。\n- 圖 4／表 3：hsCRP 的 SUCRA 與前十組比較；圖上排名與表中估計須一起看（p13–14）。\n- S1–S14：主文列出網絡圖、完整 league table、RoB、漏斗及 GRADE，但本輪沒有補充檔可逐項重查（p16–17）。\n\n## 臨床意義 / 怎麼用\n**要點**：把這篇當成下一步研究線索，暫不依排名開立特定補充品。\n\n若討論健康成人的低度發炎，先問 hsCRP 變化是否有經驗證的最小臨床重要差異、是否改善病人重要結局、製劑能否重現與安全性。本文沒有這些比較的充分答案。對慢病、失能、高齡虛弱者不能由健康成人網絡外推（表 1、§4）。\n\n## 與既有認知的對照\n**要點**：同 DOI 的品質評讀已指出 SUCRA 與 hsCRP 均不足以證明疾病預防。\n\n本文的主要數值與限制已和同 DOI 品質評讀核對。未執行其他 vault 筆記搜尋，故不聲稱更新了其他主題筆記。\n\n## 概念 / 名詞整理\n**要點**：分清測量、估計與確定性。\n\n- WMD：兩組平均變化的加權差，本文以 mg/L 表 hsCRP／CRP（§2.5）。\n- CrI：貝葉斯後驗估計的 95% 可信區間；越寬代表相容效果範圍越大（§2.5）。\n- 傳遞性：間接比較所連接試驗的重要效果修飾因子需可比；作者未取得 BMI 作完整評估（§2.4、§4）。\n- SUCRA：介入相對名次的機率彙總，不是臨床事件風險降低或證據品質（§2.5、§4）。\n\n## 自我測驗\n**要點**：練習避免把網絡排名與替代指標直接變成選品建議。\n\n> [!question]- Q1：發酵人參 SUCRA 95.7%，為何不能直接說它最適合預防心血管病？\n> 因為 SUCRA 是排名，本文測的是 hsCRP 而非心血管事件；該比較只有有限試驗、GRADE very low（§3.4–4）。\n\n> [!question]- Q2：為何柑橘多酚的 −2.47 mg/L 不能直接與人參的 −2.40 mg/L 排名？\n> 前者是標準 CRP、後者是 hsCRP，使用不同敏感度的測法與分開的網絡（§2.5、§3.4）。\n\n> [!question]- Q3：把「益生元／益生菌／後生元／合生元」合類排第一，能推論任一市售產品有效嗎？\n> 不能。合類涵蓋不同成分與劑量，個別產品需有自身試驗；次要結局資料也較少（§3.2、§3.4）。\n\n> [!question]- Q4：為何 hsCRP 的 95% CrI −4.72 至 −0.06 需要謹慎？\n> 區間靠近零且很寬，與少量試驗相符；沒有預設 MCID，也沒有病人重要結局（§2.4、§3.4、§4）。\n\n## Reference\nHu W 等。Nutrients 2026;18:3984。DOI: 10.3390/nu18233984。身份匹配 23 頁 PDF、主文／表 1–3／圖 1–4／末頁抽驗，PDF SHA-256 `1cd06a815f0f7c9d6dab4b5edafbb0950ae65ebd3fd51c6b6910949dc3eba5f0`；S1–S14 未取得。",
+      "cards": [
+        {
+          "title": "補充品與 hsCRP 網絡分析",
+          "question": "發酵人參 SUCRA 95.7%，為何不能直接說它預防心血管病？",
+          "answer": "SUCRA 是相對排名，本文測 hsCRP 而非心血管事件；該比較試驗少且 GRADE very low（§3.4–4）。",
+          "tags": [
+            "network-meta-analysis",
+            "surrogate-outcome"
+          ]
+        },
+        {
+          "title": "補充品與 hsCRP 網絡分析",
+          "question": "柑橘多酚的 CRP 估計為何不能和人參的 hsCRP 估計直接排名？",
+          "answer": "標準 CRP 與 hsCRP 是不同敏感度測法，本文分開建網分析（§2.5、§3.4）。",
+          "tags": [
+            "biomarkers",
+            "network-meta-analysis"
+          ]
+        },
+        {
+          "title": "補充品與 hsCRP 網絡分析",
+          "question": "合類益生元／益生菌排名能推論任一市售產品有效嗎？",
+          "answer": "不能。合類包含不同成分、配方與劑量，個別製劑仍需自身試驗；次要結局資料有限（§3.2、§3.4）。",
+          "tags": [
+            "supplements",
+            "generalizability"
+          ]
+        },
+        {
+          "title": "補充品與 hsCRP 網絡分析",
+          "question": "發酵人參 hsCRP 的 CrI 為 −4.72 至 −0.06 mg/L，為何要謹慎？",
+          "answer": "區間寬且接近零，少量試驗使估計不穩；本文無預定 MCID 或病人重要結局（§2.4、§3.4、§4）。",
+          "tags": [
+            "certainty",
+            "imprecision"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-15T03:10:06.613Z"
     }
   ]
 }
