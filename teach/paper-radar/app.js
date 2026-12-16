@@ -425,7 +425,11 @@
       const order = { review: 0, digest: 1 };
       return (order[left.kind] ?? 9) - (order[right.kind] ?? 9);
     });
-    const kindBadges = [...new Set(results.map((result) => kindLabel(result.kind)))].map((label) => `<span>${escapeHtml(label)}</span>`).join("");
+    const scoredReview = results.find(result => result.kind === "review" && Number.isInteger(result.qualityScore) && result.qualityScore >= 1 && result.qualityScore <= 5);
+    const score = scoredReview?.qualityScore;
+    const qualityLabel = score ? `品質 ${score}/5 · ${score < 3 ? "品質評鑑完成，停止深入整理" : results.some(result => result.kind === "digest") ? "品質＋全文整理" : "品質完成，全文整理待完成"}` : "";
+    const qualityBadge = qualityLabel ? `<span class="paper-quality">${escapeHtml(qualityLabel)}</span>` : "";
+    const kindBadges = qualityBadge + [...new Set(results.map((result) => kindLabel(result.kind)))].map((label) => `<span>${escapeHtml(label)}</span>`).join("");
     const displayTitle = sourceTitle(item);
     const displayJournal = journalLabel(item);
     const tags = renderTags(itemTags(item));
