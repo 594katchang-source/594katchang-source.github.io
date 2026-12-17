@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T08:07:01.690Z",
+  "generatedAt": "2026-12-17T15:50:10.742Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -127931,6 +127931,32 @@
         }
       ],
       "completedAt": "2026-12-15T08:06:18.529Z"
+    },
+    {
+      "id": "doi:10.3390/nu18121994:review",
+      "paperId": "doi:10.3390/nu18121994",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Nutrition and Exercise Interventions During Hospitalization in Frail or Sarcopenic Patients: A Scoping Review of Intervention Configurations and Evidence Gaps.",
+      "authors": "Watanabe S, Koike T, Tsujimoto K, Tahara R, Kamo T, Suzuki K, Suzuki K",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18121994",
+      "abstract": "Background/Objectives: Frailty and sarcopenia are common among hospitalized patients and are associated with poor clinical outcomes. Nutritional and exercise interventions are widely used to prevent muscle loss and functional decline; however, their independent and incremental effects remain unclear. This scoping review aimed to systematically map the characteristics and reported effects of these interventions during hospitalization. Methods: This scoping review followed the Joanna Briggs Institute methodology and the PRISMA-ScR guidelines. A comprehensive literature search was conducted in PubMed/MEDLINE, EMBASE, CENTRAL, and PEDro. Eligible studies included adult hospitalized patients receiving nutritional interventions, exercise interventions, or both. Interventions were categorized into four groups: no intervention, nutrition alone, exercise alone, and combined interventions. Data regarding study characteristics, intervention details, and clinical outcomes were extracted and descriptively summarized. Results: Thirty-three studies were included. Considerable heterogeneity was observed in patient populations, intervention characteristics, and outcome measures. Most studies evaluated configurations including an exercise component (exercise alone or combined nutrition-exercise), whereas studies isolating nutrition or providing direct head-to-head comparisons between combined and single-component configurations were limited. Intervention dose and reporting were highly variable across studies. Conclusions: Current evidence on the effects of nutritional and exercise interventions during hospitalization remains heterogeneous and limited. Future studies should adopt standardized intervention reporting and directly compare combined and single-component strategies to determine additive and synergistic effects in patients with frailty or sarcopenia.",
+      "legalFullTextUrl": "https://mdpi-res.com/d_attachment/nutrients/nutrients-18-01994/article_deploy/nutrients-18-01994.pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42356380/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "design:guideline",
+        "guideline and consensus",
+        "human clinical population",
+        "nutrition and dietary pattern"
+      ],
+      "noteTitle": "住院衰弱或肌少症患者的營養與運動介入：範疇回顧品質評鑑",
+      "content": "# 住院衰弱或肌少症患者的營養與運動介入：範疇回顧品質評鑑\n\n原題：Nutrition and Exercise Interventions During Hospitalization in Frail or Sarcopenic Patients: A Scoping Review of Intervention Configurations and Evidence Gaps. Watanabe 等，*Nutrients* 2026;18:1994。[DOI:10.3390/nu18121994](https://doi.org/10.3390/nu18121994)。review_depth: quick。使用出版者 17 頁 CC BY PDF 全文，確認首頁 DOI、§2 方法、§3 結果、§4–5 討論及末頁。\n\n> [!info] 品質快照\n> **品質評分：2/5。** 本文有預先註冊、四個資料庫、雙人篩選和透明的比較架構，可用來找研究空白；然而主文對「哪類介入最多」有直接互斥的描述，且以原研究作者的顯著／不顯著結論做方向計票，未重新核對效果量與信賴區間，也未充分評估各研究偏差。其跨研究「較有效」暗示無法可靠支持臨床處方。這是本站品質分，不是治療效果 GRADE。範疇回顧未針對同質的特定效果問題作統合分析，本評鑑不給一個虛假的整體 GRADE 等級。\n\n## Summary\n\n作者檢索 PubMed/MEDLINE、EMBASE、CENTRAL 和 PEDro，從 2841 筆紀錄篩至 33 篇研究，將介入分成 A 無介入、B 單純營養、C 單純運動、D 營養加運動。主文稱 15 篇可比較 A–D、2 篇 B–D、17 篇 C–D；同一研究可貢獻多個比較，數字不能相加。17 篇 C–D 比較中，作者按原研究結論列 11 篇有額外好處、1 篇僅部分族群有好處、5 篇沒有額外好處（§3.3）。這是比較架構及敘述性方向統計，不是合併效果或「11/17 有效機率」。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **問題**：住院衰弱或肌少症患者接受營養加運動，是否比只做其中一項多得到好處？\n> - **做法**：作者把既有研究的四種介入安排畫成比較地圖，找哪些比較多、哪些少；不是把所有研究的效果統合成一個答案。\n> - **看到的空白**：直接比較「只給營養」與「營養加運動」的研究很少，只有 2 篇；不同病房、劑量和結果指標差很多。\n> - **關鍵問題**：文中一處說含運動的研究臂占多數，另一處又說單純營養是最大叢集；若未核對圖 3 和補充表，不能把這項分布結論當成可靠結果。\n> - **實務**：不要用這篇的方向計票決定蛋白質量或運動處方；它較適合作研究設計的問題清單（§2–4）。\n\n## Critical Appraisal\n\n| 範疇回顧品質領域 | 評價與全文依據 |\n|---|---|\n| 問題與預先計畫 | 目標是繪製比較架構；報告 OSF 2026-04-11 註冊。但 EMBASE 搜尋日期寫 04-10，早於該註冊；§2.6 卻稱註冊後才完成符合計畫的搜尋，時間順序需原始 OSF 紀錄釐清（§2.1、§2.6）。 |\n| 搜尋與選文 | 四個資料庫自建庫起搜尋，另查參考文獻；詳式查詢稱在補充表 S1。兩人獨立篩題摘與全文，有第三人裁決；英文或日文以外研究被排除，可能漏文獻（§2.5–2.7）。 |\n| 資料提取與偏差風險 | 使用標準化表格抽取，但未清楚交代雙人獨立抽取或抽取一致性。報告 29 篇試驗的 PEDro 中位數 6/10、範圍 4–9；對非試驗研究及個別結果的偏差評估不足，不能靠 PEDro 中位數保證效果可信（§2.8、§3.2、§4）。 |\n| 合成方法 | 不合併異質效果是合理的；但方向分類按原研究作者結論而非重算效果量／區間，對多種結果和顯著性門檻敏感。11/17 的數字不能當成效果大小或精確確定性（§2.9、§3.3）。 |\n| 內部一致性 | §3.3 及 §4 稱含運動 C、D 介入臂占多數、單純營養 B 較少；§3.5 卻說單純營養是最大證據叢集且合併介入在各設計都少。兩種敘述無法同時作為同一「研究分布」結論，圖 3 的單位又是 79 個介入臂而非 33 篇獨立研究（§3.3、§3.5、圖3、§4）。 |\n| 解釋與適用性 | ICU、急性病房、復健期混合，蛋白質目標約 0.66–2.0 g/kg/日，運動頻率從每週三次至每日兩次，缺乏單一可移用處方（§3.4、§4）。 |\n\n**結論強度**：作者明言範疇回顧不估治療相對效果，但討論又稱運動有較一致的改善、營養單獨效果有限，超出方向計票可穩健支持的程度。較可信的貢獻是指出 B–D 對照稀少與研究報告不一致。沒有可跨病房通用的 MCID 或統合效果量；統計顯著不能代替臨床重要性。本文無外部研究資助，作者支付 APC，聲明利益衝突見末頁（§4–5）。\n\n## Clinical Application\n\n對成人住院營養照護，這篇可提醒研究與團隊分開記錄營養及復健介入、劑量和開始時點；它不支持以某一蛋白質目標或運動頻率作普遍建議。需依患者病情、營養風險、功能及既有專業指引擬定計畫。若要判斷「加上營養」的實際效益，應找同族群、同對照、報告效果量與偏差風險的系統性回顧或試驗。\n\n## Source and coverage\n\n全文：[出版者 PDF](https://www.mdpi.com/2072-6643/18/12/1994/pdf)。首頁 p.1 核對身份與摘要；p.3–4 核對搜尋與合成；p.8–11 核對各比較與圖 3；p.12–14 核對討論、限制與結論。以上品質疑點均可沿 DOI 與段落回查。",
+      "cards": [],
+      "completedAt": "2026-12-17T15:48:56.271Z"
     }
   ]
 }
