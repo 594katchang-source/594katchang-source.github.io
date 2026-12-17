@@ -221,5 +221,105 @@ h1,h2,h3,p{margin-top:0}h1{max-width:none;margin-bottom:22px;font-size:clamp(2.3
   }
 }
 
+/* ============================================================
+   Hero 核心轉換按鈕 & 頁尾社群列 (2026-12-18)
+   ============================================================ */
+.hero-cta-actions{margin-top:26px}
+footer .footer-socials{justify-content:center;margin:0 auto 18px}
+@media(max-width:520px){
+  .hero-cta-actions{justify-content:center}
+  .hero-cta-actions .btn{width:100%}
+  .hero .btn.primary{background:#1f7a5b;border-color:rgba(255,255,255,.35);color:#fff}
+  footer .social-pill{border-color:var(--line);background:#fff;color:var(--green-dark);box-shadow:0 6px 18px rgba(24,33,43,.08)}
+  footer .social-icon,footer .social-mark{background:#eef6f2;color:var(--green-dark)}
+}
+
+/* ============================================================
+   Blog GEO 重點摘要框、互動導流 Callout & FB 3:4 直式圖片排版
+   ============================================================ */
+.geo-summary-box{
+  margin:0 0 28px;
+  padding:22px 24px;
+  border-radius:20px;
+  background:linear-gradient(135deg,#eef7f1,#f9fcf9);
+  border:1px solid #cfe0d7;
+  border-left:5px solid var(--green);
+  box-shadow:0 8px 24px rgba(24,33,43,.05);
+}
+.geo-summary-title{
+  margin:0 0 12px;
+  font-size:1.15rem;
+  font-weight:900;
+  color:var(--green-dark);
+}
+.geo-summary-list{
+  margin:0;
+  padding-left:20px;
+  display:grid;
+  gap:8px;
+  color:var(--ink);
+  font-size:1.05rem;
+  line-height:1.7;
+}
+.geo-summary-source{
+  margin:12px 0 0;
+  font-size:.92rem;
+  color:var(--muted);
+}
+.blog-cta-box{
+  margin:32px 0;
+  padding:22px 24px;
+  border-radius:20px;
+  background:#fff8ed;
+  border:1px solid #eed9b7;
+  box-shadow:0 8px 24px rgba(24,33,43,.05);
+}
+.blog-cta-box.is-end{
+  background:linear-gradient(135deg,#eef7f1,#fff8ed);
+  border-color:#cfe0d7;
+}
+.blog-cta-eyebrow{
+  margin:0 0 6px;
+  font-size:.88rem;
+  font-weight:900;
+  letter-spacing:.08em;
+  color:var(--green);
+  text-transform:uppercase;
+}
+.blog-cta-box h3{
+  margin:0 0 8px;
+  font-size:1.25rem;
+  color:var(--green-dark);
+}
+.blog-cta-box p{
+  margin:0 0 16px;
+  color:var(--ink);
+  font-size:1.05rem;
+  line-height:1.65;
+}
+.blog-cta-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+}
+.article-body img.portrait-34,
+.article-cover.portrait-34{
+  display:block;
+  width:100%;
+  max-width:460px;
+  height:auto;
+  max-height:none;
+  margin:24px auto;
+  border-radius:18px;
+  object-fit:contain;
+  box-shadow:0 12px 32px rgba(24,33,43,.1);
+}
+@media(max-width:520px){
+  .geo-summary-box,.blog-cta-box{padding:18px 16px;border-radius:16px}
+  .blog-cta-actions .btn{width:100%}
+  .article-body img.portrait-34,.article-cover.portrait-34{max-width:100%}
+}
+
+
 
 
