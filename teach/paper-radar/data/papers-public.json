@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T01:15:49.791Z",
+  "generatedAt": "2026-12-18T01:20:49.453Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -128011,6 +128011,32 @@
       "content": "# 果膠補充對 MASLD 發炎、腸道菌相及代謝健康的影響：試驗計畫品質評鑑\n\n原題：The impact of pectin supplementation on systemic inflammation pathways, gut microbiome, and metabolic health in patients with Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD): A study protocol for a randomised controlled trial. Al-Tameemi 等，*PLOS ONE* 2026;21:e0352397。[DOI:10.1371/journal.pone.0352397](https://doi.org/10.1371/journal.pone.0352397)。本篇是 **study protocol（試驗計畫）**，不是試驗結果報告。依身份匹配的 16 頁 PLOS 全文進行 paper-review Quick 評鑑。\n\n> [!info] 品質快照\n> **品質評分：2/5。** 計畫有獨立隨機分派、分派隱藏、雙盲及安慰劑對照，並預先描述終點與統計模型；但目前沒有介入後資料或效果估計，預定完成 30 名 MASLD 患者且追蹤僅六週。不能據此聲稱果膠有效或無效。沒有實際結局，GRADE 效果確定性尚不能評定。\n\n## Summary\n\n研究擬在英國 Nottingham 單中心進行六週、平行組隨機雙盲試驗，納入 30 名完成流程的 MASLD 患者，另招募 15 名健康志願者檢驗 MRI 測量重複性。患者以 1:1 分派，每日攝取 15 g 低甲氧基柑橘果膠加 10 g 可可粉，對照組為 10 g 可可粉。作者稱 MRI 子研究擬納入 22 名患者；健康志願者不接受介入（§Study design、Randomisation、Intervention，p.3–5；§Discussion，p.12–13）。\n\n主要終點是循環發炎標記的變化，例如 TNF-α、IL-6。次要終點含人體測量、空腹血糖、肝酵素與脂質、腸道菌相、肝脂肪與硬度、MRI 腹部脂肪及腸道通透性。統計計畫以受試者隨機截距的混合效應線性模型比較時間×組別交互作用，並按需要調整基線值、年齡、性別、族群與 BMI（§Outcomes、§Sample size and statistical analysis，p.8–10）。\n\n## 白話導讀\n\n這篇回答的是「研究者打算怎麼測試果膠」，不是「果膠是否改善脂肪肝」。作者預先安排對照、盲法與多種測量；截至這篇發表，沒有可供臨床採用的介入結果。\n\n## Critical Appraisal\n\n| 項目 | 評估 |\n| --- | --- |\n| 設計 | 🟢 計畫描述電腦產生隨機序列、獨立網頁分派及受試者／研究者／結局評估者盲法（p.4）。這些是預定措施，尚無執行品質資料。 |\n| 主要結局 | 🟡 發炎標記屬生物標記，不能直接替代肝臟疾病進展或病人重要結局（p.8）。 |\n| 樣本與外推 | 🔴 僅擬完成 30 名患者、單中心、六週，適合探索機制；即使未來完成，也難以單獨證明長期臨床獲益（p.3、p.12）。 |\n| 缺失／分析 | 🟡 計畫表示隨機後退出者可補招以維持兩組完成人數；須待結果報告核對退出、依原分派分析與缺值處理（p.4、p.9）。 |\n| 結果 | 🔴 本文沒有受試者介入後結果、效果量、信賴區間或不良事件率；不得虛構。 |\n\n作者在討論中提到果膠與短鏈脂肪酸、腸道屏障及發炎的機制，多引用先前體外、動物或其他研究；這些是試驗理據，不是本試驗的人體療效證據（§Discussion，p.12–13）。目前只能評價計畫設計，不能給果膠療效的 GRADE 確定性。\n\n## Clinical Application\n\n臨床上不要根據此計畫建議 MASLD 患者以每天 15 g 果膠治療發炎或脂肪肝。待試驗結果報告再核對完成樣本、退出、實際依從性、主要結果、效果估計與不良事件。\n\n## Source and reading coverage\n\n來源：[PLOS 正式全文](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0352397)。已核對 p.1 題名與研究類型、p.2–3 背景與目的、p.3–5 招募／隨機／介入、p.6–11 測量與統計、p.12–13 討論，末頁參考文獻；原文共 16 頁。發表日 2026-07-13，試驗登錄 NCT07093346 見 p.2。",
       "cards": [],
       "completedAt": "2026-12-18T01:14:14.8492604+00:00"
+    },
+    {
+      "id": "doi:10.1016/j.clnu.2026.106693:review",
+      "paperId": "doi:10.1016/j.clnu.2026.106693",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Trace element dynamics following low-calorie formula diet and their association with glycaemic traits.",
+      "authors": "Jahn S, Demircan K, Chillon T, Schuppelius B, Lalama E, Zhang J, Hackler J, Rüther K, Csanalosi M, Christ A, Latz E, Pivovarova-Ramich O, Kabisch S, Mai K, Pfeiffer A, Schomburg L",
+      "journal": "期刊待核實",
+      "year": "2026",
+      "doi": "10.1016/j.clnu.2026.106693",
+      "abstract": "Formula diets (FD) lead to weight loss and may result in remission of type 2 diabetes mellitus (T2D). Macronutrient compositions for FD are well studied, however it is not established whether common FD lead to alterations in trace element status, and whether these changes are associated with HbA1c or other glycaemic traits. The FAsting-induced Immune-metabolic Remission of type 2 diabetes (FAIR) study is a monocentric, stratified, randomized, non-blinded clinical nutritional intervention study that enrols participants with T2D. Participants were assigned to one of two different FD (HEPAFAST® or OPTIFAST®; the former particularly rich in protein and fibre) for 12 weeks. The present study on trace elements is a subset (n = 44) of FAIR. Weight, BMI and HbA1c were assessed before and after the intervention. As trace element biomarkers, total serum copper, zinc, and selenium were quantified using total reflection X-ray fluorescence, ceruloplasmin and selenoprotein P concentrations were measured with a sandwich chemiluminescent immunoassay (CLIA) and glutathione peroxidase 3 activity was assessed using an enzymatic test. Body weight and HbA1c decreased in both groups after FD. At baseline, there was a positive correlation of copper and ceruloplasmin, and between all three selenium biomarkers (p < 0.001). In the HEPAFAST® group, selenoprotein P (p = 0.049) and ceruloplasmin (p = 0.020) increased after FD compared to baseline. In the OPTIFAST® group, copper (p = 0.046), selenium (p = 0.002), selenoprotein P (p = 0.002) and ceruloplasmin (p = 0.001) increased during the intervention. The proportion of subjects displaying trace elements within the reference range increased during the study. Changes in trace elements were mostly unrelated to the FD-induced decline in HbA1c, except for selenoprotein P, which was positively associated with HbA1c in the OPTIFAST® group (β = 0.21, p = 0.025). This study demonstrates that weight loss and remission of T2D can be achieved through a balanced FD without significant risk of trace element deficiency or excess. The trial was registered at ClinicalTrials.gov (No. NCT05295160).",
+      "legalFullTextUrl": "https://findresearcher.sdu.dk/ws/files/312315584/PIIS0261561426001202.pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42269399/",
+      "category": "recommended",
+      "tags": [
+        "chronic disease nutrition",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "precision nutrition",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "低熱量代餐後微量元素變化與血糖指標：品質評鑑",
+      "content": "# 低熱量代餐後微量元素變化與血糖指標：品質評鑑\n\n原題：Trace element dynamics following low-calorie formula diet and their association with glycaemic traits. Jahn 等，*Clinical Nutrition* 2026;63:106693。[DOI:10.1016/j.clnu.2026.106693](https://doi.org/10.1016/j.clnu.2026.106693)。以身份匹配、可讀的 11 頁 PDF（含典藏封面）最終出版版本全文進行 paper-review Quick 評鑑。\n\n> [!info] 品質快照\n> **品質評分：3/5。** 這是隨機分派兩種低熱量代餐的臨床試驗之探索性子研究，採驗證過的微量元素測量並有介入前後比較；但實際分析只有 41 人、受試者與醫師未盲、進行多重比較，且未設一般飲食或不減重對照。微量元素與 HbA1c 的相關性不能證明因果。\n\n## Summary\n\nFAIR 試驗把第二型糖尿病患者分派至 HEPAFAST 或 OPTIFAST 兩種代餐 12 週。本文的微量元素子研究原納入 44 人，主要表格完整分析 41 人（HEPAFAST 19、OPTIFAST 22），中位年齡 56 歲、BMI 35.5 kg/m²、HbA1c 6.70%。研究測量血清銅、鋅、硒、硒蛋白 P、銅藍蛋白及 GPx3 活性，並觀察體重、HbA1c 的變化（§Methods、表2，p.2–5）。\n\n兩組體重與 HbA1c 在介入後均下降。OPTIFAST 組的硒由中位 81 增至 95 μg/L（組內 p=0.002），HEPAFAST 組由 84 至 82 μg/L（p=0.568）；兩組硒變化比較 p=0.009。其他幾項標記雖有組內 p<0.05，表3所列兩組變化比較未顯著。銅、硒蛋白 P 與銅藍蛋白的組內變動不應誤寫成兩款代餐有確證差異。微量元素變化大多與 HbA1c 下降無關；OPTIFAST 的硒蛋白 P 變化與 HbA1c 變化呈正向關聯（β=0.21，p=0.025），屬探索性結果（摘要、表3、圖4，p.1、p.5–8）。\n\n## 白話導讀\n\n在這小群接受低熱量代餐的糖尿病成人中，微量元素多數維持在參考範圍，某些指標略增。研究不足以證明代餐本身造成糖尿病緩解，也不足以判定哪一種代餐對微量元素或血糖長期較好。\n\n## Critical Appraisal\n\n| 項目 | 評估 |\n| --- | --- |\n| 隨機化與對照 | 🟡 原試驗採分層隨機，但此子研究是兩種代餐直接比較，沒有一般飲食／不減重對照；受試者與醫師未盲（§Methods、§Strengths and limitations，p.2、p.8）。 |\n| 測量 | 🟢 血清元素與蛋白採儀器／免疫測定，實驗室人員對臨床資料盲測，並報告分析變異係數（p.3、p.8）。 |\n| 樣本與精確度 | 🟡 完整表格僅 41 人，分組更小；本文沒有提供主要組間變化的完整信賴區間，臨床重要差異難量化（表2–3）。 |\n| 多重比較 | 🔴 同時檢驗多個元素、標記、組內／組間差異與血糖相關性；作者承認第一類錯誤風險（p.8）。 |\n| 推論 | 🟡 硒兩組變化 p=0.009 是探索性發現；單一 β=0.21 的相關性不能證明硒蛋白 P 使 HbA1c 改變。 |\n\nGRADE 若只針對「硒在兩種配方之間的短期變化」單一結局，隨機試驗可從 High 起始，但小樣本、探索性多重比較與未盲令偏差／不精確性疑慮重大；本次不在缺少結局完整 CI 與多研究比較時宣稱高確定性。本站品質 3/5 與 GRADE 是不同量尺。作者明確指出樣本量、探索性多重比較與非盲法限制（§4.3，p.7–8）。\n\n## Clinical Application\n\n若患者使用低熱量代餐，微量元素狀態需要按實際配方、攝取量與個人病況評估；不能由此小型子研究推論所有代餐不會導致缺乏或過量。本文也不能支持額外補充硒、銅或鋅以改善 HbA1c。\n\n## Source and reading coverage\n\n來源：[南丹麥大學典藏最終出版版本](https://doi.org/10.1016/j.clnu.2026.106693)，內頁標示 CC BY。核對封面身份與權利、p.1 摘要、p.2–4 試驗方法與元素分析、p.5–7 表2–3和圖、p.7–8 討論及作者限制、p.9–10 資助／參考文獻；首中末段均已核對。",
+      "cards": [],
+      "completedAt": "2026-12-18T01:19:53.5704751+00:00"
     }
   ]
 }
