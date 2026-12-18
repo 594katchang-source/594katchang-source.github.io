@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T01:20:49.453Z",
+  "generatedAt": "2026-12-18T01:24:06.583Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -128037,6 +128037,31 @@
       "content": "# 低熱量代餐後微量元素變化與血糖指標：品質評鑑\n\n原題：Trace element dynamics following low-calorie formula diet and their association with glycaemic traits. Jahn 等，*Clinical Nutrition* 2026;63:106693。[DOI:10.1016/j.clnu.2026.106693](https://doi.org/10.1016/j.clnu.2026.106693)。以身份匹配、可讀的 11 頁 PDF（含典藏封面）最終出版版本全文進行 paper-review Quick 評鑑。\n\n> [!info] 品質快照\n> **品質評分：3/5。** 這是隨機分派兩種低熱量代餐的臨床試驗之探索性子研究，採驗證過的微量元素測量並有介入前後比較；但實際分析只有 41 人、受試者與醫師未盲、進行多重比較，且未設一般飲食或不減重對照。微量元素與 HbA1c 的相關性不能證明因果。\n\n## Summary\n\nFAIR 試驗把第二型糖尿病患者分派至 HEPAFAST 或 OPTIFAST 兩種代餐 12 週。本文的微量元素子研究原納入 44 人，主要表格完整分析 41 人（HEPAFAST 19、OPTIFAST 22），中位年齡 56 歲、BMI 35.5 kg/m²、HbA1c 6.70%。研究測量血清銅、鋅、硒、硒蛋白 P、銅藍蛋白及 GPx3 活性，並觀察體重、HbA1c 的變化（§Methods、表2，p.2–5）。\n\n兩組體重與 HbA1c 在介入後均下降。OPTIFAST 組的硒由中位 81 增至 95 μg/L（組內 p=0.002），HEPAFAST 組由 84 至 82 μg/L（p=0.568）；兩組硒變化比較 p=0.009。其他幾項標記雖有組內 p<0.05，表3所列兩組變化比較未顯著。銅、硒蛋白 P 與銅藍蛋白的組內變動不應誤寫成兩款代餐有確證差異。微量元素變化大多與 HbA1c 下降無關；OPTIFAST 的硒蛋白 P 變化與 HbA1c 變化呈正向關聯（β=0.21，p=0.025），屬探索性結果（摘要、表3、圖4，p.1、p.5–8）。\n\n## 白話導讀\n\n在這小群接受低熱量代餐的糖尿病成人中，微量元素多數維持在參考範圍，某些指標略增。研究不足以證明代餐本身造成糖尿病緩解，也不足以判定哪一種代餐對微量元素或血糖長期較好。\n\n## Critical Appraisal\n\n| 項目 | 評估 |\n| --- | --- |\n| 隨機化與對照 | 🟡 原試驗採分層隨機，但此子研究是兩種代餐直接比較，沒有一般飲食／不減重對照；受試者與醫師未盲（§Methods、§Strengths and limitations，p.2、p.8）。 |\n| 測量 | 🟢 血清元素與蛋白採儀器／免疫測定，實驗室人員對臨床資料盲測，並報告分析變異係數（p.3、p.8）。 |\n| 樣本與精確度 | 🟡 完整表格僅 41 人，分組更小；本文沒有提供主要組間變化的完整信賴區間，臨床重要差異難量化（表2–3）。 |\n| 多重比較 | 🔴 同時檢驗多個元素、標記、組內／組間差異與血糖相關性；作者承認第一類錯誤風險（p.8）。 |\n| 推論 | 🟡 硒兩組變化 p=0.009 是探索性發現；單一 β=0.21 的相關性不能證明硒蛋白 P 使 HbA1c 改變。 |\n\nGRADE 若只針對「硒在兩種配方之間的短期變化」單一結局，隨機試驗可從 High 起始，但小樣本、探索性多重比較與未盲令偏差／不精確性疑慮重大；本次不在缺少結局完整 CI 與多研究比較時宣稱高確定性。本站品質 3/5 與 GRADE 是不同量尺。作者明確指出樣本量、探索性多重比較與非盲法限制（§4.3，p.7–8）。\n\n## Clinical Application\n\n若患者使用低熱量代餐，微量元素狀態需要按實際配方、攝取量與個人病況評估；不能由此小型子研究推論所有代餐不會導致缺乏或過量。本文也不能支持額外補充硒、銅或鋅以改善 HbA1c。\n\n## Source and reading coverage\n\n來源：[南丹麥大學典藏最終出版版本](https://doi.org/10.1016/j.clnu.2026.106693)，內頁標示 CC BY。核對封面身份與權利、p.1 摘要、p.2–4 試驗方法與元素分析、p.5–7 表2–3和圖、p.7–8 討論及作者限制、p.9–10 資助／參考文獻；首中末段均已核對。",
       "cards": [],
       "completedAt": "2026-12-18T01:19:53.5704751+00:00"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1754132:review",
+      "paperId": "doi:10.3389/fnut.2026.1754132",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "A path to sustainable and healthy diets: modeling ovo-lacto-vegetarian food-based dietary guidelines.",
+      "authors": "Sturm L, Klausmann L, Seper-Nagl K, Alber O, Griesbacher A, Kühn T, Fuchs K, Wolf A, Wagner K",
+      "journal": "期刊待核實",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.1754132",
+      "abstract": "The development of healthy and sustainable food-based dietary guidelines (FBDGs) is an essential measure to support the transformation to sustainable and resilient food systems. Shifting to more sustainable and healthy plant-based diets can benefit both human and planetary health, provided these diets are nutritionally adequate, healthy, environmentally friendly, and culturally acceptable. This study aimed to obtain a nutritionally adequate and healthy ovo-lacto-vegetarian diet that reduces greenhouse gas emission (GHGE) and land use (LU) by over 45% in comparison to the average observed diet among Austrian adults, while having the least deviation possible in terms of composition from this average observed diet using mathematical optimization. The results of the optimized diet served as a basis for deriving the ovo-lacto-vegetarian FBDGs. The optimized diet met all dietary reference values (DRVs) except for docosahexaenoic acid (DHA) and eicosapentaenoic acid (EPA) and was associated with a potential 41% reduction in disability-adjusted life years (DALYs) compared to the observed diet-related burden of disease in the Austrian population. It resulted in GHGE of 2.5 kg CO2-eq (carbon dioxide equivalent), and a LU of 2.9 m2/day, corresponding to reductions of 58% and 61%, respectively. The share of energy from animal-based foods decreased from 29 E% (percentage of daily energy intake) in the observed diet to 21 E% in the optimized diet. Plant-based foods provided 65% of total protein in the optimized diet. The derived ovo-lacto-vegetarian FBDGs emphasize vegetables, fruits, grains and legumes, with only small amounts of animal-based foods, and recommend higher intakes of legumes and plant-based meat alternatives to support a shift toward a more sustainable diet. This study demonstrates that it is possible to model ovo-lacto-vegetarian FBDGs that are healthy, nutritionally adequate and environmentally sustainable, offering a promising approach for future dietary guidelines. National-level dietary modeling should form the basis for the development of healthy and sustainable FBDGs in the future.",
+      "legalFullTextUrl": "https://pureadmin.qub.ac.uk/ws/files/702185245/A_path_to_sustainable_and_healthy_diets_2026.pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42421929/",
+      "category": "recommended",
+      "tags": [
+        "design:guideline",
+        "guideline and consensus",
+        "nutrition and dietary pattern",
+        "protein and micronutrients"
+      ],
+      "noteTitle": "奧地利蛋奶素飲食指引模型：品質評鑑",
+      "content": "# 奧地利蛋奶素飲食指引模型：品質評鑑\n\n原題：A path to sustainable and healthy diets: modeling ovo-lacto-vegetarian food-based dietary guidelines. Sturm 等，*Frontiers in Nutrition* 2026;13:1754132。[DOI:10.3389/fnut.2026.1754132](https://doi.org/10.3389/fnut.2026.1754132)。以身份匹配、可讀的 14 頁 PDF（含典藏封面）全文進行 paper-review Quick 評鑑。研究是**數學飲食最佳化模型**，沒有受試者接受飲食介入並量測疾病結局。\n\n> [!info] 品質快照\n> **品質評分：2/5。** 模型同時納入營養參考值、食物接受度及環境限制，有政策設計價值；但聲稱的疾病負擔下降 41% 是根據模型推算，並非觀察到的健康改善。模型未滿足 EPA、DHA 參考值，部分微量元素因資料品質不足未納入約束，不宜稱整體營養已獲證實充足。\n\n## Summary\n\n作者以奧地利 2,129 名 18–64 歲成人的飲食資料作為現況基準，設定食物攝取量、營養參考值及相較現況溫室氣體排放／土地使用降低逾 45% 等限制，求解與現況食物組成偏離最小的蛋奶素飲食，並把模型結果轉成食物型飲食指引（§2.1–2.7，p.2–5）。這些基準主要來自雜食者資料，並非素食者實際攝取樣本。\n\n模型飲食未滿足 EPA、DHA 參考值。按作者模型，飲食相關失能調整生命年（DALYs）**可能**比現況下降 41%；溫室氣體排放為每日 2.5 kg CO₂-eq，較基準低 58%；土地使用每日 2.9 m²，較基準低 61%。動物性食物供能由現況 29% 降至模型 21%，植物性食物提供模型飲食 65% 蛋白質（摘要、§3、表1，p.1、p.5–7）。41% 是模型估計，不能寫成奧地利人實際少了 41% 疾病。\n\n## 白話導讀\n\n這篇展示一種規劃蛋奶素指引的方法：在營養和環境目標下，找出接近奧地利現行飲食習慣的組合。它說明「模型中可能怎樣吃」，沒有證明民眾照吃後會有相同健康或環境成果。\n\n## Critical Appraisal\n\n| 項目 | 評估 |\n| --- | --- |\n| 資料與模型 | 🟡 使用全國飲食資料及明列的營養／環境限制，適合規劃情境；但基準為雜食者，對素食接受度的代表性不足（§2、§4.5）。 |\n| 營養完整性 | 🔴 EPA、DHA 未達參考值；碘、硒、銅、氟、錳等因資料庫品質不足未納入部分模型約束，不能把未評估等同達標（摘要、§4.5）。 |\n| 健康結局 | 🔴 DALY 降幅來自風險／攝取假設的推算，無實際介入、隨訪或疾病事件；沒有可直接用於臨床效果 GRADE 的實測結局（§2.7、§4.2）。 |\n| 環境邊界 | 🟡 評估主要涵蓋溫室氣體與土地使用，未完整納入水、酸化、生物多樣性等面向（§4.5）。 |\n| 外推 | 🟡 奧地利的食物組成、供應、營養資料與健康風險不能直接搬到台灣；需本地資料重新建模。 |\n\n作者在 §4.5 承認素食基準樣本不足、部分微量元素資料不可靠及環境指標範圍有限。這些限制直接影響「營養足夠、可接受、永續」的結論強度。本站品質分數是對研究可用性的評估，不是觀察到的人體介入療效。\n\n## Clinical Application\n\n這篇可供飲食指引規劃參考，尤其提醒蛋奶素規劃需處理 EPA、DHA 與微量元素資料缺口。不能向個別患者承諾照模型飲食就能降低 41% 疾病負擔，也不能用其數字直接替代台灣食物及營養基準。\n\n## Source and reading coverage\n\n來源：[Frontiers 正式全文](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1754132/full)，典藏封面標明出版版本與 CC BY。已核對封面／p.1 題名、摘要、p.2–5 資料與模型、p.5–8 結果及表、p.8–11 討論與限制、末頁參考資料；首、中、末段內容均已核對。",
+      "cards": [],
+      "completedAt": "2026-12-18T01:23:10.4215097+00:00"
     }
   ]
 }
