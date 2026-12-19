@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T16:48:49.710Z",
+  "generatedAt": "2026-12-19T17:01:34.555Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -128116,6 +128116,71 @@
       "content": "# 心血管－腎臟－代謝症候群的飲食型態：品質評鑑\n\n原題：*A narrative review of dietary patterns in cardiovascular-kidney-metabolic syndrome.* Lv、Guo、Li、Han、Wang，*Frontiers in Nutrition* 2026;13:1799305。[DOI:10.3389/fnut.2026.1799305](https://doi.org/10.3389/fnut.2026.1799305)。本文是敘述性回顧，不是新介入試驗，也沒有單一受試者樣本量或合併效果量。已閱讀身份相符的 28 頁 CC BY 出版者 PDF；主文至第 20 頁，其後為參考文獻。\n\n> [!info] 品質快照\n> **品質評分：3/5。** 主題、四種飲食型態和 CKM 各階段的架構清楚，也討論相反結果與限制；但沒有可重現的完整檢索式、逐篇納入流程、納入研究的偏差風險分層或合併估計。多數結論由 CKM 組成疾病的觀察研究、短期指標及部分動物機轉間接推展，適合作為線索圖，不宜當成比較四種飲食療效的定量結論（§2、表 1、§5–9）。\n\n## Summary\n\n作者在 PubMed 與 Web of Science 搜尋 2010–2025 年英文文獻，按 Mediterranean diet、DASH、plant-based diet、ketogenic diet 四類，整理代謝症候群、第二型糖尿病、慢性腎病和心血管疾病。另以 Web of Science 5,916 筆出版物做書目計量；**5,916 不是臨床研究納入篇數，也不是患者數**（§2，p.2–4）。\n\n作者認為 Mediterranean 與 DASH 的心代謝風險資料較一致；植物性飲食須區分健康與不健康食物品質；生酮飲食有短期體重、血糖或三酸甘油酯改善訊號，但 LDL-C、長期依從性和安全性仍有疑慮。直接以整體 CKM 階段為結局的證據不足，許多推論來自各組成疾病資料（摘要、表 1、§3、§5–9）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：四種常見飲食與心臟、腎臟及代謝風險的關係，不能只看「植物性」或「低醣」標籤，還要看食物品質、病程與安全。\n> - **為什麼做**：CKM 把肥胖和代謝異常、腎病、心血管疾病視為互相關聯的連續體；作者想把原本分散在各疾病的飲食研究整理到同一框架（§1，p.2）。\n> - **Mediterranean**：多數資料支持較好的血糖、血脂、腎功能及心血管結果，但文化背景、依從性和已確診心衰竭族群的結果不一致（§5，p.6–9）。\n> - **DASH**：降血壓最有一致性；對腎病進展和已確診心血管疾病患者的存活效益仍有不一致結果（§6，p.9–13）。\n> - **Plant-based**：高品質植物性飲食 hPDI 與較低風險相關；精製澱粉與糖較多的 uPDI 可能相反。晚期 CKD 須顧及鉀、蛋白質與肌肉量（§7，p.13–15）。\n> - **Ketogenic**：短期代謝指標有改善；體重下降可能是主要原因之一。LDL-C 上升、長期維持困難及腎臟／心臟安全性不能忽略，動物實驗不能直接當人體效果（§8，p.16–19）。\n> - **所以呢**：本文可幫助討論飲食方向，不能按其 CKM 階段圖直接替個人開立生酮或高鉀飲食處方；須依腎功能、血脂、體重、藥物與營養風險判斷（§9，p.19–20）。\n\n## Critical Appraisal\n\n以敘述性回顧的 SANRA 面向檢視：\n\n| 面向 | 判定與依據 |\n| --- | --- |\n| 主題理由與目標 | 🟢 §1 交代 CKM 概念與把四種飲食納入同一框架的目的（p.2）。 |\n| 文獻搜尋透明度 | 🟡 §2 指出資料庫、年份、英文限制與關鍵詞，但未列完整檢索式、各步篩選數、排除理由或預先訂定的納入標準（p.2）。5,916 筆是書目計量資料，不補足臨床研究選取流程。 |\n| 引用與相反結果 | 🟡 各飲食章節引用研究，也報告 Mediterranean 的族群差異、DASH 次級預防的零結果、hPDI/uPDI 差異及生酮 LDL-C 風險（§5–8）。但未對被引用研究逐一評估偏差風險或按證據層級定量加權。 |\n| 科學推論 | 🟡 表 1 的 CKM 階段適用性多由代謝症候群、糖尿病、CKD、CVD 各自資料拼接；機轉有細胞與動物研究。作者承認殘餘混雜、逆向因果和生酮長期證據不足（§4、§9）。 |\n| 取捨與利益 | 🟢 資助來自山西省自然科學基金；作者聲明無商業或財務利益衝突（p.20）。聲明不等於外部獨立查核。 |\n\n**GRADE**：本文沒有預先定義、可重現的單一 PICO／主要結局、研究納入表及 pooled estimate，不能對整篇敘述性回顧計算一個 GRADE 等級。本站 3/5 是本文整理方法與推論可用性的品質評分，不是飲食療效確定性。\n\n## Clinical Application\n\n可用於向成人 CKM 高風險者說明「飲食品質、血壓、腎功能與血脂需一起看」。DASH 在高血壓、Mediterranean 在整體心代謝風險、健康植物性飲食在食物品質調整上有較清楚的討論方向；晚期 CKD 的鉀與蛋白質，以及生酮飲食時的 LDL-C 和藥物調整，均需個別監測。本文沒有提供可直接套用於台灣病人的 CKM 分期飲食比較試驗，因此不能據此宣稱某一飲食能預防整體 CKM 進展。\n\n## Source and reading coverage\n\n來源：[Frontiers 正式全文](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1799305/full)。p.1 核對 DOI、題名與摘要；p.2–5 核對檢索、書目計量、表 1–2 與病理框架；p.6–9 Mediterranean、p.9–13 DASH、p.13–15 plant-based、p.16–19 ketogenic 逐節閱讀；p.19–20 核對討論、限制、資助及利益聲明；p.20–28 為參考文獻。各數值與主張應以上述頁段回查，不把本文轉述的單篇研究結果當成本文自己的試驗結果。",
       "cards": [],
       "completedAt": "2026-12-19T13:05:54.830Z"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1799305:digest",
+      "paperId": "doi:10.3389/fnut.2026.1799305",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "A narrative review of dietary patterns in cardiovascular-kidney-metabolic syndrome.",
+      "authors": "Lv L, Guo Y, Li X, Han Q, Wang H",
+      "journal": "Frontiers in Nutrition",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.1799305",
+      "abstract": "Driven by the global rise in obesity and lifestyle transitions, cardiovascular-kidney-metabolic (CKM) syndrome has emerged as a pathophysiological continuum characterized by metabolic dysregulation and involving multi-organ interactions. Within the comprehensive management of CKM syndrome, dietary patterns represent a cornerstone of intervention due to their high modifiability and cost-effectiveness. Adopting the perspective of the CKM syndrome pathophysiological continuum, this narrative review provides a thematic overview of the current literature on the Mediterranean, DASH, plant-based, and ketogenic diets in relation to metabolic syndrome, type 2 diabetes mellitus, chronic kidney disease, and cardiovascular disease. Evidence indicates that the Mediterranean and DASH diets, through established anti-inflammatory, antioxidant, and endothelial protective mechanisms, are the most consistently supported dietary patterns for CKM risk mitigation. The efficacy of plant-based diets is strictly quality-dependent: while healthful patterns rich in whole grains and vegetables are associated with improved cardiorenal outcomes, unhealthful patterns dominated by refined carbohydrates may exacerbate metabolic derangements. Although the ketogenic diet may improve glucose metabolism in the short term, concerns regarding elevated low-density lipoprotein cholesterol, potential hepatotoxicity, and limited long-term adherence suggest that its role may be more relevant in selected short-term settings than as a sustained long-term dietary pattern. Furthermore, structured dietary quality indices may provide useful tools for characterizing dietary exposure in relation to CKM and for generating mechanistic hypotheses. By integrating clinical and mechanistic evidence, this review outlines a stage-oriented conceptual framework to discuss how different dietary patterns may relate to distinct phases of the CKM syndrome.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1799305/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42523650/",
+      "category": "candidate",
+      "tags": [
+        "chronic disease nutrition",
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "protein and micronutrients",
+        "safety and interaction",
+        "scope:animal-mechanism-exception"
+      ],
+      "noteTitle": "心血管－腎臟－代謝症候群的飲食型態：全文整理",
+      "content": "---\ntags: [research/digest, CKM, 臨床營養, 飲食型態]\ncitekey: Lv2026CKMDietaryPatterns\ndoi: 10.3389/fnut.2026.1799305\naliases: [A narrative review of dietary patterns in cardiovascular-kidney-metabolic syndrome]\n---\n\n> [!summary] 30 秒掌握\n> 對心血管－腎臟－代謝（CKM）連續體，作者認為地中海飲食與 DASH 的整體支持最一致；植物性飲食要區分食物品質，生酮飲食的長期器官結果仍不確定。\n> - 這是敘述性回顧，不是直接比較四種飲食的臨床試驗；CKM 分期建議主要是作者整合既有疾病研究後提出的框架。（§2、表 1、§9）\n> - 地中海飲食與 DASH 兼顧血壓、代謝及心血管風險；進入腎功能較差的階段，須個別評估鉀與蛋白質。（§5–6、§9）\n> - 健康植物性飲食指全穀、豆類、蔬果與堅果等品質較佳的組合；精製澱粉與糖為主的植物性飲食沒有相同意義。（§7、圖 4）\n> - 生酮飲食的短期體重及血糖變化，不能直接推論長期心腎保護；須留意 LDL-C、依從性與安全資料缺口。（§8–9）\n> 品質評分：3/5；完整理由見同篇品質評鑑。\n\n## 5 分鐘層導覽\n\n**要點**：依下列各節的「要點」可在五分鐘內掌握全文脈絡；需要細節與原文位置時再讀各節條目。\n\n## 全文地圖\n\n**要點**：作者先介紹 CKM 與飲食品質指標，再依四種飲食型態，分別討論代謝症候群、第二型糖尿病、慢性腎病與心血管疾病。\n\n- §1–2 說明 CKM 概念、敘述性文獻整理與書目計量；檢索涵蓋 2010–2025 年，書目計量使用 5,916 筆紀錄。這個數字是文獻量，不是受試者數。（p.2–4、圖 1）\n- §3–4 討論 DII、CDAI、hPDI/uPDI 等飲食品質指標，以及發炎、氧化壓力、內皮、腸道菌相等可能連結。（p.4–6、表 2）\n- §5–8 依序討論地中海、DASH、植物性與生酮飲食；§9 以分期框架收束並承認觀察研究及長期資料的限制。（p.6–20）\n\n## 各主題重點\n\n**要點**：四種飲食的證據強弱與適用情境不同，不能只看飲食名稱。\n\n### 地中海飲食\n\n- 以橄欖油、蔬果、全穀、魚類為主，減少紅肉與精製糖。作者整理出較佳血糖、腰圍、血脂及部分腎臟、心血管結果，但不同地區、疾病階段與研究設計有異質性。（§5、表 1、圖 2）\n- 已確診心衰竭者的死亡結果不一致；慢性腎病者不能不看血鉀就照搬高鉀食物建議。（§5.3–5.4）\n\n### DASH\n\n- 強調蔬果、全穀、低脂乳品與減鈉。降血壓的證據相對一致；第二型糖尿病及慢性腎病的結果多為有利關聯，但已確診心血管病的次級預防結果並不一致。（§6、圖 3）\n- 腎病患者的短期 eGFR 變化需結合臨床情境解釋，並監測鉀與腎功能；不能把所有短期下降直接等同永久腎傷害。（§6.3）\n\n### 植物性飲食\n\n- hPDI 代表健康植物食物較多，uPDI 代表精製穀物、含糖飲料等較多。本文所引觀察資料中，兩者與代謝、腎臟及心血管結果的方向常相反，因此「植物性」不是單一處方。（§7、圖 4）\n- 晚期腎病需評估鉀與實際可攝取食物；高齡者還要確保蛋白質與肌肉維持，不能只強調減少動物食品。（§7.3、§9）\n\n### 生酮飲食\n\n- 部分短期研究見體重及血糖指標改善；早期體重下降可包含水分變化，等熱量比較也提示體重減輕本身可能解釋部分效果。（§8.1–8.2）\n- LDL-C 上升、長期依從與器官結局不確定；腎臟及心衰竭相關機轉含動物或短期代理指標，不能據此宣稱能預防心腎事件。（§8.3–8.4、§9）\n\n## 機轉白話講解\n\n**要點**：本文的機轉圖提供解釋路徑，臨床結果仍須由人體研究驗證。\n\n- 飲食品質可能同時改變血壓、血糖與血脂，也可能影響氧化壓力、發炎與內皮功能；這些變化可相互作用，讓心臟、腎臟與代謝風險一起改變。（§4、圖 2–3）\n- 腸道菌相與短鏈脂肪酸是作者提出的中介路徑之一；看到菌相或發炎標記改變，仍不能直接等於長期心肌梗塞、腎衰竭或死亡風險下降。（§5–8）\n\n## 重要圖表重述\n\n**要點**：圖表是證據地圖與機轉示意，並非四種飲食的直接效果排名。\n\n- 表 1 把四種飲食的特徵、可能適用情境、代謝／腎臟／心血管關聯及風險並列；分期關聯是整合判斷。（p.3–4）\n- 表 2 對照 DII、CDAI、hPDI/uPDI 等指標的定義與 CKM 觀察關聯；指標關聯不能當作因果處方。（p.5）\n- 圖 1 是 2010–2025 年文獻趨勢、國際合作及關鍵字網絡；圖 2、3 是地中海與 DASH 的可能作用路徑；圖 4 對照健康與不健康植物性飲食。（p.4、7、10、14）\n\n## 臨床意義／怎麼用\n\n**要點**：先判斷疾病階段、血壓血糖、腎功能、血鉀、肌肉狀態與飲食可持續性，再選可執行的飲食型態。\n\n- 對多重代謝及心血管風險，可優先討論地中海或 DASH 的食物品質與減鈉原則；不要把本文當成四種飲食直接比較後的勝負結論。（§5–6、§9）\n- 想採植物性飲食時，重點是全穀、豆類、蔬果等品質與蛋白質充足；晚期腎病應與治療團隊個別調整鉀及蛋白質。（§7、§9）\n- 生酮飲食若用於短期體重或血糖管理，須把 LDL-C、藥物調整及長期可維持性列入監測；本文不足以支持長期心腎保護宣稱。（§8–9）\n\n## 與既有認知的對照\n\n**要點**：本文是整合框架，沒有提供可直接改寫既有臨床指引的新大型試驗結論。\n\n- 本次工作區未有可核對的個人 vault 既有筆記；不虛構「舊認知 → 本篇」差異。可與既有 CKD 飲食、DASH、糖尿病營養照護筆記日後逐篇比對。\n\n## 概念／名詞整理\n\n**要點**：讀懂「連續體」與「飲食品質」比記住四個飲食標籤更重要。\n\n- CKM：心血管、腎臟與代謝異常互相影響的風險連續體。（§1）\n- DII／CDAI：分別描述飲食的發炎潛勢與抗氧化營養素組合；屬暴露或品質指標，不是單一治療。（§3、表 2）\n- hPDI／uPDI：區分健康與不健康的植物性食物組合。（§3、§7）\n- eGFR：估計腎絲球過濾率；短期變化須結合病程、藥物與其他檢驗判讀。（§6.3）\n\n## 自我測驗\n\n> [!question]- Q1：為何不能只記「植物性飲食有益 CKM」？\n> 因為健康植物性與精製澱粉、含糖飲料為主的不健康植物性組合，在本文引用的觀察研究中常呈相反風險方向；另須考慮蛋白質及腎病血鉀。（§7）\n\n> [!question]- Q2：DASH 用於慢性腎病時，除了血壓還要看什麼？\n> 需看血鉀、腎功能及實際攝取內容；短期 eGFR 變化不可脫離臨床背景判讀。（§6.3）\n\n> [!question]- Q3：生酮飲食短期血糖改善，為何不能推論長期心腎保護？\n> 因為部分效果與體重或水分變化相關，長期依從性、LDL-C 及硬結局資料不足；部分機轉來自動物模型。（§8–9）\n\n> [!question]- Q4：這篇回顧可否用來宣稱四種飲食的效果排名？\n> 不可。它是敘述性整合，未提供可重現的逐篇品質分層與四種飲食的直接比較或合併效應。（§2、§9）\n\n## Reference\n\n- Lv L, Guo Y, Li X, Han Q, Wang H. *A narrative review of dietary patterns in cardiovascular-kidney-metabolic syndrome*. Frontiers in Nutrition. 2026;13:1799305. DOI: 10.3389/fnut.2026.1799305。本文引註位置對應官方 PDF 頁面與節次。",
+      "cards": [
+        {
+          "title": "CKM 飲食型態",
+          "question": "為何不能只記植物性飲食有益 CKM？",
+          "answer": "健康植物性與精製澱粉、含糖飲料為主的不健康植物性組合，在本文引用的觀察研究中常呈相反風險方向；另須考慮蛋白質及腎病血鉀。",
+          "tags": [
+            "CKM",
+            "植物性飲食"
+          ]
+        },
+        {
+          "title": "CKM 飲食型態",
+          "question": "DASH 用於慢性腎病時，除了血壓還要看什麼？",
+          "answer": "需看血鉀、腎功能及實際攝取內容；短期 eGFR 變化不可脫離臨床背景判讀。",
+          "tags": [
+            "CKM",
+            "DASH",
+            "CKD"
+          ]
+        },
+        {
+          "title": "CKM 飲食型態",
+          "question": "生酮飲食短期血糖改善，為何不能推論長期心腎保護？",
+          "answer": "部分效果與體重或水分變化相關，長期依從性、LDL-C 及硬結局資料不足；部分機轉來自動物模型。",
+          "tags": [
+            "CKM",
+            "生酮飲食"
+          ]
+        },
+        {
+          "title": "CKM 飲食型態",
+          "question": "這篇回顧可否用來宣稱四種飲食的效果排名？",
+          "answer": "不可。它是敘述性整合，未提供可重現的逐篇品質分層與四種飲食的直接比較或合併效應。",
+          "tags": [
+            "CKM",
+            "證據判讀"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-19T17:00:26.051Z"
     }
   ]
 }
