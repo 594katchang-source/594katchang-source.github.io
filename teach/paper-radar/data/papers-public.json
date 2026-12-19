@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:39:39.804Z",
+  "generatedAt": "2026-12-19T17:46:21.356Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -128509,6 +128509,31 @@
         }
       ],
       "completedAt": "2026-12-19T17:33:29.194Z"
+    },
+    {
+      "id": "doi:10.4103/jispcd.jispcd_224_25:review",
+      "paperId": "doi:10.4103/jispcd.jispcd_224_25",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Oral Health and Risk of Malnutrition in Older Adults: A Systematic Review and Meta-analysis.",
+      "authors": "Takehara S, Thwin K, Ramadhani A, Chairunisa F, Torres O, Tassanapong N, Okubo H, Tun T, Ogawa H",
+      "journal": "期刊待核實",
+      "year": "2026",
+      "doi": "10.4103/jispcd.jispcd_224_25",
+      "abstract": "Older adults are generally at risk of malnutrition due to a decline in physical function, with or without systemic diseases. The objective of this systematic review was to investigate the association between dentition/occlusal support measures and nutritional conditions in accordance with Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines. A comprehensive search of PubMed, Web of Science, EMBASE, Google Scholar, and ICHUSHI databases was conducted from July to September 2024. Eight independent researchers performed data extraction and quality assessment using the modified Newcastle-Ottawa Scale. Nineteen studies (12 cross-sectional and 7 cohort studies) were included. The review revealed that individuals with 20 or more teeth consistently had significantly higher intake of various nutrients compared to those with fewer teeth. Similarly, compromised occlusal support was associated with reduced intake of vegetables, dietary fiber, and vitamins. Several studies demonstrated a significant association between edentulism or absence of occlusal support and an increased risk of malnutrition. Notably, a meta-analysis of two studies indicated that individuals with fewer than 20 teeth had a 52% increased risk of unintentional weight loss (odds ratio [OR]: 1.52; 95% confidence interval [CI]: 1.08-2.14). Another meta-analysis showed edentulous individuals had a 43% higher likelihood of malnutrition risk compared to dentate individuals (OR: 1.43; 95% CI: 1.13-1.80). These findings highlight that fewer remaining teeth, edentulism, and absence of occlusal support are significantly associated with adverse nutritional outcomes. This highlights the critical importance of maintaining functional dentition and integrating oral health assessments into routine geriatric care. CRD42024531807.",
+      "legalFullTextUrl": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC13397209/unicode",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42500369/",
+      "category": "recommended",
+      "tags": [
+        "design:systematic review",
+        "guideline and consensus",
+        "human clinical population",
+        "nutrition and dietary pattern"
+      ],
+      "noteTitle": "高齡者口腔健康與營養不良風險：品質評鑑",
+      "content": "---\ntags: [research/review, 高齡營養, 口腔健康, 營養不良]\ncitekey: Takehara2026OralMalnutrition\ndoi: 10.4103/jispcd.jispcd_224_25\njournal: Journal of International Society of Preventive and Community Dentistry\nyear: 2026\nstudy_type: systematic review and meta-analysis\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> **設計**：19 項高齡者觀察研究的系統回顧，兩項結局各由 2 項研究統合｜**AMSTAR 2**：多資料庫、雙人核對、登錄與 GRADE 為優點；統合研究少、異質性高｜**GRADE**：非意願體重下降低確定性，營養不良風險極低確定性｜**Registration**：PROSPERO CRD42024531807。**品質評分：3/5**。適合支持口腔狀況納入營養評估，無法證明補牙或假牙介入會降低營養不良。（方法、結果、表 3）\n\n## Summary\n\n- 19 項研究含 12 項橫斷面、7 項世代；僅高齡者合格，排除住院與機構族群。（方法、結果）\n- 少於 20 顆牙者的三年非意願體重下降 ≥5% 勝算較高：隨機效應 OR 1.52（95% CI 1.08–2.14；I² 60%），僅兩項觀察研究，GRADE 低。（結果、圖 2、表 3）\n- 全口無牙者的營養不良或風險 OR 1.43（1.13–1.80；I² 79%），也只有兩項觀察研究，GRADE 極低；不能稱 43% 的因果風險增加。（結果、圖 3、表 3）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：牙齒缺失與高齡者攝食、體重及營養風險有關，但相關不代表牙齒治療已證明能改善營養。\n> - **怎麼做**：作者查五個資料庫及參考文獻，雙人核對選文與資料，19 項研究中只有兩個結局可各統合兩項研究。（方法、結果）\n> - **看到什麼**：缺牙較多者攝取的蔬菜、纖維及部分營養素常較少；體重下降與營養風險的統合方向一致，但異質性明顯。（結果）\n> - **所以呢**：社區高齡者營養評估時問咀嚼、牙齒與假牙功能，連同體重與實際飲食一起評估。（討論）\n\n## Clinical Application\n\n- 適用社區高齡者風險辨識；研究排除住院和護理之家，不能直接推到其臨床路徑。（方法、限制）\n- 少於 20 顆牙可作需進一步評估的訊號，不是單獨診斷營養不良的門檻；MNA、體重變化、攝食及咀嚼能力仍需一起看。（結果、臨床意涵）\n- 假牙或其他修復是否可降低營養不良，作者明言需更多介入研究。（討論）\n\n## Methods\n\n- PECO：成人／高齡者、牙齒缺失或咬合支持、牙齒保留或修復比較、營養狀態；檢索 PubMed、Web of Science、EMBASE、Google Scholar、ICHUSHI，2024 年 7–9 月，無語言限制。（方法）\n- 6207 筆初始紀錄、814 重複、最後 19 項；12 橫斷面、7 世代。兩名研究者以修訂 Newcastle–Ottawa Scale 評估偏差，結果依結局用 GRADE。（結果、表 2–3）\n- 以隨機效應統合可計算 OR 的研究，按最少牙與最多牙比較；兩項主要統合各只納入兩研究，故出版偏差無法可靠判定。（方法、結果）\n\n## Critical Appraisal\n\n| AMSTAR 2 相關面向 | 判定 | 依據與影響 |\n|---|---|---|\n| 預先方案與檢索 | 較好 | PROSPERO 登錄、多資料庫、附搜尋式、手查及不限制語言。（方法、補充材料 1） |\n| 選文與資料 | 較好 | 成對交叉檢查、標準表格及雙重核對。（方法） |\n| 偏差評估 | 有限制 | 修訂 NOS，可辨識觀察研究問題；多數橫斷面研究未比較無回覆者。（結果、表 2） |\n| 統合與異質性 | 弱 | 兩個效果量各只來自 2 項觀察研究，I² 分別 60%、79%；無法可靠探討異質性或出版偏差。（圖 2–3） |\n| 結論與確定性 | 部分 | 表 3 明列低／極低 GRADE，但結論稱「robust evidence」，語氣強於確定性。（表 3、結論） |\n\n- **混雜與因果**：牙齒狀態、社經、疾病及飲食可互相影響，橫斷面研究不能建立時間順序；OR 不能當成介入後風險下降。（方法、限制）\n- **結果口徑**：文中兩研究三年 ≥5% 體重下降，隨機效應 OR 1.52；固定效應 OR 1.36 是不同模型結果，不應混用。（結果）\n- **利益揭露**：作者聲明無利益衝突；聲明以 ChatGPT 改進文字可讀性並由作者審閱。（結語）\n\n## Key Findings\n\n- 體重下降：OR 1.52（1.08–2.14），I² 60%，GRADE 低，表 3 估計每千人多 55 例（9–112）是依基準風險換算，不是個人預測。（結果、表 3）\n- 無牙與營養不良／風險：OR 1.43（1.13–1.80），I² 79%，GRADE 極低，表 3 估計每千人多 89 例（30–146）仍受研究異質性限制。（結果、表 3）\n\n## Source\n\n- Takehara S, et al. *Oral Health and Risk of Malnutrition in Older Adults: A Systematic Review and Meta-analysis.* DOI: 10.4103/jispcd.jispcd_224_25。依 PMC BioC XML 全文 269 段；核對首段摘要、方法／結果中段、結論及補充搜尋材料；身份、權利、原檔 SHA 由正式 Antigravity 收據與原 Worker 再驗證。",
+      "cards": [],
+      "completedAt": "2026-12-19T17:45:57.695Z"
     }
   ]
 }
