@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:19:26.428Z",
+  "generatedAt": "2026-12-19T17:21:53.838Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -128308,6 +128308,68 @@
       "content": "---\ntags: [research/review, 補充品安全, CBD]\ncitekey: TalarSpionek2026CBD\ndoi: 10.3390/molecules31132385\njournal: Molecules\nyear: 2026\nstudy_type: narrative review\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> **設計**：結構化敘述性回顧｜**正式統合**：n.a.，未做 meta-analysis｜**RoB**（SANRA/證據分層）：中等疑慮\n> **GRADE**：n.a.，主題涵蓋化學、藥動學、產品、法規與前臨床及臨床研究｜**Registration**：n.a.\n> **品質評分：3/5**。\n> **一句話 verdict**：文章把 CBD 的配方、生體可用率、交互作用、產品品質和法規放在同一個框架，對營養照護有實用提醒，臨床建議仍需回到特定 CBD 藥品、產品檢測與所在地最新法規。\n\n# Key Points\n\n## Summary\n\n> ✅ 已依本次 MDPI 官方 21 頁 PDF 的精確 DOI、來源 SHA 與首／中／末主文核對。\n\n- CBD 高度親脂、水溶性低，傳統口服油劑生體可用率約 6% 至 20%。\n- Nanoemulsion、SEDDS、liposome 與 cyclodextrin 可提高暴露，卻也可能提高不良反應風險。\n- CBD 會影響 CYP3A4、CYP2C19、CYP2C9，clobazam、warfarin、tacrolimus、cyclosporine、valproate 與中樞作用藥物需核對。\n- 市售 CBD 產品含量可能為標示量 30% 至 150%，也可能有 THC、重金屬或農藥問題。\n- 本文轉述的 EFSA 2026 暫定攝取量只適用於特定高純度 CBD 條件；法規與安全建議須另查當時主管機關原文，不能把此回顧當現行法規。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：這篇回顧的核心是，CBD 產品的效果和安全，會被配方、吸收、代謝、藥物交互作用與產品品質一起決定。\n> - **為什麼做**：市場上的油劑、膠囊、gummies 和電子煙產品快速增加，可靠的長期安全與實際暴露資料追不上產品擴張。\n> - **主體**：CBD 很親脂，水中難溶，口服後又有肝臟 first-pass metabolism，所以不同載體和製劑的 Cmax、Tmax、AUC 可能差很多。CBD 也會抑制多個 CYP450 酵素，讓部分藥物濃度上升。\n> - **所以呢**：營養師評估產品時，要把每份 mg、CBD/THC、配方、批號、肝病史、孕哺和所有用藥放在一起看，不能只問「是不是天然」。\n\n## Clinical Application\n\n- **適用情境**：CBD 膳食補充品的用藥盤點、產品品質衛教與交互作用風險辨識。\n- **重要適應症界線**：較明確的人體醫療證據集中於 Dravet syndrome 與 Lennox–Gastaut syndrome 的特定 CBD 藥品，不能把藥品資料延伸成一般補充品療效。\n- **高風險族群**：肝病、孕婦、哺乳者、25 歲以下、使用 warfarin、抗癲癇藥、免疫抑制藥或中樞作用藥物者，需先由醫師或藥師核對。\n- **產品檢核**：記錄品牌、CBD 與 THC 含量、每份劑量、載體油、配方、批號、檢測報告與使用頻率。\n- **法規**：Novel Food 與食品授權會依地區和時間改變，正式建議前要查當地主管機關最新公告。\n\n## Paper Details\n\n### Methods\n\n- **研究類型**：結構化 narrative review，作者選擇此設計是因為主題跨越化學、藥動學、製劑、安全與法規，資料異質性高。\n- **搜尋期間**：2025 年 10 月至 2026 年 5 月，最後更新為 2026 年 5 月。\n- **資料庫與補充來源**：PubMed、Scopus、Web of Science、Google Scholar、ScienceDirect、PMC、DOAJ、引用追蹤、參考文獻手動篩選，以及 EFSA、EU 和波蘭官方資料。\n- **搜尋詞**：cannabidiol、CBD、phytocannabinoids、dietary supplements、novel food、bioavailability、pharmacokinetics、nanoemulsion、SEDDS、capsules、gummies、regulation、EU、Poland。\n- **納入**：原始研究、clinical trials、pharmacokinetic studies、systematic/narrative reviews、科學意見、法規文件與法律文件，語言含英文和波蘭文。\n- **合成**：依給藥途徑、配方、生體可用率、代謝、安全、交互作用和法規分主題敘述，沒有做定量合併。\n\n### Critical Appraisal\n\n#### SANRA / narrative review domains\n\n| Domain | 判定 | 理由 |\n|---|---|---|\n| 論題與研究理由 | 良好 | 清楚聚焦 CBD 的化學、配方、吸收、安全與法規缺口。 |\n| 搜尋與資料來源描述 | 中等 | 資料庫、補充來源、關鍵詞、日期和納入類型有交代，未提供可重現的完整逐庫檢索式與流程數字。 |\n| 關鍵論述的引文 | 良好 | 化學、藥動學、交互作用、產品品質和法規主張有相應文獻或官方資料。 |\n| 科學推理 | 中等 | 能區分體外、動物、臨床和法規資料，部分機轉與配方優勢仍依不同研究情境串接。 |\n| 相反或不足資料 | 中等 | 有寫出生體可用率差異、長期安全不足和法規不確定性，市場產品研究與負面結果的範圍仍難從文中判斷。 |\n| 結構與可讀性 | 良好 | 從化學、代謝、製劑、安全到法規的順序適合營養師做產品盤點。 |\n\n#### Evidence hierarchy\n\n- **化學與製劑**：物化性質與配方研究可解釋吸收差異，不能單獨證明治療效果。\n- **藥動學**：AUC、Cmax、Tmax 可比較暴露，配方和研究族群差異讓跨研究比較仍有不確定性。\n- **臨床用途**：Dravet syndrome 與 Lennox–Gastaut syndrome 的特定 CBD 藥品有較清楚的醫療證據，其餘用途多混合前臨床與早期臨床資料。\n- **產品安全**：市售產品標示量、THC、重金屬與農藥差異，代表產品品質本身可能造成暴露誤差與風險。\n- **替代途徑**：電子煙的氣道細胞毒性與長期資料不足，不能以口服安全資料代替吸入安全性。\n\n#### 統計與推論檢查\n\n- Review 沒有 meta-analysis，沒有共同效果量、I² 或 pooled estimate，配方改善 AUC 或 Cmax 的數字需依原始研究解讀。\n- 體外模擬胃液中 CBD 轉成 THC 的結果受 SDS、pH、溫度和溶解度影響，不能直接解釋成體內一定會有相同轉化。\n- Nanoemulsion 或 SEDDS 讓暴露上升可能是吸收改善，也可能是劑量相關不良反應增加，臨床判斷要看實際產品和使用者。\n- 本文轉述的 2 mg/day 暫定安全攝取量屬特定 EFSA 條件；本次未獨立核實當前官方文件，不能當作所有補充品或當前法規的通用劑量。\n- 回顧的結論集中在研究缺口、標準化、長期安全和監督使用，沒有把一般 CBD 補充品寫成已確立治療。\n\n#### GRADE\n\n本篇為異質性 narrative review，沒有單一臨床 outcome 或可合併的證據群，主要 clinical certainty 標示 **n.a.**。若要評估焦慮、疼痛、腸道發炎或神經退化疾病的療效，需針對該疾病另找 RCT、systematic review、藥品標示與長期安全資料。\n\n#### 優點與風險\n\n- **優點**：把化學、配方、藥動學、交互作用、產品品質和 EU/Poland 法規放在同一個產品評估框架。\n- **風險**：主題廣、研究設計異質、搜尋流程數字不完整、沒有定量統合，法規內容具有時間敏感性。\n- **主要推論漏洞**：生體可用率改善不等同療效改善，體外靶點資料不等同人體效果，特定 CBD 藥品證據不等同一般食品補充品。\n\n#### Funding and COI\n\n- 本研究由波蘭 Ministry of Science and Higher Education statutory funding no. 163-01-ZB 支持。\n- 作者宣告沒有利益衝突。\n- 本文沒有建立新的研究資料集。\n\n#### Reference Verification\n\n本文參考文獻數量多，且主題含化學、藥動學、產品分析與法規。依 Worker 批次規則，本次未在沒有指定範圍時擴張成逐項 CrossRef 與語義查核，保留此限制以避免把未查核內容標成已核實。\n\n## Key Findings\n\n- CBD 水中溶解度約 0.001 mg/mL，MCT、芥花油和橄欖油中約 90 至 100 mg/mL。\n- 傳統油劑口服生體可用率約 6% 至 20%，nanoemulsion 動物研究的 AUC 增加約 65%，人體 pro-nano-dispersion 研究 Cmax 約提高 1.6 倍。\n- CBD 會經 CYP3A4、CYP2C19、CYP2C9 等途徑代謝，也會抑制相關酵素，clobazam、warfarin、tacrolimus、cyclosporine 和 valproate 的交互作用需特別留意。\n- Review 整理一般消費劑量約 5 至 50 mg/day 的不良反應，也指出較高劑量的肝酵素上升、產品含量 30% 至 150% 標示量和吸入產品的氣道風險。\n- 本文在 p.13 轉述 EFSA 2026 暫定值 0.0275 mg/kg/day（約 70 kg 成人 2 mg/day），限定 ≥98% 高純度、非奈米及特定製程資料；這是本文內容，不代表本次已核實最新主管機關文件。\n\n\n## Source\n\n- Talar-Śpionek A, Juszczuk-Kubiak E, Roszko M. *Cannabidiol in Dietary Supplements: Characteristics, Routes of Administration, Bioavailability, and Research Challenges*. Molecules. 2026;31:2385. DOI: 10.3390/molecules31132385。所有數字為作者在官方 PDF 中整理的資料，非本次另行驗證的法規或療效聲明。",
       "cards": [],
       "completedAt": "2026-12-19T17:19:03.044Z"
+    },
+    {
+      "id": "doi:10.3390/molecules31132385:digest",
+      "paperId": "doi:10.3390/molecules31132385",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Cannabidiol in Dietary Supplements: Characteristics, Routes of Administration, Bioavailability, and Research Challenges.",
+      "authors": "Talar-Śpionek A, Juszczuk-Kubiak E, Roszko M",
+      "journal": "Molecules",
+      "year": "2026",
+      "doi": "10.3390/molecules31132385",
+      "abstract": "Cannabidiol (CBD) has gained increasing attention as an ingredient in dietary supplements and functional foods due to its potential health-promoting properties. As a major non-psychoactive phytocannabinoid derived from Cannabis sativa L., CBD has been associated with anti-inflammatory, antioxidant, and neuroprotective effects. However, its application in nutraceutical products remains challenging because of its low and variable oral bioavailability, limited long-term safety data, and ongoing regulatory requirements. In the European Union (EU), CBD-containing products are classified as Novel Foods and require a comprehensive safety assessment before market authorisation. This review summarises current knowledge on CBD in dietary supplements, providing an overview of its chemical characteristics, routes of administration, and the key factors influencing its absorption and pharmacokinetics. It also reviews the main CBD formulations available in dietary supplements, including oils, capsules, gummies, and e-liquids, with particular emphasis on their characteristics relevant to CBD stability and bioavailability, as well as current regulatory frameworks. Finally, the major scientific and technological challenges associated with CBD-containing dietary supplements are highlighted.",
+      "legalFullTextUrl": "https://mdpi-res.com/d_attachment/molecules/molecules-31-02385/article_deploy/molecules-31-02385.pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42451752/",
+      "category": "candidate",
+      "tags": [
+        "herbs phytochemicals supplements",
+        "neg:drug or surgery only",
+        "safety and interaction",
+        "scope:animal-mechanism-exception"
+      ],
+      "noteTitle": "CBD 膳食補充品的安全與生體可用率：全文整理",
+      "content": "---\ntags: [research/digest, 補充品安全, CBD]\ncitekey: TalarSpionek2026CBD\ndoi: 10.3390/molecules31132385\n---\n\n> [!summary] 30 秒層：這篇回顧整理 CBD 在膳食補充品和功能性食品中的化學特性、製劑、吸收、代謝、交互作用、安全性與歐盟及波蘭法規。\n>\n> - CBD 高度親脂且水溶性低，傳統口服製劑的生體可用率低且個體差異大。\n> - 油劑的口服生體可用率約 6% 至 20%，脂質載體、乳化、粒徑與給藥途徑會改變暴露量。\n> - CBD 會影響 CYP3A4、CYP2C19、CYP2C9 等酵素，和 clobazam、valproate、warfarin、tacrolimus、cyclosporine 及中樞作用藥物有交互作用風險。\n> - 市售產品的標示量、THC、重金屬與農藥可能有差異，部分研究報告產品含量約為標示量的 30% 至 150%。\n> - 本文轉述的 2026 EFSA 暫定值只適用特定高純度 CBD 條件；本次未獨立核實現行官方文件，不能當作目前法規或所有產品通用劑量。\n>\n> 品質評分：3/5；詳見同篇品質評鑑。\n\n## 5 分鐘層導覽\n\n**要點**：依各節要點，可快速掌握配方、暴露、交互作用、安全與法規的關係；詳細數值仍須看來源和條件。\n\n## 全文地圖\n\n**要點**：作者先說明 CBD 的化學和內源性大麻素系統，再依序整理穩定性、代謝、製劑、吸收、安全性及法規。\n\n- 化學特性：親脂、水溶性低、對酸、氧、光和熱敏感。\n- 生物學與代謝：涉及 CB1、CB2、TRPV1、PPARγ、GPR55、PDE9 及 CYP450 路徑。\n- 製劑與給藥：油劑、膠囊、軟膠囊、gummies、nanoemulsion、SEDDS、liposome、cyclodextrin 與吸入產品。\n- 安全：嗜睡、食慾變化、腹瀉、腸胃不適、肝酵素上升與藥物交互作用。\n- 法規：歐盟 CBD 食品多依 Novel Foods 處理，文章另整理波蘭與歐盟法規的落差。\n- 研究缺口：產品標準化、長期安全、藥動學、臨床劑量和替代給藥途徑資料仍不足。\n\n## 化學特性與穩定性\n\n**要點**：CBD 的親脂性有利於溶在油脂，卻讓水相分散、腸胃吸收與劑量一致性變得困難。\n\n- CBD 分子式 C21H30O2，分子量 314.46 g/mol，logP 約 6 至 7.5，屬高度親脂的 terpenophenol。\n- 水中溶解度約 0.001 mg/mL，MCT、芥花油和橄欖油中可達約 90 至 100 mg/mL。乙醇約 20 至 50 mg/mL，propylene glycol 約 58 mg/mL at 37 °C。\n- 酸性條件下可能發生 cycloisomerisation 形成 Δ9-THC 與 Δ8-THC。模擬胃液加入 1% SDS 的體外實驗中，60 分鐘 CBD 約降解 85%，120 分鐘超過 98%，這個模型含有促溶界面活性劑，不能直接當成體內轉化比例。\n- 更接近生理條件的研究中，沒有 SDS 時 nano-formulation 的 THC 轉化最高約 0.063% after 3 h，油劑低於 0.0006%，顯示配方和界面活性劑會大幅改變結果。\n- 氧、光、熱與酸也可能促進 CBD quinone 等氧化產物形成，產品需使用避光包材、抗氧化穩定策略與受控儲存。\n\n## 代謝與藥物交互作用\n\n**要點**：CBD 的肝臟 first-pass metabolism 造成口服暴露差異，CBD 同時是 CYP450 的受質與抑制者，使用者的用藥清單很重要。\n\n- Phase I 主要涉及 CYP3A4、CYP2C19，也有 CYP2C9、CYP2D6、CYP1A1/2。主要代謝物包含 7-OH-CBD 與 7-COOH-CBD。\n- Phase II 主要透過 UGT1A9、UGT2B7、UGT2B17 glucuronidation，提高代謝物水溶性後由尿液和膽汁排出。\n- CBD 抑制 CYP3A4、CYP2C19 與 CYP2C9，可能降低共同使用藥物清除率，讓血中濃度與不良反應上升。\n- Clobazam：CBD 抑制 CYP2C19，使 N-desmethylclobazam 上升，可能出現嗜睡、疲倦、鎮靜與 psychomotor impairment。\n- Valproate：和 CBD 合用時曾見肝酵素上升，需留意 hepatotoxicity。\n- Warfarin：CYP2C9 抑制可能使 S-warfarin 暴露增加、INR 上升與出血風險增加，抗血小板藥與部分 DOAC 也需個別核對。\n- Tacrolimus 與 cyclosporine：CYP3A4 參與代謝，暴露上升可能帶來腎毒性、神經毒性與高血壓，這些藥物治療窗窄，風險更需重視。\n- Benzodiazepines、抗憂鬱藥、抗精神病藥與其他中樞作用藥物，可能增加鎮靜、頭暈、認知或反應速度問題。\n\n## 生物活性與證據界線\n\n**要點**：CBD 有多個受體與酵素靶點，已核准的人體醫療用途集中在特定難治型癲癇，其他用途仍需分開看前臨床與臨床證據。\n\n- CBD 可調節 CB1 訊號，抑制 FAAH 與 MAGL，並和 TRPV1、PPARγ、GPR55、PDE9、NF-κB 與其他細胞路徑互動。\n- Review 提到抗痙攣、抗發炎、止痛、抗焦慮、抗氧化與神經保護等方向，很多結果來自體外與動物研究。\n- Dravet syndrome 與 Lennox–Gastaut syndrome 的 CBD 藥品有較明確的臨床與法規基礎，這個結果不能直接延伸到一般保健品、焦慮、慢性發炎或神經退化疾病。\n- 「entourage effect」的概念認為 cannabinoid、terpene 與 flavonoid 可能互相影響，機轉和人體臨床意義仍未確定。\n\n## 製劑與給藥途徑\n\n**要點**：配方會影響 CBD 是否能溶解、穿過腸道、避開胃酸與 first-pass metabolism，標示劑量相同不代表體內暴露相同。\n\n| 形式 | 文章整理的特點 | 主要限制 |\n|---|---|---|\n| 油劑 | 常以 MCT、橄欖油等作載體，濃度約 5% 至 30%，可口服或舌下使用 | 傳統口服生體可用率約 6% 至 20%，暴露差異大 |\n| 膠囊與軟膠囊 | 常見每粒 10 至 100 mg，避光、避氧、味道較容易控制 | 高親脂與 first-pass metabolism 限制吸收，個體差異明顯 |\n| Gummies | 口感好，常用 gelatin、糖漿、maltitol 或 sorbitol，適合消費者接受 | CBD 可能只是分散在基質中，溶出、標示量與單粒一致性可能不足 |\n| Nanoemulsion 與 SEDDS | 可提高分散、溶解與腸道吸收，動物研究中 AUC 或 Cmax 可明顯上升 | 暴露增加也可能提高不良反應，需產品專屬藥動學與品質測試 |\n| Liposome 與 cyclodextrin | 可保護 CBD、提高水相溶解與穩定性 | 研究結果依配方、粒徑、載體與比較製劑而異 |\n| E-liquid 與 vaping | 吸收快，PG/VG 有助於霧化 | 熱裂解物、氣道發炎、細胞毒性與長期安全仍有疑慮 |\n\n- 動物 nanoemulsion 研究中，Tmax 約由 8 h 降至 2.4 h，AUC 增加約 65%。\n- 人體 pro-nano-dispersion 研究約有 1.6 倍較高 Cmax，顯示配方可改變暴露量。\n- 脂質載體、粒徑、polydispersity、膽汁依賴性、口腔接觸時間與實際吞嚥比例，都會影響舌下和口服結果。\n\n## 安全與產品品質\n\n**要點**：CBD 常見不良反應多為輕度，但高劑量、肝病、孕哺、年輕族群、併用藥物與高暴露配方需要更保守處理。\n\n- Review 提到一般消費劑量常見範圍約 5 至 50 mg/day，可能出現嗜睡、食慾變化、腹瀉與腸胃不適。\n- 高口服劑量，尤其超過 100 至 200 mg/day，曾見 ALT、AST 上升。文章引用 Epidiolex 10 至 20 mg/kg/day 的資料，這類藥品劑量不能直接套到膳食補充品。\n- Nanoemulsion、SEDDS 等製劑可能讓 systemic exposure 增加 2 至 4 倍，標示相同毫克數不代表安全性相同。\n- 市售食品與補充品的 CBD 含量可能約為標示量 30% 至 150%，另可能含 THC、重金屬或農藥。\n- E-liquid 可能含 PG/VG 熱裂解物、醛類與 acrolein，CBD aerosol 也可能誘發氣道上皮發炎與細胞毒性。\n- 肝病、使用 warfarin、clobazam、valproate、tacrolimus、cyclosporine、抗憂鬱藥或鎮靜藥者，應先由醫師或藥師核對，營養師不要自行建議合併使用。\n\n## 法規與研究挑戰\n\n**要點**：本文整理的歐盟與波蘭框架都要求把 CBD 食品和補充品放在安全審查與產品授權脈絡中，法規狀態會變動，實務使用前需查最新官方資料。\n\n- 歐盟依 Regulation (EU) 2015/2283，CBD 與 cannabinoid-containing extracts 通常歸為 Novel Foods，需通過安全評估並取得授權。\n- 本文於 p.13 轉述 2026 EFSA 的特定高純度 CBD 暫定值 0.0275 mg/kg/day（約 70 kg 成人 2 mg/day），限非奈米及具製程安全資料；本次未獨立核實現行官方文件。\n- 同一份整理指出 EFSA 對肝臟、內分泌、神經、生殖系統仍有不確定性，25 歲以下、孕婦、哺乳者及併用藥物者的安全資料不足。\n- 波蘭的纖維大麻 THC 加 THCA 門檻和 EU food law 是兩個層次，符合大麻管制規定不等同取得 CBD 食品授權。本文記載 CBD 食品在波蘭仍存在市場供應與法規要求落差。\n- 植物來源 CBD 產品的研究需要統一原料、萃取、CBD/THC 比例、污染物、包裝穩定性、實際含量與儲存條件。\n- 研究重點應放在長期安全、肝功能、藥物交互作用、不同配方的 pharmacokinetics、孕哺與年輕族群，以及有臨床意義的 outcome。\n\n## 營養師使用方式\n\n**要點**：把 CBD 當成有藥理活性的草本成分來做用藥與產品盤點，不能只用「天然」或「非精神作用」判斷安全。\n\n- 問清楚產品名稱、每份 CBD mg、CBD/THC 檢測、載體油、配方類型、使用頻率、來源與批號。\n- 追問嗜睡、頭暈、腹瀉、食慾改變、肝病史、孕哺、年齡與所有處方藥及保健品。\n- 有抗凝血、抗癲癇、免疫抑制或中樞作用藥物時，先轉介醫師或藥師核對交互作用。\n- 若產品宣稱治療焦慮、癌症、腸道發炎或神經退化疾病，需把保健品宣稱和已核准的 CBD 藥品適應症分開說明。\n- 法規涉及產品上市、食品授權或可用劑量時，查所在地的官方最新公告，本文的法規整理不能取代當地法規確認。\n\n## 與既有認知的對照\n\n**要點**：本次 Worker 範圍未提供 vault 索引，無法進行跨筆記比對，以下保留本篇可直接支持的知識更新。\n\n- CBD 的非精神作用特性不代表沒有藥物交互作用或肝臟風險。\n- 提高生體可用率的配方可能提高治療暴露，也可能提高不良反應，不能只把 AUC 上升當成優點。\n- 產品標示量與實際含量可能不同，產品品質本身是臨床風險的一部分。\n\n## 概念與名詞整理\n\n**要點**：讀 CBD 產品時，把成分、配方、暴露、交互作用與法規分開，才能避免只看單一毫克數。\n\n- CBD：cannabidiol，主要非精神作用 phytocannabinoid。\n- THC：tetrahydrocannabinol，具精神作用的 cannabinoid，CBD 產品需確認是否含有。\n- Bioavailability：進入全身循環的比例，會受溶解度、配方、胃腸環境與 first-pass metabolism 影響。\n- Cmax、Tmax、AUC：最高血中濃度、達峰時間與總暴露量，用於比較配方的藥動學。\n- SEDDS：self-emulsifying drug delivery system，進入腸胃後形成細乳化系統以改善分散與吸收。\n- Novel Food：歐盟對缺乏 1997 年 5 月 15 日前顯著食用歷史之食品類別的授權與安全審查框架。\n- CYP450：代謝多種藥物的酵素系統，CBD 可能是受質也可能抑制特定酵素。\n\n## 重要圖表重述\n\n**要點**：圖表說明理化性質、代謝與產品型態，不能直接當作人體療效證據。\n\n- 圖 1 與表 1：CBD 化學結構和在水、溶劑、油脂載體中的溶解差異；解釋配方為何影響暴露。（p.3–4）\n- 圖 2：CYP 參與的第一相氧化及後續第二相代謝；提示與合併用藥的交互作用。（p.6–7）\n- 圖 3：油劑、膠囊、gummies 與其他載體的產品地圖；各形式的劑量一致性與吸收限制不同。（p.8–11）\n\n## 自我測驗\n\n**要點**：四題檢查產品暴露、交互作用與臨床風險判斷。\n\n> [!question]- Q1：為什麼 CBD 溶在油中後，口服生體可用率仍可能偏低？\n> 雖能溶在脂質，進入腸胃後仍受分散、吸收與肝臟 first-pass metabolism 影響，個體及配方也不同。（§3–4）\n\n> [!question]- Q2：哪些交互作用要優先核對？\n> Clobazam、valproate、warfarin、tacrolimus、cyclosporine 及中樞作用藥物；涉及 CYP2C19、CYP2C9、CYP3A4 與肝毒性等風險。（§3.4）\n\n> [!question]- Q3：nanoemulsion 或 SEDDS 為何不能只被視為更好的產品？\n> Cmax 或 AUC 增加代表全身暴露提高，可能改善吸收，也可能提高不良反應；須看產品專屬藥動學及安全資料。（§4–5）\n\n> [!question]- Q4：營養師評估 CBD 補充品時至少要問什麼？\n> 每份 CBD/THC、配方和檢測批號，並核對肝病、年齡、孕哺、症狀與所有處方藥及保健品。（§5–6）\n\n## Reference\n\n**要點**：本文是 2026 年的回顧；法規狀態與安全建議需另查現行主管機關原文。\n\n\nTalar-Śpionek A, Juszczuk-Kubiak E, Roszko M. Cannabidiol in Dietary Supplements: Characteristics, Routes of Administration, Bioavailability, and Research Challenges. Molecules. 2026;31:2385. doi:10.3390/molecules31132385.\n\n## 全文依據\n\n**要點**：本次依 MDPI 官方 21 頁 PDF 的精確 DOI、首／中／末主文與實算 SHA 核對。\n\n\n本次以 paper-digest 技能工作流核對原有整理與合法完整全文。來源為 MDPI 官方 OA PDF，21 頁，PaperFetch route=mdpi，PDF SHA-256=02e2cfebe29fbb63790efa801fe72ea9802d63876655a84545df5660d481f634。全文包含摘要、化學特性、穩定性、代謝與交互作用、製劑、食品與補充品安全、歐盟與波蘭法規、搜尋方法、研究挑戰、結論與參考文獻。",
+      "cards": [
+        {
+          "title": "CBD 補充品安全",
+          "question": "為什麼 CBD 溶在油中後，口服生體可用率仍可能偏低？",
+          "answer": "雖能溶在脂質，進入腸胃後仍受分散、吸收與肝臟 first-pass metabolism 影響，個體及配方也不同。",
+          "tags": [
+            "CBD",
+            "補充品安全"
+          ]
+        },
+        {
+          "title": "CBD 補充品安全",
+          "question": "哪些交互作用要優先核對？",
+          "answer": "Clobazam、valproate、warfarin、tacrolimus、cyclosporine 及中樞作用藥物；涉及 CYP2C19、CYP2C9、CYP3A4 與肝毒性等風險。",
+          "tags": [
+            "CBD",
+            "補充品安全"
+          ]
+        },
+        {
+          "title": "CBD 補充品安全",
+          "question": "nanoemulsion 或 SEDDS 為何不能只被視為更好的產品？",
+          "answer": "Cmax 或 AUC 增加代表全身暴露提高，可能改善吸收，也可能提高不良反應；須看產品專屬資料。",
+          "tags": [
+            "CBD",
+            "補充品安全"
+          ]
+        },
+        {
+          "title": "CBD 補充品安全",
+          "question": "營養師評估 CBD 補充品時至少要問什麼？",
+          "answer": "每份 CBD/THC、配方和檢測批號，並核對肝病、年齡、孕哺、症狀與所有處方藥及保健品。",
+          "tags": [
+            "CBD",
+            "補充品安全"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-19T17:21:31.940Z"
     }
   ]
 }
