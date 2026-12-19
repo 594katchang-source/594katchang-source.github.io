@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:31:14.406Z",
+  "generatedAt": "2026-12-19T17:34:30.980Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -128443,6 +128443,72 @@
       "content": "---\ntags: [research/review, 肥胖, 重症營養, 復健]\ncitekey: Eggmann2026ICUObesity\ndoi: 10.1007/s00134-026-08541-z\njournal: Intensive Care Medicine\nyear: 2026\nstudy_type: narrative review\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> **設計**：跨專業專家敘述性回顧，重症肥胖患者的營養、肌肉量與復健｜**SANRA**：臨床脈絡與限制清楚，非系統檢索｜**GRADE**：本文未對每項建議做正式 GRADE；作者稱整體證據偏低｜**Registration**：不適用。**品質評分：3/5**。可作照護問題架構，營養目標應回到原指引並按病況個別化，不能視本文為肥胖 ICU 族群的介入試驗。（p.4、p.7–9）\n\n## Summary\n\n- 肥胖不能只按 BMI 判斷營養儲備；本文以保留肌肉量、內臟脂肪偏高、肌少性肥胖三種概念表型，提醒肌肉與虛弱狀態可能影響復原。（p.4–5、表 1）\n- 營養段建議可用間接熱量測定估算能量；無法取得時依 ESPEN 指引以調整後體重作權宜估算並重評，避免按實際體重過度餵養。（p.7–9）\n- 文中引用急性期低熱量餵養、漸進蛋白供給及動員並行的框架，但承認肥胖 ICU 族群的直接研究有限、功能結局未確立。（p.9）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：重症肥胖患者仍可能迅速流失肌肉；營養評估應與吞嚥、呼吸及復健安排一起看。\n> - **怎麼做**：跨專業作者非系統性選讀截至 2026-02-25 的重要研究與指引，結合臨床經驗整理照護原則。（p.4）\n> - **看到什麼**：營養、肌肉量、呼吸及活動相互影響；但多數復健及營養效果並非在肥胖 ICU 族群直接證實。（p.5、p.7–11）\n> - **所以呢**：適合用於多專業團隊檢查照護缺口，不宜單靠文中數字替個別病人開立營養處方。（p.9、p.11）\n\n## Clinical Application\n\n- 評估病前功能、肌肉量或虛弱風險，以及吞嚥安全、能量供給與復健可行性；避免把體重較高當成沒有營養風險。（p.4–7、表 1）\n- 能量優先採間接熱量測定；若無，文中轉述 ESPEN 的調整後體重估計與定期重評。急性期低於需求量 70% 及蛋白 1.3 g/kg 調整後體重/日屬其引用指引與專家框架，不是本文原創比較試驗，也須考慮耐受及臨床進程。（p.9）\n- 微量營養素依風險評估與缺乏狀況處理；作者不建議例行高劑量補充。（p.9）\n\n## Methods\n\n- 敘述性回顧，跨專業專家非系統性選文，依相關性、方法品質及臨床影響納入研究與指引；未提供可重現檢索式、納入數或正式偏差風險表。（p.4）\n- 論述涵蓋病程、肥胖表型、呼吸、氣切與吞嚥、營養、壓傷、早期活動、ICU 後追蹤；營養只是其中一個主題。（p.4–11）\n\n## Critical Appraisal\n\n| SANRA 面向 | 判定 | 原文依據與影響 |\n|---|---|---|\n| 重要性與目的 | 良好 | 肥胖重症患者的肌肉流失與營養復健交會點明確。（摘要、p.4） |\n| 搜尋與選文 | 有限 | 明言非系統性專家選文，缺乏檢索及納排紀錄，可能有選擇性引用。（p.4） |\n| 證據呈現 | 中等 | 能區分概念表型、觀察研究、試驗及指引；未逐建議標示確定性。（p.4–9） |\n| 限制與推論 | 良好 | 自述證據偏低，肥胖亞組資料不足，營養與活動對功能復原的效益尚無定論。（p.4、p.9、p.11） |\n\n- **主要限制**：本文沒有肥胖 ICU 營養介入的合併效果量；早期活動研究的族群亞組未必可外推，低熱量及蛋白目標也未在此文驗證為最佳處方。（p.9–11）\n- **利益揭露**：作者群報告與 Baxter、Nestlé、Fresenius Kabi、Danone-Nutricia 等業者相關的研究、演講或顧問關係；本文稱僅有機構經費，閱讀建議時應併看此揭露。（p.12）\n\n## Key Findings\n\n- 引用單中心 507 名醫療 ICU 患者的觀察研究：較高骨骼肌比例與 6 個月存活及出院自主生活相關，不能據此證明增加肌肉的介入有因果效益。（p.5）\n- 營養段把間接熱量測定、調整後體重、漸進蛋白、微量營養素評估列為實務焦點；作者同時說肥胖族群的研究不足且最終功能結果尚不明。（p.7–9）\n\n## Source\n\n- Eggmann S, et al. *Key principles for rehabilitation of critically ill patients with obesity.* Intensive Care Medicine. 2026. DOI: 10.1007/s00134-026-08541-z。依 Coventry University Repository 收錄之出版社 PDF，核對 p.2、p.7–9、p.11–12；首封面載 CC BY-NC 4.0。",
       "cards": [],
       "completedAt": "2026-12-19T17:30:52.376Z"
+    },
+    {
+      "id": "doi:10.1007/s00134-026-08541-z:digest",
+      "paperId": "doi:10.1007/s00134-026-08541-z",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Key principles for rehabilitation of critically ill patients with obesity.",
+      "authors": "Eggmann S, Bear D, Bourne R, Freeman-Sanderson A, Hickmann C, Karner V, McWilliams D, Needham D, Singer P, van Mol M, van Zanten A, Hodgson C, Schaller S",
+      "journal": "期刊待核實",
+      "year": "2026",
+      "doi": "10.1007/s00134-026-08541-z",
+      "abstract": "Patients with obesity who are admitted to an ICU bring specific challenges for rehabilitation during and after critical illness. This narrative review explores impact of differences in body compositions and pathophysiology on outcomes to summarise interprofessional, patient-centred rehabilitation strategies across the trajectory of recovery. The interprofessional expert panel reviewed major trials and guidelines, integrating their clinical expertise with the current evidence. Three distinct phenotypes potentially influence outcomes for survivors. Whilst patients with preserved muscle mass may have a survival advantage, the phenotypes characterised by ectopic visceral fat or sarcopenia are frequently complicated by multimorbidity and polypharmacy, likely increasing the risk of adverse effects such as suboptimal sedation, prolonged ventilation and immobilisation, malnutrition, and impaired recovery. Targeted respiratory interventions, including secretion-clearance techniques and appropriate patient positioning to prevent atelectasis, reduce the work of breathing. Optimisation of communication and swallowing function is an essential component for facilitating safe oral intake and promoting active patient participation in rehabilitation. Concurrently, targeted nutrition strategies combined with early, targeted, progressive mobilisation might mitigate ICU acquired weakness and support functional recovery. The availability of appropriate weight‑based equipment is fundamental to ensuring safe mobilisation for both patients and healthcare professionals. Interprofessional collaboration is central to optimising outcomes and should extend beyond the ICU to structured post-ICU follow-up to address persistent, worsening, or newly emerging health impairments. Early rehabilitation in critically ill patients with obesity should integrate physiological, logistical, and psychosocial considerations to support equitable and functional recovery.",
+      "legalFullTextUrl": "https://pure.coventry.ac.uk/ws/files/122230270/s00134-026-08541-z.pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42467246/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "clinical nutrition technology",
+        "design:guideline",
+        "guideline and consensus",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "safety and interaction"
+      ],
+      "noteTitle": "肥胖重症患者復健與營養照護原則：全文整理",
+      "content": "---\ntags: [research/digest, 肥胖, 重症營養, 復健]\ncitekey: Eggmann2026ICUObesity\ndoi: 10.1007/s00134-026-08541-z\n---\n\n> [!summary] 30 秒層：肥胖重症患者也會快速流失肌肉，營養、吞嚥、呼吸與活動需要同步評估。\n>\n> - BMI 不能代表肌肉量；作者提出保留肌肉、內臟脂肪偏高、肌少性肥胖三種概念表型。（p.4–5）\n> - 能量需求優先用間接熱量測定；若無則參考調整後體重估算，隨病程重評。（p.9）\n> - 本文轉述急性期低熱量、逐步達到蛋白供給與復健期回到需求量的策略，肥胖 ICU 族群的直接結果仍有限。（p.9）\n> - 吞嚥安全、呼吸負荷、早期漸進活動與設備可近性也影響是否能實際達成營養與功能目標。（p.6–11）\n>\n> 品質評分：3/5；詳見同篇品質評鑑。\n\n## 5 分鐘層導覽\n\n**要點**：本文提供多專業重症復健架構；營養數值主要承接既有指引，不是本篇的新試驗結果。\n\n## 全文地圖\n\n**要點**：文章依病程與表型，接著討論呼吸、氣切與吞嚥、營養、壓傷、活動、出院後追蹤。\n\n1. 摘要與前言：肥胖重症患者的異質性、肌肉流失與照護偏見。（p.2–4）\n2. 病程與三種概念表型：存活與功能復原不應只由 BMI 推定。（p.4–5、表 1）\n3. 呼吸、溝通、吞嚥：減少阻礙進食與參與復健的因素。（p.6–7）\n4. 營養：能量估算、急性期到復健期的供給、蛋白與微量營養素。（p.7–9、圖 2）\n5. 壓傷、動員、設備與 ICU 後追蹤：落實功能目標的安全與資源條件。（p.9–11）\n6. 結語與揭露：證據不足，需納入肥胖亞組的研究；作者有產業相關利益揭露。（p.11–12）\n\n## 病人表型與營養風險\n\n**要點**：體脂高不代表肌肉儲備足，也不保證重症後恢復較好。\n\n- 作者描述保留肌肉量、內臟脂肪偏高及肌少性肥胖三種概念表型，表 1 的臨床方向明列為專家意見，尚非已驗證的床邊分型工具。（p.5、表 1）\n- 在一項 507 人的單中心醫療 ICU 觀察研究中，入院 CT 顯示較高骨骼肌比例與六個月存活及出院自主生活相關；這是關聯，不證明特定營養介入可改善兩項結局。（p.5）\n- BMI 對骨骼肌量辨識有限；病前功能、虛弱、肌肉量或功能以及治療期間變化應共同評估。（p.4–5）\n\n## 吞嚥、能量與蛋白\n\n**要點**：個別化能源估算與安全攝食是營養策略的核心，不能由實際體重直接推算餵養量。\n\n- 重症造成分解代謝及合成阻抗；作者認為體脂量較高者仍可能出現顯著肌肉流失。（p.7–8）\n- 實際體重的簡單公式可能過量，理想體重也可能低估；可行時用間接熱量測定，無法使用時依所引用 ESPEN 指引採調整後體重估算並持續重評。（p.8–9）\n- 文中提出急性期低於測得或估計需求的 70%，復健期逐步回到 100%；這是作者結合指引的框架，對肥胖 ICU 患者能否保存肌肉、改善功能，本文沒有直接試驗證明。（p.9）\n- 文章轉述蛋白 1.3 g/kg 調整後體重/日、第一週漸進達成；同段指出「較高蛋白供給」未在此族群證明有益，亦無營養與抗阻活動結合後改善功能的確定結果。（p.9）\n- 氣切與吞嚥障礙會妨礙安全口服及參與復健，需語言治療等跨專業評估；營養供給量須連同吞嚥狀態與實際攝取檢視。（p.6–7）\n\n## 微量營養素與活動\n\n**要點**：找出真正缺乏與活動障礙；避免以例行高劑量補充或固定動員處方取代評估。\n\n- 作者提及維生素 D、鋅、硒、B 群與鐵可能不足；建議在長期 ICU 及出院復健者針對風險評估、必要時補充，不建議例行高劑量。（p.9）\n- 早期動員的綜合證據來自一般重症族群；肥胖亞組常缺少報告，個別病人的呼吸與循環耐受、設備承重與人力需要確認。（p.9–10）\n- ICU 後追蹤要辨識病前限制與新出現的肌力、活動、認知、心理問題；主要目標是恢復功能，而非急性期減重。（p.10–11）\n\n## 證據界線與使用方式\n\n**要點**：將本文作為照護清單，數值處方回到原始指引與當前病況。\n\n- 作者明言非系統性選文且整體證據偏低；沒有逐項建議的正式 GRADE，也沒有肥胖 ICU 患者營養介入的合併效果量。（p.4、p.11）\n- 表型是概念性而非驗證分類；不可用 BMI 或單次檢驗推定患者需固定熱量與蛋白目標。（p.5、p.9）\n- 作者揭露營養產品及醫材業者相關研究、演講或顧問關係；應與其提出的產品或介入建議一起閱讀。（p.12）\n\n## 自我測驗\n\n**要點**：四題檢查本文的實務重點及證據界線。\n\n> [!question]- Q1：同樣 BMI 的肥胖重症患者，為何營養風險可能不同？\n> 肌肉量、內臟脂肪、病前功能與虛弱程度可能不同；重症仍會造成肌肉流失。（p.4–5）\n\n> [!question]- Q2：本文如何估算能量需求？\n> 可行時用間接熱量測定；無法使用時依指引以調整後體重估算並隨病況重評。（p.8–9）\n\n> [!question]- Q3：本文的蛋白數值能否直接套到每位病人？\n> 不能。它轉述漸進目標，須按耐受與病程調整，肥胖 ICU 族群的功能效益尚未確立。（p.9）\n\n> [!question]- Q4：本文為何不能證明營養加早期動員改善肥胖 ICU 患者結局？\n> 這是非系統性回顧，相關試驗常缺肥胖亞組，本文沒有直接介入比較及合併結果。（p.4、p.9–11）\n\n## 來源\n\n- Eggmann S, et al. *Key principles for rehabilitation of critically ill patients with obesity.* Intensive Care Medicine. 2026. DOI: 10.1007/s00134-026-08541-z。Coventry University Repository 收錄之出版社 PDF，全文首、中、末已核對；見同篇品質評鑑。",
+      "cards": [
+        {
+          "title": "肥胖重症營養與復健",
+          "question": "為何 BMI 不能單獨代表肥胖重症病人的營養儲備？",
+          "answer": "同樣 BMI 可有不同肌肉量、內臟脂肪與病前功能；重症期間仍可能快速流失肌肉。",
+          "tags": [
+            "肥胖",
+            "重症營養"
+          ]
+        },
+        {
+          "title": "肥胖重症營養與復健",
+          "question": "本文如何建議估算能量需求？",
+          "answer": "可行時以間接熱量測定；不可行時依指引以調整後體重權宜估算，並隨病況反覆重評。",
+          "tags": [
+            "肥胖",
+            "能量需求"
+          ]
+        },
+        {
+          "title": "肥胖重症營養與復健",
+          "question": "文中 1.3 g/kg 調整後體重/日蛋白目標的證據界線是什麼？",
+          "answer": "這是轉述既有指引的漸進目標；本文未證明更高蛋白在肥胖 ICU 族群改善功能結局，需按耐受與病程調整。",
+          "tags": [
+            "肥胖",
+            "蛋白質"
+          ]
+        },
+        {
+          "title": "肥胖重症營養與復健",
+          "question": "何時應考慮微量營養素補充？",
+          "answer": "長期 ICU 或復健者先評估飲食、吸收與缺乏風險，確認需要再補充；作者不建議例行高劑量。",
+          "tags": [
+            "重症營養",
+            "微量營養素"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-19T17:33:29.194Z"
     }
   ]
 }
