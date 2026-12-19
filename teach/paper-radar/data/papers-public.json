@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:28:50.545Z",
+  "generatedAt": "2026-12-19T17:31:14.406Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -128414,6 +128414,35 @@
       "content": "---\ntags: [research/review, 食品添加物, 超加工食品, 腸道菌相]\ncitekey: Toderescu2026Additives\ndoi: 10.3389/fpubh.2026.1843650\njournal: Frontiers in Public Health\nyear: 2026\nstudy_type: narrative review\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> **設計**：敘述性回顧，混合人體、動物與體外研究；聲稱檢索 2010–2024 年且納入 34 項研究｜**SANRA**：檢索與引用有重大可重現性問題｜**GRADE**：不同暴露、族群與結局不可合併給單一確定性等級｜**Registration**：未預先註冊。**品質評分：2/5**。可作研究問題導覽，不能據此判定核准劑量的添加物已造成臨床傷害。（§2–5）\n\n## Summary\n\n- 文章討論乳化劑、非營養性甜味劑、防腐劑及色素，聚焦腸道菌相、代謝與慢性病風險；人體研究主要集中前兩類，其餘較少。（§1、§3）\n- 作者指出實驗模型中的生物訊號較一致，人體流行病學結果異質；添加物與整體超加工飲食、生活型態難以拆開。（§3–4）\n- 聲稱 2010–2024 年檢索卻在「納入人體研究」表列 2025、2026 年研究，也在品質表列 2026 年研究；後文只說投稿前補入近期研究，未交代補檢索日期、來源及選取流程。（§2.2、§2.4、§2.7、表 1–2）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：這篇提出添加物與飲食型態應一起研究，但目前證據無法把每種添加物對人體的獨立影響說清楚。\n> - **怎麼做**：作者稱在 PubMed、Scopus、Web of Science 找資料，從 512 筆紀錄篩到 34 項研究，將人體與機制研究敘述整合，沒有統合分析。（§2）\n> - **看到什麼**：乳化劑與甜味劑有小型人體試驗和機制訊號，長期臨床結局主要依觀察研究；混合暴露的直接證據仍少。（§3–4）\n> - **所以呢**：臨床飲食建議可重視整體飲食品質，不能根據這篇把所有添加物視為同等有害或宣稱特定添加物造成疾病。（§4–5）\n\n## Clinical Application\n\n- **適用性**：作為成人飲食研究背景與問題清單；文中也談兒童色素研究，但那不是本站成人營養應用證據。（§3.5、§4.1）\n- **不宜延伸**：本文未提供可比較的個別添加物劑量、絕對風險或可執行的臨床閾值；不能用它替代各物質的正式安全評估。（§2–5）\n\n## Methods\n\n- 敘述性回顧，稱以 PRISMA 原則搜尋 2010 年 1 月至 2024 年 12 月的英文同儕審查研究，篩選 512→386→65→34；納入人體、動物及體外研究。（§2.1–2.5）\n- 按添加物與結局敘述統整，稱優先解讀人體資料；表 2 僅以設計、樣本量與籠統方法限制給少數研究「低／中」偏差風險，沒有顯示逐研究、逐面向的評估工具或判準。（§2.6–2.7、表 2）\n- 未做統合分析或預先註冊；2025–2026 年研究與原定檢索終點如何銜接未清楚交代。（§2.7、表 1–2）\n\n## Critical Appraisal\n\n| SANRA 面向 | 判定 | 原文依據與影響 |\n|---|---|---|\n| 重要性與目的 | 尚可 | 說明真實飲食中的多重添加物暴露與菌相問題。（§1） |\n| 文獻搜尋 | 弱 | 只有關鍵詞範例，沒有完整可重現檢索式與各庫日期；檢索止於 2024 年卻收 2025–2026 年研究。（§2.2–2.4、表 1–2） |\n| 引用與證據層級 | 弱 | 表 1 把原始研究、回顧、統合分析混列為「key human studies」；表 2 只列六組，不能代表全部 34 項研究的品質。（表 1–2） |\n| 論證與限制 | 部分 | 明確承認混雜、反向因果、暴露估計與動物轉譯限制，卻在討論中多次推演混合暴露風險，缺乏可定量的人體直接證據。（§4） |\n\n- **主要不確定性**：小型控制餵食試驗可支持短期菌相或代謝變化，不能推為長期疾病風險；觀察研究中的超加工飲食與社經、生活型態混雜未排除。（§3–4、表 1）\n- **Spin**：結論要求改進風險評估屬合理研究方向，但文章未直接證明現行核准暴露量不安全，亦未估計混合暴露的臨床效應。（§4–5）\n- **利益揭露**：作者稱無商業或財務利益衝突；文章處理費由布加勒斯特農業科學與獸醫大學相關學院支持。（p.8）\n\n## Key Findings\n\n- 文中唯一清楚可回查的篩選數為 512 筆、去重後 386、全文評估 65、最後納入 34；這些不是人體試驗人數，也不是統合效果量。（§2.3）\n- 表 2 把小型乳化劑 RCT 與小型人體實驗列為中等偏差風險；大型統合分析列低偏差風險，但沒有顯示評估準則、各項研究的偏差領域及結局差異。（p.5）\n\n## Source\n\n- Toderescu CD, et al. *Dietary exposure to food additives in ultra-processed foods: implications for gut microbiome, metabolic health, and risk assessment.* Frontiers in Public Health. 2026;14:1843650. DOI: 10.3389/fpubh.2026.1843650。依官方 10 頁 PDF，核對 p.1、p.5、p.8 與其餘主文；p.9–10 為參考文獻。",
       "cards": [],
       "completedAt": "2026-12-19T17:28:25.776Z"
+    },
+    {
+      "id": "doi:10.1007/s00134-026-08541-z:review",
+      "paperId": "doi:10.1007/s00134-026-08541-z",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Key principles for rehabilitation of critically ill patients with obesity.",
+      "authors": "Eggmann S, Bear D, Bourne R, Freeman-Sanderson A, Hickmann C, Karner V, McWilliams D, Needham D, Singer P, van Mol M, van Zanten A, Hodgson C, Schaller S",
+      "journal": "期刊待核實",
+      "year": "2026",
+      "doi": "10.1007/s00134-026-08541-z",
+      "abstract": "Patients with obesity who are admitted to an ICU bring specific challenges for rehabilitation during and after critical illness. This narrative review explores impact of differences in body compositions and pathophysiology on outcomes to summarise interprofessional, patient-centred rehabilitation strategies across the trajectory of recovery. The interprofessional expert panel reviewed major trials and guidelines, integrating their clinical expertise with the current evidence. Three distinct phenotypes potentially influence outcomes for survivors. Whilst patients with preserved muscle mass may have a survival advantage, the phenotypes characterised by ectopic visceral fat or sarcopenia are frequently complicated by multimorbidity and polypharmacy, likely increasing the risk of adverse effects such as suboptimal sedation, prolonged ventilation and immobilisation, malnutrition, and impaired recovery. Targeted respiratory interventions, including secretion-clearance techniques and appropriate patient positioning to prevent atelectasis, reduce the work of breathing. Optimisation of communication and swallowing function is an essential component for facilitating safe oral intake and promoting active patient participation in rehabilitation. Concurrently, targeted nutrition strategies combined with early, targeted, progressive mobilisation might mitigate ICU acquired weakness and support functional recovery. The availability of appropriate weight‑based equipment is fundamental to ensuring safe mobilisation for both patients and healthcare professionals. Interprofessional collaboration is central to optimising outcomes and should extend beyond the ICU to structured post-ICU follow-up to address persistent, worsening, or newly emerging health impairments. Early rehabilitation in critically ill patients with obesity should integrate physiological, logistical, and psychosocial considerations to support equitable and functional recovery.",
+      "legalFullTextUrl": "https://pure.coventry.ac.uk/ws/files/122230270/s00134-026-08541-z.pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42467246/",
+      "category": "recommended",
+      "tags": [
+        "aging frailty sarcopenia",
+        "clinical nutrition technology",
+        "design:guideline",
+        "guideline and consensus",
+        "human clinical population",
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "safety and interaction"
+      ],
+      "noteTitle": "肥胖重症患者復健與營養照護原則：品質評鑑",
+      "content": "---\ntags: [research/review, 肥胖, 重症營養, 復健]\ncitekey: Eggmann2026ICUObesity\ndoi: 10.1007/s00134-026-08541-z\njournal: Intensive Care Medicine\nyear: 2026\nstudy_type: narrative review\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> **設計**：跨專業專家敘述性回顧，重症肥胖患者的營養、肌肉量與復健｜**SANRA**：臨床脈絡與限制清楚，非系統檢索｜**GRADE**：本文未對每項建議做正式 GRADE；作者稱整體證據偏低｜**Registration**：不適用。**品質評分：3/5**。可作照護問題架構，營養目標應回到原指引並按病況個別化，不能視本文為肥胖 ICU 族群的介入試驗。（p.4、p.7–9）\n\n## Summary\n\n- 肥胖不能只按 BMI 判斷營養儲備；本文以保留肌肉量、內臟脂肪偏高、肌少性肥胖三種概念表型，提醒肌肉與虛弱狀態可能影響復原。（p.4–5、表 1）\n- 營養段建議可用間接熱量測定估算能量；無法取得時依 ESPEN 指引以調整後體重作權宜估算並重評，避免按實際體重過度餵養。（p.7–9）\n- 文中引用急性期低熱量餵養、漸進蛋白供給及動員並行的框架，但承認肥胖 ICU 族群的直接研究有限、功能結局未確立。（p.9）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：重症肥胖患者仍可能迅速流失肌肉；營養評估應與吞嚥、呼吸及復健安排一起看。\n> - **怎麼做**：跨專業作者非系統性選讀截至 2026-02-25 的重要研究與指引，結合臨床經驗整理照護原則。（p.4）\n> - **看到什麼**：營養、肌肉量、呼吸及活動相互影響；但多數復健及營養效果並非在肥胖 ICU 族群直接證實。（p.5、p.7–11）\n> - **所以呢**：適合用於多專業團隊檢查照護缺口，不宜單靠文中數字替個別病人開立營養處方。（p.9、p.11）\n\n## Clinical Application\n\n- 評估病前功能、肌肉量或虛弱風險，以及吞嚥安全、能量供給與復健可行性；避免把體重較高當成沒有營養風險。（p.4–7、表 1）\n- 能量優先採間接熱量測定；若無，文中轉述 ESPEN 的調整後體重估計與定期重評。急性期低於需求量 70% 及蛋白 1.3 g/kg 調整後體重/日屬其引用指引與專家框架，不是本文原創比較試驗，也須考慮耐受及臨床進程。（p.9）\n- 微量營養素依風險評估與缺乏狀況處理；作者不建議例行高劑量補充。（p.9）\n\n## Methods\n\n- 敘述性回顧，跨專業專家非系統性選文，依相關性、方法品質及臨床影響納入研究與指引；未提供可重現檢索式、納入數或正式偏差風險表。（p.4）\n- 論述涵蓋病程、肥胖表型、呼吸、氣切與吞嚥、營養、壓傷、早期活動、ICU 後追蹤；營養只是其中一個主題。（p.4–11）\n\n## Critical Appraisal\n\n| SANRA 面向 | 判定 | 原文依據與影響 |\n|---|---|---|\n| 重要性與目的 | 良好 | 肥胖重症患者的肌肉流失與營養復健交會點明確。（摘要、p.4） |\n| 搜尋與選文 | 有限 | 明言非系統性專家選文，缺乏檢索及納排紀錄，可能有選擇性引用。（p.4） |\n| 證據呈現 | 中等 | 能區分概念表型、觀察研究、試驗及指引；未逐建議標示確定性。（p.4–9） |\n| 限制與推論 | 良好 | 自述證據偏低，肥胖亞組資料不足，營養與活動對功能復原的效益尚無定論。（p.4、p.9、p.11） |\n\n- **主要限制**：本文沒有肥胖 ICU 營養介入的合併效果量；早期活動研究的族群亞組未必可外推，低熱量及蛋白目標也未在此文驗證為最佳處方。（p.9–11）\n- **利益揭露**：作者群報告與 Baxter、Nestlé、Fresenius Kabi、Danone-Nutricia 等業者相關的研究、演講或顧問關係；本文稱僅有機構經費，閱讀建議時應併看此揭露。（p.12）\n\n## Key Findings\n\n- 引用單中心 507 名醫療 ICU 患者的觀察研究：較高骨骼肌比例與 6 個月存活及出院自主生活相關，不能據此證明增加肌肉的介入有因果效益。（p.5）\n- 營養段把間接熱量測定、調整後體重、漸進蛋白、微量營養素評估列為實務焦點；作者同時說肥胖族群的研究不足且最終功能結果尚不明。（p.7–9）\n\n## Source\n\n- Eggmann S, et al. *Key principles for rehabilitation of critically ill patients with obesity.* Intensive Care Medicine. 2026. DOI: 10.1007/s00134-026-08541-z。依 Coventry University Repository 收錄之出版社 PDF，核對 p.2、p.7–9、p.11–12；首封面載 CC BY-NC 4.0。",
+      "cards": [],
+      "completedAt": "2026-12-19T17:30:52.376Z"
     }
   ]
 }
