@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:21:53.838Z",
+  "generatedAt": "2026-12-19T17:24:43.366Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -128370,6 +128370,30 @@
         }
       ],
       "completedAt": "2026-12-19T17:21:31.940Z"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1776272:review",
+      "paperId": "doi:10.3389/fnut.2026.1776272",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Construction and effect evaluation of a prediction model for malnutrition risk in patients recovering from stroke.",
+      "authors": "Gong L, Wang Y, Shi J, Nie X, Ma Y",
+      "journal": "Frontiers in Nutrition",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.1776272",
+      "abstract": "The incidence of malnutrition in stroke patients during recovery is high, which seriously affects the rehabilitation outcome. Existing general nutrition screening tools have limited predictive power for this specific population. To construct and validate a prediction model specifically for assessing the risk of malnutrition in patients with stroke during recovery. A total of 262 patients with stroke in recovery stage were retrospectively enrolled and divided into training set (n = 176) and validation set (n = 86) according to admission time. Nutritional risk was defined as nutritional risk screening 2002 (NRS-2002) score ≥3. Clinical and laboratory indicators were collected, and Logistic regression analysis was used to screen independent predictors and construct a nomogram model. The discrimination and calibration of the model were evaluated by receiver operating characteristic (ROC) curve and calibration curve, and Bootstrap internal verification and independent temporal validation were performed. Multivariate analysis identified age, modified Barthel index (MBI) score and albumin level as independent predictors of malnutrition. The AUC of the nomogram model was 0.869 (95%CI: 0.817-0.922) in the training cohort and 0.878 (95%CI: 0.808-0.949) in the validation cohort. The calibration curve showed good agreement between the predicted risk and the actual risk. This study successfully constructed and verified a risk prediction model for malnutrition in stroke recovery patients including age, functional status and albumin level. As a complementary tool to the existing screening method NRS-2002, the model has good predictive power and clinical applicability. It facilitates early identification of high-risk patients and provides an evidence-based approach to individualized nutritional intervention.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1776272/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42440701/",
+      "category": "recommended",
+      "tags": [
+        "clinical nutrition technology",
+        "human clinical population",
+        "nutrition and dietary pattern"
+      ],
+      "noteTitle": "中風恢復期營養風險預測模型：品質評鑑",
+      "content": "---\ntags: [research/review, 中風營養, 營養篩檢, 預測模型]\ncitekey: Gong2026StrokeNutritionRisk\ndoi: 10.3389/fnut.2026.1776272\njournal: Frontiers in Nutrition\nyear: 2026\nstudy_type: retrospective prediction model\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> **設計**：單中心回溯性預測模型，262 位成人中風恢復期住院者；訓練 176、按時間驗證 86｜**PROBAST**：高偏差風險，尤其 outcome 與 predictor 重疊及分析報表矛盾｜**GRADE**：預測模型鑑別力不套單一治療 GRADE｜**Registration**：不適用。\n> **品質評分：2/5**。AUC 看似高，但它預測的是 NRS-2002 分數門檻，而非獨立確認的營養不良或臨床結局；年齡也是 NRS-2002 的組成，驗證仍在同一院所，表格與 bootstrap 數值有無法解釋的矛盾。（§2–4、表 1–4）\n\n## Summary\n\n> ✅ 已依 Frontiers 官方 8 頁 PDF、精確 DOI 與實算 SHA 核對首／中／末主文。\n\n- 模型以年齡、modified Barthel index（MBI）與血清白蛋白預測 NRS-2002 ≥3；訓練 AUC 0.869（95% CI 0.817–0.922）、同中心時間驗證 AUC 0.878（0.808–0.949）。（§2–3、表 4）\n- 訓練組 112/176（63.6%）、驗證組 47/86（54.7%）達 NRS-2002 門檻；這是篩檢量表分數，不是經獨立標準確認的營養不良盛行率。（§2.1、表 1）\n- 作者未在同一群體直接比較新模型與 NRS-2002；因此不能主張它已優於或可取代 NRS-2002。（§4.1）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：研究用三項現成資料估計中風恢復期住院者是否達到 NRS-2002 的營養風險門檻，但目前不宜當成獨立臨床診斷工具。\n> - **為什麼做**：作者認為一般篩檢工具未必充分反映中風恢復期的功能狀態，想做能輸出個人風險機率的 nomogram。（§1）\n> - **怎麼做**：單院回溯 2022–2024 年成人住院資料，以較早 176 人建模、較晚 86 人驗證；以 NRS-2002 ≥3 當 outcome，從病歷及入院 24 小時內檢驗取候選變項。（§2）\n> - **看到什麼**：最終留下年齡、MBI、白蛋白；AUC 在訓練及驗證樣本都約 0.87，但表格與文字有矛盾，且沒有外院驗證。（表 3–4）\n> - **所以呢**：可作研究候選工具；臨床仍應按現有篩檢、飲食攝取、吞嚥與疾病狀態做完整評估，不應用本文分數直接決定營養支持。（§4–5）\n\n## Clinical Application\n\n- **適用範圍**：18 歲以上、中風後 2 週至 6 個月、住院恢復期且符合研究排除條件的患者；作者排除了嚴重心肝腎衰竭、癌症及關鍵資料缺失者。（§2.2）\n- **實務提醒**：MBI 是功能狀態，不是飲食攝取；白蛋白會受發炎及疾病影響，作者也提醒不應當獨立營養診斷標準。（§4）\n- **暫不採用的界線**：文中提議 120/160 分分層及 2 週重評，但沒有證明這些決策比原篩檢改善任何實際營養或復健結果。（§3.4、§4）\n\n## Methods\n\n- 訓練組 176 人、NRS-2002 ≥3 事件 112；驗證組 86 人、事件 47。研究未事先依預測模型效能計算樣本數，以單中心連續病例數決定。（§2.1、§2.4）\n- 候選變項包含年齡、BMI、NIHSS、MBI、營養支持方式、血液數值等；先做單變項篩選，再以前向逐步 logistic regression 建模，2000 次 bootstrap 內部驗證，後期同院病例作時間驗證。（§2.3–2.4）\n- Outcome 是 NRS-2002 ≥3；NRS-2002 包含年齡項，研究也承認年齡重疊可能提高 AUC。（§2.1、§4.1）\n\n## Critical Appraisal\n\n| PROBAST 面向 | 判定 | 原文依據與影響 |\n|---|---|---|\n| Participants | 🟡 | 單中心恢復期住院者，排除關鍵資料缺失及多種嚴重共病；跨院及出院後可用性不明。（§2.1–2.2） |\n| Predictors | 🟡 | MBI、白蛋白屬臨床可得資料，但評分與檢驗標準化仍需確認；年齡與 outcome 定義重疊。（§2.3、§4.1） |\n| Outcome | 🔴 | 以 NRS-2002 門檻當「營養不良風險」參照，沒有獨立營養診斷或未來結局；年齡同時在模型與參照量表。（§2.1、§4.1） |\n| Analysis | 🔴 | 單變項預選＋逐步回歸、訓練集決定 cut-off、同院小型時間驗證；未報決策效益，部分統計數值互相矛盾。（§2.4、§3.5、表 1–4） |\n\n- **原文數值矛盾 1**：§3.5 寫 bootstrap AUC 0.850、95% CI 0.656–0.846，點估計超出所列信賴區間；須由作者核對。（p.5）\n- **原文數值矛盾 2**：表 1 訓練組平均年齡 63.86 歲，但表 2 營養風險 112 人平均 63.20 歲、無風險 64 人平均 52.42 歲，加權約 59.3 歲；兩表不能同時成立。（p.3–4）\n- **校準與比較**：作者稱圖 3 校準良好、訓練集 Hosmer–Lemeshow p=0.553，但未提供跨場域外部驗證，也未與 NRS-2002 在同一群體做新增價值比較。（§3.5、§4.1）\n- **Spin**：把「可預測另一個篩檢工具的分數」延伸為可改善個別化營養管理或復健成效，缺少介入及患者結局資料。（§5）\n- **Funding/COI**：河北省衛生健康委員會研究計畫資助；作者聲明無可構成利益衝突的商業或財務關係。（p.8）\n\n## Key Findings\n\n- 表 3：年齡每增加 1 歲 OR 1.060（1.023–1.099）；MBI 每分 OR 0.956（0.934–0.979）；白蛋白每 g/L OR 0.720（0.609–0.851）。這些是對 NRS-2002 門檻的關聯，不能當作營養介入效果。（p.4）\n- 表 4：訓練 sensitivity 82.1%、specificity 81.3%；驗證 sensitivity 85.1%、specificity 82.4%。Cut-off 是訓練資料以 Youden index 選定，臨床移植需要外部驗證。（p.6）\n\n## Source\n\n- Gong L-Y, Wang Y, Shi J, Nie X-D, Ma Y-L. *Construction and effect evaluation of a prediction model for malnutrition risk in patients recovering from stroke*. Frontiers in Nutrition. 2026;13:1776272. DOI: 10.3389/fnut.2026.1776272。所有數值與位置出自官方 PDF。",
+      "cards": [],
+      "completedAt": "2026-12-19T17:24:18.305Z"
     }
   ]
 }
