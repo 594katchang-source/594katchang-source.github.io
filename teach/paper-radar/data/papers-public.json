@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T01:29:46.047Z",
+  "generatedAt": "2026-12-19T16:48:49.710Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -128089,6 +128089,33 @@
       "content": "# 急性胰臟炎的營養狀態、腸道餵養與疾病嚴重度：品質評鑑\n\n原題：Nutritional modulation of disease severity in acute pancreatitis: metabolic pathways, inflammatory signaling, and diet-responsive clinical outcomes. Wang、Liu、Li，*Frontiers in Nutrition* 2026;13:1789279。[DOI:10.3389/fnut.2026.1789279](https://doi.org/10.3389/fnut.2026.1789279)。以身份匹配、可讀的 11 頁 CC BY 出版者 PDF 全文進行 paper-review Quick 評鑑。研究對象為成人急性胰臟炎患者，核心問題包含營養狀態與腸道營養時機；本文並未研究手術效果。\n\n> [!info] 品質快照\n> **品質評分：2/5。** 單中心 1,600 人回溯性病歷研究有一定樣本量，使用修訂 Atlanta 分級並測多項營養與臨床指標；但早期腸道營養不是隨機分派，病情較重者可能本就更晚開始餵養。飲食史靠回憶或代理報告，藥物資料缺漏，部分腸道／菌相檢驗只涵蓋部分患者。OR 0.44 是關聯，不能當成「早餵養使重症下降 56%」的因果效果。\n\n## Summary\n\n作者回顧 2021 年 1 月至 2025 年 11 月住院的 1,600 名成人急性胰臟炎患者，依修訂 Atlanta 分級比較輕、中重與重症；排除慢性胰臟炎、惡性腫瘤、孕婦及病歷不完整者。病歷整理了 BMI、合併症、APACHE II、白蛋白、維生素 D、營養風險、飲食史及腸道營養開始時機；把入院 48 小時內開始定為早期餵養（§2.1–2.6，p.2–3）。\n\n重症組 APACHE II 平均 16.8±5.1，輕症組 6.8±3.1；重症組低白蛋白、肌少症與維生素 D 缺乏較多。早期餵養組與延後組的 CRP、IL-6、蛋白質攝取及壞死比例不同；調整部分人口與臨床變項後，早期餵養與重症的 OR 為 0.44（95% CI 0.34–0.58）（摘要、§3、表格，p.1、p.4–8）。這些數字描述關聯，不能用回溯設計排除「原本病較重所以較晚餵」的逆向因果。\n\n## 白話導讀\n\n病況較重的急性胰臟炎患者，營養不良標記也較多；較早開始腸道營養者的多項結果較好。但病歷研究無法證明餵養時機造成這些差異，也無法把飲食型態的相關性直接轉成個人治療處方。\n\n## Critical Appraisal\n\n| 項目 | 評估 |\n| --- | --- |\n| 設計 | 🟡 納入 1,600 名成人、標準疾病分級；單中心回溯資料仍容易受選取與紀錄品質影響（§2.1–2.2）。 |\n| 餵養時機 | 🔴 早／晚腸道營養非隨機分派。器官衰竭、餵養耐受、重症處置可同時影響開始時間與結局，調整年齡、性別、BMI、病因和合併症未能充分處理此混雜（§2.3、§2.6）。 |\n| 飲食測量 | 🔴 習慣飲食史來自患者回憶或代理人；回顧住院病歷時容易分類錯誤。藥物資料不完整且未進最終模型（§2.2、§4.2）。 |\n| 結局與多重檢驗 | 🟡 分析多種代謝、發炎、腸道與飲食因素；部分菌相／腸道屏障測試不是全體患者都有，可能產生選取偏差（§3、§4.2）。 |\n| 推論 | 🔴 作者結論使用「營養調節影響嚴重度」「優化策略可改善結果」等因果語氣，超出本研究觀察性證據可證實的範圍（§5）。 |\n\n**GRADE**：若把「早期腸道營養與重症風險」當作本文單一關聯結局，觀察性證據從 Low 起始，因混雜與逆向因果風險降為 **Very low**。這不是對所有早期腸道營養隨機試驗或指引的總評。本站品質評分 2/5 與 GRADE 屬不同量尺。\n\n## Clinical Application\n\n可用本文提醒急性胰臟炎住院患者需要評估營養風險與餵養耐受，但不能單憑 OR 0.44 向患者保證早期腸道營養可使重症風險降低 56%。具體餵養時機與途徑仍須依患者當下病情及高品質介入證據決定。\n\n## Source and reading coverage\n\n來源：[Frontiers 正式全文](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1789279/full)。核對 p.1 題名、摘要及身份；p.2–3 研究設計、暴露與統計；p.4–8 表格及主要結果；p.9–10 討論、作者限制與結論；p.11 參考文獻。首、中、末原文已核對。",
       "cards": [],
       "completedAt": "2026-12-18T01:28:51.3307089+00:00"
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1799305:review",
+      "paperId": "doi:10.3389/fnut.2026.1799305",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "A narrative review of dietary patterns in cardiovascular-kidney-metabolic syndrome.",
+      "authors": "Lv L, Guo Y, Li X, Han Q, Wang H",
+      "journal": "Frontiers in Nutrition",
+      "year": "2026",
+      "doi": "10.3389/fnut.2026.1799305",
+      "abstract": "Driven by the global rise in obesity and lifestyle transitions, cardiovascular-kidney-metabolic (CKM) syndrome has emerged as a pathophysiological continuum characterized by metabolic dysregulation and involving multi-organ interactions. Within the comprehensive management of CKM syndrome, dietary patterns represent a cornerstone of intervention due to their high modifiability and cost-effectiveness. Adopting the perspective of the CKM syndrome pathophysiological continuum, this narrative review provides a thematic overview of the current literature on the Mediterranean, DASH, plant-based, and ketogenic diets in relation to metabolic syndrome, type 2 diabetes mellitus, chronic kidney disease, and cardiovascular disease. Evidence indicates that the Mediterranean and DASH diets, through established anti-inflammatory, antioxidant, and endothelial protective mechanisms, are the most consistently supported dietary patterns for CKM risk mitigation. The efficacy of plant-based diets is strictly quality-dependent: while healthful patterns rich in whole grains and vegetables are associated with improved cardiorenal outcomes, unhealthful patterns dominated by refined carbohydrates may exacerbate metabolic derangements. Although the ketogenic diet may improve glucose metabolism in the short term, concerns regarding elevated low-density lipoprotein cholesterol, potential hepatotoxicity, and limited long-term adherence suggest that its role may be more relevant in selected short-term settings than as a sustained long-term dietary pattern. Furthermore, structured dietary quality indices may provide useful tools for characterizing dietary exposure in relation to CKM and for generating mechanistic hypotheses. By integrating clinical and mechanistic evidence, this review outlines a stage-oriented conceptual framework to discuss how different dietary patterns may relate to distinct phases of the CKM syndrome.",
+      "legalFullTextUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1799305/pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42523650/",
+      "category": "candidate",
+      "tags": [
+        "chronic disease nutrition",
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "protein and micronutrients",
+        "safety and interaction",
+        "scope:animal-mechanism-exception"
+      ],
+      "noteTitle": "心血管－腎臟－代謝症候群的飲食型態：品質評鑑",
+      "content": "# 心血管－腎臟－代謝症候群的飲食型態：品質評鑑\n\n原題：*A narrative review of dietary patterns in cardiovascular-kidney-metabolic syndrome.* Lv、Guo、Li、Han、Wang，*Frontiers in Nutrition* 2026;13:1799305。[DOI:10.3389/fnut.2026.1799305](https://doi.org/10.3389/fnut.2026.1799305)。本文是敘述性回顧，不是新介入試驗，也沒有單一受試者樣本量或合併效果量。已閱讀身份相符的 28 頁 CC BY 出版者 PDF；主文至第 20 頁，其後為參考文獻。\n\n> [!info] 品質快照\n> **品質評分：3/5。** 主題、四種飲食型態和 CKM 各階段的架構清楚，也討論相反結果與限制；但沒有可重現的完整檢索式、逐篇納入流程、納入研究的偏差風險分層或合併估計。多數結論由 CKM 組成疾病的觀察研究、短期指標及部分動物機轉間接推展，適合作為線索圖，不宜當成比較四種飲食療效的定量結論（§2、表 1、§5–9）。\n\n## Summary\n\n作者在 PubMed 與 Web of Science 搜尋 2010–2025 年英文文獻，按 Mediterranean diet、DASH、plant-based diet、ketogenic diet 四類，整理代謝症候群、第二型糖尿病、慢性腎病和心血管疾病。另以 Web of Science 5,916 筆出版物做書目計量；**5,916 不是臨床研究納入篇數，也不是患者數**（§2，p.2–4）。\n\n作者認為 Mediterranean 與 DASH 的心代謝風險資料較一致；植物性飲食須區分健康與不健康食物品質；生酮飲食有短期體重、血糖或三酸甘油酯改善訊號，但 LDL-C、長期依從性和安全性仍有疑慮。直接以整體 CKM 階段為結局的證據不足，許多推論來自各組成疾病資料（摘要、表 1、§3、§5–9）。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：四種常見飲食與心臟、腎臟及代謝風險的關係，不能只看「植物性」或「低醣」標籤，還要看食物品質、病程與安全。\n> - **為什麼做**：CKM 把肥胖和代謝異常、腎病、心血管疾病視為互相關聯的連續體；作者想把原本分散在各疾病的飲食研究整理到同一框架（§1，p.2）。\n> - **Mediterranean**：多數資料支持較好的血糖、血脂、腎功能及心血管結果，但文化背景、依從性和已確診心衰竭族群的結果不一致（§5，p.6–9）。\n> - **DASH**：降血壓最有一致性；對腎病進展和已確診心血管疾病患者的存活效益仍有不一致結果（§6，p.9–13）。\n> - **Plant-based**：高品質植物性飲食 hPDI 與較低風險相關；精製澱粉與糖較多的 uPDI 可能相反。晚期 CKD 須顧及鉀、蛋白質與肌肉量（§7，p.13–15）。\n> - **Ketogenic**：短期代謝指標有改善；體重下降可能是主要原因之一。LDL-C 上升、長期維持困難及腎臟／心臟安全性不能忽略，動物實驗不能直接當人體效果（§8，p.16–19）。\n> - **所以呢**：本文可幫助討論飲食方向，不能按其 CKM 階段圖直接替個人開立生酮或高鉀飲食處方；須依腎功能、血脂、體重、藥物與營養風險判斷（§9，p.19–20）。\n\n## Critical Appraisal\n\n以敘述性回顧的 SANRA 面向檢視：\n\n| 面向 | 判定與依據 |\n| --- | --- |\n| 主題理由與目標 | 🟢 §1 交代 CKM 概念與把四種飲食納入同一框架的目的（p.2）。 |\n| 文獻搜尋透明度 | 🟡 §2 指出資料庫、年份、英文限制與關鍵詞，但未列完整檢索式、各步篩選數、排除理由或預先訂定的納入標準（p.2）。5,916 筆是書目計量資料，不補足臨床研究選取流程。 |\n| 引用與相反結果 | 🟡 各飲食章節引用研究，也報告 Mediterranean 的族群差異、DASH 次級預防的零結果、hPDI/uPDI 差異及生酮 LDL-C 風險（§5–8）。但未對被引用研究逐一評估偏差風險或按證據層級定量加權。 |\n| 科學推論 | 🟡 表 1 的 CKM 階段適用性多由代謝症候群、糖尿病、CKD、CVD 各自資料拼接；機轉有細胞與動物研究。作者承認殘餘混雜、逆向因果和生酮長期證據不足（§4、§9）。 |\n| 取捨與利益 | 🟢 資助來自山西省自然科學基金；作者聲明無商業或財務利益衝突（p.20）。聲明不等於外部獨立查核。 |\n\n**GRADE**：本文沒有預先定義、可重現的單一 PICO／主要結局、研究納入表及 pooled estimate，不能對整篇敘述性回顧計算一個 GRADE 等級。本站 3/5 是本文整理方法與推論可用性的品質評分，不是飲食療效確定性。\n\n## Clinical Application\n\n可用於向成人 CKM 高風險者說明「飲食品質、血壓、腎功能與血脂需一起看」。DASH 在高血壓、Mediterranean 在整體心代謝風險、健康植物性飲食在食物品質調整上有較清楚的討論方向；晚期 CKD 的鉀與蛋白質，以及生酮飲食時的 LDL-C 和藥物調整，均需個別監測。本文沒有提供可直接套用於台灣病人的 CKM 分期飲食比較試驗，因此不能據此宣稱某一飲食能預防整體 CKM 進展。\n\n## Source and reading coverage\n\n來源：[Frontiers 正式全文](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1799305/full)。p.1 核對 DOI、題名與摘要；p.2–5 核對檢索、書目計量、表 1–2 與病理框架；p.6–9 Mediterranean、p.9–13 DASH、p.13–15 plant-based、p.16–19 ketogenic 逐節閱讀；p.19–20 核對討論、限制、資助及利益聲明；p.20–28 為參考文獻。各數值與主張應以上述頁段回查，不把本文轉述的單篇研究結果當成本文自己的試驗結果。",
+      "cards": [],
+      "completedAt": "2026-12-19T13:05:54.830Z"
     }
   ]
 }
