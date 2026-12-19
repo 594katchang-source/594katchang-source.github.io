@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:16:56.530Z",
+  "generatedAt": "2026-12-19T17:19:26.428Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -128283,6 +128283,31 @@
         }
       ],
       "completedAt": "2026-12-19T17:16:34.248Z"
+    },
+    {
+      "id": "doi:10.3390/molecules31132385:review",
+      "paperId": "doi:10.3390/molecules31132385",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Cannabidiol in Dietary Supplements: Characteristics, Routes of Administration, Bioavailability, and Research Challenges.",
+      "authors": "Talar-Śpionek A, Juszczuk-Kubiak E, Roszko M",
+      "journal": "Molecules",
+      "year": "2026",
+      "doi": "10.3390/molecules31132385",
+      "abstract": "Cannabidiol (CBD) has gained increasing attention as an ingredient in dietary supplements and functional foods due to its potential health-promoting properties. As a major non-psychoactive phytocannabinoid derived from Cannabis sativa L., CBD has been associated with anti-inflammatory, antioxidant, and neuroprotective effects. However, its application in nutraceutical products remains challenging because of its low and variable oral bioavailability, limited long-term safety data, and ongoing regulatory requirements. In the European Union (EU), CBD-containing products are classified as Novel Foods and require a comprehensive safety assessment before market authorisation. This review summarises current knowledge on CBD in dietary supplements, providing an overview of its chemical characteristics, routes of administration, and the key factors influencing its absorption and pharmacokinetics. It also reviews the main CBD formulations available in dietary supplements, including oils, capsules, gummies, and e-liquids, with particular emphasis on their characteristics relevant to CBD stability and bioavailability, as well as current regulatory frameworks. Finally, the major scientific and technological challenges associated with CBD-containing dietary supplements are highlighted.",
+      "legalFullTextUrl": "https://mdpi-res.com/d_attachment/molecules/molecules-31-02385/article_deploy/molecules-31-02385.pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42451752/",
+      "category": "candidate",
+      "tags": [
+        "herbs phytochemicals supplements",
+        "neg:drug or surgery only",
+        "safety and interaction",
+        "scope:animal-mechanism-exception"
+      ],
+      "noteTitle": "CBD 膳食補充品的安全與生體可用率：品質評鑑",
+      "content": "---\ntags: [research/review, 補充品安全, CBD]\ncitekey: TalarSpionek2026CBD\ndoi: 10.3390/molecules31132385\njournal: Molecules\nyear: 2026\nstudy_type: narrative review\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> **設計**：結構化敘述性回顧｜**正式統合**：n.a.，未做 meta-analysis｜**RoB**（SANRA/證據分層）：中等疑慮\n> **GRADE**：n.a.，主題涵蓋化學、藥動學、產品、法規與前臨床及臨床研究｜**Registration**：n.a.\n> **品質評分：3/5**。\n> **一句話 verdict**：文章把 CBD 的配方、生體可用率、交互作用、產品品質和法規放在同一個框架，對營養照護有實用提醒，臨床建議仍需回到特定 CBD 藥品、產品檢測與所在地最新法規。\n\n# Key Points\n\n## Summary\n\n> ✅ 已依本次 MDPI 官方 21 頁 PDF 的精確 DOI、來源 SHA 與首／中／末主文核對。\n\n- CBD 高度親脂、水溶性低，傳統口服油劑生體可用率約 6% 至 20%。\n- Nanoemulsion、SEDDS、liposome 與 cyclodextrin 可提高暴露，卻也可能提高不良反應風險。\n- CBD 會影響 CYP3A4、CYP2C19、CYP2C9，clobazam、warfarin、tacrolimus、cyclosporine、valproate 與中樞作用藥物需核對。\n- 市售 CBD 產品含量可能為標示量 30% 至 150%，也可能有 THC、重金屬或農藥問題。\n- 本文轉述的 EFSA 2026 暫定攝取量只適用於特定高純度 CBD 條件；法規與安全建議須另查當時主管機關原文，不能把此回顧當現行法規。\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：這篇回顧的核心是，CBD 產品的效果和安全，會被配方、吸收、代謝、藥物交互作用與產品品質一起決定。\n> - **為什麼做**：市場上的油劑、膠囊、gummies 和電子煙產品快速增加，可靠的長期安全與實際暴露資料追不上產品擴張。\n> - **主體**：CBD 很親脂，水中難溶，口服後又有肝臟 first-pass metabolism，所以不同載體和製劑的 Cmax、Tmax、AUC 可能差很多。CBD 也會抑制多個 CYP450 酵素，讓部分藥物濃度上升。\n> - **所以呢**：營養師評估產品時，要把每份 mg、CBD/THC、配方、批號、肝病史、孕哺和所有用藥放在一起看，不能只問「是不是天然」。\n\n## Clinical Application\n\n- **適用情境**：CBD 膳食補充品的用藥盤點、產品品質衛教與交互作用風險辨識。\n- **重要適應症界線**：較明確的人體醫療證據集中於 Dravet syndrome 與 Lennox–Gastaut syndrome 的特定 CBD 藥品，不能把藥品資料延伸成一般補充品療效。\n- **高風險族群**：肝病、孕婦、哺乳者、25 歲以下、使用 warfarin、抗癲癇藥、免疫抑制藥或中樞作用藥物者，需先由醫師或藥師核對。\n- **產品檢核**：記錄品牌、CBD 與 THC 含量、每份劑量、載體油、配方、批號、檢測報告與使用頻率。\n- **法規**：Novel Food 與食品授權會依地區和時間改變，正式建議前要查當地主管機關最新公告。\n\n## Paper Details\n\n### Methods\n\n- **研究類型**：結構化 narrative review，作者選擇此設計是因為主題跨越化學、藥動學、製劑、安全與法規，資料異質性高。\n- **搜尋期間**：2025 年 10 月至 2026 年 5 月，最後更新為 2026 年 5 月。\n- **資料庫與補充來源**：PubMed、Scopus、Web of Science、Google Scholar、ScienceDirect、PMC、DOAJ、引用追蹤、參考文獻手動篩選，以及 EFSA、EU 和波蘭官方資料。\n- **搜尋詞**：cannabidiol、CBD、phytocannabinoids、dietary supplements、novel food、bioavailability、pharmacokinetics、nanoemulsion、SEDDS、capsules、gummies、regulation、EU、Poland。\n- **納入**：原始研究、clinical trials、pharmacokinetic studies、systematic/narrative reviews、科學意見、法規文件與法律文件，語言含英文和波蘭文。\n- **合成**：依給藥途徑、配方、生體可用率、代謝、安全、交互作用和法規分主題敘述，沒有做定量合併。\n\n### Critical Appraisal\n\n#### SANRA / narrative review domains\n\n| Domain | 判定 | 理由 |\n|---|---|---|\n| 論題與研究理由 | 良好 | 清楚聚焦 CBD 的化學、配方、吸收、安全與法規缺口。 |\n| 搜尋與資料來源描述 | 中等 | 資料庫、補充來源、關鍵詞、日期和納入類型有交代，未提供可重現的完整逐庫檢索式與流程數字。 |\n| 關鍵論述的引文 | 良好 | 化學、藥動學、交互作用、產品品質和法規主張有相應文獻或官方資料。 |\n| 科學推理 | 中等 | 能區分體外、動物、臨床和法規資料，部分機轉與配方優勢仍依不同研究情境串接。 |\n| 相反或不足資料 | 中等 | 有寫出生體可用率差異、長期安全不足和法規不確定性，市場產品研究與負面結果的範圍仍難從文中判斷。 |\n| 結構與可讀性 | 良好 | 從化學、代謝、製劑、安全到法規的順序適合營養師做產品盤點。 |\n\n#### Evidence hierarchy\n\n- **化學與製劑**：物化性質與配方研究可解釋吸收差異，不能單獨證明治療效果。\n- **藥動學**：AUC、Cmax、Tmax 可比較暴露，配方和研究族群差異讓跨研究比較仍有不確定性。\n- **臨床用途**：Dravet syndrome 與 Lennox–Gastaut syndrome 的特定 CBD 藥品有較清楚的醫療證據，其餘用途多混合前臨床與早期臨床資料。\n- **產品安全**：市售產品標示量、THC、重金屬與農藥差異，代表產品品質本身可能造成暴露誤差與風險。\n- **替代途徑**：電子煙的氣道細胞毒性與長期資料不足，不能以口服安全資料代替吸入安全性。\n\n#### 統計與推論檢查\n\n- Review 沒有 meta-analysis，沒有共同效果量、I² 或 pooled estimate，配方改善 AUC 或 Cmax 的數字需依原始研究解讀。\n- 體外模擬胃液中 CBD 轉成 THC 的結果受 SDS、pH、溫度和溶解度影響，不能直接解釋成體內一定會有相同轉化。\n- Nanoemulsion 或 SEDDS 讓暴露上升可能是吸收改善，也可能是劑量相關不良反應增加，臨床判斷要看實際產品和使用者。\n- 本文轉述的 2 mg/day 暫定安全攝取量屬特定 EFSA 條件；本次未獨立核實當前官方文件，不能當作所有補充品或當前法規的通用劑量。\n- 回顧的結論集中在研究缺口、標準化、長期安全和監督使用，沒有把一般 CBD 補充品寫成已確立治療。\n\n#### GRADE\n\n本篇為異質性 narrative review，沒有單一臨床 outcome 或可合併的證據群，主要 clinical certainty 標示 **n.a.**。若要評估焦慮、疼痛、腸道發炎或神經退化疾病的療效，需針對該疾病另找 RCT、systematic review、藥品標示與長期安全資料。\n\n#### 優點與風險\n\n- **優點**：把化學、配方、藥動學、交互作用、產品品質和 EU/Poland 法規放在同一個產品評估框架。\n- **風險**：主題廣、研究設計異質、搜尋流程數字不完整、沒有定量統合，法規內容具有時間敏感性。\n- **主要推論漏洞**：生體可用率改善不等同療效改善，體外靶點資料不等同人體效果，特定 CBD 藥品證據不等同一般食品補充品。\n\n#### Funding and COI\n\n- 本研究由波蘭 Ministry of Science and Higher Education statutory funding no. 163-01-ZB 支持。\n- 作者宣告沒有利益衝突。\n- 本文沒有建立新的研究資料集。\n\n#### Reference Verification\n\n本文參考文獻數量多，且主題含化學、藥動學、產品分析與法規。依 Worker 批次規則，本次未在沒有指定範圍時擴張成逐項 CrossRef 與語義查核，保留此限制以避免把未查核內容標成已核實。\n\n## Key Findings\n\n- CBD 水中溶解度約 0.001 mg/mL，MCT、芥花油和橄欖油中約 90 至 100 mg/mL。\n- 傳統油劑口服生體可用率約 6% 至 20%，nanoemulsion 動物研究的 AUC 增加約 65%，人體 pro-nano-dispersion 研究 Cmax 約提高 1.6 倍。\n- CBD 會經 CYP3A4、CYP2C19、CYP2C9 等途徑代謝，也會抑制相關酵素，clobazam、warfarin、tacrolimus、cyclosporine 和 valproate 的交互作用需特別留意。\n- Review 整理一般消費劑量約 5 至 50 mg/day 的不良反應，也指出較高劑量的肝酵素上升、產品含量 30% 至 150% 標示量和吸入產品的氣道風險。\n- 本文在 p.13 轉述 EFSA 2026 暫定值 0.0275 mg/kg/day（約 70 kg 成人 2 mg/day），限定 ≥98% 高純度、非奈米及特定製程資料；這是本文內容，不代表本次已核實最新主管機關文件。\n\n\n## Source\n\n- Talar-Śpionek A, Juszczuk-Kubiak E, Roszko M. *Cannabidiol in Dietary Supplements: Characteristics, Routes of Administration, Bioavailability, and Research Challenges*. Molecules. 2026;31:2385. DOI: 10.3390/molecules31132385。所有數字為作者在官方 PDF 中整理的資料，非本次另行驗證的法規或療效聲明。",
+      "cards": [],
+      "completedAt": "2026-12-19T17:19:03.044Z"
     }
   ]
 }
