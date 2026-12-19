@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:10:05.164Z",
+  "generatedAt": "2026-12-19T17:13:35.412Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -128181,6 +128181,34 @@
         }
       ],
       "completedAt": "2026-12-19T17:00:26.051Z"
+    },
+    {
+      "id": "doi:10.3390/nu18121990:review",
+      "paperId": "doi:10.3390/nu18121990",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Balanced Essential Amino Acids as Synergistic Therapeutic Agents in Resistance Training: Mechanistic and Clinical Perspectives on Muscle and Metabolic Health.",
+      "authors": "Jang J, Wolfe R, Kim I",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18121990",
+      "abstract": "Declines of skeletal muscle mass and functions are implicated in the progression of various clinical conditions such as cancers, obesity, insulin resistance, diabetes, and osteoporosis. While no effective and safe drugs against muscle wasting, such as sarcopenia and disease-associated cachexia, have been discovered, it is well documented that dietary essential amino acids (EAAs) or high-quality protein work synergistically to enhance the anabolic effect of resistance exercise training (RT), leading to gains in muscle mass, strength, and muscle quality. Dietary EAAs serve as precursors and signaling molecules for the synthesis of new muscle proteins (both contractile and mitochondrial) and stimulate neuromuscular junction remodeling. Furthermore, EAAs consumed in the post-absorptive state improve endurance capacity via stimulation of mitochondrial biogenesis (independent of PGC1-α) and mitochondrial dynamics (mitochondrial protein synthesis and fission). Here, we discuss (1) traditional molecular mechanisms regulating the muscle proteome through constant turnover (synthesis and breakdown), (2) novel mechanisms by which dietary supplementation of EAAs during RT simultaneously improves muscle strength and endurance, (3) stable isotope tracer methodologies that enable understanding of the dynamic muscle proteome and accurate assessment of functional muscle mass, and finally, (4) clinical implications of combined EAA and RT interventions in the context of muscle and metabolic dysfunction, including sarcopenia, cachexia, obesity, and chronic disease. Collectively, current evidence underscores the potential of balanced EAAs, particularly when combined with resistance training, as a safe, effective, and translationally relevant nutritional strategy to preserve and enhance muscle and metabolic health across healthy and clinical populations.",
+      "legalFullTextUrl": "https://mdpi-res.com/d_attachment/nutrients/nutrients-18-01990/article_deploy/nutrients-18-01990.pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42356377/",
+      "category": "candidate",
+      "tags": [
+        "aging frailty sarcopenia",
+        "chronic disease nutrition",
+        "herbs phytochemicals supplements",
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "protein and micronutrients",
+        "scope:animal-mechanism-exception"
+      ],
+      "noteTitle": "均衡必需胺基酸與阻力訓練：品質評鑑",
+      "content": "---\ntags: [research/review, 臨床營養, 肌少症, 阻力訓練]\ncitekey: Jang2026BalancedEAA\ndoi: 10.3390/nu18121990\njournal: Nutrients\nyear: 2026\nauthors: Jiwoong Jang; Robert R. Wolfe; Il-Young Kim\nstudy_type: narrative review\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> **設計**：敘述性回顧｜**n**：本文沒有單一受試者樣本數｜**SANRA**：中等，檢索描述有但不可完整重現，機轉與臨床證據混合｜**GRADE**：本文未做逐結果系統性評估，不給單一等級｜**Registration**：不適用。\n> **品質評分：3/5**。適合建立必需胺基酸（EAA）與阻力訓練（RT）的機轉及研究測量框架；不足以把固定 EAA 配方或劑量當成跨疾病的治療建議。（全文 §2、§6–7）\n\n## Summary\n\n> ✅ 已核對 MDPI 官方 28 頁 PDF 主文、DOI、首／中／末內容及來源雜湊。\n\n- 作者整理 EAA 與 RT 對肌肉蛋白淨平衡、神經肌肉接點、粒線體及臨床肌肉耗損的可能作用；同時介紹穩定同位素與 D3-creatine dilution 的測量價值。（§3–6）\n- 主要臨床研究多為小樣本、短期且配方差異大；短期肌肉蛋白合成或瘦體重變化，不能直接等同於長期失能、住院或存活獲益。（§6–7）\n- 作者揭露 EAA 產品相關股權、顧問及專利關係，讀產品與劑量主張時需保留這項背景。（p.22）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：EAA 提供肌肉合成材料，阻力訓練提供刺激，兩者合用可能改善部分短期肌肉指標，但各種慢性病的長期臨床效益尚未證實。\n> - **為什麼做**：肌少症、癌症惡病質、心衰竭與 COPD 常有肌肉流失；作者希望把蛋白質代謝、訓練與測量方式放在同一框架。（§1）\n> - **肌肉蛋白**：EAA 可促進肌肉蛋白合成，運動也刺激合成及分解；淨平衡須同時看兩側。只補 leucine 不能取代全部九種必需胺基酸。（§3）\n> - **肌肉功能**：作者討論神經肌肉接點與粒線體重塑，但部分關鍵機轉主要來自動物或短期人體研究，尚不足以當作人類長期功能改善證據。（§4、§7）\n> - **臨床應用**：癌症惡病質、肌少症型肥胖、心衰竭、COPD、胰島素阻抗與臥床研究有不同背景及終點，不能用同一劑量跨疾病套用；原有蛋白質攝取也常未控制。（§6）\n> - **所以呢**：評估總蛋白質、訓練能力、腎肝功能與可持續性，並看肌力、功能而不只看瘦體重；目前不能宣稱 EAA 加 RT 能降低死亡或住院。（§6.8、§7）\n\n## Clinical Application\n\n- **可用處**：營養門診可用本文辨認 EAA、阻力訓練與肌肉測量之間的研究問題；先核對是否已有不足的能量與蛋白質攝取。（§6 開頭）\n- **不宜直接當處方**：文中提及的 6–40 g/day 是不同研究情境的範圍，不是本文驗證的共同建議劑量；約 3.6 g leucine-enriched EAA 的短期 MPS 反應也不是長期功能結果。（§6.8）\n- **安全與監測**：高劑量、長期補充及嚴重腎肝功能障礙者的安全資料有限，須個別評估；以握力、坐站、步行、訓練耐受與飲食攝取共同追蹤。（§6.8、§7）\n\n## Methods\n\n- 敘述性回顧；PubMed、Web of Science 搜尋英文人類及動物研究至 2024 年 12 月，另按概念關聯補文獻。列了關鍵字及 AND/OR，但未給完整檢索式、篩選數量或納入研究逐篇偏差風險。（§2）\n- 本文沒有統合分析、共同樣本數或可用於單一 MCID 計算的預先指定主要結局；GRADE 需針對特定臨床結果與完整研究集合另做，不能從這篇敘述回顧直接產生一個總等級。\n\n## Critical Appraisal\n\n| SANRA 面向 | 判定 | 原文依據與影響 |\n|---|---|---|\n| 主題重要性與目的 | 🟢 | 肌肉流失及 EAA＋RT 的臨床問題清楚。（§1） |\n| 文獻檢索描述 | 🟡 | 有資料庫、關鍵字、截止日期；缺完整檢索式與篩選流程。（§2） |\n| 引用與數據可追溯 | 🟡 | 各疾病段落附原研究引用，但研究設計、配方與終點異質，未逐篇做 RoB。（§6） |\n| 反向與限制 | 🟡 | 有指出樣本小、時間短、背景蛋白質未控制及臨床外推限制；仍有較積極的「安全、有效、成本效益」表述。（§6–7） |\n| 推論與臨床適用 | 🟡 | 動物 NMJ／粒線體機轉與短期 MPS、LBM 指標不直接證明長期功能或硬結局。（§4、§6–7） |\n| 利益衝突透明度 | 🟡 | 股權、顧問與 EAA 配方專利已揭露；對產品性主張需獨立驗證。（p.22） |\n\n- **最主要推論落差**：短期 MPS 上升 → 長期肌肉功能改善 → 跨疾病臨床獲益，三步都需要更直接的人體比較研究；單靠機轉與替代指標不能連成治療結論。（§6–7）\n- **測量問題**：DXA／BIA 瘦體重會受水分與脂肪影響，未必等於功能性肌肉；D3-creatine dilution 值得研究使用，但本文也未證明它能取代所有臨床功能終點。（§5–6）\n- **利益衝突**：Il-Young Kim 為 Myocare 股東；Robert Wolfe 為 Myocare 顧問、Amino Company 股東並持有 EAA 配方專利。這是警訊而非本文結果必然錯誤的證據。（p.22）\n\n## Key Findings\n\n- §3：EAA 供應合成基質、RT 提供機械刺激；mTORC1 等訊號提供生理合理性。\n- §4：NMJ 與粒線體相關主張包含前臨床資料；作者在 §7 明確承認人體相關性需再驗證。\n- §5：穩定同位素可量測動態蛋白質周轉；D3-creatine dilution 可較貼近肌肉量，與功能測量仍應併用。\n- §6：各疾病研究中 EAA 配方、劑量、介入時間與 RT 計畫不同；作者指出多數臨床研究短期、小型，長期安全與硬結局不足。\n\n## Source\n\n- Jang J, Wolfe RR, Kim I-Y. *Balanced Essential Amino Acids as Synergistic Therapeutic Agents in Resistance Training: Mechanistic and Clinical Perspectives on Muscle and Metabolic Health*. Nutrients. 2026;18:1990. DOI: 10.3390/nu18121990。所引 § 與頁碼對應 MDPI 官方 PDF。",
+      "cards": [],
+      "completedAt": "2026-12-19T17:13:11.752Z"
     }
   ]
 }
