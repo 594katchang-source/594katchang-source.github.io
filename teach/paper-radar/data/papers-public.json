@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:13:35.412Z",
+  "generatedAt": "2026-12-19T17:16:56.530Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -128209,6 +128209,80 @@
       "content": "---\ntags: [research/review, 臨床營養, 肌少症, 阻力訓練]\ncitekey: Jang2026BalancedEAA\ndoi: 10.3390/nu18121990\njournal: Nutrients\nyear: 2026\nauthors: Jiwoong Jang; Robert R. Wolfe; Il-Young Kim\nstudy_type: narrative review\nreview_depth: quick\n---\n\n> [!info] 品質快照\n> **設計**：敘述性回顧｜**n**：本文沒有單一受試者樣本數｜**SANRA**：中等，檢索描述有但不可完整重現，機轉與臨床證據混合｜**GRADE**：本文未做逐結果系統性評估，不給單一等級｜**Registration**：不適用。\n> **品質評分：3/5**。適合建立必需胺基酸（EAA）與阻力訓練（RT）的機轉及研究測量框架；不足以把固定 EAA 配方或劑量當成跨疾病的治療建議。（全文 §2、§6–7）\n\n## Summary\n\n> ✅ 已核對 MDPI 官方 28 頁 PDF 主文、DOI、首／中／末內容及來源雜湊。\n\n- 作者整理 EAA 與 RT 對肌肉蛋白淨平衡、神經肌肉接點、粒線體及臨床肌肉耗損的可能作用；同時介紹穩定同位素與 D3-creatine dilution 的測量價值。（§3–6）\n- 主要臨床研究多為小樣本、短期且配方差異大；短期肌肉蛋白合成或瘦體重變化，不能直接等同於長期失能、住院或存活獲益。（§6–7）\n- 作者揭露 EAA 產品相關股權、顧問及專利關係，讀產品與劑量主張時需保留這項背景。（p.22）\n\n## 白話導讀\n\n> [!abstract] 整篇講給你聽\n> - **一句話**：EAA 提供肌肉合成材料，阻力訓練提供刺激，兩者合用可能改善部分短期肌肉指標，但各種慢性病的長期臨床效益尚未證實。\n> - **為什麼做**：肌少症、癌症惡病質、心衰竭與 COPD 常有肌肉流失；作者希望把蛋白質代謝、訓練與測量方式放在同一框架。（§1）\n> - **肌肉蛋白**：EAA 可促進肌肉蛋白合成，運動也刺激合成及分解；淨平衡須同時看兩側。只補 leucine 不能取代全部九種必需胺基酸。（§3）\n> - **肌肉功能**：作者討論神經肌肉接點與粒線體重塑，但部分關鍵機轉主要來自動物或短期人體研究，尚不足以當作人類長期功能改善證據。（§4、§7）\n> - **臨床應用**：癌症惡病質、肌少症型肥胖、心衰竭、COPD、胰島素阻抗與臥床研究有不同背景及終點，不能用同一劑量跨疾病套用；原有蛋白質攝取也常未控制。（§6）\n> - **所以呢**：評估總蛋白質、訓練能力、腎肝功能與可持續性，並看肌力、功能而不只看瘦體重；目前不能宣稱 EAA 加 RT 能降低死亡或住院。（§6.8、§7）\n\n## Clinical Application\n\n- **可用處**：營養門診可用本文辨認 EAA、阻力訓練與肌肉測量之間的研究問題；先核對是否已有不足的能量與蛋白質攝取。（§6 開頭）\n- **不宜直接當處方**：文中提及的 6–40 g/day 是不同研究情境的範圍，不是本文驗證的共同建議劑量；約 3.6 g leucine-enriched EAA 的短期 MPS 反應也不是長期功能結果。（§6.8）\n- **安全與監測**：高劑量、長期補充及嚴重腎肝功能障礙者的安全資料有限，須個別評估；以握力、坐站、步行、訓練耐受與飲食攝取共同追蹤。（§6.8、§7）\n\n## Methods\n\n- 敘述性回顧；PubMed、Web of Science 搜尋英文人類及動物研究至 2024 年 12 月，另按概念關聯補文獻。列了關鍵字及 AND/OR，但未給完整檢索式、篩選數量或納入研究逐篇偏差風險。（§2）\n- 本文沒有統合分析、共同樣本數或可用於單一 MCID 計算的預先指定主要結局；GRADE 需針對特定臨床結果與完整研究集合另做，不能從這篇敘述回顧直接產生一個總等級。\n\n## Critical Appraisal\n\n| SANRA 面向 | 判定 | 原文依據與影響 |\n|---|---|---|\n| 主題重要性與目的 | 🟢 | 肌肉流失及 EAA＋RT 的臨床問題清楚。（§1） |\n| 文獻檢索描述 | 🟡 | 有資料庫、關鍵字、截止日期；缺完整檢索式與篩選流程。（§2） |\n| 引用與數據可追溯 | 🟡 | 各疾病段落附原研究引用，但研究設計、配方與終點異質，未逐篇做 RoB。（§6） |\n| 反向與限制 | 🟡 | 有指出樣本小、時間短、背景蛋白質未控制及臨床外推限制；仍有較積極的「安全、有效、成本效益」表述。（§6–7） |\n| 推論與臨床適用 | 🟡 | 動物 NMJ／粒線體機轉與短期 MPS、LBM 指標不直接證明長期功能或硬結局。（§4、§6–7） |\n| 利益衝突透明度 | 🟡 | 股權、顧問與 EAA 配方專利已揭露；對產品性主張需獨立驗證。（p.22） |\n\n- **最主要推論落差**：短期 MPS 上升 → 長期肌肉功能改善 → 跨疾病臨床獲益，三步都需要更直接的人體比較研究；單靠機轉與替代指標不能連成治療結論。（§6–7）\n- **測量問題**：DXA／BIA 瘦體重會受水分與脂肪影響，未必等於功能性肌肉；D3-creatine dilution 值得研究使用，但本文也未證明它能取代所有臨床功能終點。（§5–6）\n- **利益衝突**：Il-Young Kim 為 Myocare 股東；Robert Wolfe 為 Myocare 顧問、Amino Company 股東並持有 EAA 配方專利。這是警訊而非本文結果必然錯誤的證據。（p.22）\n\n## Key Findings\n\n- §3：EAA 供應合成基質、RT 提供機械刺激；mTORC1 等訊號提供生理合理性。\n- §4：NMJ 與粒線體相關主張包含前臨床資料；作者在 §7 明確承認人體相關性需再驗證。\n- §5：穩定同位素可量測動態蛋白質周轉；D3-creatine dilution 可較貼近肌肉量，與功能測量仍應併用。\n- §6：各疾病研究中 EAA 配方、劑量、介入時間與 RT 計畫不同；作者指出多數臨床研究短期、小型，長期安全與硬結局不足。\n\n## Source\n\n- Jang J, Wolfe RR, Kim I-Y. *Balanced Essential Amino Acids as Synergistic Therapeutic Agents in Resistance Training: Mechanistic and Clinical Perspectives on Muscle and Metabolic Health*. Nutrients. 2026;18:1990. DOI: 10.3390/nu18121990。所引 § 與頁碼對應 MDPI 官方 PDF。",
       "cards": [],
       "completedAt": "2026-12-19T17:13:11.752Z"
+    },
+    {
+      "id": "doi:10.3390/nu18121990:digest",
+      "paperId": "doi:10.3390/nu18121990",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Balanced Essential Amino Acids as Synergistic Therapeutic Agents in Resistance Training: Mechanistic and Clinical Perspectives on Muscle and Metabolic Health.",
+      "authors": "Jang J, Wolfe R, Kim I",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18121990",
+      "abstract": "Declines of skeletal muscle mass and functions are implicated in the progression of various clinical conditions such as cancers, obesity, insulin resistance, diabetes, and osteoporosis. While no effective and safe drugs against muscle wasting, such as sarcopenia and disease-associated cachexia, have been discovered, it is well documented that dietary essential amino acids (EAAs) or high-quality protein work synergistically to enhance the anabolic effect of resistance exercise training (RT), leading to gains in muscle mass, strength, and muscle quality. Dietary EAAs serve as precursors and signaling molecules for the synthesis of new muscle proteins (both contractile and mitochondrial) and stimulate neuromuscular junction remodeling. Furthermore, EAAs consumed in the post-absorptive state improve endurance capacity via stimulation of mitochondrial biogenesis (independent of PGC1-α) and mitochondrial dynamics (mitochondrial protein synthesis and fission). Here, we discuss (1) traditional molecular mechanisms regulating the muscle proteome through constant turnover (synthesis and breakdown), (2) novel mechanisms by which dietary supplementation of EAAs during RT simultaneously improves muscle strength and endurance, (3) stable isotope tracer methodologies that enable understanding of the dynamic muscle proteome and accurate assessment of functional muscle mass, and finally, (4) clinical implications of combined EAA and RT interventions in the context of muscle and metabolic dysfunction, including sarcopenia, cachexia, obesity, and chronic disease. Collectively, current evidence underscores the potential of balanced EAAs, particularly when combined with resistance training, as a safe, effective, and translationally relevant nutritional strategy to preserve and enhance muscle and metabolic health across healthy and clinical populations.",
+      "legalFullTextUrl": "https://mdpi-res.com/d_attachment/nutrients/nutrients-18-01990/article_deploy/nutrients-18-01990.pdf",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42356377/",
+      "category": "candidate",
+      "tags": [
+        "aging frailty sarcopenia",
+        "chronic disease nutrition",
+        "herbs phytochemicals supplements",
+        "nutrition and dietary pattern",
+        "obesity and metabolism",
+        "protein and micronutrients",
+        "scope:animal-mechanism-exception"
+      ],
+      "noteTitle": "均衡必需胺基酸與阻力訓練：全文整理",
+      "content": "---\ntags: [research/digest, 臨床營養, 肌少症]\ncitekey: Jang2026BalancedEAA\ndoi: 10.3390/nu18121990\n---\n\n> [!summary] 30 秒層：一句話 + 重點\n> 阻力訓練提供肌肉適應刺激，完整必需胺基酸（EAA）提供合成材料；短期生理與部分功能結果有希望，但跨疾病長期臨床效益仍未確立。（§3–7）\n> - 九種 EAA 的完整供應與阻力訓練共同影響肌肉蛋白淨平衡，單獨 leucine 不是完整配方。（§3）\n> - 神經肌肉接點和粒線體機轉有前臨床支持，不能直接外推人體長期功能。（§4、§7）\n> - DXA/BIA 去脂體重不等於功能性肌肉量；研究可加入 D3-creatine dilution 與功能測量。（§5–6）\n> - 文中各疾病試驗劑量、訓練、時間及結果不同，且作者揭露 EAA 產品相關利益。（§6–7、p.22）\n> 品質評分：3/5；詳見同篇品質評鑑。\n\n## 來源與全文確認\n**要點**：本次依精確 DOI 的 MDPI 官方 28 頁 PDF 與實算來源 SHA 核對。\n\n- 論文：Balanced Essential Amino Acids as Synergistic Therapeutic Agents in Resistance Training: Mechanistic and Clinical Perspectives on Muscle and Metabolic Health\n- DOI：10.3390/nu18121990\n- 作者：Jiwoong Jang、Robert R. Wolfe、Il-Young Kim\n- 期刊：Nutrients，2026，18(12)，1990\n- 研究類型：敘述性回顧，涵蓋人體與動物研究，文獻主要來自 PubMed 與 Web of Science，英文研究搜尋至 2024 年 12 月。\n- 合法全文：MDPI 官方 PDF，28 頁，已完成全文文字擷取與核對。\n- 利益揭露：作者中有人持有 Myocare 股份、擔任顧問或持有必需胺基酸配方專利，解讀產品與臨床推廣段落時要保留距離。\n\n## 5 分鐘層導覽\n**要點**：先看下列各大節的「要點」，即可掌握肌肉蛋白周轉、臨床情境、量測方法及主要限制。\n\n## 全文地圖與基本概念\n**要點**：EAA、阻力訓練、肌肉量與肌肉品質須分開判讀。\n\n### 1. 肌肉量與肌肉品質不是同一件事\n\n肌肉品質可理解為肌力或功能相對於肌肉量的表現。老化、疾病、臥床與發炎可能先讓肌力、蛋白質周轉或神經肌肉功能變差，這些變化未必會立刻反映在 DXA 或生物電阻分析的去脂體重上。\n\n### 2. 阻力訓練和必需胺基酸分工不同\n\n- 阻力訓練提供機械刺激，提升肌肉蛋白合成，也可能短期提高蛋白質分解。\n- 必需胺基酸提供合成新蛋白質的原料，也能透過亮胺酸與 mTORC1 等訊號刺激合成。\n- 阻力訓練後若沒有足夠胺基酸，蛋白質分解增加可能讓淨蛋白平衡仍偏負。\n- 胺基酸與運動同時存在時，理論上能把機械刺激與營養刺激接在一起。\n\n### 3. 單獨亮胺酸不等於完整肌肉合成\n\n亮胺酸可以啟動 mTORC1 訊號，但完成新蛋白質仍需要全部 9 種必需胺基酸。本文整理的研究指出，亮胺酸單獨補充未穩定改善去脂體重或肌力，平衡必需胺基酸配方在部分研究中比單一亮胺酸更有利。\n\n### 4. 老年肌肉有合成阻抗\n\n老年肌肉對少量蛋白質或運動的肌肉蛋白合成反應較弱，稱為合成阻抗。較高或更精準的蛋白質、必需胺基酸劑量，可能部分克服這個現象，但實際需要量仍會受年齡、活動量、總熱量、腎功能與疾病狀態影響。\n\n## 各主題重點\n**要點**：機轉提供可檢驗假說；不同臨床疾病的人體證據不等量。\n\n### 1. 肌肉蛋白周轉\n\n肌肉一直在進行蛋白質合成與分解。進食後或運動後，合成速率可能上升，但肌肉增加取決於一段時間內合成大於分解。分解不是單純的壞事，它能移除受損蛋白質並維持蛋白質品質。阻力訓練與胺基酸的目標不是完全壓低分解，而是讓合成、分解與重塑維持在有利於功能的平衡。\n\n### 2. 三組主要訊號路徑\n\n- mTORC1：整合胰島素、機械刺激與胺基酸訊號，啟動 p70S6K 與 4E-BP1，支持蛋白質合成。\n- ERK1/2：增加轉譯能力，可能和生長因子與運動訊號交互作用。\n- JNK/SMAD：阻力訓練可抑制 myostatin 相關的分解訊號，降低對肌肉生長的不利影響。必需胺基酸對這條路徑的作用仍需要更多研究。\n\n這三組路徑的共同結果是讓胺基酸進入肌肉、增加轉譯、降低部分分解訊號，並支持新蛋白質形成。細胞訊號變強不等於患者已經獲得長期功能改善，臨床結果仍要用肌力、步行、日常功能與生活品質確認。\n\n### 3. 神經肌肉接點\n\n作者提出，肌肉品質改善可能部分來自神經肌肉接點穩定，例如乙醯膽鹼受體聚集與 Agrin/MuSK 訊號改善。這能解釋肌力上升有時快於肌肉量增加。這條機制目前主要來自動物或前臨床研究，能否穩定轉到人類仍未確定。\n\n### 4. 粒線體與耐力\n\n作者主張，完整必需胺基酸除了支持收縮蛋白，也可能支持粒線體蛋白合成、粒線體新生與動態重塑，因此阻力訓練搭配必需胺基酸可能同時改善肌力和耐力。mTORC1、DRP1 與粒線體分裂被列為可能節點，但直接的人體證據仍少，許多結果來自細胞或動物模型。\n\n### 5. 穩定同位素追蹤的用途\n\n文章提醒，單一時間點的轉錄體、蛋白質體或磷酸化訊號像一張照片，不能直接等同於蛋白質合成與分解的速度。穩定同位素方法可以追蹤動態周轉：\n\n- 13C、15N 或標記亮胺酸、苯丙胺酸的恆定輸注，可估計肌肉蛋白合成與分解。\n- 重水標記可在數天到數月的自由生活情境追蹤蛋白質合成。\n- virtual biopsy 以血液或尿液中主要來自肌肉的蛋白質，估計肌肉蛋白合成，降低反覆肌肉切片的需要。\n- D3-creatine dilution 透過標記肌酸在尿液中的稀釋，估計全身功能性肌肉量，可能比單看 DXA 或生物電阻分析的去脂體重更接近真正肌肉量。\n\n### 6. 各臨床情境的證據\n\n#### 癌症惡病質\n\n小型人體研究顯示，必需胺基酸可提升全身蛋白質合成，部分研究也看到肌力或氧化壓力改善。阻力訓練在肺癌治療後患者可能改善肌力與部分功能，但缺乏對照組、研究時間短，尚不能推論治療耐受度、存活或長期體重結果。\n\n#### 肌少症性肥胖\n\n部分 RCT 看到必需胺基酸餐替代品改善脂肪量、去脂體重或 6 分鐘走路，阻力訓練可改善肌力與去脂體重。特定肌少症性肥胖族群的直接證據仍少，多數研究測的是去脂體重、肌肉蛋白合成或功能，未直接確認長期真正肌肉量。\n\n#### 心衰竭\n\n部分 RCT 看到胺基酸補充改善 VO₂、6 分鐘走路、白蛋白或上臂肌肉面積，阻力訓練也可能改善體適能與左心室功能。但系統性回顧指出既有 RCT 偏差風險高，EAA 與阻力訓練合併的直接證據仍有限。\n\n#### COPD\n\n一項 88 人的安慰劑對照試驗中，12 週 EAA 補充改善活動量、生活品質、去脂體重、肌力、血氧與白蛋白。阻力訓練也能改善肌力與局部肌肉，但合併策略對長期全身肌肉保存與疾病結局的證據仍不足。\n\n#### 胰島素阻抗與第二型糖尿病\n\n阻力訓練有較直接的人體證據支持胰島素刺激的葡萄糖攝取、GLUT4 與 HbA1c 改善。EAA 對淨蛋白平衡與胰島素敏感性的直接長期人體證據較少，合併 EAA 與阻力訓練的加成效果目前主要由前臨床資料支持。\n\n#### 臥床與術後恢復\n\n在控制良好的臥床或術後模型中，EAA 可減少氮平衡與去脂體重下降，阻力訓練可減少大腿肌肉量下降，靠近運動時點補充也可能較有利。真實臨床患者常有疼痛、發炎、關節不穩、手術限制與逐步復健，不能把臥床實驗的劑量和運動強度直接套用。\n\n## 臨床意義／怎麼用\n**要點**：把整體飲食、訓練、疾病、安全與功能終點一起評估。\n\n### 2. 劑量不能從回顧直接變成處方\n\n文章整理的 EAA 劑量範圍約為 6 至 40 g/day，老年或疾病相關肌肉流失可能需要較高或更精準的配方，少量亮胺酸富集配方也可能有作用。這些數字來自不同疾病、年齡、訓練、配方與研究時間，不能直接當成所有人的固定建議。\n\n### 3. 阻力訓練是關鍵共治成分\n\n本文的核心並非「用 EAA 取代運動」。現有轉譯邏輯是阻力訓練提供機械刺激，EAA 提供原料與訊號，兩者搭配才可能得到較好的肌肉適應。訓練強度、漸進超負荷、每週頻率、運動安全與恢復情況都要依個案調整。\n\n### 4. 先選臨床結果，再選測量工具\n\n若目標是肌力與活動能力，應追蹤握力、起立、步行、6 分鐘走路、日常活動與生活品質。若要研究肌肉量，去脂體重只是替代指標，會受到水分與脂肪影響。若研究資源允許，可用 D3-creatine dilution 或穩定同位素方法補足真正的肌肉量與蛋白質周轉。\n\n### 5. 安全性需要個別化\n\n文章認為短期 EAA 通常耐受良好，但高劑量或長期安全性尚未充分建立。嚴重腎功能或肝功能異常、心衰竭、癌症、糖尿病、吞嚥困難、胃腸不耐受與多重用藥者，應由醫師和臨床營養師共同評估，不宜自行照搬研究配方。\n\n## 概念／名詞整理\n**要點**：MPS、MPB、NPB 與 D3-creatine 是本篇關鍵測量語言。\n\n| 概念 | 一句話理解 | 讀者要避免的誤讀 |\n|---|---|---|\n| MPS | 肌肉蛋白合成 | 合成上升不等於長期肌肉量一定增加 |\n| MPB | 肌肉蛋白分解 | 分解並非全然有害，仍負責移除受損蛋白 |\n| NPB | 合成減分解的淨平衡 | 單次測量不能代表長期狀態 |\n| 合成阻抗 | 老年或疾病肌肉對刺激反應變弱 | 不能只用加大劑量解決，仍要看訓練與疾病 |\n| EAA | 人體無法自行合成的 9 種必需胺基酸 | 亮胺酸單獨不等於完整 EAA |\n| 肌肉品質 | 肌力或功能相對於肌肉量 | 去脂體重不能完全代表肌肉品質 |\n| D3-creatine | 估計全身功能性肌肉量的方法 | 尚非所有臨床現場的常規工具 |\n\n## 重要圖表重述\n**要點**：圖表呈現作者的機轉與臨床地圖，不是合併效果量。\n\n- 圖 5 對照癌症惡病質、肌少症型肥胖、心衰竭、COPD、胰島素阻抗與臥床的 EAA、RT 及合併介入；不同來源設計與結局不能視為同一效果。（p.15）\n- §5 的穩定同位素、重水與 D3-creatine 說明動態周轉與肌肉量測量；不是本篇直接驗證的臨床試驗結果。（p.11–14）\n\n## 與既有認知的對照\n**要點**：本次沿用同 DOI 的歷史整理作為對照，並以本次已驗證 PDF 核對核心主張；未查到可可靠引用的個人 vault 筆記，不虛構差異。\n\n- 歷史整理把 EAA＋RT 描述為「可能」改善肌肉與代謝；本次評鑑進一步明確指出，NMJ／粒線體新生主要屬前臨床假說，且作者產品利益關係需要獨立驗證。（§4、§7、p.22）\n\n## 自我測驗\n**要點**：以理解型問題檢查是否把短期指標誤當長期臨床療效。\n\n> [!question]- Q1：為什麼阻力訓練後仍需要注意必需胺基酸？\n> 運動會刺激蛋白質合成，也可能短期提高分解；若 EAA 供應不足，淨平衡可能仍不足以支持新蛋白形成。（§3）\n\n> [!question]- Q2：亮胺酸和完整 EAA 配方有什麼差異？\n> 亮胺酸可提供 mTORC1 訊號，但完成新蛋白質仍需全部九種必需胺基酸；單一訊號不能取代合成材料。（§3）\n\n> [!question]- Q3：為何 DXA 去脂體重不能直接當作真正功能性肌肉？\n> 去脂體重受水分與脂肪等影響，不能單獨代表骨骼肌與肌力；需結合功能測量，可在研究中考慮 D3-creatine dilution。（§5–6）\n\n> [!question]- Q4：COPD 一項 88 人試驗的結果可否直接套到所有慢性病？\n> 不可。那是 GOLD 3–4 COPD、12 週 EAA 8 g/day 的特定情境；其他疾病的病理、配方、訓練及長期結果不同。（§6.4）\n\n> [!question]- Q5：臨床安排 EAA 時先確認什麼？\n> 整體熱量與蛋白質、疾病與腎肝功能、吞嚥胃腸耐受、訓練能力、用藥及追蹤功能；不能直接把回顧中的 6–40 g/day 當通用處方。（§6.8）\n\n## Reference\n**要點**：本整理依同 DOI 官方主文，未把動物機轉當成人體臨床結論。\n\n- Jang J, Wolfe RR, Kim I-Y. *Balanced Essential Amino Acids as Synergistic Therapeutic Agents in Resistance Training*. Nutrients. 2026;18:1990. DOI: 10.3390/nu18121990。\n\n## 一句話帶走\n**要點**：完整 EAA 與阻力訓練是有生理合理性的組合，長期臨床效益仍需直接人體研究。\n\n平衡必需胺基酸可能放大阻力訓練的肌肉適應，但真正的臨床價值要看完整配方、取代了什麼、如何訓練、患者疾病狀態，以及是否能在長期功能與安全性上得到確認。",
+      "cards": [
+        {
+          "title": "EAA 與阻力訓練",
+          "question": "為什麼阻力訓練後仍需要注意必需胺基酸？",
+          "answer": "運動會刺激蛋白質合成，也可能短期提高分解；若 EAA 供應不足，淨平衡可能仍不足以支持新蛋白形成。",
+          "tags": [
+            "EAA",
+            "阻力訓練"
+          ]
+        },
+        {
+          "title": "EAA 與阻力訓練",
+          "question": "亮胺酸和完整 EAA 配方有什麼差異？",
+          "answer": "亮胺酸可提供 mTORC1 訊號，但完成新蛋白質仍需全部九種必需胺基酸。",
+          "tags": [
+            "EAA",
+            "阻力訓練"
+          ]
+        },
+        {
+          "title": "EAA 與阻力訓練",
+          "question": "為何 DXA 去脂體重不能直接當作真正功能性肌肉？",
+          "answer": "去脂體重受水分與脂肪等影響，需結合功能測量；研究中可考慮 D3-creatine dilution。",
+          "tags": [
+            "EAA",
+            "阻力訓練"
+          ]
+        },
+        {
+          "title": "EAA 與阻力訓練",
+          "question": "COPD 一項 88 人試驗的結果可否直接套到所有慢性病？",
+          "answer": "不可。那是 GOLD 3–4 COPD、12 週 EAA 8 g/day 的特定情境，其他疾病及長期結果不同。",
+          "tags": [
+            "EAA",
+            "阻力訓練"
+          ]
+        },
+        {
+          "title": "EAA 與阻力訓練",
+          "question": "臨床安排 EAA 時先確認什麼？",
+          "answer": "整體熱量與蛋白質、疾病與腎肝功能、吞嚥胃腸耐受、訓練能力、用藥及追蹤功能；6–40 g/day 不是通用處方。",
+          "tags": [
+            "EAA",
+            "阻力訓練"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-19T17:16:34.248Z"
     }
   ]
 }
