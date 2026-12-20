@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T10:44:43.838Z",
+  "generatedAt": "2026-12-20T10:47:41.436Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -128667,6 +128667,77 @@
         }
       ],
       "completedAt": "2026-12-20T10:43:16.1644686Z"
+    },
+    {
+      "id": "doi:10.3390/nu18142393:review",
+      "paperId": "doi:10.3390/nu18142393",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Natural Taste Modulators and Microbiome-Aware Nutritional Support for Immunotherapy-Associated Dysgeusia: A Translational Perspective for Precision Supportive Cancer Care.",
+      "authors": "Fleischer A",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18142393",
+      "abstract": "",
+      "legalFullTextUrl": "",
+      "sourceUrl": "https://doi.org/10.3390/nu18142393",
+      "category": "",
+      "tags": [],
+      "noteTitle": "癌症免疫治療味覺異常之天然味覺調節劑與菌相營養支持轉譯綜論",
+      "content": "## 品質快照\n- 研究設計：結構化批判性敘述綜論與證據映射（Structured critical narrative review with evidence mapping；PDF Page 3 Section 2）。\n- 品質評分：3 / 5 分（檢索策略透明、嚴格區分證據直接性與限制、不誇大未證實療效；但屬單一作者敘述性綜論，無雙人獨立篩選、無 PRISMA 流程圖、無正式偏誤風險評估或 GRADE 評級）。\n- 文獻來源：PubMed/MEDLINE 建庫至 2026 年 7 月 16 日更新，四條主題檢索式共 363 筆（去重 359 筆），結合 Google Scholar 引文追蹤、ClinicalTrials.gov 與指引，最終引用 56 篇（PDF Page 3）。\n\n## 品質評讀與研究限制\n1. **方法學透明性與證據分流**：作者刻意將證據分為四流（一般癌症味覺異常、營養不良腫瘤族群、免疫治療相關、GPRC5D/talquetamab 模型），並將直接性與研究設計強度分開敘述（PDF Page 2–4, Table 1），避免將化放療支持照護公式直接套用到雙特異性抗體或細胞治療病人。\n2. **主要數字查證**：\n   - **Talquetamab 味覺毒性負擔（Table 2, PDF Page 6）**：Phase 1 MonumenTAL-1 試驗「dysgeusia」不良事件為 63%（0.405 mg/kg 每週, n=30）與 57%（0.8 mg/kg 每兩週, n=44）；Naqvi et al. (2024) 回溯世代 CTCAE 1–2 級為 14/17（82%）；Fleischer et al. (2025) 多中心前瞻比較中 Taste Strips 與問卷顯示 25/26（96.2%）出現顯著味覺下降。作者明確指出測量構念與分母不同，不可合併計算盛行率。\n   - **Miraculin / 神秘果實證現況（Table 4, PDF Page 8–9）**：僅兩個獨立介入世代：Wilken & Satiroff (2012) 隨機交叉前導試驗（n=8，極低確定性）與 CLINMIR 三盲隨機安慰劑對照前導試驗（López-Plaza et al., 2024；31 人隨機、21 人完賽），標準劑量組（150 mg 乾燥神秘果 + 150 mg 凍乾草莓）電味覺敏銳度與鹹味感知改善且無介入相關不良事件。其餘 3 篇口腔菌相、腸道菌相與發炎指標論文皆為同一 CLINMIR 母世代次級分析。\n3. **關鍵限制與利益衝突（PDF Page 3, Page 14–15）**：\n   - **無直接免疫治療試驗實證**：目前尚無任何研究在免疫治療或 talquetamab 族群直接驗證 miraculin 療效（Table 4 footnote, PDF Page 9）。\n   - **菌相因果未證實**：多數菌相證據來自黑色素瘤 ICI 治療反應研究，尚未證明調節口腔或腸道菌相能改善味覺異常（PDF Page 6–7, Page 14）。\n   - **利益衝突與方法限制**：單一作者篩選且曾獲 GSK、BMS、Janssen（talquetamab 原廠）honoraria（本稿以外）（PDF Page 15 Conflicts of Interest）。\n\n## 白話導讀\n接受免疫治療（特別是多發性骨髓瘤標靶藥物 talquetamab）的病人，常出現嚴重味覺扭曲與口乾，進而拒吃肉類或減少進食，造成體重下降與生活品質惡化，甚至影響治療持續性。這篇綜論整理了目前有限的科學證據，強調臨床上應先從系統性評估與「調整食物溫度、酸度、質地及蛋白質替代」等安全作法著手；至於神秘果（miraculin）雖能暫時讓酸味變甜以輔助進食，但仍缺乏大型免疫治療試驗驗證，且不適合口腔潰瘍或吞嚥困難的病人。\n\n## 臨床應用\n1. **六面向味覺異常評估（Table 3, PDF Page 7）**：區分味覺質變、減退或嗅覺異常，同步檢查口乾、口腔念珠菌、黏膜炎、PG-SGA／NRS-2002 營養風險與用藥史（如類固醇、抗生素）。\n2. **食物優先與安全性把關（Table 5, PDF Page 10）**：優先採冷食、濕潤質地、蛋白質輪替與營養師風味引導；免疫低下病人使用益生菌或生鮮發酵食品須慎防菌血症，避免未經實證的高劑量植化素補充品。",
+      "cards": [],
+      "completedAt": "2026-12-20T10:47:29.8625229Z"
+    },
+    {
+      "id": "doi:10.3390/nu18142393:digest",
+      "paperId": "doi:10.3390/nu18142393",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Natural Taste Modulators and Microbiome-Aware Nutritional Support for Immunotherapy-Associated Dysgeusia: A Translational Perspective for Precision Supportive Cancer Care.",
+      "authors": "Fleischer A",
+      "journal": "Nutrients",
+      "year": "2026",
+      "doi": "10.3390/nu18142393",
+      "abstract": "",
+      "legalFullTextUrl": "",
+      "sourceUrl": "https://doi.org/10.3390/nu18142393",
+      "category": "",
+      "tags": [],
+      "noteTitle": "免疫治療味覺異常之精準支持照護與天然味覺調節劑定位（Fleischer, 2026）",
+      "content": "## 30秒看懂核心\n免疫治療（尤以 GPRC5D 雙特異性抗體 talquetamab 依不同研究與口徑分別為：研究者通報不良事件 63%（每週）與 57%（每兩週），以及另一研究之患者自述明顯下降 25/26（96.2%）（兩類指標不可合併））常引發持續性味覺異常，導致蛋白質熱量攝取不足與體重流失。本綜論提出「宣稱克制」的支持照護架構：**以食物優先、風味質地調整與口腔照護為基礎**；神秘果（miraculin）僅有兩個小規模癌症前導試驗（n=8 與 n=31/21 完賽），尚無免疫治療直接試驗證據，應嚴格區分「感官輔助」與未經證實的「抗癌或調控菌相療效」。\n\n## 5分鐘深入重點\n### 1. 研究方法與四條證據流區分（PDF Page 2–4, Table 1）\n作者於 PubMed/MEDLINE（建庫至 2026 年 7 月 16 日更新）執行四條主題檢索式共獲 363 筆（去重 359 筆），結合 Google Scholar 引文追蹤、ClinicalTrials.gov 與指引共納入 56 篇文獻。因屬結構化批判性敘述綜論，未設雙人獨立篩選、PRISMA 流程圖或正式 GRADE 評級；但刻意將證據拆為四流（一般癌症味覺異常、營養不良腫瘤族群、免疫治療相關、GPRC5D/talquetamab 模型），避免將化放療經驗直接過度外推至免疫治療。\n\n### 2. 為何免疫治療味覺異常是照護盲點（PDF Page 2, Page 5–6, Table 2）\n過去腫瘤營養多聚焦噁心嘔吐或黏膜炎，但 GPRC5D 表達於角質化組織，使 talquetamab 患者高頻出現味覺改變、口乾、食慾不振與體重減輕。Table 2 彙整四篇報告：MonumenTAL-1 試驗研究者通報「dysgeusia」不良事件為 63%（0.405 mg/kg 每週, n=30）與 57%（0.8 mg/kg 每兩週, n=44）；Naqvi et al. (2024) 回溯世代 CTCAE 1–2 級為 82%（14/17，其中 2 人停藥超過 4 個月仍持續）；Fleischer et al. (2025) 前瞻比較中，以 Taste Strips 與問卷評估有 96.2%（25/26）報告顯著味覺下降。作者提醒各研究測量構念與分母不同，數字不可直接池化。\n\n### 3. 口腔－腸道菌相軸的邊界定位（PDF Page 6–7, Section 9）\n口腔菌相失衡與味覺異常可能互為因果（發炎、黏膜屏障受損、唾液成分改變與進食窄化相互影響），但目前缺乏直接因果證據；腸道菌相多樣性、短鏈脂肪酸與高纖飲食雖在黑色素瘤 ICI 研究中與療效相關，但尚未證明調節菌相可改善味覺障礙。因此菌相指標目前僅定位為未來試驗的探索性轉譯終點，而非當下常規臨床生物標記或治療依據。\n\n### 4. Miraculin（神秘果）實證盤點與禁忌（PDF Page 8–9, Table 4）\n- **機制**：來自神秘果（*Synsepalum dulcificum*）的醣蛋白，在酸性環境下可將酸味轉化為甜味感知，為對平淡食物或肉類產生苦味/金屬味厭惡者創造進食窗口，但不治療味覺異常根本病因。\n- **現有試驗**：僅有 2 個獨立介入世代：(1) Wilken & Satiroff (2012) 4 週隨機交叉前導試驗（n=8，極低確定性）；(2) CLINMIR 三盲隨機安慰劑對照前導試驗（31 人隨機、21 人完賽，為期 3 個月），標準劑量組（150 mg 乾燥神秘果 + 150 mg 凍乾草莓）改善電味覺敏銳度與鹹味分數，並見熱量覆蓋率與去脂體重訊號且未報告介入相關不良事件。後續三篇口腔菌相（2024）、腸道菌相（2025）與發炎生物標記（2025）論文皆源自同一 CLINMIR 母世代，不可誤算為獨立重複驗證。\n- **禁忌與限制**：依賴酸性食物媒介，不適用於合併口腔黏膜炎、口腔疼痛、胃食道逆流、牙齒酸蝕、嚴重口乾或吞嚥障礙患者。\n\n### 5. 臨床立即可行策略與未來試驗設計（PDF Page 7, Page 10–14, Table 3, 5, 6）\n臨床應先進行六面向評估（味覺表型、嗅覺篩檢、口腔感染/口乾、PG-SGA/NRS-2002 營養風險、類固醇/抗生素等用藥史、進食心理困擾），並以「食物優先」為基礎：優先採冷食、濕潤高蛋白點心、蛋白質來源輪替與調整酸度/鮮味（Table 5 列為高臨床準備度）；並避免未受監管的高劑量植化素/草藥補充劑（交互作用、肝毒性）或對血液腫瘤免疫低下患者隨意使用益生菌/生鮮發酵食品（菌血症風險）。未來建議採「實用型套組試驗」、「標準化 miraculin 試驗」或「析因/適應性設計」（Table 6），先導研究重可行性與訊號偵測；後續具充分把握度之試驗才可將 8–12 週營養影響、蛋白質熱量攝取或體重穩定列為主要終點（體重維持在基線 ±2% 內為例示門檻），PG-SGA 與治療遵從／中斷等則屬次要終點。\n\n## 自我測驗\n1. 為何 CLINMIR 相關的四篇論文（主試驗、口腔菌相、腸道菌相、生物標記）不能算作四次獨立的療效驗證？\n2. 神秘果（miraculin）在哪些臨床狀況下不建議作為味覺輔助策略？\n3. 本綜論如何界定「高劑量植化素/草藥補充劑」與「益生菌」在免疫治療味覺異常照護中的優先順序？",
+      "cards": [
+        {
+          "title": "Talquetamab 味覺異常評估差異",
+          "question": "為何 MonumenTAL-1 試驗（57%–63%）與 Fleischer et al. 2025（96.2%）報告的味覺異常比例差異甚大且不可直接合併？",
+          "answer": "前者為研究者通報的治療期間不良事件分類，後者為以 Taste Strips 與專門問卷進行的前瞻性橫斷面評估，兩者測量構念與分母不同，不可直接池化（PDF Page 5–6, Table 2）。",
+          "tags": [
+            "免疫治療",
+            "Talquetamab",
+            "味覺異常"
+          ]
+        },
+        {
+          "title": "Miraculin 現有臨床試驗證據限制",
+          "question": "截至 2026 年 7 月，神秘果（miraculin）在癌症味覺異常共有幾個獨立介入世代，其證據等級與限制為何？",
+          "answer": "僅有 2 個獨立介入世代：Wilken & Satiroff (2012, n=8) 與 CLINMIR (2024, 31 人隨機/21 人完賽)，屬極低至低確定性初步證據，且尚無任何試驗直接評估免疫治療或 GPRC5D 相關味覺異常（PDF Page 8–9, Table 4）。",
+          "tags": [
+            "神秘果",
+            "Miraculin",
+            "證據等級"
+          ]
+        },
+        {
+          "title": "味覺輔助與安全性禁忌",
+          "question": "臨床上評估使用 miraculin 輔助進食前，須先排除哪些禁忌狀況？",
+          "answer": "因其作用依賴酸性食物媒介，不適用於合併口腔黏膜炎、口腔疼痛、胃食道逆流、牙齒酸蝕、嚴重口乾或吞嚥困難之病人（PDF Page 8）。",
+          "tags": [
+            "腫瘤營養",
+            "安全邊界",
+            "支持照護"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-20T10:47:29.8625229Z"
     }
   ]
 }
