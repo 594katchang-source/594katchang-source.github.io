@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T10:47:41.436Z",
+  "generatedAt": "2026-12-20T10:54:44.853Z",
   "papers": [
     {
       "id": "doi:10.31662/jmaj.2026-0197:review",
@@ -128738,6 +128738,77 @@
         }
       ],
       "completedAt": "2026-12-20T10:47:29.8625229Z"
+    },
+    {
+      "id": "doi:10.1186/s12877-026-07943-4:review",
+      "paperId": "doi:10.1186/s12877-026-07943-4",
+      "kind": "review",
+      "evidenceScope": "full_text",
+      "title": "Nutritional and physiological severity scores for predicting 30-day mortality in geriatric intensive care unit patients: a multicenter prospective study.",
+      "authors": "Can M, Avci A, Hacioglu S, Urfalioglu A, Aksay E, Simsek Y, Seven S, Avci B, Ayvaz A, Kaya E, Sancaktar A, Kuvvetli A, Yurumez Y, Bostanci F, Sogut O, Az A, Sasmaz M, Yildiz C, Icme F, Yuksel M, Cander C, Arac S, Karamercan M, Karacabey S, Korgan M, Halhalli H, Avci S, Acar H, Gedik M, Guler M, Yadigaroğlu M, Akcay M, Kiraz T, Kilic D, Guven R, Yilmaz Z, Eraybar S, Dal E, Demir H, Yapici S, Uysal S, Altınbilek E, Calik M, Altundag I, Oner M, Yucel M",
+      "journal": "BMC Geriatrics",
+      "year": "2026",
+      "doi": "10.1186/s12877-026-07943-4",
+      "abstract": "",
+      "legalFullTextUrl": "",
+      "sourceUrl": "https://doi.org/10.1186/s12877-026-07943-4",
+      "category": "",
+      "tags": [],
+      "noteTitle": "高齡急診轉加護病房患者營養風險與生理嚴重度評分預測 30 天死亡率之多中心前瞻性研究（N=150）",
+      "content": "## 品質快照\n- 研究設計：多中心前瞻性世代研究（土耳其 20 家急診室於 2025 年 2 月 15 日 24 小時內同步收案；Page 2）。\n- 品質評分：3 / 5 分（多中心前瞻性設計、無遺漏值、以 DeLong 檢定比較 6 種評分工具之 ROC 曲線並檢驗 VIF；但 30 天死亡事件僅 32 筆、多變項模型含 7 個預測因子具過擬合風險、無內部驗證，且 mNUTRIC 與 SOFA／APACHE II 存在概念重疊）。\n- 研究對象：150 名 ≥65 歲由急診轉入 ICU 的高齡患者（男性 57.3%、女性 42.7%，平均年齡 75.3 ± 7.4 歲，排除創傷患者；Page 2–3）。\n\n## 品質評讀與研究限制\n1. **統計與模型嚴謹度**：\n   - 無遺漏值故未進行插補；多變項羅吉斯迴歸納入年齡、SOFA、APACHE II、mNUTRIC、GNRI、NRS-2002 與 MUST，所有 VIF < 5（Page 3–4）。\n   - 然而 30 天死亡僅 32 例（21.3%），納入 7 個變項使每個變項事件數（EPV）低於傳統 10 的標準，存在過擬合風險，且未執行 Bootstrap 或交叉驗證等內部驗證（Page 8 Limitations）。\n2. **工具概念重疊與發炎干擾**：\n   - mNUTRIC 本身即包含 SOFA 與 APACHE II 分數，因此三者在單變項與 ROC 表現相近屬預期內之結構重疊（Page 6, Page 8）。\n   - GNRI 依賴血清白蛋白，在急性重症與發炎狀態下易受毛細血管滲漏與急性期反應影響，未必純粹反映慢性營養不良（Page 5）。\n3. **主要數據查證**：\n   - 30 天死亡率 21.3%（32/150）；多變項分析中僅 **SOFA 分數為獨立預測因子**（每增加 1 分死亡勝算比 OR = 1.30, 95% CI: 1.03–1.63, p = 0.028；Page 1, Page 4）。\n   - ROC 曲線下面積（AUC）：SOFA 0.87、APACHE II 0.85、mNUTRIC 0.83、GNRI 0.79，四者兩兩 DeLong 比較無顯著差異（p > 0.05），但均顯著優於 NRS-2002（AUC 0.67）與 MUST（AUC 0.66）；其中 SOFA、APACHE II 與 mNUTRIC 對 NRS-2002 及 MUST 皆 p < 0.01，而 GNRI 對 NRS-2002 為 p = 0.026、對 MUST 為 p = 0.020（Page 4, Page 8 Table 7）。\n\n## 白話導讀\n高齡長輩從急診轉入加護病房時，往往同時面臨「器官衰竭」與「營養不良」的雙重威脅。這項橫跨 20 家醫院的研究比較了 4 種營養風險評分（mNUTRIC、GNRI、NRS-2002、MUST）與 2 種重症生理評分（SOFA、APACHE II）預測 30 天死亡率的能力。結果發現，重症器官衰竭評分（SOFA）是最強的獨立預測指標；而在營養工具中，專為重症設計的 mNUTRIC 與高齡營養指數 GNRI 表現明顯優於一般病房常用的 NRS-2002 與 MUST，顯示急診階段就應及早辨識高風險高齡患者的營養與生理負荷。\n\n## 臨床應用\n1. **在本樣本中，mNUTRIC、GNRI 搭配 SOFA 可作為探索性輔助風險分層**：一般篩檢工具（NRS-2002、MUST）在急性重症高齡族群的死亡風險區辨力較差（AUC < 0.70），在本研究樣本中可作為探索性輔助風險分層參考，但本研究未比較使用各工具後的實際照護效果，且模型尚未經內部或外部驗證（Page 4, Page 8）。\n2. **解讀低白蛋白與 GNRI 須同步評估發炎狀態**：急性重症期低白蛋白與高 CRP 往往反映分解代謝與發炎負荷，應結合早期營養介入與器官支持治療（Page 4–5）。",
+      "cards": [],
+      "completedAt": "2026-12-20T10:54:32.3295502Z"
+    },
+    {
+      "id": "doi:10.1186/s12877-026-07943-4:digest",
+      "paperId": "doi:10.1186/s12877-026-07943-4",
+      "kind": "digest",
+      "evidenceScope": "full_text",
+      "title": "Nutritional and physiological severity scores for predicting 30-day mortality in geriatric intensive care unit patients: a multicenter prospective study.",
+      "authors": "Can M, Avci A, Hacioglu S, Urfalioglu A, Aksay E, Simsek Y, Seven S, Avci B, Ayvaz A, Kaya E, Sancaktar A, Kuvvetli A, Yurumez Y, Bostanci F, Sogut O, Az A, Sasmaz M, Yildiz C, Icme F, Yuksel M, Cander C, Arac S, Karamercan M, Karacabey S, Korgan M, Halhalli H, Avci S, Acar H, Gedik M, Guler M, Yadigaroğlu M, Akcay M, Kiraz T, Kilic D, Guven R, Yilmaz Z, Eraybar S, Dal E, Demir H, Yapici S, Uysal S, Altınbilek E, Calik M, Altundag I, Oner M, Yucel M",
+      "journal": "BMC Geriatrics",
+      "year": "2026",
+      "doi": "10.1186/s12877-026-07943-4",
+      "abstract": "",
+      "legalFullTextUrl": "",
+      "sourceUrl": "https://doi.org/10.1186/s12877-026-07943-4",
+      "category": "",
+      "tags": [],
+      "noteTitle": "高齡急診轉加護病房患者營養與生理評分預測 30 天死亡率整理（Can et al., 2026）",
+      "content": "## 30秒看懂核心\n針對 150 名 ≥65 歲由急診轉入 ICU 的高齡患者，多中心前瞻性研究顯示 30 天死亡率為 21.3%（32/150）。在預測 30 天死亡率上，**SOFA（AUC=0.871）、APACHE II（0.848）、mNUTRIC（0.834）與 GNRI（0.794）表現相近且良好**，顯著優於 NRS-2002（0.67）與 MUST（0.66）：其中 SOFA、APACHE II 與 mNUTRIC 對 NRS-2002 與 MUST 皆 p < 0.01，GNRI 對 NRS-2002 為 p = 0.026、對 MUST 為 p = 0.020。多變項迴歸中僅 SOFA 為獨立預測因子（每增加 1 分死亡勝算比 OR = 1.30）。\n\n## 5分鐘深入重點\n### 1. 研究背景與多中心設計（Page 2–3）\n急診壅塞常導致高齡重症患者延遲轉入病房或 ICU，延長空腹與蛋白熱量赤字，進而惡化預後。本研究於 2025 年 2 月 15 日 00:00 至 23:59:59 在土耳其 20 家急診室（7 家大學醫院、13 家城市教學醫院）同步收案，納入 150 名 ≥65 歲非創傷且後續轉入 ICU 的高齡患者（平均年齡 75.3 ± 7.4 歲，男性 57.3%、女性 42.7%，排除創傷患者）。入急診時即收集生命徵象、檢驗數據與人體測量資料（體重、身高、近期體重減輕與經口進食狀況），並同時計算 4 種營養工具（NRS-2002, GNRI, MUST, mNUTRIC）與 2 種生理嚴重度評分（SOFA, APACHE II）。所有納入變項皆無遺漏值，未進行資料插補。\n\n### 2. 主要結果與 DeLong ROC 比較（Page 3–5, Table 2 & Table 7）\n- **死亡率與單變項關聯**：30 天全因死亡率為 21.3%（32/150），平均住院天數 8.8 ± 8.4 天，30 天內平均死亡時間為 9.18 ± 8.7 天。單變項分析顯示，死亡組年齡顯著較高（78.0 ± 7.3 vs 74.6 ± 7.2 歲, p = 0.022），且具惡性腫瘤病史（p = 0.028）、需要呼吸器支持（p < 0.001）或升壓藥支持（p < 0.001）者有較高死亡率；性別（p = 0.889）與總住院天數（p = 0.767）則無顯著差異。此外，急診轉入 ICU 的常見診斷包括急性冠心症（21.3%, n=32）、肺炎（18.7%, n=28）與缺血性腦中風（14.7%, n=22）；檢驗指標方面，死亡組肌酸酐、AST、PTZ、INR、前降鈣素與 CRP 顯著較高，血壓、總鈣、血紅素、血比容與白蛋白（p < 0.001）顯著較低。\n- **多變項羅吉斯迴歸**：納入年齡、SOFA、APACHE II、mNUTRIC、GNRI、NRS-2002 與 MUST（所有 VIF < 5），僅 **SOFA 分數**為 30 天死亡率之獨立預測因子（每增加 1 分死亡勝算比 OR = 1.30, 95% CI: 1.03–1.63, p = 0.028）。\n- **ROC 區辨力與 DeLong 檢定（Page 4, Page 8 Table 7）**：SOFA（AUC = 0.871, 95% CI 0.80–0.94）、APACHE II（AUC = 0.848, 95% CI 0.77–0.93）、mNUTRIC（AUC = 0.834, 95% CI 0.76–0.91）與 GNRI（AUC = 0.794, 95% CI 0.71–0.88）四者兩兩比較無顯著差異（all p > 0.05）。與一般篩檢工具相比，SOFA、APACHE II 與 mNUTRIC 對 NRS-2002（AUC = 0.67）及 MUST（AUC = 0.66）皆達顯著較佳（all p < 0.01）；GNRI 亦顯著優於 NRS-2002（p = 0.026）與 MUST（p = 0.020）。\n\n### 3. 臨床意義與方法學限制（Page 5–8）\n在本研究樣本中，mNUTRIC 與 GNRI 搭配 SOFA 可作為急診高齡重症患者的探索性輔助風險分層參考，但本研究未比較使用各工具後的實際照護效果，且模型尚未經內部或外部驗證。此外須注意：(1) mNUTRIC 內含 SOFA 與 APACHE II 成分，存在概念重疊；(2) GNRI 依賴血清白蛋白，在急性重症與發炎狀態下易受毛細血管滲漏影響；(3) 30 天死亡事件僅 32 例，多變項模型放入 7 個變項具過擬合（overfitting）風險，仍需更大規模外部世代驗證。\n\n## 自我測驗\n1. 本研究中哪四項評分工具在預測高齡 ICU 患者 30 天死亡率的 AUC 表現最佳且彼此無顯著差異？它們與 NRS-2002／MUST 比較的 DeLong p 值各為何？\n2. 為什麼在急性重症高齡患者中，GNRI 的分數下降未必單純代表慢性營養不良？\n3. 在多變項羅吉斯迴歸模型中，SOFA 分數每增加 1 分的死亡勝算比（OR）為何？",
+      "cards": [
+        {
+          "title": "高齡急診轉 ICU 之營養與重症評分比較",
+          "question": "在 Can et al. (2026) 的 150 名高齡 ICU 患者研究中，哪兩種營養評分工具的 30 天死亡率預測力（AUC）顯著優於 NRS-2002 與 MUST？",
+          "answer": "mNUTRIC（AUC = 0.83）與 GNRI（AUC = 0.79）顯著優於 NRS-2002（AUC = 0.67）與 MUST（AUC = 0.66）（DeLong test：mNUTRIC 對 NRS-2002/MUST 皆 p < 0.01；GNRI 對 NRS-2002 p = 0.026、對 MUST p = 0.020；Page 4）。",
+          "tags": [
+            "高齡重症",
+            "mNUTRIC",
+            "GNRI"
+          ]
+        },
+        {
+          "title": "30 天死亡率的獨立預測因子",
+          "question": "在納入年齡與六種營養／生理評分的多變項羅吉斯迴歸中，唯一獨立預測高齡 ICU 患者 30 天死亡率的指標為何？",
+          "answer": "SOFA 分數（每增加 1 分死亡勝算比 OR = 1.30, 95% CI: 1.03–1.63, p = 0.028）（Page 1, Page 4）。",
+          "tags": [
+            "SOFA",
+            "死亡率預測",
+            "急診營養"
+          ]
+        },
+        {
+          "title": "急性期判讀 GNRI 的生理限制",
+          "question": "為什麼作者提醒在急診或 ICU 急性期使用 GNRI 時，不可將低分單純歸因於慢性營養不良？",
+          "answer": "因為 GNRI 的計算包含血清白蛋白，而急性期系統性發炎、疾病嚴重度與毛細血管滲漏都會壓低白蛋白濃度，故可能反映整體發炎與生理負荷（Page 5）。",
+          "tags": [
+            "白蛋白",
+            "GNRI",
+            "臨床判讀"
+          ]
+        }
+      ],
+      "completedAt": "2026-12-20T10:54:32.3295502Z"
     }
   ]
 }
