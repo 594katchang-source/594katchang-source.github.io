@@ -4,7 +4,7 @@
   const PAGE_SIZE = 50;
   const ARTICLE_PAGES = { "10.1016/j.obpill.2026.100283": "./papers/oma-cps-2026.html" };
   const linkParams = new URLSearchParams(window.location?.search || "");
-  const state = { items: [], query: (linkParams.get("q") || "").slice(0, 500), kind: "all", page: 1, openNotes: linkParams.get("open") === "notes" };
+  const state = { items: [], query: (linkParams.get("q") || "").slice(0, 500), kind: "all", scope: linkParams.get("scope") === "title" ? "title" : "all", page: 1, openNotes: linkParams.get("open") === "notes" };
   const EXACT_ENGLISH_SEARCH_TERMS = new Set([
     "cat", "cats", "feline", "felines", "ragdoll", "dog", "dogs", "canine",
     "pet", "pets", "companion animal", "veterinary", "veterinarian", "livestock",
@@ -42,9 +42,33 @@
     ["植物化學物", "植物化合物", "phytochemicals", "phytochemical"],
     ["膳食補充品", "營養補充品", "dietary supplements", "supplements"],
     ["慢性腎病", "慢性腎臟病", "chronic kidney disease", "CKD"],
-    ["糖尿病", "diabetes", "type 2 diabetes", "T2DM"],
-    ["心血管疾病", "cardiovascular disease", "cardiovascular"],
-    ["癌症", "cancer", "oncology"],
+    ["糖尿病", "diabetes", "type 2 diabetes", "t2dm", "prediabetes", "glycemic", "血糖"],
+    ["心血管疾病", "cardiovascular disease", "cardiovascular", "cvd", "cardiometabolic"],
+    ["癌症", "cancer", "oncology", "tumor"],
+    ["指南", "指引", "臨床指引", "飲食指引", "guideline", "guidelines", "clinical practice guideline"],
+    ["共識", "共識聲明", "專家共識", "consensus", "consensus statement", "position statement"],
+    ["飲食", "膳食", "diet", "diets", "dietary"],
+    ["glp-1", "腸泌素", "incretin", "semaglutide", "tirzepatide", "liraglutide"],
+    ["益生菌", "益生元", "合生元", "probiotic", "probiotics", "prebiotic", "prebiotics", "synbiotic"],
+    ["腸道菌相", "腸道菌群", "菌相", "gut microbiome", "gut microbiota", "microbiome", "microbiota"],
+    ["系統性回顧", "systematic review"],
+    ["統合分析", "meta-analysis", "meta analysis"],
+    ["傘狀回顧", "umbrella review"],
+    ["地中海飲食", "mediterranean diet", "mediterranean"],
+    ["間歇性斷食", "限時進食", "斷食", "intermittent fasting", "time-restricted eating", "fasting"],
+    ["素食", "植物性飲食", "純素", "vegetarian", "vegan", "plant-based"],
+    ["脂肪肝", "masld", "nafld", "mash", "steatotic liver"],
+    ["高血壓", "血壓", "hypertension", "blood pressure"],
+    ["骨質疏鬆", "骨密度", "osteoporosis", "bone mineral density"],
+    ["失智", "阿茲海默", "認知", "dementia", "alzheimer", "cognitive", "cognition"],
+    ["睡眠", "失眠", "sleep", "insomnia"],
+    ["憂鬱", "焦慮", "心理健康", "depression", "anxiety", "mental health"],
+    ["發炎", "抗發炎", "inflammation", "inflammatory"],
+    ["抗氧化", "氧化壓力", "antioxidant", "oxidative stress"],
+    ["維生素d", "維他命d", "vitamin d"],
+    ["甜味劑", "代糖", "甜菊", "sweetener", "sweeteners", "stevia", "non-sugar sweetener"],
+    ["鈉", "鹽", "鉀", "sodium", "salt", "potassium"],
+    ["超加工食品", "ultra-processed", "ultraprocessed", "upf"],
   ];
 
   const JOURNAL_LABELS = {
@@ -113,11 +137,39 @@
     const terms = new Set([normalized]);
     for (const group of SEARCH_GROUPS) {
       const normalizedGroup = group.map((term) => term.toLocaleLowerCase("zh-Hant"));
-      if (normalizedGroup.some((term) => normalized.includes(term))) {
+      if (normalizedGroup.some((term) => term === normalized || (normalized.length >= 2 && /[\u4e00-\u9fff]/.test(term) && normalized.includes(term)))) {
         normalizedGroup.forEach((term) => terms.add(term));
       }
     }
     return [...terms];
+  }
+
+  function parseSearchClauses(rawQuery) {
+    const input = String(rawQuery || "").trim();
+    if (!input) return [];
+    const clauses = [];
+    const tokenPattern = /"([^"]+)"|'([^']+)'|\band\b|[+&＋，,]+|[^\s+&＋，,"']+/giu;
+    let match;
+    while ((match = tokenPattern.exec(input)) !== null) {
+      const raw = match[0];
+      if (/^(?:and|[+&＋，,]+)$/iu.test(raw)) continue;
+      const phrase = (match[1] || match[2] || raw).trim();
+      if (!phrase) continue;
+      const exact = Boolean(match[1] || match[2]);
+      clauses.push({ raw: phrase, exact, terms: exact ? [phrase.toLocaleLowerCase("zh-Hant")] : expandSearchTerms(phrase) });
+    }
+    return clauses;
+  }
+
+  function matchesSearchTerm(text, term, forceExactWord = false) {
+    if (!text || !term) return false;
+    const isAsciiWord = /^[a-z0-9][a-z0-9-]*$/iu.test(term);
+    if (EXACT_ENGLISH_SEARCH_TERMS.has(term) || forceExactWord || (isAsciiWord && term.length <= 10)) {
+      const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const cleaned = EXACT_ENGLISH_SEARCH_TERMS.has(term) ? text.replace(/\bcat(?:'s)?\s+claw\b/giu, "") : text;
+      return new RegExp(`(?:^|[^a-z0-9])${escaped}(?:$|[^a-z0-9])`, "i").test(cleaned);
+    }
+    return text.includes(term);
   }
 
   function safeUrl(value) {
@@ -368,22 +420,74 @@
     ].join(" ").toLocaleLowerCase("zh-Hant");
   }
 
+  function itemTitleText(item) {
+    const results = resultItems(item);
+    return [
+      item.title,
+      sourceTitle(item),
+      item.noteTitle,
+      itemTags(item).join(" "),
+      results.flatMap((result) => [result.noteTitle, noteHeading(result, item.title)]),
+    ].join(" ").toLocaleLowerCase("zh-Hant");
+  }
+
+  function itemMetaText(item) {
+    return [
+      itemTitleText(item),
+      item.authors,
+      item.journal,
+      journalLabel(item),
+      item.year,
+      item.doi,
+      item.category,
+      item.abstract,
+    ].join(" ").toLocaleLowerCase("zh-Hant");
+  }
+
   function filteredItems() {
     const doiMatch = String(state.query || "").match(/10\.\d{4,9}\/[^\s<>"?#]+/iu);
     const exactDoi = doiMatch ? doiMatch[0].replace(/[.,;]+$/u, "").toLowerCase() : "";
-    const terms = exactDoi ? [] : expandSearchTerms(state.query);
-    return state.items.filter((item) => {
+    const clauses = exactDoi ? [] : parseSearchClauses(state.query);
+    const candidates = state.items.filter((item) => {
       if (state.kind !== "all" && !resultItems(item).some((result) => result.kind === state.kind)) return false;
-      if (exactDoi) return String(item.doi || "").trim().toLowerCase() === exactDoi;
-      const searchable = itemText(item);
-      const sourceSearchable = itemSourceText(item);
-      return !terms.length || terms.some((term) => {
-        if (!EXACT_ENGLISH_SEARCH_TERMS.has(term)) return searchable.includes(term);
-        const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-        const text = sourceSearchable.replace(/\bcat(?:'s)?\s+claw\b/giu, "");
-        return new RegExp(`(?:^|[^a-z])${escaped}(?:$|[^a-z])`, "i").test(text);
-      });
+      return true;
     });
+    if (exactDoi) {
+      return candidates.filter((item) => String(item.doi || "").trim().toLowerCase() === exactDoi);
+    }
+    if (!clauses.length) return candidates;
+
+    const scored = [];
+    for (let idx = 0; idx < candidates.length; idx += 1) {
+      const item = candidates[idx];
+      const titleText = itemTitleText(item);
+      const metaText = itemMetaText(item);
+      const fullText = state.scope === "title" ? titleText : itemText(item);
+      let totalScore = 0;
+      let matchedAll = true;
+      for (const clause of clauses) {
+        let clauseBest = 0;
+        for (const term of clause.terms) {
+          if (matchesSearchTerm(titleText, term, clause.exact)) {
+            clauseBest = Math.max(clauseBest, 100);
+          } else if (state.scope !== "title" && matchesSearchTerm(metaText, term, clause.exact)) {
+            clauseBest = Math.max(clauseBest, 20);
+          } else if (state.scope !== "title" && matchesSearchTerm(fullText, term, clause.exact)) {
+            clauseBest = Math.max(clauseBest, 1);
+          }
+        }
+        if (clauseBest === 0) {
+          matchedAll = false;
+          break;
+        }
+        totalScore += clauseBest;
+      }
+      if (matchedAll) {
+        scored.push({ item, score: totalScore, idx });
+      }
+    }
+    scored.sort((a, b) => (b.score - a.score) || (a.idx - b.idx));
+    return scored.map((entry) => entry.item);
   }
 
   function link(label, url) {
@@ -491,7 +595,10 @@
     elements.list.innerHTML = current.length
       ? current.map(renderItem).join("")
       : `<div class="paper-empty"><strong>目前沒有符合條件的公開論文</strong><span>可換一組搜尋詞，或切換成果類型。</span></div>`;
-    elements.status.textContent = visible.length ? `顯示第 ${start + 1} 至 ${Math.min(start + PAGE_SIZE, visible.length)} 筆，共 ${visible.length} 篇公開論文` : "目前沒有符合條件的公開論文";
+    const clauses = parseSearchClauses(state.query);
+    const scopeHint = state.scope === "title" ? "（僅標題與標籤）" : "";
+    const clauseHint = clauses.length > 1 ? `｜已套用 ${clauses.length} 個 AND 條件，依相關度排序` : clauses.length === 1 ? "｜依相關度排序" : "";
+    elements.status.textContent = visible.length ? `顯示第 ${start + 1} 至 ${Math.min(start + PAGE_SIZE, visible.length)} 筆，共 ${visible.length} 篇公開論文${scopeHint}${clauseHint}` : `目前沒有符合條件的公開論文${scopeHint}`;
     renderPagination(totalPages, state.page, visible.length);
   }
 
@@ -521,6 +628,16 @@
     state.query = event.target.value;
     state.page = 1;
     render();
+  });
+
+  document.querySelectorAll("[data-scope]").forEach((button) => {
+    button.classList.toggle("active", button.dataset.scope === state.scope);
+    button.addEventListener("click", () => {
+      state.scope = button.dataset.scope === "title" ? "title" : "all";
+      state.page = 1;
+      document.querySelectorAll("[data-scope]").forEach((item) => item.classList.toggle("active", item === button));
+      render();
+    });
   });
 
   document.querySelectorAll("[data-kind]").forEach((button) => {
