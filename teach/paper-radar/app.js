@@ -4,7 +4,9 @@
   const PAGE_SIZE = 50;
   const ARTICLE_PAGES = { "10.1016/j.obpill.2026.100283": "./papers/oma-cps-2026.html" };
   const linkParams = new URLSearchParams(window.location?.search || "");
-  const state = { items: [], query: (linkParams.get("q") || "").slice(0, 500), kind: "all", scope: linkParams.get("scope") === "title" ? "title" : "all", page: 1, openNotes: linkParams.get("open") === "notes" };
+  const state = { items: [], query: (linkParams.get("q") || "").slice(0, 500), kind: "all", scope: linkParams.get("scope") === "title" ? "title" : "all", guidelineOnly: linkParams.get("guideline") === "1", page: 1, openNotes: linkParams.get("open") === "notes" };
+  const GUIDELINE_TITLE_INCLUDE = /\b(clinical practice guidelines?|practice guidelines?|consensus statements?|consensus reports?|expert consensus|position statements?|scientific statements?|joint statements?|dietary guidelines?|guidelines? for|recommendations? (?:of|from|for))\b|\[recommendations of/i;
+  const GUIDELINE_TITLE_EXCLUDE = /\b(randomi[sz]ed|clinical trial|rct|cohort study|longitudinal study|cross-sectional|case-control|survey|large language model|llm|chatgpt|conflicting guidelines?|adherence to|compliance with|discordance|gap between|barriers and facilitators|environmental impact)\b/i;
   const EXACT_ENGLISH_SEARCH_TERMS = new Set([
     "cat", "cats", "feline", "felines", "ragdoll", "dog", "dogs", "canine",
     "pet", "pets", "companion animal", "veterinary", "veterinarian", "livestock",
@@ -420,20 +422,25 @@
     ].join(" ").toLocaleLowerCase("zh-Hant");
   }
 
+  function isTrueGuidelineTitle(item) {
+    const t = String(item.title || "");
+    return GUIDELINE_TITLE_INCLUDE.test(t) && !GUIDELINE_TITLE_EXCLUDE.test(t);
+  }
+
   function itemTitleText(item) {
-    const results = resultItems(item);
     return [
       item.title,
       sourceTitle(item),
-      item.noteTitle,
-      itemTags(item).join(" "),
-      results.flatMap((result) => [result.noteTitle, noteHeading(result, item.title)]),
     ].join(" ").toLocaleLowerCase("zh-Hant");
   }
 
   function itemMetaText(item) {
+    const results = resultItems(item);
     return [
       itemTitleText(item),
+      item.noteTitle,
+      itemTags(item).join(" "),
+      results.flatMap((result) => [result.noteTitle, noteHeading(result, item.title)]),
       item.authors,
       item.journal,
       journalLabel(item),
@@ -450,6 +457,7 @@
     const clauses = exactDoi ? [] : parseSearchClauses(state.query);
     const candidates = state.items.filter((item) => {
       if (state.kind !== "all" && !resultItems(item).some((result) => result.kind === state.kind)) return false;
+      if (state.guidelineOnly && !isTrueGuidelineTitle(item)) return false;
       return true;
     });
     if (exactDoi) {
@@ -596,7 +604,10 @@
       ? current.map(renderItem).join("")
       : `<div class="paper-empty"><strong>目前沒有符合條件的公開論文</strong><span>可換一組搜尋詞，或切換成果類型。</span></div>`;
     const clauses = parseSearchClauses(state.query);
-    const scopeHint = state.scope === "title" ? "（僅標題與標籤）" : "";
+    const flags = [];
+    if (state.guidelineOnly) flags.push("僅指標型指南／共識");
+    if (state.scope === "title") flags.push("僅標題");
+    const scopeHint = flags.length ? `（${flags.join("・")}）` : "";
     const clauseHint = clauses.length > 1 ? `｜已套用 ${clauses.length} 個 AND 條件，依相關度排序` : clauses.length === 1 ? "｜依相關度排序" : "";
     elements.status.textContent = visible.length ? `顯示第 ${start + 1} 至 ${Math.min(start + PAGE_SIZE, visible.length)} 筆，共 ${visible.length} 篇公開論文${scopeHint}${clauseHint}` : `目前沒有符合條件的公開論文${scopeHint}`;
     renderPagination(totalPages, state.page, visible.length);
@@ -629,6 +640,19 @@
     state.page = 1;
     render();
   });
+
+  const guidelineToggle = document.querySelector("#guideline-toggle");
+  if (guidelineToggle) {
+    guidelineToggle.classList.toggle("active", state.guidelineOnly);
+    guidelineToggle.setAttribute("aria-pressed", String(state.guidelineOnly));
+    guidelineToggle.addEventListener("click", () => {
+      state.guidelineOnly = !state.guidelineOnly;
+      state.page = 1;
+      guidelineToggle.classList.toggle("active", state.guidelineOnly);
+      guidelineToggle.setAttribute("aria-pressed", String(state.guidelineOnly));
+      render();
+    });
+  }
 
   document.querySelectorAll("[data-scope]").forEach((button) => {
     button.classList.toggle("active", button.dataset.scope === state.scope);
