@@ -27,6 +27,14 @@ jobs:
           persist-credentials: false
       - name: Reject private files, secret patterns and private ancestry
         run: python3 .publication/guard.py --history --build _site
+      - name: Check repository pack size
+        run: |
+          git count-objects -vH
+          pack_kb=$(git count-objects -v | awk '/^size-pack:/ {print $2}')
+          echo "pack_kb=${pack_kb}"
+          if [ "${pack_kb:-0}" -ge 409600 ]; then
+            echo "::warning::Git repository pack size exceeds 400 MiB (${pack_kb} KiB). Consider splitting large data files or pruning old history."
+          fi
       - name: Configure Pages
         if: github.event_name != 'pull_request'
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
